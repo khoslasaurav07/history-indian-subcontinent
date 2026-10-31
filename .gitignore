@@ -3,3 +3,7 @@
 
 # Generated geological reconstruction data
 production/generated/
+
+# Python caches
+__pycache__/
+*.py[cod]
