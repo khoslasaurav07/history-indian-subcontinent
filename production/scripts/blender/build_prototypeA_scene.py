@@ -11,13 +11,20 @@ GEOJSON_60MA_PATH = r"D:\history-indian-subcontinent\production\generated\geolog
 MOTION_JSON_PATH = r"D:\history-indian-subcontinent\production\generated\geology\plate501_motion_100Ma_to_60Ma.json"
 
 PLATE_ID = 501
+EXCLUDE_HIGHLIGHTED_PLATE_FROM_WORLD = True
 INDIA_RADIUS = 1.005
+WORLD_RADIUS = 1.003
+IMPORT_WORLD_60MA_DEBUG = False
+CAMERA_FOLLOW_INDIA = False
+CAMERA_FRAME = 300  # Used only when CAMERA_FOLLOW_INDIA is False.
+CAMERA_FILL = 0.80  # Globe diameter as a fraction of the narrower image dimension.
 SPHERE_SEGMENTS = 128
 SPHERE_RINGS = 64
 
 ROOT_COLLECTION_NAME = "PrototypeA"
 GLOBE_COLLECTION_NAME = "GEO_Globe"
 INDIA_COLLECTION_NAME = "GEO_India_501"
+WORLD_COLLECTION_NAME = "GEO_World_100Ma"
 DEBUG_COLLECTION_NAME = "DEBUG_References"
 ROOT_NAME = "India_501_AnimationRoot"
 EARTH_NAME = "Earth"
@@ -87,10 +94,13 @@ def create_materials():
     india = get_or_create_material(
         "MAT_India_Highlight", (1.0, 0.45, 0.08, 1.0), roughness=0.45
     )
+    world = get_or_create_material(
+        "MAT_World_Context", (0.48, 0.58, 0.66, 1.0), roughness=0.65
+    )
     reference = get_or_create_material(
         "MAT_Debug_Reference", (0.2, 0.9, 0.65, 0.55), roughness=0.5
     )
-    return earth, graticule, india, reference
+    return earth, graticule, world, india, reference
 
 
 def link_object(collection, obj):
@@ -260,6 +270,65 @@ def import_plate_collection(collection, geojson_path, name_prefix, radius, mater
     return objects
 
 
+def world_polygon_rings(geometry):
+    if geometry is None:
+        return
+    geometry_type = geometry.get("type")
+    coordinates = geometry.get("coordinates")
+    if geometry_type == "Polygon":
+        polygons = [coordinates]
+    elif geometry_type == "MultiPolygon":
+        polygons = coordinates
+    else:
+        return
+
+    for polygon in polygons:
+        for ring in polygon:
+            if len(ring) >= 3:
+                yield ring
+
+
+def import_world_context(collection, geojson_path, radius, material):
+    geojson_file = Path(geojson_path)
+    if not geojson_file.is_file():
+        raise FileNotFoundError("GeoJSON does not exist: {}".format(geojson_file))
+
+    with geojson_file.open("r", encoding="utf-8") as source:
+        geojson = json.load(source)
+
+    features = geojson.get("features", [])
+    curve = bpy.data.curves.new(
+        name="World_100Ma_ContextCurve", type="CURVE"
+    )
+    curve.dimensions = "3D"
+    curve.resolution_u = 1
+    curve.bevel_depth = 0.0018
+    curve.bevel_resolution = 0
+
+    ring_count = 0
+    for feature in features:
+        # Keep the source GeoJSON complete; omit only the separately animated plate.
+        if (EXCLUDE_HIGHLIGHTED_PLATE_FROM_WORLD
+                and str(feature.get("properties", {}).get("PLATEID1")) == str(PLATE_ID)):
+            continue
+        geometry = feature.get("geometry")
+        for ring in world_polygon_rings(geometry):
+            coordinates = ring_coordinates(ring, radius)
+            if len(coordinates) < 3:
+                continue
+            spline = curve.splines.new("POLY")
+            spline.points.add(len(coordinates) - 1)
+            for point, coordinate in zip(spline.points, coordinates):
+                point.co = (coordinate[0], coordinate[1], coordinate[2], 1.0)
+            spline.use_cyclic_u = True
+            ring_count += 1
+
+    obj = bpy.data.objects.new("World_100Ma_Coastlines", curve)
+    link_object(collection, obj)
+    obj.data.materials.append(material)
+    return obj, len(features), ring_count
+
+
 def load_motion():
     motion_path = Path(MOTION_JSON_PATH)
     if not motion_path.is_file():
@@ -362,12 +431,64 @@ def validate_endpoints(frames):
         raise ValueError("Frame 600 angle differs from the validated rotation")
 
 
+def create_india_camera(prototype, root, india_objects, motion):
+    """Own camera only: center the globe and face the highlighted plate.
+
+    Parenting the camera to the existing rotation root follows the plate without
+    adding handlers, changing geology, or creating another animation action.
+    """
+    scene = bpy.context.scene
+    points = [Vector(p.co[:3]) for obj in india_objects
+              for spline in obj.data.splines for p in spline.points]
+    if not points or not 0 < CAMERA_FILL < 1:
+        raise ValueError('Camera requires India geometry and 0 < CAMERA_FILL < 1')
+    # Bounding-box center avoids overweighting densely sampled coastline sections.
+    direction = Vector(tuple((min(p[i] for p in points) + max(p[i] for p in points)) / 2
+                             for i in range(3))).normalized()
+    if direction.length < 0.5:
+        raise ValueError('Could not determine India-facing camera direction')
+    scene.render.resolution_x = 1920
+    scene.render.resolution_y = 1080
+    scene.render.resolution_percentage = 100
+    scene.render.pixel_aspect_x = scene.render.pixel_aspect_y = 1
+    collection = create_child_collection(prototype, 'CAM_PrototypeA')
+    data = bpy.data.cameras.new('PrototypeA_IndiaCamera')
+    camera = bpy.data.objects.new('PrototypeA_IndiaCamera', data)
+    collection.objects.link(camera)
+    data.type = 'PERSP'
+    data.lens = 50
+    data.sensor_width = 36
+    data.sensor_fit = 'HORIZONTAL'
+    data.shift_x = data.shift_y = 0
+    data.clip_start, data.clip_end = 0.01, 100
+    aspect = scene.render.resolution_x / scene.render.resolution_y
+    half_fov = math.atan(min(0.36, 0.36 / aspect))
+    radius = max(1.0, WORLD_RADIUS, INDIA_RADIUS) + 0.01
+    distance = radius / math.sin(math.atan(math.tan(half_fov) * CAMERA_FILL))
+    if CAMERA_FOLLOW_INDIA:
+        camera.parent = root
+    else:
+        if not 1 <= CAMERA_FRAME <= 600:
+            raise ValueError('CAMERA_FRAME must be 1..600')
+        direction = quaternion_from_record(motion['frames'][CAMERA_FRAME - 1]) @ direction
+    camera.location = direction * distance
+    camera.rotation_mode = 'QUATERNION'
+    camera.rotation_quaternion = (-direction).to_track_quat('-Z', 'Y')
+    scene.camera = camera
+    # Make the result visible immediately when run in Blender's Text Editor.
+    for screen in bpy.data.screens:
+        for area in screen.areas:
+            if area.type == 'VIEW_3D':
+                area.spaces.active.region_3d.view_perspective = 'CAMERA'
+    return camera
+
+
 def build_scene():
     motion = load_motion()
     validate_endpoints(motion["frames"])
 
     remove_owned_scene_data()
-    earth_material, graticule_material, india_material, reference_material = (
+    earth_material, graticule_material, world_material, india_material, reference_material = (
         create_materials()
     )
 
@@ -375,6 +496,7 @@ def build_scene():
     bpy.context.scene.collection.children.link(prototype)
     globe = create_child_collection(prototype, GLOBE_COLLECTION_NAME)
     india = create_child_collection(prototype, INDIA_COLLECTION_NAME)
+    world = create_child_collection(prototype, WORLD_COLLECTION_NAME)
     debug = create_child_collection(prototype, DEBUG_COLLECTION_NAME)
 
     earth = create_globe(globe, earth_material)
@@ -384,6 +506,10 @@ def build_scene():
     for obj in graticule_objects:
         globe.objects.unlink(obj)
         graticule_collection.objects.link(obj)
+
+    world_object, feature_count, world_ring_count = import_world_context(
+        world, GEOJSON_100MA_PATH, WORLD_RADIUS, world_material
+    )
 
     india_objects = import_plate_collection(
         india, GEOJSON_100MA_PATH, "India_100Ma", INDIA_RADIUS, india_material
@@ -411,15 +537,32 @@ def build_scene():
     debug.hide_viewport = True
     debug.hide_render = True
 
+    world_60ma_objects = []
+    if IMPORT_WORLD_60MA_DEBUG:
+        world_60ma_objects = [
+            import_world_context(
+                debug,
+                GEOJSON_60MA_PATH,
+                WORLD_RADIUS,
+                reference_material,
+            )[0]
+        ]
+
     scene = bpy.context.scene
     scene.frame_start = 1
     scene.frame_end = 600
     scene.render.fps = 24
     scene.frame_set(1)
+    create_india_camera(prototype, root, india_objects, motion)
+    bpy.context.view_layer.update()
 
     print("Prototype A scene created successfully")
     print("Sphere: Earth, {} segments, {} rings".format(SPHERE_SEGMENTS, SPHERE_RINGS))
     print("Graticule objects: {}".format(len(graticule_objects)))
+    print(
+        "World 100 Ma features/rings: {}/{}".format(feature_count, world_ring_count)
+    )
+    print("World coastline objects: 1")
     print("100 Ma Plate 501 objects: {}".format(len(india_objects)))
     print("60 Ma debug reference objects: {}".format(len(reference_objects)))
     print("Frames keyed: {}".format(len(motion["frames"])))
