@@ -1,0 +1,42 @@
+# Strategy Changelog
+
+This file records material strategy revisions. Smaller wording and implementation edits should normally remain visible through Git commit history without creating a new strategy version.
+
+## v2.2 — 2026-10-31
+
+Current approved strategy.
+
+Material changes from v2.1:
+
+1. Split launch-topic evaluation into **Audience Opportunity** and **Production / Editorial Difficulty** rather than one blended score.
+2. Added a Milestone 0 active-time guardrail: target ~12 hours, with one extension to ~18 hours if further research is still changing the conclusion.
+3. Required the creator's realistic weekly available hours before interpreting production measurements as sustainable cadence.
+4. Kept `Before India Existed` as a geological prototype / possible prologue rather than committed public Episode 1.
+5. Added asset-availability checks and fallback strategies when historically appropriate South Asian 3D assets are unavailable.
+6. Added rules for named historical figures, quotations, synthetic voices, and photorealistic reconstructions.
+7. Strengthened handling of disputed maps and current legal/platform checks before publication where relevant.
+8. Refined the Hindi fallback when multi-language audio is unavailable.
+9. Updated YouTube-policy handling for generic/template-like AI output and automatic AI labels.
+10. Added lightweight runway / unit-economics measurement while deferring speculative revenue forecasting.
+11. Kept public launch order undecided until Milestone 0 audience evidence exists.
+12. Formalized Git as the canonical strategy/version-history source, with Notion as the operational dashboard.
+
+## v2.1 — 2026-10-31
+
+Major refinement of v2.0 while retaining the lean creator-first direction.
+
+Key additions included concrete Milestone 0 audience research, explicit labor tracking, prototype GO/ADJUST/STOP logic, Class B/C visual strategies, prototype cash caps, early multi-language eligibility checking, and separation of the geology prototype from the public launch episode.
+
+## v2.0
+
+Replaced the infrastructure-heavy v1 approach with a creator-first production process:
+
+- defer FastAPI/PostgreSQL/Redis/n8n-heavy orchestration;
+- stay on Windows initially;
+- validate GPlates/Blender and historical visual production separately;
+- measure creator time and costs before committing to cadence;
+- automate only demonstrated bottlenecks.
+
+## v1.0
+
+Initial technical architecture. It proposed a much larger software platform with custom backend services, databases, orchestration, multiple workflows, and agent infrastructure before the production workflow had been validated. External reviews led to the leaner v2 direction.
