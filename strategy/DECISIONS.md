@@ -1,0 +1,79 @@
+# Project Decision Log
+
+Use this file for consequential decisions that future revisions or AI reviewers should not silently reverse without understanding the original rationale.
+
+## 2026-10-31 — GitHub is the canonical strategy source
+
+**Status:** Approved  
+**Category:** Governance
+
+**Decision:** Keep the current approved strategy in `strategy/STRATEGY.md`. Use Git commit history for line-by-line revision history and `CHANGELOG.md` for material version summaries. Notion remains the operational dashboard rather than a second independently edited strategy source.
+
+**Rationale:** Git provides precise history, diffs, rollback, and durable Markdown ownership. Notion is better suited to tasks, research databases, episode status, and time/cost tracking.
+
+**Revisit when:** A future workflow requires another canonical system with demonstrably better version-control guarantees.
+
+---
+
+## 2026-10-31 — Keep production manual-first; defer heavy automation
+
+**Status:** Approved  
+**Category:** Strategy
+
+**Decision:** Do not build FastAPI services, PostgreSQL, Redis queues, Docker-heavy orchestration, multi-agent infrastructure, or a large n8n system before the documentary workflow is proven.
+
+**Rationale:** Solo-creator time and editorial quality are the likely constraints. Infrastructure should solve measured repeated pain, not anticipated pain.
+
+**Revisit when:** Multiple production cycles reveal a stable bottleneck whose automation benefit clearly exceeds maintenance cost.
+
+---
+
+## 2026-10-31 — “Before India Existed” is not committed public Episode 1
+
+**Status:** Approved  
+**Category:** Audience / Production
+
+**Decision:** Use the geology story as Prototype A and potentially as a later chronological prologue. Do not make it public Episode 1 solely because it comes first chronologically.
+
+**Rationale:** It is an excellent GPlates/Blender technical test but may have weaker launch potential than historically focused subjects.
+
+**Revisit when:** Milestone 0 audience research shows unusually strong demand/packaging potential for the geology topic.
+
+---
+
+## 2026-10-31 — Public launch order remains undecided until audience research
+
+**Status:** Approved  
+**Category:** Audience
+
+**Decision:** Do not lock an episode sequence such as Indus → science/math → Ashoka → Mughal until Milestone 0 is complete.
+
+**Rationale:** Production-fit opinions are useful but are not audience-demand evidence. Launch order should combine audience opportunity with production/editorial difficulty.
+
+**Revisit when:** Milestone 0 produces a defensible shortlist and packaging evidence.
+
+---
+
+## 2026-10-31 — Score audience opportunity separately from production difficulty
+
+**Status:** Approved  
+**Category:** Audience / Production
+
+**Decision:** Evaluate launch candidates on two independent score groups rather than a single blended number.
+
+**Rationale:** A high-demand topic such as Partition can otherwise obscure its much larger sensitivity, research, people/action, map, and review burden.
+
+**Revisit when:** Real published-channel data supports a better topic-selection model.
+
+---
+
+## 2026-10-31 — No hard concept-level stop threshold yet
+
+**Status:** Approved for v2.2  
+**Category:** Business
+
+**Decision:** Do not define a crude rule such as “stop the channel if the first three videos do not reach X views.”
+
+**Rationale:** Early distribution for a new YouTube channel is noisy. A future business review should use CTR, retention, returning viewers, subscriber conversion, production hours/cost, and performance trend rather than one absolute view threshold.
+
+**Revisit when:** Several public videos provide enough actual channel data to set useful decision thresholds.
