@@ -26,11 +26,23 @@ Create a Human Review Queue item when work reaches any of these gates:
 
 Do **not** create review items for routine reversible technical work unless that work crosses one of the gates above.
 
+## Granularity and source-ID rule
+
+Human review must map back to the exact underlying project item.
+
+- If an asset ledger, claim ledger, shot ledger, source ledger, scene ledger, script ledger, decision table, execution plan, or other project artifact gives an item an ID and that item requires human review, approval, or a creator decision, create a **separate Human Review Queue row for that exact ID**.
+- Preserve the source ID verbatim in the queue's **Source ID** field and identify its class in **Source Type**.
+- Do not collapse multiple reviewable ledger rows into one bundle approval merely because they belong to the same checkpoint. Checkpoint-level decisions may exist in addition to the granular rows when they are genuine higher-level choices.
+- A reference-only item that does not require a decision does not need a review row. If it later becomes proposed for production use, disputed, paid, sensitive, or otherwise decision-bearing, create its review row before dependent work proceeds.
+- If a source artifact is revised and adds a new reviewable ID, the agent maintaining that artifact must add the corresponding queue row in the same work cycle.
+
 ## Required review-item fields
 
 Each queue item should contain:
 
 - a short review item title;
+- **Source ID** matching the ledger/plan/decision identifier when one exists;
+- **Source Type**;
 - review type: Approval or Decision;
 - workstream;
 - the exact decision / approval needed;
@@ -48,7 +60,7 @@ The creator's primary input is **Human Comments**. Changing the Review Status ma
 When the creator says they have completed review and asks an agent to reload Notion/GitHub, the agent must:
 
 1. reload the Human Review Queue and relevant canonical GitHub artifacts;
-2. read the creator's comments exactly as written;
+2. read the creator's comments exactly as written, item by item;
 3. interpret only explicit decisions or requested changes;
 4. update Review Status where the comment clearly resolves the item;
 5. apply requested revisions to the relevant artifacts;
@@ -65,6 +77,8 @@ Do not repeatedly ask for the same approval in chat while a queue item is pendin
 
 ## Prototype B application
 
-Prototype B uses this workflow for Checkpoint 01 and all later checkpoints. Current review items cover the micro-story/shot structure, evidence-to-reconstruction grammar, human-presence method, authentic seal/script boundary, bounded custom geometry decision, and historical/budget guardrails.
+Prototype B uses this workflow for Checkpoint 01 and all later checkpoints.
 
-Future Prototype B checkpoints should add new queue items for evidence/geometry lock, rough-cut editorial review, and prototype closeout rather than handling those approvals item-by-item in chat.
+Checkpoint 01 is represented both by genuine checkpoint-level decisions and by granular source rows. Every currently reviewable `A###` asset, `C###` claim, and `S##` shot has its own queue row. Assets that are only reference/search locations and do not currently require a creator decision remain outside the review queue until their use becomes decision-bearing.
+
+Future Prototype B checkpoints should add separate queue rows for every newly reviewable evidence item, geometry/scene decision, human-depiction decision, narration/script decision, rough-cut issue, purchase, and closeout decision. Preserve any existing source IDs; create a clear checkpoint/workflow ID for review decisions that do not already have one.
