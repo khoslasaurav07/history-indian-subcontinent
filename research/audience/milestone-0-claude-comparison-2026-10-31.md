@@ -64,7 +64,13 @@ These checks establish credible starting points, not completed episode research 
 
 ## Pipeline implementation
 
-Add five **Candidate / Public Episode** records: Romani migration; Funan and India–Southeast Asia exchange; Tai-Ahom kingdom; India through early photographs; Bodhidharma and the making of a legend. Record provenance, working angle, evidence strength, separate difficulty assessment and a clear next validation step. Leave numerical opportunity/difficulty scores unset until comparable assessment is complete.
+Added five **Candidate / Public Episode** records with provenance, working angle, evidence strength, separate difficulty assessment and a clear next validation step. Numerical opportunity/difficulty scores remain unset until comparable assessment is complete:
 
-Refine existing EIC, Indus and Chola candidate notes with the useful angles and qualifications above. Correct the outdated strong-breakout wording on the Vijayanagara pipeline card. Add zero's transmission as an optional angle within the existing Aryabhata/mathematics card rather than creating a duplicate topic. No new publication dates, approved scripts or fixed first-six schedule are implied.
+- [Romani migration](https://app.notion.com/p/40bf0224677081fda856c756a7be563e)
+- [Funan and India–Southeast Asia exchange](https://app.notion.com/p/40bf02246770818ba95bef6a8bb4d166)
+- [Tai-Ahom kingdom](https://app.notion.com/p/40bf02246770813d82fcf7866a4c9bed)
+- [India through early photographs](https://app.notion.com/p/40bf0224677081cea0cffbd7d9cee950)
+- [Bodhidharma and the making of a legend](https://app.notion.com/p/40bf022467708138b4adee3c251bfc9e)
+
+Refined existing EIC, Indus and Chola candidate notes with the useful angles and qualifications above. Corrected the outdated strong-breakout wording on the Vijayanagara pipeline card. Added zero's transmission as an optional angle within the existing Aryabhata/mathematics card rather than creating a duplicate topic. No new publication dates, approved scripts or fixed first-six schedule are implied.
 
