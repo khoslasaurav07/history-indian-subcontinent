@@ -1,0 +1,74 @@
+# Prototype B — Indus Greybox Blender Tooling
+
+The Prototype B greybox builder is intentionally **asset-independent**. It creates only low-cost procedural/proxy geometry so archaeological form, camera readability and workstation burden can be tested before CC0 materials, Mixamo motion or hero artifacts are integrated.
+
+Canonical evidence boundaries are in:
+
+- `episodes/prototypes/prototype-b-indus/CLAIM-LEDGER.md`
+- `episodes/prototypes/prototype-b-indus/GEOMETRY-EVIDENCE.md`
+- `episodes/prototypes/prototype-b-indus/SHOT-REQUIREMENTS.md`
+
+## Build
+
+From repository root on the approved Windows workstation:
+
+```powershell
+$blender = 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe'
+$script = 'production\scripts\blender\build_prototypeB_indus_greybox.py'
+$out = 'production\generated\blender\prototypeB_indus_greybox.blend'
+$previews = 'production\generated\validation\prototypeB_indus_greybox'
+
+& $blender --background --factory-startup --python-exit-code 1 --python $script -- --output $out --preview-dir $previews
+```
+
+Generated files stay under the already-ignored `production/generated/` directory.
+
+## Expected outputs
+
+- `production/generated/blender/prototypeB_indus_greybox.blend`
+- `production/generated/blender/prototypeB_indus_greybox.validation.json`
+- four 640x360 preview PNGs for S02–S05 when `--preview-dir` is supplied
+
+The builder sets Eevee, 1920x1080 and 24 fps for the saved scene. Preview renders temporarily use 640x360 and restore the scene resolution before saving.
+
+## What the greybox tests
+
+- G001 street/facade scale and camera readability;
+- G002 representative 1:2:4-looking brick module;
+- G003 circular well built from wedge-sector courses;
+- G004 bathing-platform drain, covered street drain and explanatory cutaway/sump;
+- G005 weight/bead prop scale;
+- G006 abstract human scale proxy;
+- separate S02/S03/S04/S05 cameras.
+
+## What it deliberately does not do
+
+- no exact site-replica claim;
+- no full-city model;
+- no marketplace Mohenjo-daro assets A009/A010;
+- no final textures/HDRI;
+- no Mixamo import yet;
+- no costume/person reconstruction;
+- no seal or Indus-script geometry;
+- no final narration or editorial lock.
+
+All numeric dimensions in the Python file are tagged as **greybox proxies** unless a later evidence note explicitly replaces them with a cited excavated measurement.
+
+## Validation / recovery
+
+The script owns only the `PrototypeB_Indus_Greybox` collection plus `PB_`-prefixed materials/lights/world data it creates. It removes/rebuilds its owned collection on rerun and does not intentionally delete unrelated scene objects.
+
+The validation JSON checks that:
+
+- S02–S05 cameras exist;
+- the expected well-course count exists;
+- covered drain slabs exist;
+- a human scale proxy exists;
+- the greybox contains no seal/inscription geometry;
+- proxy dimensions and historical-boundary notes are written beside the build.
+
+If Blender fails before the `.blend` is saved, rerun the same background command. The output is deterministic procedural geometry; no manual repair of a partial file should be necessary.
+
+## Next step after a successful local run
+
+Checkpoint 02 should review the generated previews against `GEOMETRY-EVIDENCE.md`. Do not texture/polish factual foreground geometry until the relevant review items are approved, especially revised C004/C009 and G001–G006.
