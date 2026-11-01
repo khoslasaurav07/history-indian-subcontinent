@@ -1,0 +1,5122 @@
+{
+  "collected_at": "2026-11-01T02:01:09.126363+00:00",
+  "research_date_local": "2026-10-31",
+  "timezone": "America/Chicago",
+  "core_video_count": 86,
+  "core_channel_count": 25,
+  "method": "Same channel; >=240 sec and >=7 days; age and duration each 0.5x to 2x target; nearest 10 publication dates; minimum 5; snapshot views divided by median. Fall of Civilizations audio labels separated. Live-event metadata may include premieres. No historical-growth or causal interpretation.",
+  "core": [
+    {
+      "id": "qt6YoGmksCc",
+      "title": "The Indian King Who INVADED Malaysia | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 8889018,
+      "published": "2026-08-09T14:22:35Z",
+      "age": 83.5,
+      "seconds": 1578,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=qt6YoGmksCc",
+      "baseline_n": 10,
+      "baseline_median": 11599586.0,
+      "breakout": 0.77,
+      "baseline_ids": [
+        "Zgdn_lDRUew",
+        "kPxtIB5z-mI",
+        "85CPkmVriec",
+        "l-6Pm-112io",
+        "Clzax3wVBtg",
+        "fFMcolWgD3w",
+        "mF1Th5E9KUg",
+        "TYTIY7azQ4s",
+        "xQ3lxbRGgLY",
+        "oeH0fOSJuX8"
+      ],
+      "lifetime_views_day": 106455,
+      "views_sub": 0.27,
+      "topics": [
+        "Chola empire"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "4r6i3y7q6OI",
+      "title": "Ponniyin Selvan | Chola Empire History | Ancient India History for UPSC | Chola Dynasty UPSC",
+      "channel": "StudyIQ IAS",
+      "cid": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "views": 2840852,
+      "published": "2021-06-04T06:00:13Z",
+      "age": 1975.8,
+      "seconds": 971,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=4r6i3y7q6OI",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "E3uuNPBcun0",
+        "4-f21r6KvJQ"
+      ],
+      "lifetime_views_day": 1438,
+      "views_sub": 0.14,
+      "topics": [
+        "Chola empire"
+      ],
+      "role": "exam-prep control"
+    },
+    {
+      "id": "Lbhw-CweOI4",
+      "title": "An Indian Game of Thrones: How One Prince Saved the Chola Empire from Destruction",
+      "channel": "Odd Compass",
+      "cid": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "views": 1609426,
+      "published": "2022-10-21T16:27:41Z",
+      "age": 1471.4,
+      "seconds": 891,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Lbhw-CweOI4",
+      "baseline_n": 10,
+      "baseline_median": 1365163.5,
+      "breakout": 1.18,
+      "baseline_ids": [
+        "kpTUOhyFyvw",
+        "E_4S4sxxI78",
+        "gAeXw-txPLs",
+        "PYs7rwJfydE",
+        "WNoO-tDkHkg",
+        "gIzQxNZfGM4",
+        "JPZKcgCVYd4",
+        "0k96xnOzjqE",
+        "jTlyyuptC6U",
+        "PDAZXO3vP6o"
+      ],
+      "lifetime_views_day": 1094,
+      "views_sub": 3.91,
+      "topics": [
+        "Chola empire"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "_jqCkk02Aag",
+      "title": "That Time an Indian Kingdom Invaded Southeast Asia | Rajendra Chola & the Chola Empire",
+      "channel": "Odd Compass",
+      "cid": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "views": 1007557,
+      "published": "2019-09-27T22:37:53Z",
+      "age": 2591.1,
+      "seconds": 961,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=_jqCkk02Aag",
+      "baseline_n": 10,
+      "baseline_median": 272801.0,
+      "breakout": 3.69,
+      "baseline_ids": [
+        "IY600RGqSQ4",
+        "9Q1injpHPs0",
+        "NtvepHA4Pfo",
+        "beXIBdLvvPc",
+        "dtrSqo0Giqg",
+        "rJJmrDAZAFc",
+        "DuSzQYjNI7c",
+        "rSo1HrlbXKw",
+        "qFDN4TJyBc4",
+        "04VH4lq2gOI"
+      ],
+      "lifetime_views_day": 389,
+      "views_sub": 2.45,
+      "topics": [
+        "Chola empire"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "OoGFJf1Fj7Q",
+      "title": "How Chola Empire Conquered The World?",
+      "channel": "Arun Surya Teja",
+      "cid": "UCdbeep4P2J9JErLw5cG0GJA",
+      "views": 530441,
+      "published": "2026-07-07T12:06:05Z",
+      "age": 116.6,
+      "seconds": 1039,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=OoGFJf1Fj7Q",
+      "baseline_n": 10,
+      "baseline_median": 234021.0,
+      "breakout": 2.27,
+      "baseline_ids": [
+        "4DQkcpTkQas",
+        "8B-LOH3NV-Q",
+        "Tpjb1GTutiE",
+        "gMshERGWO5c",
+        "RfCedXO-SWk",
+        "kdXhkVN6wiI",
+        "1IPRCS3NBkY",
+        "d0vqaA6mdIs",
+        "jIWDLiHsIKc",
+        "pk6IhPOWHLo"
+      ],
+      "lifetime_views_day": 4549,
+      "views_sub": 0.3,
+      "topics": [
+        "Chola empire"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "3bZoB8PiXas",
+      "title": "How did British Empire take over India? | Fall of Mughal Empire | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 21096920,
+      "published": "2022-09-10T14:29:50Z",
+      "age": 1512.5,
+      "seconds": 1526,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=3bZoB8PiXas",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "Lr7GMr1NzV0",
+        "Aesag8J7EeM",
+        "gdKTsvFuR_I"
+      ],
+      "lifetime_views_day": 13948,
+      "views_sub": 0.63,
+      "topics": [
+        "East India Company",
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "XmGO4O2vpJw",
+      "title": "How East India Company Captured India.",
+      "channel": "Nitish Rajput",
+      "cid": "UC6WzPg6yxF9dQx2_O6R4lww",
+      "views": 11068956,
+      "published": "2023-08-14T14:30:12Z",
+      "age": 1174.5,
+      "seconds": 2042,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=XmGO4O2vpJw",
+      "baseline_n": 10,
+      "baseline_median": 8003922.5,
+      "breakout": 1.38,
+      "baseline_ids": [
+        "-0NtDdchl7s",
+        "bDDdpP7QKpA",
+        "vKcHKPB-Tlo",
+        "yLt6KKTftXE",
+        "cLoXQb5M6oI",
+        "AcdLji_Umn4",
+        "g4QOxMxVYXg",
+        "cSz6NrFy_jc",
+        "KqrJCRLz80k",
+        "53Z7e0C1NMI"
+      ],
+      "lifetime_views_day": 9424,
+      "views_sub": 1.28,
+      "topics": [
+        "East India Company"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "Aesag8J7EeM",
+      "title": "How British Destroyed Maratha Empire? | Anglo Maratha Wars | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 10191836,
+      "published": "2022-11-05T17:22:46Z",
+      "age": 1456.4,
+      "seconds": 1268,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Aesag8J7EeM",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "3bZoB8PiXas",
+        "Lr7GMr1NzV0",
+        "gdKTsvFuR_I"
+      ],
+      "lifetime_views_day": 6998,
+      "views_sub": 0.31,
+      "topics": [
+        "East India Company"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "4-f21r6KvJQ",
+      "title": "How British Ended the Mughal Empire in India | East India Company | Modern History of India | UPSC",
+      "channel": "StudyIQ IAS",
+      "cid": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "views": 8449420,
+      "published": "2021-08-01T11:00:12Z",
+      "age": 1917.6,
+      "seconds": 797,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=4-f21r6KvJQ",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "E3uuNPBcun0",
+        "4r6i3y7q6OI"
+      ],
+      "lifetime_views_day": 4406,
+      "views_sub": 0.41,
+      "topics": [
+        "East India Company"
+      ],
+      "role": "exam-prep control"
+    },
+    {
+      "id": "DzDwz18ng7w",
+      "title": "How did Britain Conquer India? | Animated History",
+      "channel": "The Armchair Historian",
+      "cid": "UCeUJFQ0D9qs6aVNyUt9fkeQ",
+      "views": 2752553,
+      "published": "2018-08-10T17:58:17Z",
+      "age": 3004.3,
+      "seconds": 559,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=DzDwz18ng7w",
+      "baseline_n": 0,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [],
+      "lifetime_views_day": 916,
+      "views_sub": 1.08,
+      "topics": [
+        "East India Company"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "irAJcGwMb2I",
+      "title": "The Entire History of the East India Company",
+      "channel": "This Is History",
+      "cid": "UCcJyQ5dihoKAKwk2aRi-CQw",
+      "views": 2065130,
+      "published": "2023-01-25T18:22:12Z",
+      "age": 1375.3,
+      "seconds": 936,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=irAJcGwMb2I",
+      "baseline_n": 10,
+      "baseline_median": 1465228.0,
+      "breakout": 1.41,
+      "baseline_ids": [
+        "BKxqkh-NEs8",
+        "Mnws0xna2To",
+        "KFe9zlQNuSs",
+        "5fqVYaMSdF4",
+        "ajRdOHmYw74",
+        "gcM9TaPkn_c",
+        "8p9sdeRxQZo",
+        "vPy9uwL-VbM",
+        "9P7szJRlbxk",
+        "sM34lfjEos4"
+      ],
+      "lifetime_views_day": 1502,
+      "views_sub": 6.58,
+      "topics": [
+        "East India Company"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "AqCWlABVddY",
+      "title": "Conquest of India - East India Companies - Extra History - Part 2",
+      "channel": "Extra History",
+      "cid": "UCCODtTcd5M1JavPCOr_Uydg",
+      "views": 700330,
+      "published": "2021-10-30T17:29:46Z",
+      "age": 1827.4,
+      "seconds": 620,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=AqCWlABVddY",
+      "baseline_n": 0,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [],
+      "lifetime_views_day": 383,
+      "views_sub": 0.15,
+      "topics": [
+        "East India Company"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "JtM_iTPJIJw",
+      "title": "EIC - The Company That Ruled the World | Full Documentary",
+      "channel": "FINAiUS",
+      "cid": "UCGBoWe1mzCvbbqDNncmxm8A",
+      "views": 625213,
+      "published": "2026-06-29T14:00:06Z",
+      "age": 124.5,
+      "seconds": 3511,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=JtM_iTPJIJw",
+      "baseline_n": 6,
+      "baseline_median": 525446.5,
+      "breakout": 1.19,
+      "baseline_ids": [
+        "QFZ_Re9y6z8",
+        "FMxLJ17Z58w",
+        "pK5yZqDOPKg",
+        "PbgFJZ46bSM",
+        "jHtNTBO4vFI",
+        "yvDlnXOQjuI"
+      ],
+      "lifetime_views_day": 5022,
+      "views_sub": 0.78,
+      "topics": [
+        "East India Company",
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "_SHhiEISRrE",
+      "title": "Rise of the East India Company - History of Colonialism DOCUMENTARY",
+      "channel": "Kings and Generals",
+      "cid": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "views": 524790,
+      "published": "2025-04-25T12:59:56Z",
+      "age": 554.5,
+      "seconds": 1366,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=_SHhiEISRrE",
+      "baseline_n": 1,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "7GRob-zFs0k"
+      ],
+      "lifetime_views_day": 946,
+      "views_sub": 0.12,
+      "topics": [
+        "East India Company"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "3t4EMQ6NGQk",
+      "title": "The Rise and Fall of the East India Company | Full Documentary | British History",
+      "channel": "Bedtime & Historian ",
+      "cid": "UC6LYB8YhQKo2H6EK3q6U6kw",
+      "views": 405632,
+      "published": "2026-09-11T00:15:30Z",
+      "age": 51.1,
+      "seconds": 11037,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=3t4EMQ6NGQk",
+      "baseline_n": 10,
+      "baseline_median": 106151.5,
+      "breakout": 3.82,
+      "baseline_ids": [
+        "HKb5sxGNtkA",
+        "EMFwuQlEBZU",
+        "UfBm6Mt3rjY",
+        "bV13lf-im04",
+        "4ulBxwqFgcQ",
+        "2ELtak1WaHk",
+        "B--IbzLXWcI",
+        "XDbGWd7C2Qg",
+        "wURBlYkXvMo",
+        "Wd19cU9X2uI"
+      ],
+      "lifetime_views_day": 7938,
+      "views_sub": 3.5,
+      "topics": [
+        "East India Company",
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "Gd9qUYxOTdw",
+      "title": "How India Got Independence?",
+      "channel": "Nitish Rajput",
+      "cid": "UC6WzPg6yxF9dQx2_O6R4lww",
+      "views": 24651279,
+      "published": "2024-02-12T14:34:20Z",
+      "age": 992.5,
+      "seconds": 4623,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Gd9qUYxOTdw",
+      "baseline_n": 10,
+      "baseline_median": 14304385.5,
+      "breakout": 1.72,
+      "baseline_ids": [
+        "nWc3c1Lvp1Q",
+        "3wCnVvdrqy8",
+        "1EaSKSlK2to",
+        "Om-NseIZTAY",
+        "AOsgHYVdxxM",
+        "6QShuW_QYsg",
+        "53Z7e0C1NMI",
+        "rcT7MJ89TvQ",
+        "IKgD3VsV-h8",
+        "cGvMK6MHmSY"
+      ],
+      "lifetime_views_day": 24838,
+      "views_sub": 2.84,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "6DIpP8DTE8k",
+      "title": "India-Pakistan Partition Explained",
+      "channel": "Nitish Rajput",
+      "cid": "UC6WzPg6yxF9dQx2_O6R4lww",
+      "views": 19414840,
+      "published": "2024-11-08T14:30:12Z",
+      "age": 722.5,
+      "seconds": 3313,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=6DIpP8DTE8k",
+      "baseline_n": 10,
+      "baseline_median": 10588251.0,
+      "breakout": 1.83,
+      "baseline_ids": [
+        "cS7dRn7wraI",
+        "cGvMK6MHmSY",
+        "uEWfDKCI6s8",
+        "hdMfnVtzUow",
+        "IKgD3VsV-h8",
+        "xHxs1RIe7j4",
+        "qbE0fzZ2Nfo",
+        "rcT7MJ89TvQ",
+        "5KLyjoH8uew",
+        "q8kFcpGgqZ0"
+      ],
+      "lifetime_views_day": 26872,
+      "views_sub": 2.24,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "gdKTsvFuR_I",
+      "title": "Aurangzeb vs Shivaji Maharaj | How India's True History was Hidden from You! | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 19353589,
+      "published": "2024-05-06T17:11:20Z",
+      "age": 908.4,
+      "seconds": 1603,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=gdKTsvFuR_I",
+      "baseline_n": 10,
+      "baseline_median": 14937713.5,
+      "breakout": 1.3,
+      "baseline_ids": [
+        "byRsgbhXg_8",
+        "LlTqvapKydk",
+        "f2b0q2qKNNU",
+        "FooC7gp4wk4",
+        "sZ3XogmwkaM",
+        "bRtSGQYY3m4",
+        "DskRAuw8vxk",
+        "j0juJch9f5g",
+        "bYwuZQcXRR0",
+        "yaubz2p8r0M"
+      ],
+      "lifetime_views_day": 21305,
+      "views_sub": 0.58,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "byRsgbhXg_8",
+      "title": "How British Left India? | The History You Wouldn’t Know! | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 18435988,
+      "published": "2024-11-30T15:00:34Z",
+      "age": 700.5,
+      "seconds": 2008,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=byRsgbhXg_8",
+      "baseline_n": 10,
+      "baseline_median": 14950906.0,
+      "breakout": 1.23,
+      "baseline_ids": [
+        "LlTqvapKydk",
+        "f2b0q2qKNNU",
+        "FooC7gp4wk4",
+        "sZ3XogmwkaM",
+        "bRtSGQYY3m4",
+        "DskRAuw8vxk",
+        "bYwuZQcXRR0",
+        "yaubz2p8r0M",
+        "4wSL3KHSAns",
+        "LXUb5NlPRhw"
+      ],
+      "lifetime_views_day": 26318,
+      "views_sub": 0.55,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "LlTqvapKydk",
+      "title": "Watch this before it gets Banned! | UNBREAKABLE Documentary",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 14459482,
+      "published": "2025-01-19T16:30:26Z",
+      "age": 650.4,
+      "seconds": 1885,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=LlTqvapKydk",
+      "baseline_n": 10,
+      "baseline_median": 15429137.5,
+      "breakout": 0.94,
+      "baseline_ids": [
+        "f2b0q2qKNNU",
+        "FooC7gp4wk4",
+        "sZ3XogmwkaM",
+        "bRtSGQYY3m4",
+        "DskRAuw8vxk",
+        "j0juJch9f5g",
+        "bYwuZQcXRR0",
+        "yaubz2p8r0M",
+        "byRsgbhXg_8",
+        "4wSL3KHSAns"
+      ],
+      "lifetime_views_day": 22232,
+      "views_sub": 0.43,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "0WNg57lEsfw",
+      "title": "Reality of India's Partition | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 12121047,
+      "published": "2026-01-20T16:19:01Z",
+      "age": 284.4,
+      "seconds": 1775,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=0WNg57lEsfw",
+      "baseline_n": 10,
+      "baseline_median": 14888404.0,
+      "breakout": 0.81,
+      "baseline_ids": [
+        "OX5vqtiZQ2s",
+        "8xGkLTTnn64",
+        "yLvj0KEDsDc",
+        "1anzYiOyWTQ",
+        "O1z_-O6IXIc",
+        "VIDh6X3xPfI",
+        "04WiVTH184M",
+        "ZZMgt5SMPEQ",
+        "Z6o7FqmBZvo",
+        "wWIJNCU8OOs"
+      ],
+      "lifetime_views_day": 42620,
+      "views_sub": 0.36,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "PtCi8OmNHGs",
+      "title": "Complete Modern Indian History in 13 hours through Animation by Aadesh Singh | GS History | UPSC IAS",
+      "channel": "StudyIQ IAS",
+      "cid": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "views": 11674895,
+      "published": "2023-09-23T02:00:10Z",
+      "age": 1135.0,
+      "seconds": 47143,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=PtCi8OmNHGs",
+      "baseline_n": 0,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [],
+      "lifetime_views_day": 10286,
+      "views_sub": 0.57,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "exam-prep control"
+    },
+    {
+      "id": "p9IIGdg91fE",
+      "title": "The ENTIRE History of India in 16 Minutes",
+      "channel": "History in Minutes",
+      "cid": "UCYjRQ6T2BxBnJtPytI9OnNg",
+      "views": 595268,
+      "published": "2026-09-30T19:27:22Z",
+      "age": 31.3,
+      "seconds": 1002,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=p9IIGdg91fE",
+      "baseline_n": 7,
+      "baseline_median": 54670,
+      "breakout": 10.89,
+      "baseline_ids": [
+        "UEdPIsvxlGg",
+        "ZnHi5lq_pNY",
+        "JX-e5db8HzI",
+        "DEZa_8_KicU",
+        "EOA5-VFVI-g",
+        "XVwr1Rm_9jc",
+        "VQPzrVMHWlg"
+      ],
+      "lifetime_views_day": 19018,
+      "views_sub": 39.16,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "pRSakrIOFig",
+      "title": "The ENTIRE History of India in 23 Minutes",
+      "channel": "The World Timeline",
+      "cid": "UC0ycoMzeGcuWmgWfdncTKdg",
+      "views": 457477,
+      "published": "2026-10-11T10:30:14Z",
+      "age": 20.6,
+      "seconds": 1389,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=pRSakrIOFig",
+      "baseline_n": 1,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "OhEJK1BgZW0"
+      ],
+      "lifetime_views_day": 22208,
+      "views_sub": 282.39,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "AJb-Gzc1Hvg",
+      "title": "How Did Brahmanism Defeat Buddhism - Ancient India DOCUMENTARY",
+      "channel": "Kings and Generals",
+      "cid": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "views": 314965,
+      "published": "2026-10-13T12:59:57Z",
+      "age": 18.5,
+      "seconds": 1302,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=AJb-Gzc1Hvg",
+      "baseline_n": 9,
+      "baseline_median": 437671,
+      "breakout": 0.72,
+      "baseline_ids": [
+        "YcE50-LemSM",
+        "pn68y5rEDxk",
+        "efyxLW1Yeqo",
+        "TY_5d4Uy97g",
+        "kd-ZNqGaajg",
+        "-DZIkSvLGJY",
+        "VKZRmSTqI0U",
+        "meSctH_a7HM",
+        "iBRNkJfW7Qw"
+      ],
+      "lifetime_views_day": 17025,
+      "views_sub": 0.07,
+      "topics": [
+        "Indian history documentary"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "Lr7GMr1NzV0",
+      "title": "Mystery of Indus Valley Civilization | The Unknown Language | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 18312336,
+      "published": "2022-09-05T17:11:07Z",
+      "age": 1517.4,
+      "seconds": 1060,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Lr7GMr1NzV0",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "3bZoB8PiXas",
+        "Aesag8J7EeM",
+        "gdKTsvFuR_I"
+      ],
+      "lifetime_views_day": 12068,
+      "views_sub": 0.55,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "E3uuNPBcun0",
+      "title": "Indus Valley Civilization Part 1 - Ancient India History for UPSC | Harappa Civilization",
+      "channel": "StudyIQ IAS",
+      "cid": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "views": 3610357,
+      "published": "2021-06-25T13:30:12Z",
+      "age": 1954.5,
+      "seconds": 1116,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=E3uuNPBcun0",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "4r6i3y7q6OI",
+        "4-f21r6KvJQ"
+      ],
+      "lifetime_views_day": 1847,
+      "views_sub": 0.18,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "exam-prep control"
+    },
+    {
+      "id": "vMyn_6LArVQ",
+      "title": "Indus Valley's Biggest Secret",
+      "channel": "Mohak Mangal",
+      "cid": "UCz4a7agVFr1TxU-mpAP8hkw",
+      "views": 2744607,
+      "published": "2023-09-26T16:21:39Z",
+      "age": 1131.4,
+      "seconds": 1238,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=vMyn_6LArVQ",
+      "baseline_n": 10,
+      "baseline_median": 1611769.5,
+      "breakout": 1.7,
+      "baseline_ids": [
+        "6FeW3usiVZ0",
+        "Va0k4FkMeBM",
+        "JHQpp3UUQ0U",
+        "ac1FAJaLbJU",
+        "hv6i4hyJL2s",
+        "QWFUuPZXpQo",
+        "twbBcGY6n70",
+        "qjIw4sJ9y2Q",
+        "SGGzG5G_fQE",
+        "-276XRdv2DQ"
+      ],
+      "lifetime_views_day": 2426,
+      "views_sub": 0.62,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "Es_VAOsNrUQ",
+      "title": "Mystery of Indus Valley Civilization explained | Abhi and Niyu",
+      "channel": "Abhi and Niyu",
+      "cid": "UCsDTy8jvHcwMvSZf_JGi-FA",
+      "views": 2344379,
+      "published": "2026-10-05T12:36:36Z",
+      "age": 26.6,
+      "seconds": 1100,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Es_VAOsNrUQ",
+      "baseline_n": 9,
+      "baseline_median": 1335527,
+      "breakout": 1.76,
+      "baseline_ids": [
+        "nU-zv99vOzY",
+        "qeS2Sfvrd5Y",
+        "Zec9us4I93k",
+        "tB1YR-8M1Vs",
+        "HGJTVviIZww",
+        "7uNBKsH3Zl0",
+        "YQvEhMuB0_A",
+        "f9jikcVw2JM",
+        "xdjvlfTkCAM"
+      ],
+      "lifetime_views_day": 88135,
+      "views_sub": 0.35,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "rlONwxT9Nlc",
+      "title": "What Was The Indus Valley/Harappan Civilisation?",
+      "channel": "Cogito",
+      "cid": "UCKMnl27hDMKvch--noWe5CA",
+      "views": 1652131,
+      "published": "2020-05-30T13:00:52Z",
+      "age": 2345.5,
+      "seconds": 1075,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=rlONwxT9Nlc",
+      "baseline_n": 10,
+      "baseline_median": 1433109.5,
+      "breakout": 1.15,
+      "baseline_ids": [
+        "6S0hlv5sUbw",
+        "0VAylWxDQfk",
+        "RkS93xPV4s4",
+        "QUHNKCkXYes",
+        "hl9QgeHdKYk",
+        "U6hslRjGaww",
+        "09yKxAB9IlM",
+        "Nw81to_XmXM",
+        "L-1UAORcX4c",
+        "tpy5BMhMYYw"
+      ],
+      "lifetime_views_day": 704,
+      "views_sub": 2.04,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "bBbE4iOm4cs",
+      "title": "INDUS VALLEY 3D: a deep dive into India's first civilization. (No AI)",
+      "channel": "Odd Compass",
+      "cid": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "views": 1590869,
+      "published": "2025-07-26T13:06:05Z",
+      "age": 462.5,
+      "seconds": 1985,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=bBbE4iOm4cs",
+      "baseline_n": 1,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "zn6QjaEq_4E"
+      ],
+      "lifetime_views_day": 3440,
+      "views_sub": 3.86,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "7GRob-zFs0k",
+      "title": "Indus Valley Civilization - Ancient Civilizations DOCUMENTARY",
+      "channel": "Kings and Generals",
+      "cid": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "views": 690033,
+      "published": "2024-10-13T12:59:54Z",
+      "age": 748.5,
+      "seconds": 1172,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=7GRob-zFs0k",
+      "baseline_n": 1,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "_SHhiEISRrE"
+      ],
+      "lifetime_views_day": 922,
+      "views_sub": 0.16,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "QNCO9XhrSTU",
+      "title": "Introduction to the Seriously Underrated Indus Valley / Harappan Civilization",
+      "channel": "History with Cy",
+      "cid": "UCZzqG2zfeRKMoJwDwk1FTvQ",
+      "views": 624090,
+      "published": "2023-05-26T05:21:08Z",
+      "age": 1254.9,
+      "seconds": 2435,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=QNCO9XhrSTU",
+      "baseline_n": 10,
+      "baseline_median": 163570.5,
+      "breakout": 3.82,
+      "baseline_ids": [
+        "aPsWQ1Lv2jI",
+        "Ydf3qYIkl-E",
+        "C76JpEOXZBM",
+        "Uf6RelzFpNk",
+        "baad-F2rM4g",
+        "HW09sY6qBFA",
+        "dfGDQfjADUE",
+        "YxRQyMB4zbE",
+        "Ws5kmQvHePs",
+        "LNxACLVgYdg"
+      ],
+      "lifetime_views_day": 497,
+      "views_sub": 2.06,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "p_7PyzfrLC4",
+      "title": "What the Indus Valley Civilization Really Looked Like 4,500 Years Ago",
+      "channel": "ancient editions",
+      "cid": "UC6b4NXX4ppECUzdvTsX9Dtw",
+      "views": 114719,
+      "published": "2026-05-07T14:01:29Z",
+      "age": 177.5,
+      "seconds": 1070,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=p_7PyzfrLC4",
+      "baseline_n": 10,
+      "baseline_median": 4101.0,
+      "breakout": 27.97,
+      "baseline_ids": [
+        "PZCVqEWMrWc",
+        "qM3hpKi_744",
+        "GE55w3345mU",
+        "v-fwewqzfnk",
+        "S2SVTLWm2AA",
+        "EUYrjG4JRlA",
+        "3KsSxfBjBo4",
+        "xrqQJT-sAuk",
+        "HLHFd8UAKso",
+        "8zo4uxFEbh8"
+      ],
+      "lifetime_views_day": 646,
+      "views_sub": 5.17,
+      "topics": [
+        "Indus Valley Civilization"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "fHRS_NOs24w",
+      "title": "The Indian Genius Nobody Understands",
+      "channel": "fern",
+      "cid": "UCODHrzPMGbNv67e84WDZhQQ",
+      "views": 5766342,
+      "published": "2025-08-10T14:01:06Z",
+      "age": 447.5,
+      "seconds": 1964,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=fHRS_NOs24w",
+      "baseline_n": 10,
+      "baseline_median": 3413589.0,
+      "breakout": 1.69,
+      "baseline_ids": [
+        "qqJSXoa5ZtQ",
+        "sEr5vEF6_ec",
+        "_JPyhs6-0Gc",
+        "I1rzcZWTIjo",
+        "imCjhNEovL4",
+        "X9BblS3qGaU",
+        "QVr6oNkOfrc",
+        "ZhfI0EboPU0",
+        "Aj7HX7I8KHs",
+        "m_4zaXSLW5U"
+      ],
+      "lifetime_views_day": 12886,
+      "views_sub": 1.02,
+      "topics": [
+        "Ramanujan"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "YsXpMPfAOSA",
+      "title": "The π Formula That Took 73 Years to Prove",
+      "channel": "STEM in Motion by Gaurav",
+      "cid": "UCLPhWMHnvbPDbuC0rQnpRHg",
+      "views": 139902,
+      "published": "2026-08-30T19:45:50Z",
+      "age": 62.3,
+      "seconds": 1624,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=YsXpMPfAOSA",
+      "baseline_n": 10,
+      "baseline_median": 27921.0,
+      "breakout": 5.01,
+      "baseline_ids": [
+        "rvQpgJ7WnNE",
+        "23Dn1lJ8K1s",
+        "8dt3RPVc9T0",
+        "tysFpLAK20s",
+        "DQeh-p8gVWg",
+        "MRqyS307uyg",
+        "1ZRxaZ-Yypg",
+        "T9afqad2IUw",
+        "GCNhDumvZhw",
+        "Dn2LZehrC8o"
+      ],
+      "lifetime_views_day": 2246,
+      "views_sub": 4.84,
+      "topics": [
+        "Ramanujan"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "nlMpxUYKTcU",
+      "title": "14. Vijayanagara - The Last Emperors of South India",
+      "channel": "Fall of Civilizations",
+      "cid": "UCT6Y5JJPKe_JDMivpKgVXew",
+      "views": 5410775,
+      "published": "2022-04-22T14:28:34Z",
+      "age": 1653.5,
+      "seconds": 11639,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=nlMpxUYKTcU",
+      "baseline_n": 10,
+      "baseline_median": 5430902.0,
+      "breakout": 1.0,
+      "baseline_ids": [
+        "qSfFq02pK4s",
+        "jpAphcaVJIs",
+        "0MtIVJ2lcu8",
+        "BRB9dJmZhVk",
+        "6dbdVhVSat8",
+        "MC83SpIS49g",
+        "2JHCfe86A8U",
+        "FwEkp4I75OA",
+        "cDdKZrvg1pE",
+        "f8JVdpWCKeM"
+      ],
+      "lifetime_views_day": 3272,
+      "views_sub": 3.56,
+      "topics": [
+        "Vijayanagara Hampi"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "NtvepHA4Pfo",
+      "title": "The Rise and Fall of the Vijayanagar Empire",
+      "channel": "Odd Compass",
+      "cid": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "views": 685164,
+      "published": "2020-03-05T11:44:55Z",
+      "age": 2431.6,
+      "seconds": 1111,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=NtvepHA4Pfo",
+      "baseline_n": 10,
+      "baseline_median": 272801.0,
+      "breakout": 2.51,
+      "baseline_ids": [
+        "beXIBdLvvPc",
+        "9Q1injpHPs0",
+        "dtrSqo0Giqg",
+        "IY600RGqSQ4",
+        "rJJmrDAZAFc",
+        "_jqCkk02Aag",
+        "DuSzQYjNI7c",
+        "rSo1HrlbXKw",
+        "qFDN4TJyBc4",
+        "04VH4lq2gOI"
+      ],
+      "lifetime_views_day": 282,
+      "views_sub": 1.66,
+      "topics": [
+        "Vijayanagara Hampi"
+      ],
+      "role": "topic evidence"
+    },
+    {
+      "id": "0QF3oGZzhwU",
+      "title": "Why Ramanujan’s Math Is Still a Mystery",
+      "channel": "Mohak Mangal",
+      "cid": "UCz4a7agVFr1TxU-mpAP8hkw",
+      "views": 4994069,
+      "published": "2025-11-13T12:30:02Z",
+      "age": 352.6,
+      "seconds": 1940,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=0QF3oGZzhwU",
+      "baseline_n": 10,
+      "baseline_median": 1786758.0,
+      "breakout": 2.8,
+      "baseline_ids": [
+        "GMGNMXAoEvs",
+        "VLQhxgObuIk",
+        "tSbmnkWP5E4",
+        "i_EjUusEQb8",
+        "jCqAi5YCRdk",
+        "z2kLow3O0jQ",
+        "EwXAz8MJ5l8",
+        "QDE6yoUTfgw",
+        "wFIlDhg7igE",
+        "Op9OGpMsqIc"
+      ],
+      "lifetime_views_day": 14164,
+      "views_sub": 1.13,
+      "topics": [
+        "Ramanujan"
+      ],
+      "role": "original anchor"
+    },
+    {
+      "id": "zn6QjaEq_4E",
+      "title": "What did cities in Ancient India ACTUALLY look like?",
+      "channel": "Odd Compass",
+      "cid": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "views": 1524217,
+      "published": "2024-11-30T15:36:06Z",
+      "age": 700.4,
+      "seconds": 1277,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=zn6QjaEq_4E",
+      "baseline_n": 8,
+      "baseline_median": 1333019.5,
+      "breakout": 1.14,
+      "baseline_ids": [
+        "Wmv9lIjsUIU",
+        "R7Q4M-kIWeU",
+        "bBbE4iOm4cs",
+        "6YIqxESX3dE",
+        "jTlyyuptC6U",
+        "gIzQxNZfGM4",
+        "PYs7rwJfydE",
+        "E_4S4sxxI78"
+      ],
+      "lifetime_views_day": 2176,
+      "views_sub": 3.7,
+      "topics": [
+        "Indus adjacent"
+      ],
+      "role": "original anchor"
+    },
+    {
+      "id": "o9sr8sviSIs",
+      "title": "Mỹ Lai Massacre",
+      "channel": "The Armchair Historian",
+      "cid": "UCeUJFQ0D9qs6aVNyUt9fkeQ",
+      "views": 408582,
+      "published": "2026-09-20T16:57:48Z",
+      "age": 41.4,
+      "seconds": 694,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=o9sr8sviSIs",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "-B1emleGujk",
+        "CtPGZxaSnv4"
+      ],
+      "lifetime_views_day": 9869,
+      "views_sub": 0.16,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "-B1emleGujk",
+      "title": "Soviets Who Helped the Nazis (Uncensored Version)",
+      "channel": "The Armchair Historian",
+      "cid": "UCeUJFQ0D9qs6aVNyUt9fkeQ",
+      "views": 509490,
+      "published": "2026-09-05T02:27:53Z",
+      "age": 57.0,
+      "seconds": 1192,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=-B1emleGujk",
+      "baseline_n": 1,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "o9sr8sviSIs"
+      ],
+      "lifetime_views_day": 8938,
+      "views_sub": 0.2,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "B7KcQ2yE6pM",
+      "title": "EUV Photomasks Are Getting Bigger",
+      "channel": "Asianometry",
+      "cid": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "views": 227572,
+      "published": "2026-10-01T23:00:30Z",
+      "age": 30.1,
+      "seconds": 1035,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=B7KcQ2yE6pM",
+      "baseline_n": 10,
+      "baseline_median": 209788.5,
+      "breakout": 1.08,
+      "baseline_ids": [
+        "6NCgNU4ALiI",
+        "-XqyBEm3oeI",
+        "wJRfoWXTU80",
+        "3nTpW52nioI",
+        "CqPsGYJHozM",
+        "A2BsmrnegrY",
+        "pGQWq_q1gnM",
+        "Qeunu8YkuOk",
+        "x8QP9oXgahA",
+        "DNKfD1PC68E"
+      ],
+      "lifetime_views_day": 7561,
+      "views_sub": 0.24,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "-XqyBEm3oeI",
+      "title": "The Dramatic Birth of the DVD Boom",
+      "channel": "Asianometry",
+      "cid": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "views": 214549,
+      "published": "2026-09-27T23:00:27Z",
+      "age": 34.1,
+      "seconds": 1545,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=-XqyBEm3oeI",
+      "baseline_n": 10,
+      "baseline_median": 205164.0,
+      "breakout": 1.05,
+      "baseline_ids": [
+        "3nTpW52nioI",
+        "B7KcQ2yE6pM",
+        "6NCgNU4ALiI",
+        "A2BsmrnegrY",
+        "Qeunu8YkuOk",
+        "wJRfoWXTU80",
+        "CqPsGYJHozM",
+        "x8QP9oXgahA",
+        "DNKfD1PC68E",
+        "flkcHcpdRX0"
+      ],
+      "lifetime_views_day": 6292,
+      "views_sub": 0.22,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "meSctH_a7HM",
+      "title": "Carthage vs Greece: The War Before Rome - Sicilian Wars DOCUMENTARY",
+      "channel": "Kings and Generals",
+      "cid": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "views": 268838,
+      "published": "2026-10-01T12:59:47Z",
+      "age": 30.5,
+      "seconds": 1172,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=meSctH_a7HM",
+      "baseline_n": 10,
+      "baseline_median": 400113.0,
+      "breakout": 0.67,
+      "baseline_ids": [
+        "iBRNkJfW7Qw",
+        "-DZIkSvLGJY",
+        "TY_5d4Uy97g",
+        "ZaGZYXgMtgA",
+        "e_CItReyz_0",
+        "pn68y5rEDxk",
+        "kN2yEEMeIFA",
+        "AJb-Gzc1Hvg",
+        "YcE50-LemSM",
+        "lkPZPu7t38c"
+      ],
+      "lifetime_views_day": 8814,
+      "views_sub": 0.06,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "iBRNkJfW7Qw",
+      "title": "Why the British Empire Fell Apart - Won Two Wars, Then Lost Its Empire",
+      "channel": "Kings and Generals",
+      "cid": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "views": 586362,
+      "published": "2026-09-29T12:59:56Z",
+      "age": 32.5,
+      "seconds": 1204,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=iBRNkJfW7Qw",
+      "baseline_n": 10,
+      "baseline_median": 325654.0,
+      "breakout": 1.8,
+      "baseline_ids": [
+        "meSctH_a7HM",
+        "ZaGZYXgMtgA",
+        "-DZIkSvLGJY",
+        "e_CItReyz_0",
+        "TY_5d4Uy97g",
+        "kN2yEEMeIFA",
+        "pn68y5rEDxk",
+        "lkPZPu7t38c",
+        "AJb-Gzc1Hvg",
+        "4baAU3bs-AI"
+      ],
+      "lifetime_views_day": 18042,
+      "views_sub": 0.14,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "MRqyS307uyg",
+      "title": "The Proof That Fooled Mathematicians for 37 Years",
+      "channel": "STEM in Motion by Gaurav",
+      "cid": "UCLPhWMHnvbPDbuC0rQnpRHg",
+      "views": 47561,
+      "published": "2026-09-27T17:05:26Z",
+      "age": 34.4,
+      "seconds": 932,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=MRqyS307uyg",
+      "baseline_n": 6,
+      "baseline_median": 90218.0,
+      "breakout": 0.53,
+      "baseline_ids": [
+        "vbTG561YYt0",
+        "DQeh-p8gVWg",
+        "HBriZJzcof8",
+        "8dt3RPVc9T0",
+        "rvQpgJ7WnNE",
+        "YsXpMPfAOSA"
+      ],
+      "lifetime_views_day": 1383,
+      "views_sub": 1.65,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "DQeh-p8gVWg",
+      "title": "Why Is π Hiding in the Bell Curve?",
+      "channel": "STEM in Motion by Gaurav",
+      "cid": "UCLPhWMHnvbPDbuC0rQnpRHg",
+      "views": 17264,
+      "published": "2026-09-20T18:27:59Z",
+      "age": 41.3,
+      "seconds": 1313,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=DQeh-p8gVWg",
+      "baseline_n": 7,
+      "baseline_median": 80904,
+      "breakout": 0.21,
+      "baseline_ids": [
+        "MRqyS307uyg",
+        "8dt3RPVc9T0",
+        "vbTG561YYt0",
+        "rvQpgJ7WnNE",
+        "HBriZJzcof8",
+        "YsXpMPfAOSA",
+        "23Dn1lJ8K1s"
+      ],
+      "lifetime_views_day": 418,
+      "views_sub": 0.6,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "kmY-Ej1RHhM",
+      "title": "Diego Garcia: America's Most Secretive Base",
+      "channel": "Cogito",
+      "cid": "UCKMnl27hDMKvch--noWe5CA",
+      "views": 48165,
+      "published": "2026-07-23T17:08:16Z",
+      "age": 100.4,
+      "seconds": 1947,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=kmY-Ej1RHhM",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "8Cp0NgTxBSk",
+        "98M0Gr5MEhM"
+      ],
+      "lifetime_views_day": 480,
+      "views_sub": 0.06,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "8Cp0NgTxBSk",
+      "title": "Cuba's Medical Empire",
+      "channel": "Cogito",
+      "cid": "UCKMnl27hDMKvch--noWe5CA",
+      "views": 23567,
+      "published": "2026-06-25T15:55:01Z",
+      "age": 128.4,
+      "seconds": 2111,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=8Cp0NgTxBSk",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "kmY-Ej1RHhM",
+        "98M0Gr5MEhM",
+        "PtTqtla3Jzk"
+      ],
+      "lifetime_views_day": 184,
+      "views_sub": 0.03,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "J0xO8NNNELE",
+      "title": "Dividing the Middle East | Extra History Complete | Middle Eastern History",
+      "channel": "Extra History",
+      "cid": "UCCODtTcd5M1JavPCOr_Uydg",
+      "views": 535777,
+      "published": "2026-09-26T17:29:51Z",
+      "age": 35.4,
+      "seconds": 2822,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=J0xO8NNNELE",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "LAIJclA8nD0",
+        "n4OH4-NZXCg"
+      ],
+      "lifetime_views_day": 15135,
+      "views_sub": 0.12,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "ue4tGASgjEM",
+      "title": "The Hard Hat Riot | Kent State Shootings 3 | U.S. History",
+      "channel": "Extra History",
+      "cid": "UCCODtTcd5M1JavPCOr_Uydg",
+      "views": 355151,
+      "published": "2026-09-19T17:29:53Z",
+      "age": 42.4,
+      "seconds": 1095,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=ue4tGASgjEM",
+      "baseline_n": 6,
+      "baseline_median": 388106.5,
+      "breakout": 0.92,
+      "baseline_ids": [
+        "KGbhGFLH8Kg",
+        "WCPEypa2CjA",
+        "p4DRbMRrL-k",
+        "hLRzMV18-fw",
+        "RGxDtMMVEoQ",
+        "szvRHq5gPQk"
+      ],
+      "lifetime_views_day": 8376,
+      "views_sub": 0.08,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "2iY1DrjsdEk",
+      "title": "How One Rifle Destroyed the Austrian Empire: Battle of Königgrätz, 1866",
+      "channel": "HistoryMarche",
+      "cid": "UC8MX9ECowgDMTOnFTE8EUJw",
+      "views": 2214279,
+      "published": "2026-09-19T16:39:21Z",
+      "age": 42.4,
+      "seconds": 1958,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=2iY1DrjsdEk",
+      "baseline_n": 4,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "IC3R0Refk5U",
+        "CBIGgKGmQdk",
+        "MN_zfGJrDH0",
+        "LiCXmItneF0"
+      ],
+      "lifetime_views_day": 52224,
+      "views_sub": 1.65,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "IC3R0Refk5U",
+      "title": "Led by a Madman - Battle of Villaviciosa, 1710",
+      "channel": "HistoryMarche",
+      "cid": "UC8MX9ECowgDMTOnFTE8EUJw",
+      "views": 377297,
+      "published": "2026-09-05T16:42:56Z",
+      "age": 56.4,
+      "seconds": 1866,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=IC3R0Refk5U",
+      "baseline_n": 6,
+      "baseline_median": 217050.5,
+      "breakout": 1.74,
+      "baseline_ids": [
+        "2iY1DrjsdEk",
+        "MN_zfGJrDH0",
+        "LiCXmItneF0",
+        "eFWmkSlmm0k",
+        "tjWhCMvE3ck",
+        "UKxEBtGMSeI"
+      ],
+      "lifetime_views_day": 6690,
+      "views_sub": 0.28,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "qeS2Sfvrd5Y",
+      "title": "Why is Vulgar Content trending in India? | Abhi and Niyu",
+      "channel": "Abhi and Niyu",
+      "cid": "UCsDTy8jvHcwMvSZf_JGi-FA",
+      "views": 1335527,
+      "published": "2026-09-29T12:30:27Z",
+      "age": 32.6,
+      "seconds": 1407,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=qeS2Sfvrd5Y",
+      "baseline_n": 10,
+      "baseline_median": 1585357.5,
+      "breakout": 0.84,
+      "baseline_ids": [
+        "tB1YR-8M1Vs",
+        "Es_VAOsNrUQ",
+        "7uNBKsH3Zl0",
+        "YQvEhMuB0_A",
+        "8kUTmRDAyx4",
+        "nU-zv99vOzY",
+        "f9jikcVw2JM",
+        "Zec9us4I93k",
+        "HGJTVviIZww",
+        "xdjvlfTkCAM"
+      ],
+      "lifetime_views_day": 40967,
+      "views_sub": 0.2,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "tB1YR-8M1Vs",
+      "title": "How medical tourism can make India rich? | Abhi and Niyu",
+      "channel": "Abhi and Niyu",
+      "cid": "UCsDTy8jvHcwMvSZf_JGi-FA",
+      "views": 438857,
+      "published": "2026-09-26T12:31:21Z",
+      "age": 35.6,
+      "seconds": 1023,
+      "live": true,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=tB1YR-8M1Vs",
+      "baseline_n": 10,
+      "baseline_median": 1384300.0,
+      "breakout": 0.32,
+      "baseline_ids": [
+        "qeS2Sfvrd5Y",
+        "7uNBKsH3Zl0",
+        "YQvEhMuB0_A",
+        "Es_VAOsNrUQ",
+        "f9jikcVw2JM",
+        "nU-zv99vOzY",
+        "xdjvlfTkCAM",
+        "Zec9us4I93k",
+        "i1DlndXbYbQ",
+        "Yyl6Rktk58Y"
+      ],
+      "lifetime_views_day": 12327,
+      "views_sub": 0.07,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "vQAD3JMx1_E",
+      "title": "Jane Street  - The $40 Billion Ghost of Wall Street",
+      "channel": "FINAiUS",
+      "cid": "UCGBoWe1mzCvbbqDNncmxm8A",
+      "views": 736591,
+      "published": "2026-09-24T13:59:32Z",
+      "age": 37.5,
+      "seconds": 3043,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=vQAD3JMx1_E",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "8j3Oauy4IRc",
+        "PbgFJZ46bSM",
+        "FMxLJ17Z58w"
+      ],
+      "lifetime_views_day": 19642,
+      "views_sub": 0.92,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "PbgFJZ46bSM",
+      "title": "The 24-Year-Old “Genius” Who Lost $35 Billion | Documentary",
+      "channel": "FINAiUS",
+      "cid": "UCGBoWe1mzCvbbqDNncmxm8A",
+      "views": 503393,
+      "published": "2026-08-30T15:38:32Z",
+      "age": 62.4,
+      "seconds": 2239,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=PbgFJZ46bSM",
+      "baseline_n": 4,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "FMxLJ17Z58w",
+        "vQAD3JMx1_E",
+        "QFZ_Re9y6z8",
+        "JtM_iTPJIJw"
+      ],
+      "lifetime_views_day": 8067,
+      "views_sub": 0.63,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "Wd19cU9X2uI",
+      "title": "Fall Asleep to the ENTIRE History of the British Monarchy — 1,100 Years of Royal Power",
+      "channel": "Bedtime & Historian ",
+      "cid": "UC6LYB8YhQKo2H6EK3q6U6kw",
+      "views": 257322,
+      "published": "2026-10-01T00:15:23Z",
+      "age": 31.1,
+      "seconds": 8065,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Wd19cU9X2uI",
+      "baseline_n": 10,
+      "baseline_median": 71468.0,
+      "breakout": 3.6,
+      "baseline_ids": [
+        "tqDMIKIGULo",
+        "dXj3n_x1qns",
+        "XDbGWd7C2Qg",
+        "2ELtak1WaHk",
+        "gewOrhE2UyU",
+        "bV13lf-im04",
+        "EMFwuQlEBZU",
+        "3t4EMQ6NGQk",
+        "HKb5sxGNtkA",
+        "UfBm6Mt3rjY"
+      ],
+      "lifetime_views_day": 8274,
+      "views_sub": 2.22,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "tqDMIKIGULo",
+      "title": "The Four Horsemen of the Apocalypse | The Prophecy That Shaped the World | Biblical History",
+      "channel": "Bedtime & Historian ",
+      "cid": "UC6LYB8YhQKo2H6EK3q6U6kw",
+      "views": 134784,
+      "published": "2026-09-29T00:15:35Z",
+      "age": 33.1,
+      "seconds": 4854,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=tqDMIKIGULo",
+      "baseline_n": 10,
+      "baseline_median": 71468.0,
+      "breakout": 1.89,
+      "baseline_ids": [
+        "Wd19cU9X2uI",
+        "XDbGWd7C2Qg",
+        "2ELtak1WaHk",
+        "dXj3n_x1qns",
+        "bV13lf-im04",
+        "gewOrhE2UyU",
+        "EMFwuQlEBZU",
+        "HKb5sxGNtkA",
+        "4ulBxwqFgcQ",
+        "B--IbzLXWcI"
+      ],
+      "lifetime_views_day": 4072,
+      "views_sub": 1.16,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "AgaY0Zvkd8I",
+      "title": "Why did Charles V split up his empire? (Short Animated Documentary)",
+      "channel": "History Matters",
+      "cid": "UC22BdTgxefuvUivrjesETjg",
+      "views": 1144957,
+      "published": "2026-09-25T17:15:16Z",
+      "age": 36.4,
+      "seconds": 560,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=AgaY0Zvkd8I",
+      "baseline_n": 1,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "H63wgtmW8fQ"
+      ],
+      "lifetime_views_day": 31455,
+      "views_sub": 0.6,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "H63wgtmW8fQ",
+      "title": "Why did Britain join WW1? (Short Animated Documentary)",
+      "channel": "History Matters",
+      "cid": "UC22BdTgxefuvUivrjesETjg",
+      "views": 1303509,
+      "published": "2026-08-31T17:15:15Z",
+      "age": 61.4,
+      "seconds": 540,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=H63wgtmW8fQ",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "CoxRduAbxRs",
+        "AgaY0Zvkd8I",
+        "QFrzGhlRAkw"
+      ],
+      "lifetime_views_day": 21230,
+      "views_sub": 0.68,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "DV9pVzqQPR0",
+      "title": "Dear bollywood, STOP THIS!!!",
+      "channel": "Mohak Mangal",
+      "cid": "UCz4a7agVFr1TxU-mpAP8hkw",
+      "views": 4477248,
+      "published": "2026-09-28T07:00:38Z",
+      "age": 33.8,
+      "seconds": 858,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=DV9pVzqQPR0",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "0AXbi2n5pcE",
+        "E4tNtZO6_6M",
+        "viHdS9WmoiA"
+      ],
+      "lifetime_views_day": 132463,
+      "views_sub": 1.01,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "3MtJg5rJars",
+      "title": "Inside Air India's Most Disturbing Flight Incident",
+      "channel": "Mohak Mangal",
+      "cid": "UCz4a7agVFr1TxU-mpAP8hkw",
+      "views": 3360463,
+      "published": "2026-09-18T13:54:41Z",
+      "age": 43.5,
+      "seconds": 2000,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=3MtJg5rJars",
+      "baseline_n": 4,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "E4tNtZO6_6M",
+        "0AXbi2n5pcE",
+        "viHdS9WmoiA",
+        "lVVssATPQPE"
+      ],
+      "lifetime_views_day": 77252,
+      "views_sub": 0.76,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "wP14-UMT3dk",
+      "title": "21. Majapahit - Empire of the Islands",
+      "channel": "Fall of Civilizations",
+      "cid": "UCT6Y5JJPKe_JDMivpKgVXew",
+      "views": 587622,
+      "published": "2026-09-25T18:23:26Z",
+      "age": 36.3,
+      "seconds": 16344,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=wP14-UMT3dk",
+      "baseline_n": 0,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [],
+      "lifetime_views_day": 16188,
+      "views_sub": 0.39,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "01CZBhZM430",
+      "title": "21. Majapahit - Empire of the Islands",
+      "channel": "Fall of Civilizations",
+      "cid": "UCT6Y5JJPKe_JDMivpKgVXew",
+      "views": 624324,
+      "published": "2026-07-31T16:00:13Z",
+      "age": 92.4,
+      "seconds": 16270,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=01CZBhZM430",
+      "baseline_n": 0,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [],
+      "lifetime_views_day": 6757,
+      "views_sub": 0.41,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "pk6IhPOWHLo",
+      "title": "The Truth Behind FCRA Bill 2026",
+      "channel": "Arun Surya Teja",
+      "cid": "UCdbeep4P2J9JErLw5cG0GJA",
+      "views": 113844,
+      "published": "2026-08-18T11:12:48Z",
+      "age": 74.6,
+      "seconds": 789,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=pk6IhPOWHLo",
+      "baseline_n": 9,
+      "baseline_median": 252555,
+      "breakout": 0.45,
+      "baseline_ids": [
+        "d0vqaA6mdIs",
+        "1IPRCS3NBkY",
+        "kdXhkVN6wiI",
+        "RfCedXO-SWk",
+        "gMshERGWO5c",
+        "Tpjb1GTutiE",
+        "4DQkcpTkQas",
+        "OoGFJf1Fj7Q",
+        "8B-LOH3NV-Q"
+      ],
+      "lifetime_views_day": 1526,
+      "views_sub": 0.06,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "d0vqaA6mdIs",
+      "title": "The True Story Of Actress Sridevi Mystery",
+      "channel": "Arun Surya Teja",
+      "cid": "UCdbeep4P2J9JErLw5cG0GJA",
+      "views": 133953,
+      "published": "2026-08-11T11:50:50Z",
+      "age": 81.6,
+      "seconds": 665,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=d0vqaA6mdIs",
+      "baseline_n": 10,
+      "baseline_median": 265297.0,
+      "breakout": 0.5,
+      "baseline_ids": [
+        "pk6IhPOWHLo",
+        "1IPRCS3NBkY",
+        "kdXhkVN6wiI",
+        "RfCedXO-SWk",
+        "gMshERGWO5c",
+        "Tpjb1GTutiE",
+        "4DQkcpTkQas",
+        "OoGFJf1Fj7Q",
+        "8B-LOH3NV-Q",
+        "jIWDLiHsIKc"
+      ],
+      "lifetime_views_day": 1642,
+      "views_sub": 0.08,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "vaBagyuwRhk",
+      "title": "Untold Story of Major Mohit Sharma | Nitish Rajput",
+      "channel": "Nitish Rajput",
+      "cid": "UC6WzPg6yxF9dQx2_O6R4lww",
+      "views": 15159067,
+      "published": "2026-09-14T14:30:24Z",
+      "age": 47.5,
+      "seconds": 2005,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=vaBagyuwRhk",
+      "baseline_n": 3,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "dFGVGrc5xHU",
+        "xnCG-x0fA7I",
+        "21H_0iCzHmM"
+      ],
+      "lifetime_views_day": 319138,
+      "views_sub": 1.75,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "dFGVGrc5xHU",
+      "title": "Sumitra Reincarnation Case | Nitish Rajput",
+      "channel": "Nitish Rajput",
+      "cid": "UC6WzPg6yxF9dQx2_O6R4lww",
+      "views": 6957243,
+      "published": "2026-08-20T14:30:16Z",
+      "age": 72.5,
+      "seconds": 1632,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=dFGVGrc5xHU",
+      "baseline_n": 5,
+      "baseline_median": 6734648,
+      "breakout": 1.03,
+      "baseline_ids": [
+        "xnCG-x0fA7I",
+        "21H_0iCzHmM",
+        "vaBagyuwRhk",
+        "acunHsQcHS0",
+        "IpeeZ-sYhHU"
+      ],
+      "lifetime_views_day": 95962,
+      "views_sub": 0.8,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "keGQPzOd7lA",
+      "title": "First Englishman Describes Adventures in Shogunate Japan",
+      "channel": "Voices of the Past",
+      "cid": "UCqoGR_EedlhKDVuWNwYWRbg",
+      "views": 199398,
+      "published": "2025-07-30T20:42:12Z",
+      "age": 458.2,
+      "seconds": 1792,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=keGQPzOd7lA",
+      "baseline_n": 9,
+      "baseline_median": 735923,
+      "breakout": 0.27,
+      "baseline_ids": [
+        "eT1P3xU1zkk",
+        "lSXEd6t7n6A",
+        "Vf-GFHHdkMc",
+        "59gYMkkLBR4",
+        "UoJaFahfX00",
+        "KQNyoweK9ZU",
+        "-h7E6PwktWY",
+        "_-jWZvPTRIA",
+        "iq66D8BpJqQ"
+      ],
+      "lifetime_views_day": 435,
+      "views_sub": 0.18,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "eT1P3xU1zkk",
+      "title": "British Soldier Gives Chaotic First Hand Account of Zulu War",
+      "channel": "Voices of the Past",
+      "cid": "UCqoGR_EedlhKDVuWNwYWRbg",
+      "views": 209728,
+      "published": "2025-06-29T22:41:02Z",
+      "age": 489.1,
+      "seconds": 2700,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=eT1P3xU1zkk",
+      "baseline_n": 8,
+      "baseline_median": 529418.5,
+      "breakout": 0.4,
+      "baseline_ids": [
+        "lSXEd6t7n6A",
+        "keGQPzOd7lA",
+        "Vf-GFHHdkMc",
+        "59gYMkkLBR4",
+        "KQNyoweK9ZU",
+        "-h7E6PwktWY",
+        "_-jWZvPTRIA",
+        "iq66D8BpJqQ"
+      ],
+      "lifetime_views_day": 429,
+      "views_sub": 0.19,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "_phJIm8mUT8",
+      "title": "Gyanesh Kumar EXPOSED | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 21904017,
+      "published": "2026-09-28T15:26:29Z",
+      "age": 33.4,
+      "seconds": 1060,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=_phJIm8mUT8",
+      "baseline_n": 9,
+      "baseline_median": 18118732,
+      "breakout": 1.21,
+      "baseline_ids": [
+        "va4GOYAAu2A",
+        "KVI8MKzDnZI",
+        "vzlK59IG5K4",
+        "q678XLOueN8",
+        "I6O_v-cYh20",
+        "9t5NOKVUTZo",
+        "xQ3lxbRGgLY",
+        "mF1Th5E9KUg",
+        "Clzax3wVBtg"
+      ],
+      "lifetime_views_day": 655809,
+      "views_sub": 0.66,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "va4GOYAAu2A",
+      "title": "India's Worst Himalayan Disaster | Kedarnath 2013 True Story | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "cid": "UC-CSyyi47VX1lD9zyeABW3w",
+      "views": 18118732,
+      "published": "2026-09-25T16:13:12Z",
+      "age": 36.4,
+      "seconds": 1378,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=va4GOYAAu2A",
+      "baseline_n": 9,
+      "baseline_median": 18468968,
+      "breakout": 0.98,
+      "baseline_ids": [
+        "_phJIm8mUT8",
+        "q678XLOueN8",
+        "KVI8MKzDnZI",
+        "vzlK59IG5K4",
+        "9t5NOKVUTZo",
+        "xQ3lxbRGgLY",
+        "mF1Th5E9KUg",
+        "Clzax3wVBtg",
+        "85CPkmVriec"
+      ],
+      "lifetime_views_day": 497767,
+      "views_sub": 0.54,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "WOOwVvYoq5I",
+      "title": "The Most Disgusting Influencer Campaign of 2026",
+      "channel": "fern",
+      "cid": "UCODHrzPMGbNv67e84WDZhQQ",
+      "views": 10397082,
+      "published": "2026-09-23T19:37:52Z",
+      "age": 38.3,
+      "seconds": 1249,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=WOOwVvYoq5I",
+      "baseline_n": 5,
+      "baseline_median": 6185061,
+      "breakout": 1.68,
+      "baseline_ids": [
+        "d61n1isTfeo",
+        "4zxG_oUxBg4",
+        "-Gnrp_caPvo",
+        "65hjeAq6Oq0",
+        "zy6ZN1qM3sY"
+      ],
+      "lifetime_views_day": 271464,
+      "views_sub": 1.84,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "d61n1isTfeo",
+      "title": "Why El Mencho Was So Hard to Catch",
+      "channel": "fern",
+      "cid": "UCODHrzPMGbNv67e84WDZhQQ",
+      "views": 8926711,
+      "published": "2026-09-16T16:51:30Z",
+      "age": 45.4,
+      "seconds": 1550,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=d61n1isTfeo",
+      "baseline_n": 9,
+      "baseline_median": 4230365,
+      "breakout": 2.11,
+      "baseline_ids": [
+        "WOOwVvYoq5I",
+        "hK8kzWOBi-U",
+        "-Gnrp_caPvo",
+        "4zxG_oUxBg4",
+        "65hjeAq6Oq0",
+        "dU7gCt-7kKk",
+        "zy6ZN1qM3sY",
+        "a4EcjsnM6ro",
+        "Eo0JQLIG6hA"
+      ],
+      "lifetime_views_day": 196624,
+      "views_sub": 1.58,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "lr7Bb93-ZaE",
+      "title": "Here's the REAL reason Indian history is so unknown.",
+      "channel": "Odd Compass",
+      "cid": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "views": 213599,
+      "published": "2026-03-15T06:34:02Z",
+      "age": 230.8,
+      "seconds": 1405,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=lr7Bb93-ZaE",
+      "baseline_n": 0,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [],
+      "lifetime_views_day": 925,
+      "views_sub": 0.52,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "Wmv9lIjsUIU",
+      "title": "What was it like to date in Ancient India?",
+      "channel": "Odd Compass",
+      "cid": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "views": 556452,
+      "published": "2025-02-18T03:35:44Z",
+      "age": 620.9,
+      "seconds": 749,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Wmv9lIjsUIU",
+      "baseline_n": 4,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "zn6QjaEq_4E",
+        "R7Q4M-kIWeU",
+        "jTlyyuptC6U",
+        "gIzQxNZfGM4"
+      ],
+      "lifetime_views_day": 896,
+      "views_sub": 1.35,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "Iifgfe9u6Gg",
+      "title": "The Greco-Persian Wars - PART VII: The Battle of Plataea and the End of the War",
+      "channel": "History with Cy",
+      "cid": "UCZzqG2zfeRKMoJwDwk1FTvQ",
+      "views": 29408,
+      "published": "2026-09-18T06:03:05Z",
+      "age": 43.8,
+      "seconds": 6160,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=Iifgfe9u6Gg",
+      "baseline_n": 0,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [],
+      "lifetime_views_day": 671,
+      "views_sub": 0.1,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "_dCroRM4TlU",
+      "title": "The Adventures of Harkhuf in Nubia: Spies, Warlords and Dancing Pygmies (c. 2280-2270 BC)",
+      "channel": "History with Cy",
+      "cid": "UCZzqG2zfeRKMoJwDwk1FTvQ",
+      "views": 13217,
+      "published": "2026-08-17T05:39:06Z",
+      "age": 75.8,
+      "seconds": 1287,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=_dCroRM4TlU",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "h9sztIFDawY",
+        "xR_LKdVSS6U"
+      ],
+      "lifetime_views_day": 174,
+      "views_sub": 0.04,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "HXZq7dIGH5E",
+      "title": "What London Really Looked Like During the Great Fire",
+      "channel": "ancient editions",
+      "cid": "UC6b4NXX4ppECUzdvTsX9Dtw",
+      "views": 5107,
+      "published": "2026-09-21T14:00:37Z",
+      "age": 40.5,
+      "seconds": 861,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=HXZq7dIGH5E",
+      "baseline_n": 7,
+      "baseline_median": 27180,
+      "breakout": 0.19,
+      "baseline_ids": [
+        "dVAH9QDh_8M",
+        "p9bAfKkR6yY",
+        "BFBwFx1ZYXs",
+        "lLGO6vKzbOo",
+        "5t17nFpdb7E",
+        "M-sfOfshKdc",
+        "kcTVER8bXf0"
+      ],
+      "lifetime_views_day": 126,
+      "views_sub": 0.23,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "dVAH9QDh_8M",
+      "title": "What Timbuktu Really Looked Like in 1330 AD",
+      "channel": "ancient editions",
+      "cid": "UC6b4NXX4ppECUzdvTsX9Dtw",
+      "views": 32481,
+      "published": "2026-09-16T14:00:33Z",
+      "age": 45.5,
+      "seconds": 961,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=dVAH9QDh_8M",
+      "baseline_n": 9,
+      "baseline_median": 27180,
+      "breakout": 1.2,
+      "baseline_ids": [
+        "p9bAfKkR6yY",
+        "HXZq7dIGH5E",
+        "BFBwFx1ZYXs",
+        "lLGO6vKzbOo",
+        "5t17nFpdb7E",
+        "M-sfOfshKdc",
+        "kcTVER8bXf0",
+        "3jL61hRlXBM",
+        "GC1X4CT7_2w"
+      ],
+      "lifetime_views_day": 714,
+      "views_sub": 1.46,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "UEdPIsvxlGg",
+      "title": "The ENTIRE History of Ukraine in 17 Minutes",
+      "channel": "History in Minutes",
+      "cid": "UCYjRQ6T2BxBnJtPytI9OnNg",
+      "views": 177961,
+      "published": "2026-09-25T19:27:20Z",
+      "age": 36.3,
+      "seconds": 1032,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=UEdPIsvxlGg",
+      "baseline_n": 7,
+      "baseline_median": 54670,
+      "breakout": 3.26,
+      "baseline_ids": [
+        "ZnHi5lq_pNY",
+        "p9IIGdg91fE",
+        "DEZa_8_KicU",
+        "EOA5-VFVI-g",
+        "XVwr1Rm_9jc",
+        "VQPzrVMHWlg",
+        "JX-e5db8HzI"
+      ],
+      "lifetime_views_day": 4903,
+      "views_sub": 11.71,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "ZnHi5lq_pNY",
+      "title": "The ENTIRE History of Russia in 16 Minutes",
+      "channel": "History in Minutes",
+      "cid": "UCYjRQ6T2BxBnJtPytI9OnNg",
+      "views": 42332,
+      "published": "2026-09-21T18:45:07Z",
+      "age": 40.3,
+      "seconds": 980,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=ZnHi5lq_pNY",
+      "baseline_n": 7,
+      "baseline_median": 88665,
+      "breakout": 0.48,
+      "baseline_ids": [
+        "DEZa_8_KicU",
+        "UEdPIsvxlGg",
+        "EOA5-VFVI-g",
+        "XVwr1Rm_9jc",
+        "p9IIGdg91fE",
+        "VQPzrVMHWlg",
+        "JX-e5db8HzI"
+      ],
+      "lifetime_views_day": 1050,
+      "views_sub": 2.79,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "eNyvx740K9E",
+      "title": "The Entire History of Venice",
+      "channel": "This Is History",
+      "cid": "UCcJyQ5dihoKAKwk2aRi-CQw",
+      "views": 376224,
+      "published": "2026-09-25T17:23:15Z",
+      "age": 36.4,
+      "seconds": 2127,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=eNyvx740K9E",
+      "baseline_n": 1,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "XUHbipkOMJk"
+      ],
+      "lifetime_views_day": 10336,
+      "views_sub": 1.2,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    },
+    {
+      "id": "XUHbipkOMJk",
+      "title": "The Entire History of the Reconquista",
+      "channel": "This Is History",
+      "cid": "UCcJyQ5dihoKAKwk2aRi-CQw",
+      "views": 111871,
+      "published": "2026-08-30T21:43:16Z",
+      "age": 62.2,
+      "seconds": 1305,
+      "live": false,
+      "audio": false,
+      "url": "https://www.youtube.com/watch?v=XUHbipkOMJk",
+      "baseline_n": 2,
+      "baseline_median": null,
+      "breakout": null,
+      "baseline_ids": [
+        "eNyvx740K9E",
+        "bWJPZGmnUOk"
+      ],
+      "lifetime_views_day": 1799,
+      "views_sub": 0.36,
+      "topics": [
+        "format control"
+      ],
+      "role": "channel format control"
+    }
+  ],
+  "channels": [
+    {
+      "id": "UCeUJFQ0D9qs6aVNyUt9fkeQ",
+      "name": "The Armchair Historian",
+      "statistics": {
+        "viewCount": "432594189",
+        "subscriberCount": "2540000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "337"
+      }
+    },
+    {
+      "id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "name": "Asianometry",
+      "statistics": {
+        "viewCount": "157179613",
+        "subscriberCount": "968000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "738"
+      }
+    },
+    {
+      "id": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "name": "Kings and Generals",
+      "statistics": {
+        "viewCount": "1101802445",
+        "subscriberCount": "4220000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "2280"
+      }
+    },
+    {
+      "id": "UCLPhWMHnvbPDbuC0rQnpRHg",
+      "name": "STEM in Motion by Gaurav",
+      "statistics": {
+        "viewCount": "4038393",
+        "subscriberCount": "28900",
+        "hiddenSubscriberCount": false,
+        "videoCount": "75"
+      }
+    },
+    {
+      "id": "UC0ycoMzeGcuWmgWfdncTKdg",
+      "name": "The World Timeline",
+      "statistics": {
+        "viewCount": "479829",
+        "subscriberCount": "1620",
+        "hiddenSubscriberCount": false,
+        "videoCount": "4"
+      }
+    },
+    {
+      "id": "UCKMnl27hDMKvch--noWe5CA",
+      "name": "Cogito",
+      "statistics": {
+        "viewCount": "66323670",
+        "subscriberCount": "808000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "82"
+      }
+    },
+    {
+      "id": "UCCODtTcd5M1JavPCOr_Uydg",
+      "name": "Extra History",
+      "statistics": {
+        "viewCount": "1779744244",
+        "subscriberCount": "4630000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1353"
+      }
+    },
+    {
+      "id": "UC8MX9ECowgDMTOnFTE8EUJw",
+      "name": "HistoryMarche",
+      "statistics": {
+        "viewCount": "262398017",
+        "subscriberCount": "1340000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "379"
+      }
+    },
+    {
+      "id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "name": "StudyIQ IAS",
+      "statistics": {
+        "viewCount": "8766892398",
+        "subscriberCount": "20600000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "67515"
+      }
+    },
+    {
+      "id": "UCsDTy8jvHcwMvSZf_JGi-FA",
+      "name": "Abhi and Niyu",
+      "statistics": {
+        "viewCount": "1294292022",
+        "subscriberCount": "6670000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1252"
+      }
+    },
+    {
+      "id": "UCGBoWe1mzCvbbqDNncmxm8A",
+      "name": "FINAiUS",
+      "statistics": {
+        "viewCount": "71595554",
+        "subscriberCount": "802000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "87"
+      }
+    },
+    {
+      "id": "UC6LYB8YhQKo2H6EK3q6U6kw",
+      "name": "Bedtime & Historian ",
+      "statistics": {
+        "viewCount": "13558492",
+        "subscriberCount": "116000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "146"
+      }
+    },
+    {
+      "id": "UC22BdTgxefuvUivrjesETjg",
+      "name": "History Matters",
+      "statistics": {
+        "viewCount": "809767592",
+        "subscriberCount": "1920000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "397"
+      }
+    },
+    {
+      "id": "UCz4a7agVFr1TxU-mpAP8hkw",
+      "name": "Mohak Mangal",
+      "statistics": {
+        "viewCount": "565504203",
+        "subscriberCount": "4430000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "364"
+      }
+    },
+    {
+      "id": "UCT6Y5JJPKe_JDMivpKgVXew",
+      "name": "Fall of Civilizations",
+      "statistics": {
+        "viewCount": "225718192",
+        "subscriberCount": "1520000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "47"
+      }
+    },
+    {
+      "id": "UCdbeep4P2J9JErLw5cG0GJA",
+      "name": "Arun Surya Teja",
+      "statistics": {
+        "viewCount": "238515722",
+        "subscriberCount": "1770000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "234"
+      }
+    },
+    {
+      "id": "UC6WzPg6yxF9dQx2_O6R4lww",
+      "name": "Nitish Rajput",
+      "statistics": {
+        "viewCount": "1115339496",
+        "subscriberCount": "8670000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "119"
+      }
+    },
+    {
+      "id": "UCqoGR_EedlhKDVuWNwYWRbg",
+      "name": "Voices of the Past",
+      "statistics": {
+        "viewCount": "93842593",
+        "subscriberCount": "1090000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "193"
+      }
+    },
+    {
+      "id": "UC-CSyyi47VX1lD9zyeABW3w",
+      "name": "Dhruv Rathee",
+      "statistics": {
+        "viewCount": "6474109744",
+        "subscriberCount": "33300000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "803"
+      }
+    },
+    {
+      "id": "UCODHrzPMGbNv67e84WDZhQQ",
+      "name": "fern",
+      "statistics": {
+        "viewCount": "717717265",
+        "subscriberCount": "5640000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "146"
+      }
+    },
+    {
+      "id": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "name": "Odd Compass",
+      "statistics": {
+        "viewCount": "27372668",
+        "subscriberCount": "412000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "31"
+      }
+    },
+    {
+      "id": "UCZzqG2zfeRKMoJwDwk1FTvQ",
+      "name": "History with Cy",
+      "statistics": {
+        "viewCount": "41533577",
+        "subscriberCount": "303000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "269"
+      }
+    },
+    {
+      "id": "UC6b4NXX4ppECUzdvTsX9Dtw",
+      "name": "ancient editions",
+      "statistics": {
+        "viewCount": "6102686",
+        "subscriberCount": "22200",
+        "hiddenSubscriberCount": false,
+        "videoCount": "88"
+      }
+    },
+    {
+      "id": "UCYjRQ6T2BxBnJtPytI9OnNg",
+      "name": "History in Minutes",
+      "statistics": {
+        "viewCount": "1375581",
+        "subscriberCount": "15200",
+        "hiddenSubscriberCount": false,
+        "videoCount": "8"
+      }
+    },
+    {
+      "id": "UCcJyQ5dihoKAKwk2aRi-CQw",
+      "name": "This Is History",
+      "statistics": {
+        "viewCount": "37241575",
+        "subscriberCount": "314000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "39"
+      }
+    }
+  ],
+  "comparators": {
+    "-0NtDdchl7s": {
+      "title": "Why Indian Media Is Polarized?",
+      "published": "2023-08-25T14:30:09Z",
+      "duration": "PT27M21S",
+      "views": 16737143
+    },
+    "-276XRdv2DQ": {
+      "title": "Why Indian Colleges STILL Have RAGGING",
+      "published": "2023-08-20T11:00:50Z",
+      "duration": "PT22M12S",
+      "views": 2539108
+    },
+    "-B1emleGujk": {
+      "title": "Soviets Who Helped the Nazis (Uncensored Version)",
+      "published": "2026-09-05T02:27:53Z",
+      "duration": "PT19M52S",
+      "views": 509490
+    },
+    "-DZIkSvLGJY": {
+      "title": "Operation Vivaldi: Ukraine’s Secret Counteroffensive",
+      "published": "2026-10-06T12:59:59Z",
+      "duration": "PT16M37S",
+      "views": 660061
+    },
+    "-Gnrp_caPvo": {
+      "title": "The Death of Educational Content on YouTube",
+      "published": "2026-09-02T17:13:32Z",
+      "duration": "PT28M11S",
+      "views": 11308200
+    },
+    "-XqyBEm3oeI": {
+      "title": "The Dramatic Birth of the DVD Boom",
+      "published": "2026-09-27T23:00:27Z",
+      "duration": "PT25M45S",
+      "views": 214549
+    },
+    "-h7E6PwktWY": {
+      "title": "5 Terrified Real Reactions To Seeing New Weapons For The First Time",
+      "published": "2024-08-31T21:03:23Z",
+      "duration": "PT24M49S",
+      "views": 1400095
+    },
+    "04VH4lq2gOI": {
+      "title": "Meet the Legendary Pirate Who Robbed a Mughal Treasure Fleet",
+      "published": "2021-01-08T18:56:35Z",
+      "duration": "PT12M44S",
+      "views": 142799
+    },
+    "04WiVTH184M": {
+      "title": "The SHOCKING Truth behind Aravalli Hills! | Dhruv Rathee",
+      "published": "2025-12-30T17:27:08Z",
+      "duration": "PT23M28S",
+      "views": 8757631
+    },
+    "09yKxAB9IlM": {
+      "title": "The Secret History Of Climate Change",
+      "published": "2020-02-15T13:01:03Z",
+      "duration": "PT16M15S",
+      "views": 83100
+    },
+    "0AXbi2n5pcE": {
+      "title": "India's World-Class Roads EXPOSED.",
+      "published": "2026-10-06T16:32:26Z",
+      "duration": "PT22M5S",
+      "views": 1629065
+    },
+    "0MtIVJ2lcu8": {
+      "title": "16. Bagan - City of Temples",
+      "published": "2022-11-03T17:38:39Z",
+      "duration": "PT2H7M6S",
+      "views": 2421216
+    },
+    "0VAylWxDQfk": {
+      "title": "Judaism Explained",
+      "published": "2020-05-02T12:00:59Z",
+      "duration": "PT17M2S",
+      "views": 4422699
+    },
+    "0k96xnOzjqE": {
+      "title": "The Tibetan Empire: a Silk Road Superpower",
+      "published": "2021-11-04T08:52:49Z",
+      "duration": "PT17M19S",
+      "views": 408712
+    },
+    "1EaSKSlK2to": {
+      "title": "Why the U.S. Hates Iran?",
+      "published": "2024-01-05T14:30:16Z",
+      "duration": "PT44M31S",
+      "views": 17696125
+    },
+    "1IPRCS3NBkY": {
+      "title": "The Unsolved Mystery of Netaji Subhas Chandra Bose",
+      "published": "2026-07-29T11:18:34Z",
+      "duration": "PT16M23S",
+      "views": 145579
+    },
+    "1ZRxaZ-Yypg": {
+      "title": "The Simplest Problem Mathematics Can't Solve",
+      "published": "2026-08-01T18:03:40Z",
+      "duration": "PT24M43S",
+      "views": 29304
+    },
+    "1anzYiOyWTQ": {
+      "title": "Reality of Budget 2026 | Middle Class Fooled Again? | Dhruv Rathee",
+      "published": "2026-02-04T02:30:01Z",
+      "duration": "PT21M13S",
+      "views": 6791119
+    },
+    "21H_0iCzHmM": {
+      "title": "Reality Of Jantar Mantar Protest │Nitish Rajput",
+      "published": "2026-07-29T16:14:29Z",
+      "duration": "PT24M",
+      "views": 6734648
+    },
+    "23Dn1lJ8K1s": {
+      "title": "Newton vs Lagrange: The Idea That Changed Physics",
+      "published": "2026-08-18T16:45:20Z",
+      "duration": "PT24M34S",
+      "views": 73998
+    },
+    "2ELtak1WaHk": {
+      "title": "The Folklore of China | Fox Spirits, Ghosts & Ancient Legends",
+      "published": "2026-09-23T00:15:05Z",
+      "duration": "PT1H49M18S",
+      "views": 21185
+    },
+    "2JHCfe86A8U": {
+      "title": "11. Byzantium - Last of the Romans (Part 1 of 2)",
+      "published": "2021-01-31T15:19:14Z",
+      "duration": "PT1H39M36S",
+      "views": 4757607
+    },
+    "2iY1DrjsdEk": {
+      "title": "How One Rifle Destroyed the Austrian Empire: Battle of Königgrätz, 1866",
+      "published": "2026-09-19T16:39:21Z",
+      "duration": "PT32M38S",
+      "views": 2214279
+    },
+    "3KsSxfBjBo4": {
+      "title": "What Paris Really Looked Like in the 1700s (AI Reconstruction)",
+      "published": "2026-03-12T14:00:05Z",
+      "duration": "PT15M10S",
+      "views": 9946
+    },
+    "3bZoB8PiXas": {
+      "title": "How did British Empire take over India? | Fall of Mughal Empire | Dhruv Rathee",
+      "published": "2022-09-10T14:29:50Z",
+      "duration": "PT25M26S",
+      "views": 21096920
+    },
+    "3jL61hRlXBM": {
+      "title": "What Ancient Sparta Really Looked Like Before Its Fall",
+      "published": "2026-08-10T14:00:36Z",
+      "duration": "PT20M55S",
+      "views": 47127
+    },
+    "3nTpW52nioI": {
+      "title": "High Bandwidth Flash Is Coming",
+      "published": "2026-09-24T23:00:30Z",
+      "duration": "PT20M54S",
+      "views": 418370
+    },
+    "3t4EMQ6NGQk": {
+      "title": "The Rise and Fall of the East India Company | Full Documentary | British History",
+      "published": "2026-09-11T00:15:30Z",
+      "duration": "PT3H3M57S",
+      "views": 405632
+    },
+    "3wCnVvdrqy8": {
+      "title": "Planning Of Article 370 Removal",
+      "published": "2024-03-17T14:30:13Z",
+      "duration": "PT41M53S",
+      "views": 46032970
+    },
+    "4-f21r6KvJQ": {
+      "title": "How British Ended the Mughal Empire in India | East India Company | Modern History of India | UPSC",
+      "published": "2021-08-01T11:00:12Z",
+      "duration": "PT13M17S",
+      "views": 8449420
+    },
+    "4DQkcpTkQas": {
+      "title": "How Kakatiya Empire Conquered Andhra And Telangana?",
+      "published": "2026-07-09T12:36:14Z",
+      "duration": "PT17M25S",
+      "views": 720859
+    },
+    "4baAU3bs-AI": {
+      "title": "Ancient Law That Created the Greek Mediterranean World - Zeus' Law",
+      "published": "2026-09-15T12:59:48Z",
+      "duration": "PT21M35S",
+      "views": 223748
+    },
+    "4r6i3y7q6OI": {
+      "title": "Ponniyin Selvan | Chola Empire History | Ancient India History for UPSC | Chola Dynasty UPSC",
+      "published": "2021-06-04T06:00:13Z",
+      "duration": "PT16M11S",
+      "views": 2840852
+    },
+    "4ulBxwqFgcQ": {
+      "title": "The Louisiana Purchase | How $15 Million Changed America Forever | American History",
+      "published": "2026-09-01T00:15:21Z",
+      "duration": "PT2H33M46S",
+      "views": 146649
+    },
+    "4wSL3KHSAns": {
+      "title": "Why are DEEP SEA Creatures Coming to Surface? | Leviathan Mystery | Dhruv Rathee",
+      "published": "2025-03-14T15:58:31Z",
+      "duration": "PT24M7S",
+      "views": 24531599
+    },
+    "4zxG_oUxBg4": {
+      "title": "The Scariest Building in Europe",
+      "published": "2026-10-02T19:20:48Z",
+      "duration": "PT24M50S",
+      "views": 3120825
+    },
+    "53Z7e0C1NMI": {
+      "title": "Hamas-Israel Conflict Explained",
+      "published": "2023-10-17T14:30:15Z",
+      "duration": "PT38M36S",
+      "views": 12027961
+    },
+    "59gYMkkLBR4": {
+      "title": "Real Medieval Knight Describes Life During The Crusades",
+      "published": "2024-12-21T17:27:51Z",
+      "duration": "PT51M4S",
+      "views": 928797
+    },
+    "5KLyjoH8uew": {
+      "title": "How Osama Was Captured",
+      "published": "2025-02-11T15:30:11Z",
+      "duration": "PT54M42S",
+      "views": 16897689
+    },
+    "5fqVYaMSdF4": {
+      "title": "How the United States Expanded",
+      "published": "2023-08-14T14:42:48Z",
+      "duration": "PT20M42S",
+      "views": 121325
+    },
+    "5t17nFpdb7E": {
+      "title": "What Masada Really Looked Like Before the Roman Siege",
+      "published": "2026-08-27T14:00:07Z",
+      "duration": "PT17M44S",
+      "views": 133075
+    },
+    "65hjeAq6Oq0": {
+      "title": "McDonald's Darkest Secret",
+      "published": "2026-08-26T19:35:11Z",
+      "duration": "PT29M16S",
+      "views": 2957575
+    },
+    "6FeW3usiVZ0": {
+      "title": "India vs Canada",
+      "published": "2023-09-22T15:57:42Z",
+      "duration": "PT33M",
+      "views": 1959171
+    },
+    "6NCgNU4ALiI": {
+      "title": "The Fall of Brazil's Armored Vehicle King",
+      "published": "2026-10-04T23:00:28Z",
+      "duration": "PT29M4S",
+      "views": 182756
+    },
+    "6QShuW_QYsg": {
+      "title": "Delhi Liquor Case Explained",
+      "published": "2024-04-26T04:15:59Z",
+      "duration": "PT45M14S",
+      "views": 13932350
+    },
+    "6S0hlv5sUbw": {
+      "title": "The History Of Tea",
+      "published": "2020-06-27T13:02:28Z",
+      "duration": "PT17M51S",
+      "views": 616581
+    },
+    "6YIqxESX3dE": {
+      "title": "How an Outcast King Built One of India's Greatest Empires",
+      "published": "2024-03-04T09:34:05Z",
+      "duration": "PT29M7S",
+      "views": 295663
+    },
+    "6dbdVhVSat8": {
+      "title": "17. Carthage - Empire of the Phoenicians",
+      "published": "2023-06-18T17:22:14Z",
+      "duration": "PT3H39M4S",
+      "views": 12493650
+    },
+    "7GRob-zFs0k": {
+      "title": "Indus Valley Civilization - Ancient Civilizations DOCUMENTARY",
+      "published": "2024-10-13T12:59:54Z",
+      "duration": "PT19M32S",
+      "views": 690033
+    },
+    "7uNBKsH3Zl0": {
+      "title": "Why Houthis want to destroy Saudi Arabia? | Abhi and Niyu",
+      "published": "2026-09-23T12:30:19Z",
+      "duration": "PT20M39S",
+      "views": 1957882
+    },
+    "85CPkmVriec": {
+      "title": "The Power of YOUR Subconscious Mind! | Dhruv Rathee",
+      "published": "2026-08-22T14:04:52Z",
+      "duration": "PT26M48S",
+      "views": 7892924
+    },
+    "8B-LOH3NV-Q": {
+      "title": "How Korea Became Two Enemy Nations",
+      "published": "2026-07-03T11:48:42Z",
+      "duration": "PT15M3S",
+      "views": 320486
+    },
+    "8Cp0NgTxBSk": {
+      "title": "Cuba's Medical Empire",
+      "published": "2026-06-25T15:55:01Z",
+      "duration": "PT35M11S",
+      "views": 23567
+    },
+    "8dt3RPVc9T0": {
+      "title": "AI Just Claimed to Solve the $1 Million Navier–Stokes Problem",
+      "published": "2026-09-13T18:41:43Z",
+      "duration": "PT23M42S",
+      "views": 26538
+    },
+    "8j3Oauy4IRc": {
+      "title": "The Greatest Money Maker in History | Full Documentary",
+      "published": "2026-10-06T19:07:16Z",
+      "duration": "PT54M8S",
+      "views": 420942
+    },
+    "8kUTmRDAyx4": {
+      "title": "The TRUTH of 26/11 attacks | Abhi and Niyu",
+      "published": "2026-10-09T12:55:25Z",
+      "duration": "PT46M",
+      "views": 1737642
+    },
+    "8p9sdeRxQZo": {
+      "title": "The Entire History of Australia",
+      "published": "2024-01-21T18:00:09Z",
+      "duration": "PT29M45S",
+      "views": 1558399
+    },
+    "8xGkLTTnn64": {
+      "title": "How US Forces KIDNAPPED Venezuelan President? | The Full Story | Dhruv Rathee",
+      "published": "2026-01-10T16:26:54Z",
+      "duration": "PT21M32S",
+      "views": 13330520
+    },
+    "8zo4uxFEbh8": {
+      "title": "What Maya Cities Really Looked Like at Their Peak",
+      "published": "2026-03-04T14:00:23Z",
+      "duration": "PT15M5S",
+      "views": 21871
+    },
+    "98M0Gr5MEhM": {
+      "title": "The Most Militarised Place on Earth",
+      "published": "2026-05-27T14:37:32Z",
+      "duration": "PT43M32S",
+      "views": 223671
+    },
+    "9P7szJRlbxk": {
+      "title": "The Entire History of the Portuguese Empire",
+      "published": "2024-03-01T16:28:48Z",
+      "duration": "PT24M54S",
+      "views": 1028496
+    },
+    "9Q1injpHPs0": {
+      "title": "How the Brutal Delhi Sultanate Gave Birth to the Vijayanagara Empire",
+      "published": "2020-01-04T17:55:14Z",
+      "duration": "PT16M22S",
+      "views": 286810
+    },
+    "9t5NOKVUTZo": {
+      "title": "My First Press Conference | Open Challenge to Modi | Dhruv Rathee",
+      "published": "2026-10-12T15:18:58Z",
+      "duration": "PT22M38S",
+      "views": 20118569
+    },
+    "A2BsmrnegrY": {
+      "title": "Intel’s Optane Memory: A Promise Unfulfilled",
+      "published": "2026-09-20T23:00:19Z",
+      "duration": "PT29M45S",
+      "views": 353648
+    },
+    "AJb-Gzc1Hvg": {
+      "title": "How Did Brahmanism Defeat Buddhism - Ancient India DOCUMENTARY",
+      "published": "2026-10-13T12:59:57Z",
+      "duration": "PT21M42S",
+      "views": 314965
+    },
+    "AOsgHYVdxxM": {
+      "title": "26/11 Mumbai Attack Planning",
+      "published": "2023-12-08T14:30:18Z",
+      "duration": "PT42M20S",
+      "views": 23843157
+    },
+    "AcdLji_Umn4": {
+      "title": "How India Got Its Name?",
+      "published": "2023-09-18T14:30:13Z",
+      "duration": "PT22M22S",
+      "views": 4841850
+    },
+    "Aesag8J7EeM": {
+      "title": "How British Destroyed Maratha Empire? | Anglo Maratha Wars | Dhruv Rathee",
+      "published": "2022-11-05T17:22:46Z",
+      "duration": "PT21M8S",
+      "views": 10191836
+    },
+    "AgaY0Zvkd8I": {
+      "title": "Why did Charles V split up his empire? (Short Animated Documentary)",
+      "published": "2026-09-25T17:15:16Z",
+      "duration": "PT9M20S",
+      "views": 1144957
+    },
+    "Aj7HX7I8KHs": {
+      "title": "The Most Evil Secret Police in History",
+      "published": "2025-09-21T13:00:27Z",
+      "duration": "PT22M44S",
+      "views": 2361055
+    },
+    "B--IbzLXWcI": {
+      "title": "The Dark History of Edinburgh | Witches, Grave Robbers & Underground Streets | Scottish History",
+      "published": "2026-08-28T00:15:11Z",
+      "duration": "PT2H33M3S",
+      "views": 113863
+    },
+    "B7KcQ2yE6pM": {
+      "title": "EUV Photomasks Are Getting Bigger",
+      "published": "2026-10-01T23:00:30Z",
+      "duration": "PT17M15S",
+      "views": 227572
+    },
+    "BFBwFx1ZYXs": {
+      "title": "What Great Zimbabwe Really Looked Like at Its Peak",
+      "published": "2026-09-07T14:00:37Z",
+      "duration": "PT19M7S",
+      "views": 3195
+    },
+    "BKxqkh-NEs8": {
+      "title": "The Entire History of the Dutch East India Company | VOC",
+      "published": "2023-03-12T17:33:38Z",
+      "duration": "PT15M45S",
+      "views": 874124
+    },
+    "BRB9dJmZhVk": {
+      "title": "12. The Inca - Cities in the Cloud (Part 1 of 2)",
+      "published": "2021-07-25T14:52:19Z",
+      "duration": "PT1H47M42S",
+      "views": 7049101
+    },
+    "C76JpEOXZBM": {
+      "title": "The Enigma of Ancient Elam - Part II: The Middle Elamite and Neo-Elamite Periods (1500-550 BC)",
+      "published": "2023-08-08T05:27:39Z",
+      "duration": "PT1H10M7S",
+      "views": 185020
+    },
+    "CBIGgKGmQdk": {
+      "title": "They Brought Mistresses. He Brought an Army - Turin 1706",
+      "published": "2026-10-10T17:01:19Z",
+      "duration": "PT35M28S",
+      "views": 510222
+    },
+    "Clzax3wVBtg": {
+      "title": "How Japan Became a SUPERPOWER? | World's Greatest Comeback | Dhruv Rathee",
+      "published": "2026-08-29T15:09:50Z",
+      "duration": "PT28M28S",
+      "views": 27142190
+    },
+    "CoxRduAbxRs": {
+      "title": "Why didn't the Dutch also scramble Africa? (Short Animated Documentary)",
+      "published": "2026-08-16T17:15:28Z",
+      "duration": "PT8M10S",
+      "views": 652769
+    },
+    "CqPsGYJHozM": {
+      "title": "ASML’s New Multibeam Inspection Tool is Familiar",
+      "published": "2026-10-11T23:00:38Z",
+      "duration": "PT24M58S",
+      "views": 141828
+    },
+    "CtPGZxaSnv4": {
+      "title": "Malmedy Massacre",
+      "published": "2026-08-28T16:24:07Z",
+      "duration": "PT9M33S",
+      "views": 531439
+    },
+    "DEZa_8_KicU": {
+      "title": "The ENTIRE History of ROME in 18 Minutes",
+      "published": "2026-09-18T18:31:29Z",
+      "duration": "PT18M",
+      "views": 19005
+    },
+    "DNKfD1PC68E": {
+      "title": "Did Numerical Control De-skill Machinists?",
+      "published": "2026-09-10T23:00:09Z",
+      "duration": "PT21M3S",
+      "views": 272042
+    },
+    "DQeh-p8gVWg": {
+      "title": "Why Is π Hiding in the Bell Curve?",
+      "published": "2026-09-20T18:27:59Z",
+      "duration": "PT21M53S",
+      "views": 17264
+    },
+    "Dn2LZehrC8o": {
+      "title": "The Math Discovery That Got a Man Murdered",
+      "published": "2026-07-04T15:30:20Z",
+      "duration": "PT17M33S",
+      "views": 5777
+    },
+    "DskRAuw8vxk": {
+      "title": "How Companies FOOL You! | Jaago Grahak Jaago | Dhruv Rathee",
+      "published": "2025-02-22T17:17:08Z",
+      "duration": "PT22M32S",
+      "views": 17055006
+    },
+    "DuSzQYjNI7c": {
+      "title": "Rudrama Devi: Warrior-Queen of the Kakatiya Dynasty",
+      "published": "2020-08-22T07:56:11Z",
+      "duration": "PT12M20S",
+      "views": 177877
+    },
+    "E3uuNPBcun0": {
+      "title": "Indus Valley Civilization Part 1 - Ancient India History for UPSC | Harappa Civilization",
+      "published": "2021-06-25T13:30:12Z",
+      "duration": "PT18M36S",
+      "views": 3610357
+    },
+    "E4tNtZO6_6M": {
+      "title": "How One IAS Officer Exposed India’s Food Mafia",
+      "published": "2026-09-07T17:07:58Z",
+      "duration": "PT28M36S",
+      "views": 2330949
+    },
+    "EMFwuQlEBZU": {
+      "title": "The Life of the Buddha | Full Documentary | Ancient History",
+      "published": "2026-09-14T00:15:27Z",
+      "duration": "PT2H9M49S",
+      "views": 73114
+    },
+    "EOA5-VFVI-g": {
+      "title": "The ENTIRE History of China in 17 Minutes",
+      "published": "2026-09-16T20:21:08Z",
+      "duration": "PT16M58S",
+      "views": 54670
+    },
+    "EUYrjG4JRlA": {
+      "title": "What Anglo-Saxon London Really Looked Like (AI Reconstruction)",
+      "published": "2026-03-16T14:00:17Z",
+      "duration": "PT13M19S",
+      "views": 3493
+    },
+    "E_4S4sxxI78": {
+      "title": "HOW and WHY did the Romani migrate from India to Europe?",
+      "published": "2023-01-23T16:03:58Z",
+      "duration": "PT15M51S",
+      "views": 2265309
+    },
+    "Eo0JQLIG6hA": {
+      "title": "Exposing a $1,900,000,000 Pharma Company",
+      "published": "2026-08-05T19:30:55Z",
+      "duration": "PT44M42S",
+      "views": 3650856
+    },
+    "Es_VAOsNrUQ": {
+      "title": "Mystery of Indus Valley Civilization explained | Abhi and Niyu",
+      "published": "2026-10-05T12:36:36Z",
+      "duration": "PT18M20S",
+      "views": 2344379
+    },
+    "EwXAz8MJ5l8": {
+      "title": "Gen-Z Revolution vs Nepal Government",
+      "published": "2025-09-17T16:08:59Z",
+      "duration": "PT27M20S",
+      "views": 1633071
+    },
+    "FMxLJ17Z58w": {
+      "title": "The Entire History of Warren Buffett | 2026 Documentary",
+      "published": "2026-08-21T14:04:06Z",
+      "duration": "PT1H11M19S",
+      "views": 542519
+    },
+    "FooC7gp4wk4": {
+      "title": "Deepseek | China's New AI Model Destroys American ChatGPT | Dhruv Rathee",
+      "published": "2025-02-04T17:35:25Z",
+      "duration": "PT19M39S",
+      "views": 10333887
+    },
+    "FwEkp4I75OA": {
+      "title": "10. The Han Dynasty - The First Empire in Flames",
+      "published": "2020-12-05T14:54:32Z",
+      "duration": "PT2H51M58S",
+      "views": 7427544
+    },
+    "GC1X4CT7_2w": {
+      "title": "What Troy Really Looked Like Before the Trojan War?",
+      "published": "2026-08-03T14:00:22Z",
+      "duration": "PT17M37S",
+      "views": 45837
+    },
+    "GCNhDumvZhw": {
+      "title": "Why Physicists Stopped Measuring the Speed of Light",
+      "published": "2026-07-14T17:11:52Z",
+      "duration": "PT20M23S",
+      "views": 14320
+    },
+    "GE55w3345mU": {
+      "title": "Why Iran Never Truly Surrendered | 2,500 Years of History",
+      "published": "2026-04-15T14:00:21Z",
+      "duration": "PT21M15S",
+      "views": 1541
+    },
+    "GMGNMXAoEvs": {
+      "title": "India’s Wildest Corruption Case",
+      "published": "2025-10-27T14:30:58Z",
+      "duration": "PT17M2S",
+      "views": 1748553
+    },
+    "H63wgtmW8fQ": {
+      "title": "Why did Britain join WW1? (Short Animated Documentary)",
+      "published": "2026-08-31T17:15:15Z",
+      "duration": "PT9M",
+      "views": 1303509
+    },
+    "HBriZJzcof8": {
+      "title": "The Shape You Can Fill But Never Paint",
+      "published": "2026-10-10T20:19:04Z",
+      "duration": "PT16M1S",
+      "views": 99532
+    },
+    "HGJTVviIZww": {
+      "title": "A REFUGEE built India's LARGEST MASALA BRAND | Business Case Studies by Abhi and Niyu",
+      "published": "2026-10-15T12:30:15Z",
+      "duration": "PT15M12S",
+      "views": 256522
+    },
+    "HKb5sxGNtkA": {
+      "title": "The Story of Jesus | Full Documentary | Biblical History",
+      "published": "2026-09-09T00:15:18Z",
+      "duration": "PT1H57M15S",
+      "views": 117355
+    },
+    "HLHFd8UAKso": {
+      "title": "What Chicago Really Looked Like in the 1700s",
+      "published": "2026-07-10T14:00:01Z",
+      "duration": "PT16M34S",
+      "views": 979
+    },
+    "HW09sY6qBFA": {
+      "title": "History of Ancient Egypt: Dynasty XX - Sea Peoples, Late Bronze Age Collapse and the End of an Era",
+      "published": "2023-12-18T23:45:26Z",
+      "duration": "PT56M32S",
+      "views": 161808
+    },
+    "HXZq7dIGH5E": {
+      "title": "What London Really Looked Like During the Great Fire",
+      "published": "2026-09-21T14:00:37Z",
+      "duration": "PT14M21S",
+      "views": 5107
+    },
+    "I1rzcZWTIjo": {
+      "title": "The Kid Who Hacked the Pentagon (and paid with his life)",
+      "published": "2025-07-22T14:00:28Z",
+      "duration": "PT18M4S",
+      "views": 6822739
+    },
+    "I6O_v-cYh20": {
+      "title": "Why did I Protest against Gyanesh Kumar? | My Request to all Indians 🇮🇳",
+      "published": "2026-10-09T12:50:25Z",
+      "duration": "PT8M51S",
+      "views": 11643747
+    },
+    "IC3R0Refk5U": {
+      "title": "Led by a Madman - Battle of Villaviciosa, 1710",
+      "published": "2026-09-05T16:42:56Z",
+      "duration": "PT31M6S",
+      "views": 377297
+    },
+    "IKgD3VsV-h8": {
+      "title": "India-China Border Dispute Explained",
+      "published": "2024-09-18T14:30:12Z",
+      "duration": "PT40M10S",
+      "views": 12292168
+    },
+    "IY600RGqSQ4": {
+      "title": "How an Indian monk saved Japan from the brink of destruction",
+      "published": "2019-11-05T02:01:09Z",
+      "duration": "PT15M1S",
+      "views": 659635
+    },
+    "IpeeZ-sYhHU": {
+      "title": "Reality of the Epstein Files | Nitish Rajput",
+      "published": "2026-06-27T14:53:26Z",
+      "duration": "PT32M58S",
+      "views": 5999387
+    },
+    "JHQpp3UUQ0U": {
+      "title": "Jawan on Indian Politics | Right or Wrong?",
+      "published": "2023-09-14T18:13:56Z",
+      "duration": "PT21M44S",
+      "views": 737438
+    },
+    "JPZKcgCVYd4": {
+      "title": "If India was so prosperous, how did it fall to the Europeans?",
+      "published": "2021-12-28T07:13:58Z",
+      "duration": "PT15M22S",
+      "views": 1656559
+    },
+    "JX-e5db8HzI": {
+      "title": "The ENTIRE History of Israel-Palestine Conflict in 20 Minutes",
+      "published": "2026-10-10T19:47:04Z",
+      "duration": "PT20M",
+      "views": 13767
+    },
+    "JtM_iTPJIJw": {
+      "title": "EIC - The Company That Ruled the World | Full Documentary",
+      "published": "2026-06-29T14:00:06Z",
+      "duration": "PT58M31S",
+      "views": 625213
+    },
+    "KFe9zlQNuSs": {
+      "title": "The Entire History of the Spanish Empire",
+      "published": "2023-07-15T10:00:22Z",
+      "duration": "PT23M30S",
+      "views": 1812662
+    },
+    "KGbhGFLH8Kg": {
+      "title": "The History of Perfume: Mankind's Millennia Long Battle Against Stank",
+      "published": "2026-09-12T17:29:51Z",
+      "duration": "PT16M4S",
+      "views": 444163
+    },
+    "KQNyoweK9ZU": {
+      "title": "Roman Historian Describes Weirdest Things In The Ancient World",
+      "published": "2024-10-31T19:11:48Z",
+      "duration": "PT23M1S",
+      "views": 735923
+    },
+    "KVI8MKzDnZI": {
+      "title": "How Long Is Your LIFELINE? | Reality of Palmistry | Dhruv Rathee",
+      "published": "2026-10-04T13:36:53Z",
+      "duration": "PT19M55S",
+      "views": 13382512
+    },
+    "KqrJCRLz80k": {
+      "title": "Why Punjabis Go To Canada?",
+      "published": "2023-10-07T15:31:06Z",
+      "duration": "PT31M13S",
+      "views": 8144206
+    },
+    "L-1UAORcX4c": {
+      "title": "Sikhism Explained",
+      "published": "2020-01-11T15:00:29Z",
+      "duration": "PT20M18S",
+      "views": 3231136
+    },
+    "LAIJclA8nD0": {
+      "title": "Kent State Shootings | Extra Context | U.S. History",
+      "published": "2026-10-07T17:29:54Z",
+      "duration": "PT37M12S",
+      "views": 95255
+    },
+    "LNxACLVgYdg": {
+      "title": "History of Ancient Egypt: Dynasty XXI - The Start of the Third Intermediate Period (1069-945 BC)",
+      "published": "2024-03-27T05:33:42Z",
+      "duration": "PT24M29S",
+      "views": 60059
+    },
+    "LXUb5NlPRhw": {
+      "title": "The Crazy Life of Somali Pirates | Are They Heros or Villains? | Dhruv Rathee",
+      "published": "2025-03-18T17:31:52Z",
+      "duration": "PT32M6S",
+      "views": 18554581
+    },
+    "LiCXmItneF0": {
+      "title": "Don't Look Down! The Battle of Old Byland, 1322",
+      "published": "2026-08-09T16:57:13Z",
+      "duration": "PT30M35S",
+      "views": 182324
+    },
+    "LlTqvapKydk": {
+      "title": "Watch this before it gets Banned! | UNBREAKABLE Documentary",
+      "published": "2025-01-19T16:30:26Z",
+      "duration": "PT31M25S",
+      "views": 14459482
+    },
+    "Lr7GMr1NzV0": {
+      "title": "Mystery of Indus Valley Civilization | The Unknown Language | Dhruv Rathee",
+      "published": "2022-09-05T17:11:07Z",
+      "duration": "PT17M40S",
+      "views": 18312336
+    },
+    "M-sfOfshKdc": {
+      "title": "What Cahokia Really Looked Like in 1100 AD",
+      "published": "2026-08-24T14:00:39Z",
+      "duration": "PT18M57S",
+      "views": 27180
+    },
+    "MC83SpIS49g": {
+      "title": "11. Byzantium - Last of the Romans (Part 2 of 2)",
+      "published": "2021-02-06T14:43:44Z",
+      "duration": "PT1H46M35S",
+      "views": 2314937
+    },
+    "MN_zfGJrDH0": {
+      "title": "Battle of Ascalon 1099: The First Crusade's Final Clash",
+      "published": "2026-08-22T16:34:17Z",
+      "duration": "PT29M25S",
+      "views": 271334
+    },
+    "MRqyS307uyg": {
+      "title": "The Proof That Fooled Mathematicians for 37 Years",
+      "published": "2026-09-27T17:05:26Z",
+      "duration": "PT15M32S",
+      "views": 47561
+    },
+    "Mnws0xna2To": {
+      "title": "The Entire History of the British Empire",
+      "published": "2022-12-06T23:44:41Z",
+      "duration": "PT22M47S",
+      "views": 4484689
+    },
+    "NtvepHA4Pfo": {
+      "title": "The Rise and Fall of the Vijayanagar Empire",
+      "published": "2020-03-05T11:44:55Z",
+      "duration": "PT18M31S",
+      "views": 685164
+    },
+    "Nw81to_XmXM": {
+      "title": "Who Are The Māori People Of New Zealand?",
+      "published": "2020-10-10T13:00:18Z",
+      "duration": "PT27M18S",
+      "views": 1505270
+    },
+    "O1z_-O6IXIc": {
+      "title": "The DARK Secrets of Epstein Files | America's Biggest Scandal | Dhruv Rathee",
+      "published": "2026-01-02T16:47:42Z",
+      "duration": "PT19M52S",
+      "views": 34343277
+    },
+    "OX5vqtiZQ2s": {
+      "title": "Why No One Can Climb Mount Kailash? | The Mystery Revealed | Dhruv Rathee",
+      "published": "2026-01-26T17:07:19Z",
+      "duration": "PT23M19S",
+      "views": 22067421
+    },
+    "OhEJK1BgZW0": {
+      "title": "The ENTIRE History of the Mongol Empire in 24 Minutes",
+      "published": "2026-10-18T10:30:29Z",
+      "duration": "PT24M35S",
+      "views": 29918
+    },
+    "Om-NseIZTAY": {
+      "title": "Electoral Bonds Scam Exposed",
+      "published": "2024-03-29T14:35:40Z",
+      "duration": "PT45M55S",
+      "views": 9321278
+    },
+    "OoGFJf1Fj7Q": {
+      "title": "How Chola Empire Conquered The World?",
+      "published": "2026-07-07T12:06:05Z",
+      "duration": "PT17M19S",
+      "views": 530441
+    },
+    "Op9OGpMsqIc": {
+      "title": "India's Greatest King",
+      "published": "2026-01-24T05:45:49Z",
+      "duration": "PT29M36S",
+      "views": 1350282
+    },
+    "PDAZXO3vP6o": {
+      "title": "Greeks & Romans in Ancient India: 8 Things You Might Not Know",
+      "published": "2021-08-26T18:17:18Z",
+      "duration": "PT16M51S",
+      "views": 907133
+    },
+    "PYs7rwJfydE": {
+      "title": "The Ahom Kingdom: a Thai Superpower in Medieval India",
+      "published": "2023-04-22T22:56:44Z",
+      "duration": "PT18M54S",
+      "views": 1655157
+    },
+    "PZCVqEWMrWc": {
+      "title": "What Ancient Mesopotamia Really Looked Like 5,000 Years Ago",
+      "published": "2026-05-13T14:00:38Z",
+      "duration": "PT16M42S",
+      "views": 6286
+    },
+    "PbgFJZ46bSM": {
+      "title": "The 24-Year-Old “Genius” Who Lost $35 Billion | Documentary",
+      "published": "2026-08-30T15:38:32Z",
+      "duration": "PT37M19S",
+      "views": 503393
+    },
+    "PtTqtla3Jzk": {
+      "title": "How Washington Built A Continent-Wide Death Squad",
+      "published": "2026-02-18T06:24:37Z",
+      "duration": "PT50M22S",
+      "views": 124639
+    },
+    "QDE6yoUTfgw": {
+      "title": "I investigated India's courts!",
+      "published": "2026-01-10T05:30:13Z",
+      "duration": "PT16M29S",
+      "views": 1336233
+    },
+    "QFZ_Re9y6z8": {
+      "title": "Al Thanis - Trillionaire Family That Built Qatar | Documentary",
+      "published": "2026-07-28T13:11:44Z",
+      "duration": "PT50M48S",
+      "views": 374157
+    },
+    "QFrzGhlRAkw": {
+      "title": "Why did the Treaty of Versailles Fail? (Short Animated Documentary)",
+      "published": "2026-07-20T17:15:10Z",
+      "duration": "PT8M34S",
+      "views": 465458
+    },
+    "QUHNKCkXYes": {
+      "title": "What Are Cults?",
+      "published": "2020-07-25T13:01:50Z",
+      "duration": "PT17M",
+      "views": 324200
+    },
+    "QVr6oNkOfrc": {
+      "title": "Putin's Secret Sons",
+      "published": "2025-09-07T14:00:39Z",
+      "duration": "PT18M20S",
+      "views": 2291485
+    },
+    "QWFUuPZXpQo": {
+      "title": "Why Indian Cricket Fans Hate BCCI",
+      "published": "2023-10-18T08:30:11Z",
+      "duration": "PT31M57S",
+      "views": 1512265
+    },
+    "Qeunu8YkuOk": {
+      "title": "Exxon’s Office Fling",
+      "published": "2026-09-17T23:00:39Z",
+      "duration": "PT25M39S",
+      "views": 160773
+    },
+    "R7Q4M-kIWeU": {
+      "title": "Meet the Merchant Lords Who Secretly Ruled Medieval India",
+      "published": "2024-07-19T19:16:01Z",
+      "duration": "PT15M44S",
+      "views": 181403
+    },
+    "RGxDtMMVEoQ": {
+      "title": "Ulysses S. Grant | Presidential Corruption | Extra Context",
+      "published": "2026-08-12T17:29:55Z",
+      "duration": "PT24M19S",
+      "views": 43751
+    },
+    "RfCedXO-SWk": {
+      "title": "The Truth Behind CJP Protests In Delhi || Students Protests",
+      "published": "2026-07-20T16:56:44Z",
+      "duration": "PT11M39S",
+      "views": 252555
+    },
+    "RkS93xPV4s4": {
+      "title": "The History Of Coffee",
+      "published": "2020-04-11T13:00:21Z",
+      "duration": "PT18M13S",
+      "views": 714547
+    },
+    "S2SVTLWm2AA": {
+      "title": "Roman London Revealed (AI Reconstruction)",
+      "published": "2026-03-24T14:00:42Z",
+      "duration": "PT13M2S",
+      "views": 4709
+    },
+    "SGGzG5G_fQE": {
+      "title": "How Naveen Patnaik Changed Odisha",
+      "published": "2023-10-27T12:54:06Z",
+      "duration": "PT22M10S",
+      "views": 1955135
+    },
+    "T9afqad2IUw": {
+      "title": "How We Measured the Sun Without Touching It",
+      "published": "2026-07-19T15:30:20Z",
+      "duration": "PT26M34S",
+      "views": 2710
+    },
+    "TYTIY7azQ4s": {
+      "title": "India's Economy is in DANGER | Rupee is Collapsing | Dhruv Rathee",
+      "published": "2026-07-13T12:00:03Z",
+      "duration": "PT22M17S",
+      "views": 10668904
+    },
+    "TY_5d4Uy97g": {
+      "title": "Why Yugoslavia Collapsed: The Road to War",
+      "published": "2026-10-08T12:59:53Z",
+      "duration": "PT24M4S",
+      "views": 437671
+    },
+    "Tpjb1GTutiE": {
+      "title": "How Satavahanas Ruled And Defended The South India",
+      "published": "2026-07-13T12:19:14Z",
+      "duration": "PT19M9S",
+      "views": 176392
+    },
+    "U6hslRjGaww": {
+      "title": "Taoism Explained",
+      "published": "2020-08-29T13:00:23Z",
+      "duration": "PT20M5S",
+      "views": 1360949
+    },
+    "UEdPIsvxlGg": {
+      "title": "The ENTIRE History of Ukraine in 17 Minutes",
+      "published": "2026-09-25T19:27:20Z",
+      "duration": "PT17M12S",
+      "views": 177961
+    },
+    "UKxEBtGMSeI": {
+      "title": "Forget Waterloo: The Original Low Countries Meat Grinder - Landen, 1693",
+      "published": "2026-07-11T15:09:47Z",
+      "duration": "PT25M51S",
+      "views": 249670
+    },
+    "Uf6RelzFpNk": {
+      "title": "History of Ancient Egypt: Dynasty XIX - Ramesses II, the Battle of Kadesh and the Israel Stela",
+      "published": "2023-09-01T05:46:35Z",
+      "duration": "PT1H3M28S",
+      "views": 178576
+    },
+    "UfBm6Mt3rjY": {
+      "title": "The ENTIRE History of Korea | How One Nation Became Two | Korean History",
+      "published": "2026-09-06T00:15:33Z",
+      "duration": "PT2H46M6S",
+      "views": 98440
+    },
+    "UoJaFahfX00": {
+      "title": "First-Hand Accounts of 536: The Worst Year To Be Alive in History",
+      "published": "2024-12-05T21:24:55Z",
+      "duration": "PT21M47S",
+      "views": 768911
+    },
+    "VIDh6X3xPfI": {
+      "title": "Ambani, Modi and Epstein | What does the EVIDENCE Say? | Dhruv Rathee",
+      "published": "2026-02-09T15:30:57Z",
+      "duration": "PT22M46S",
+      "views": 20086146
+    },
+    "VKZRmSTqI0U": {
+      "title": "The Forgotten Viking War That United England",
+      "published": "2026-10-22T12:59:51Z",
+      "duration": "PT19M18S",
+      "views": 203799
+    },
+    "VLQhxgObuIk": {
+      "title": "WTF is wrong with Dhurandhar? Hint: Nothing",
+      "published": "2025-12-09T15:09:07Z",
+      "duration": "PT17M5S",
+      "views": 1679757
+    },
+    "VQPzrVMHWlg": {
+      "title": "The ENTIRE History of Egypt in 17 Minutes",
+      "published": "2026-09-11T19:30:37Z",
+      "duration": "PT17M19S",
+      "views": 393975
+    },
+    "Va0k4FkMeBM": {
+      "title": "Should India Have Entrance Exam for Politicians?",
+      "published": "2023-10-04T15:54:04Z",
+      "duration": "PT19M46S",
+      "views": 907289
+    },
+    "Vf-GFHHdkMc": {
+      "title": "Ancient Greek Describes Growing Up In Sparta",
+      "published": "2025-02-10T19:03:36Z",
+      "duration": "PT27M17S",
+      "views": 301075
+    },
+    "WCPEypa2CjA": {
+      "title": "The President's House | North American History",
+      "published": "2026-10-03T17:29:48Z",
+      "duration": "PT17M43S",
+      "views": 400354
+    },
+    "WNoO-tDkHkg": {
+      "title": "Forgotten History: the Courtesans of Ancient India",
+      "published": "2022-02-26T13:31:43Z",
+      "duration": "PT14M33S",
+      "views": 374424
+    },
+    "WOOwVvYoq5I": {
+      "title": "The Most Disgusting Influencer Campaign of 2026",
+      "published": "2026-09-23T19:37:52Z",
+      "duration": "PT20M49S",
+      "views": 10397082
+    },
+    "Wd19cU9X2uI": {
+      "title": "Fall Asleep to the ENTIRE History of the British Monarchy — 1,100 Years of Royal Power",
+      "published": "2026-10-01T00:15:23Z",
+      "duration": "PT2H14M25S",
+      "views": 257322
+    },
+    "Wmv9lIjsUIU": {
+      "title": "What was it like to date in Ancient India?",
+      "published": "2025-02-18T03:35:44Z",
+      "duration": "PT12M29S",
+      "views": 556452
+    },
+    "Ws5kmQvHePs": {
+      "title": "Darius the Great: The Life and Times of the Great King of Persia in his Own Words (𐎭𐎠𐎼𐎹𐎺𐎢𐏁)",
+      "published": "2024-03-17T19:21:13Z",
+      "duration": "PT45M1S",
+      "views": 165333
+    },
+    "X9BblS3qGaU": {
+      "title": "How Trump is Secretly Getting Rich (way richer than before)",
+      "published": "2025-07-18T16:45:53Z",
+      "duration": "PT18M23S",
+      "views": 1487991
+    },
+    "XDbGWd7C2Qg": {
+      "title": "The Mysterious Life of Baba Vanga | The Blind Seer of Bulgaria | European History",
+      "published": "2026-09-26T00:15:34Z",
+      "duration": "PT1H45M22S",
+      "views": 23036
+    },
+    "XUHbipkOMJk": {
+      "title": "The Entire History of the Reconquista",
+      "published": "2026-08-30T21:43:16Z",
+      "duration": "PT21M45S",
+      "views": 111871
+    },
+    "XVwr1Rm_9jc": {
+      "title": "The ENTIRE History of Iran in 18 Minutes",
+      "published": "2026-09-14T19:37:03Z",
+      "duration": "PT18M4S",
+      "views": 88665
+    },
+    "YQvEhMuB0_A": {
+      "title": "UPI MDR controversy explained in Hindi | Abhi and Niyu",
+      "published": "2026-09-19T11:58:14Z",
+      "duration": "PT20M16S",
+      "views": 1433073
+    },
+    "YcE50-LemSM": {
+      "title": "Saddam Expected a Quick Victory Against Iran",
+      "published": "2026-10-15T12:59:48Z",
+      "duration": "PT17M50S",
+      "views": 380866
+    },
+    "Ydf3qYIkl-E": {
+      "title": "The Enigma of Ancient Elam - Part I: The Proto-Elamite and Old Elamite Periods (3500-1500 BC)",
+      "published": "2023-07-23T20:47:52Z",
+      "duration": "PT58M22S",
+      "views": 484890
+    },
+    "YsXpMPfAOSA": {
+      "title": "The π Formula That Took 73 Years to Prove",
+      "published": "2026-08-30T19:45:50Z",
+      "duration": "PT27M4S",
+      "views": 139902
+    },
+    "YxRQyMB4zbE": {
+      "title": "Philip II of Macedon: The Greatest Military Strategist of his Time and Father of Alexander the Great",
+      "published": "2022-08-09T19:07:30Z",
+      "duration": "PT22M59S",
+      "views": 95948
+    },
+    "Yyl6Rktk58Y": {
+      "title": "Is Shri Krishna relevant today? | Abhi and Niyu",
+      "published": "2026-09-03T12:30:21Z",
+      "duration": "PT13M54S",
+      "views": 1015189
+    },
+    "Z6o7FqmBZvo": {
+      "title": "The FAKE Beauty of Bollywood Celebrities! | Dhruv Rathee",
+      "published": "2025-12-25T12:52:02Z",
+      "duration": "PT25M56S",
+      "views": 16212620
+    },
+    "ZZMgt5SMPEQ": {
+      "title": "Reality of Civic Sense in India | The Problem is NOT What You Think | Dhruv Rathee",
+      "published": "2026-02-13T16:54:27Z",
+      "duration": "PT24M2S",
+      "views": 13564188
+    },
+    "ZaGZYXgMtgA": {
+      "title": "What Did the Ancient Greeks and Romans Know About Britain?",
+      "published": "2026-09-24T12:59:51Z",
+      "duration": "PT18M24S",
+      "views": 419360
+    },
+    "Zec9us4I93k": {
+      "title": "Donald Trump is begging Russia for THIS | FUEL CRISIS IS COMING | Abhi and Niyu",
+      "published": "2026-10-13T12:44:58Z",
+      "duration": "PT17M44S",
+      "views": 871193
+    },
+    "Zgdn_lDRUew": {
+      "title": "Why is Assam DROWNING? | Media Ignoring Floods | Dhruv Rathee",
+      "published": "2026-08-04T16:10:46Z",
+      "duration": "PT13M28S",
+      "views": 8133570
+    },
+    "ZhfI0EboPU0": {
+      "title": "Russia’s Most Wanted Hackers",
+      "published": "2025-07-11T13:01:11Z",
+      "duration": "PT40M31S",
+      "views": 5494214
+    },
+    "ZnHi5lq_pNY": {
+      "title": "The ENTIRE History of Russia in 16 Minutes",
+      "published": "2026-09-21T18:45:07Z",
+      "duration": "PT16M20S",
+      "views": 42332
+    },
+    "_-jWZvPTRIA": {
+      "title": "Confused Japanese Historians Describe Weird First Europeans",
+      "published": "2024-05-30T20:24:45Z",
+      "duration": "PT30M5S",
+      "views": 2776085
+    },
+    "_JPyhs6-0Gc": {
+      "title": "Why You Should Never Go to North Sentinel Island",
+      "published": "2025-08-24T13:01:05Z",
+      "duration": "PT20M36S",
+      "views": 3075969
+    },
+    "_SHhiEISRrE": {
+      "title": "Rise of the East India Company - History of Colonialism DOCUMENTARY",
+      "published": "2025-04-25T12:59:56Z",
+      "duration": "PT22M46S",
+      "views": 524790
+    },
+    "_jqCkk02Aag": {
+      "title": "That Time an Indian Kingdom Invaded Southeast Asia | Rajendra Chola & the Chola Empire",
+      "published": "2019-09-27T22:37:53Z",
+      "duration": "PT16M1S",
+      "views": 1007557
+    },
+    "_phJIm8mUT8": {
+      "title": "Gyanesh Kumar EXPOSED | Dhruv Rathee",
+      "published": "2026-09-28T15:26:29Z",
+      "duration": "PT17M40S",
+      "views": 21904017
+    },
+    "a4EcjsnM6ro": {
+      "title": "The Insane Hunt for China's Biggest Scammer",
+      "published": "2026-08-12T14:00:13Z",
+      "duration": "PT30M",
+      "views": 3138881
+    },
+    "aPsWQ1Lv2jI": {
+      "title": "Exploring the Harappan City of Lothal (History and Walking Tour)",
+      "published": "2023-06-29T16:31:43Z",
+      "duration": "PT27M25S",
+      "views": 66940
+    },
+    "ac1FAJaLbJU": {
+      "title": "Why Indian Cricket Fans Hate BCCI",
+      "published": "2023-10-14T14:36:21Z",
+      "duration": "PT31M51S",
+      "views": 1470887
+    },
+    "acunHsQcHS0": {
+      "title": "Ram Mandir Chori | Nitish Rajput",
+      "published": "2026-07-05T14:30:01Z",
+      "duration": "PT27M7S",
+      "views": 8461265
+    },
+    "ajRdOHmYw74": {
+      "title": "The Entire History of the Ottoman Empire",
+      "published": "2023-09-16T12:12:28Z",
+      "duration": "PT21M35S",
+      "views": 1880485
+    },
+    "bBbE4iOm4cs": {
+      "title": "INDUS VALLEY 3D: a deep dive into India's first civilization. (No AI)",
+      "published": "2025-07-26T13:06:05Z",
+      "duration": "PT33M5S",
+      "views": 1590869
+    },
+    "bDDdpP7QKpA": {
+      "title": "Why Manipur is Burning ?",
+      "published": "2023-08-02T14:30:10Z",
+      "duration": "PT31M42S",
+      "views": 6782052
+    },
+    "bRtSGQYY3m4": {
+      "title": "The Ranveer Allahbadia Controversy | Samay Raina | India's Got Latent | Dhruv Rathee",
+      "published": "2025-02-19T15:17:42Z",
+      "duration": "PT29M13S",
+      "views": 27885019
+    },
+    "bV13lf-im04": {
+      "title": "The Story of Mehmed the Conqueror | Full Documentary | Medieval History",
+      "published": "2026-09-18T00:15:18Z",
+      "duration": "PT1H49M25S",
+      "views": 61967
+    },
+    "bWJPZGmnUOk": {
+      "title": "The Entire History of the Crusades",
+      "published": "2026-07-12T15:00:08Z",
+      "duration": "PT26M59S",
+      "views": 519480
+    },
+    "bYwuZQcXRR0": {
+      "title": "Trump vs Zelensky Fight | The End of Ukraine? | Dhruv Rathee",
+      "published": "2025-03-06T17:09:54Z",
+      "duration": "PT22M11S",
+      "views": 12042616
+    },
+    "baad-F2rM4g": {
+      "title": "History of Ancient Egypt - Dynasty XVII - Second Intermediate Period - War with the Hyksos",
+      "published": "2023-01-12T04:09:17Z",
+      "duration": "PT22M8S",
+      "views": 86548
+    },
+    "beXIBdLvvPc": {
+      "title": "Malik Ambar: from Ethiopian Slave to a King in India",
+      "published": "2020-04-19T15:22:55Z",
+      "duration": "PT16M59S",
+      "views": 502209
+    },
+    "byRsgbhXg_8": {
+      "title": "How British Left India? | The History You Wouldn’t Know! | Dhruv Rathee",
+      "published": "2024-11-30T15:00:34Z",
+      "duration": "PT33M28S",
+      "views": 18435988
+    },
+    "cDdKZrvg1pE": {
+      "title": "9. The Aztecs - A Clash of Worlds (Part 2 of 2)",
+      "published": "2020-10-28T11:26:02Z",
+      "duration": "PT2H28M20S",
+      "views": 3264179
+    },
+    "cGvMK6MHmSY": {
+      "title": "Ishrat Jahan Encounter",
+      "published": "2024-10-15T14:30:11Z",
+      "duration": "PT44M42S",
+      "views": 14676421
+    },
+    "cLoXQb5M6oI": {
+      "title": "Dark Side Of Social Media.",
+      "published": "2023-09-13T14:30:11Z",
+      "duration": "PT26M49S",
+      "views": 7863639
+    },
+    "cS7dRn7wraI": {
+      "title": "Lalu Yadav & Fodder Scam",
+      "published": "2024-11-27T17:05:43Z",
+      "duration": "PT48M57S",
+      "views": 11170993
+    },
+    "cSz6NrFy_jc": {
+      "title": "Pan Masala Industry Exposed",
+      "published": "2023-09-26T14:30:16Z",
+      "duration": "PT26M",
+      "views": 7187953
+    },
+    "d0vqaA6mdIs": {
+      "title": "The True Story Of Actress Sridevi Mystery",
+      "published": "2026-08-11T11:50:50Z",
+      "duration": "PT11M5S",
+      "views": 133953
+    },
+    "d61n1isTfeo": {
+      "title": "Why El Mencho Was So Hard to Catch",
+      "published": "2026-09-16T16:51:30Z",
+      "duration": "PT25M50S",
+      "views": 8926711
+    },
+    "dFGVGrc5xHU": {
+      "title": "Sumitra Reincarnation Case | Nitish Rajput",
+      "published": "2026-08-20T14:30:16Z",
+      "duration": "PT27M12S",
+      "views": 6957243
+    },
+    "dU7gCt-7kKk": {
+      "title": "The Strangest Place on the Internet",
+      "published": "2026-10-07T17:23:23Z",
+      "duration": "PT46M53S",
+      "views": 4230365
+    },
+    "dVAH9QDh_8M": {
+      "title": "What Timbuktu Really Looked Like in 1330 AD",
+      "published": "2026-09-16T14:00:33Z",
+      "duration": "PT16M1S",
+      "views": 32481
+    },
+    "dXj3n_x1qns": {
+      "title": "The Borgia Family | The Rise and Fall of a Renaissance Dynasty | Renaissance History",
+      "published": "2026-10-06T00:15:17Z",
+      "duration": "PT2H22M48S",
+      "views": 69822
+    },
+    "dfGDQfjADUE": {
+      "title": "The World's First Superpower: Sargon of Akkad and the Mighty Akkadian Empire - Bronze Age History",
+      "published": "2024-03-01T16:01:42Z",
+      "duration": "PT1H20M5S",
+      "views": 682882
+    },
+    "dtrSqo0Giqg": {
+      "title": "How 1000 Portuguese Soldiers Toppled the Richest Empire in Southeast Asia",
+      "published": "2020-06-05T12:27:37Z",
+      "duration": "PT13M35S",
+      "views": 703575
+    },
+    "eFWmkSlmm0k": {
+      "title": "Battle That Sparked the Golden Age of Georgia: Shamkor 1195 AD",
+      "published": "2026-07-25T16:30:04Z",
+      "duration": "PT20M47S",
+      "views": 184431
+    },
+    "eNyvx740K9E": {
+      "title": "The Entire History of Venice",
+      "published": "2026-09-25T17:23:15Z",
+      "duration": "PT35M27S",
+      "views": 376224
+    },
+    "eT1P3xU1zkk": {
+      "title": "British Soldier Gives Chaotic First Hand Account of Zulu War",
+      "published": "2025-06-29T22:41:02Z",
+      "duration": "PT45M",
+      "views": 209728
+    },
+    "e_CItReyz_0": {
+      "title": "Why the Pope Crowned Charlemagne Emperor - How Papacy Survived",
+      "published": "2026-09-22T13:22:33Z",
+      "duration": "PT20M13S",
+      "views": 176510
+    },
+    "efyxLW1Yeqo": {
+      "title": "Largest Land Battle Before WWI Caused the First Russian Revolution",
+      "published": "2026-10-18T12:59:54Z",
+      "duration": "PT16M5S",
+      "views": 658819
+    },
+    "f2b0q2qKNNU": {
+      "title": "The SHOCKING Theory of How Life Began on Earth | Dhruv Rathee",
+      "published": "2025-02-01T17:37:37Z",
+      "duration": "PT24M35S",
+      "views": 12083721
+    },
+    "f8JVdpWCKeM": {
+      "title": "9. The Aztecs - A Clash of Worlds (Part 1 of 2)",
+      "published": "2020-10-28T11:25:57Z",
+      "duration": "PT1H44M28S",
+      "views": 3972739
+    },
+    "f9jikcVw2JM": {
+      "title": "BRICS 2026 explained in Hindi | Abhi and Niyu",
+      "published": "2026-09-16T12:57:41Z",
+      "duration": "PT15M14S",
+      "views": 2152331
+    },
+    "fFMcolWgD3w": {
+      "title": "What Happens After Death? | Does Aatma really Exist? | Dhruv Rathee",
+      "published": "2026-07-19T13:09:41Z",
+      "duration": "PT24M51S",
+      "views": 15146037
+    },
+    "flkcHcpdRX0": {
+      "title": "The Flood that Wrecked the Hard Disk Drive Industry",
+      "published": "2026-09-06T23:00:19Z",
+      "duration": "PT19M36S",
+      "views": 175938
+    },
+    "g4QOxMxVYXg": {
+      "title": "How Adani Controls Every Airport?",
+      "published": "2023-07-07T14:30:09Z",
+      "duration": "PT24M33S",
+      "views": 4126484
+    },
+    "gAeXw-txPLs": {
+      "title": "Chanakya: the political genius who orchestrated the rise of the Mauryas",
+      "published": "2022-05-08T16:00:33Z",
+      "duration": "PT16M35S",
+      "views": 596099
+    },
+    "gIzQxNZfGM4": {
+      "title": "How the British Looted $43 TRILLION and Impoverished India",
+      "published": "2023-07-27T03:34:14Z",
+      "duration": "PT16M2S",
+      "views": 4934607
+    },
+    "gMshERGWO5c": {
+      "title": "Sri Krishnadevaraya: The Emperor Who Never Lost a Battle | Full History Explained",
+      "published": "2026-07-15T15:32:09Z",
+      "duration": "PT17M54S",
+      "views": 289569
+    },
+    "gcM9TaPkn_c": {
+      "title": "The Entire History of Russia",
+      "published": "2023-11-01T20:45:06Z",
+      "duration": "PT18M3S",
+      "views": 1372057
+    },
+    "gdKTsvFuR_I": {
+      "title": "Aurangzeb vs Shivaji Maharaj | How India's True History was Hidden from You! | Dhruv Rathee",
+      "published": "2024-05-06T17:11:20Z",
+      "duration": "PT26M43S",
+      "views": 19353589
+    },
+    "gewOrhE2UyU": {
+      "title": "The ENTIRE Story of the Aztec Empire | Conquest of a Great Civilization",
+      "published": "2026-10-12T00:15:07Z",
+      "duration": "PT1H43M12S",
+      "views": 39316
+    },
+    "h9sztIFDawY": {
+      "title": "The Kingmaker of Babylon: The 104-Year Life of Adad-guppi (651-547 BC)",
+      "published": "2026-08-08T04:28:59Z",
+      "duration": "PT12M10S",
+      "views": 13682
+    },
+    "hK8kzWOBi-U": {
+      "title": "The FBI's Most Valuable Agent",
+      "published": "2026-09-09T14:00:16Z",
+      "duration": "PT50M56S",
+      "views": 7639308
+    },
+    "hLRzMV18-fw": {
+      "title": "Nixon's War | Kent State Shootings 1 | U.S. History",
+      "published": "2026-08-22T17:29:51Z",
+      "duration": "PT17M51S",
+      "views": 375859
+    },
+    "hdMfnVtzUow": {
+      "title": "Reality Of Waqf Board In India",
+      "published": "2024-12-23T15:43:32Z",
+      "duration": "PT59M45S",
+      "views": 9512445
+    },
+    "hl9QgeHdKYk": {
+      "title": "Zoroastrianism Explained",
+      "published": "2020-03-28T14:00:30Z",
+      "duration": "PT17M31S",
+      "views": 2877794
+    },
+    "hv6i4hyJL2s": {
+      "title": "Do Aliens Exist?",
+      "published": "2023-09-06T13:59:13Z",
+      "duration": "PT22M8S",
+      "views": 1711274
+    },
+    "i1DlndXbYbQ": {
+      "title": "Anti India HATE is rising? | Abhi and  Niyu",
+      "published": "2026-09-07T12:30:26Z",
+      "duration": "PT17M44S",
+      "views": 660833
+    },
+    "iBRNkJfW7Qw": {
+      "title": "Why the British Empire Fell Apart - Won Two Wars, Then Lost Its Empire",
+      "published": "2026-09-29T12:59:56Z",
+      "duration": "PT20M4S",
+      "views": 586362
+    },
+    "i_EjUusEQb8": {
+      "title": "Reality of Indian Street Food",
+      "published": "2025-12-23T11:30:55Z",
+      "duration": "PT23M10S",
+      "views": 1853308
+    },
+    "imCjhNEovL4": {
+      "title": "How a Minecraft Scammer Stole $16,500,000",
+      "published": "2025-08-31T14:01:09Z",
+      "duration": "PT18M46S",
+      "views": 4787529
+    },
+    "iq66D8BpJqQ": {
+      "title": "4 First-Hand Accounts of Civilizations Being Wiped Out",
+      "published": "2024-04-30T15:50:36Z",
+      "duration": "PT26M33S",
+      "views": 322914
+    },
+    "j0juJch9f5g": {
+      "title": "How Dirty was Ganga River during Mahakumbh? | Dhruv Rathee",
+      "published": "2025-02-26T16:59:15Z",
+      "duration": "PT15M55S",
+      "views": 15415945
+    },
+    "jCqAi5YCRdk": {
+      "title": "I Investigated Ethanol in Petrol",
+      "published": "2025-10-02T05:52:50Z",
+      "duration": "PT18M42S",
+      "views": 1881312
+    },
+    "jHtNTBO4vFI": {
+      "title": "The Rockefeller Dynasty - A Complete History | 2026 Documentary",
+      "published": "2026-03-29T00:00:04Z",
+      "duration": "PT52M59S",
+      "views": 789726
+    },
+    "jIWDLiHsIKc": {
+      "title": "Why Japan Attacked Vizag In 1942?",
+      "published": "2026-05-28T12:09:03Z",
+      "duration": "PT12M6S",
+      "views": 278039
+    },
+    "jTlyyuptC6U": {
+      "title": "Bodhidharma: the Mysterious Indian Prince Behind Kung-Fu and Zen",
+      "published": "2023-11-05T10:59:15Z",
+      "duration": "PT14M24S",
+      "views": 1075170
+    },
+    "jpAphcaVJIs": {
+      "title": "13. The Assyrians - Empire of Iron",
+      "published": "2021-10-16T14:36:13Z",
+      "duration": "PT3H5M25S",
+      "views": 22217833
+    },
+    "kN2yEEMeIFA": {
+      "title": "World War I: Fate of Armenians, Georgians, Azerbaijanis, Kurds and Assyrians",
+      "published": "2026-09-20T12:59:46Z",
+      "duration": "PT22M29S",
+      "views": 210123
+    },
+    "kPxtIB5z-mI": {
+      "title": "How Fashion Industry is DESTROYING the World? | Microplastics in Your Clothes | Dhruv Rathee",
+      "published": "2026-08-16T17:09:58Z",
+      "duration": "PT22M51S",
+      "views": 12524598
+    },
+    "kcTVER8bXf0": {
+      "title": "What Nineveh Really Looked Like in 650 BC",
+      "published": "2026-08-17T14:00:20Z",
+      "duration": "PT19M23S",
+      "views": 21348
+    },
+    "kd-ZNqGaajg": {
+      "title": "The Biggest Rebellion Against the British Empire in History",
+      "published": "2026-10-20T12:59:46Z",
+      "duration": "PT22M40S",
+      "views": 442305
+    },
+    "kdXhkVN6wiI": {
+      "title": "The Scene That Changed Emperor Ashoka's Life Forever",
+      "published": "2026-07-25T05:53:00Z",
+      "duration": "PT16M38S",
+      "views": 215487
+    },
+    "keGQPzOd7lA": {
+      "title": "First Englishman Describes Adventures in Shogunate Japan",
+      "published": "2025-07-30T20:42:12Z",
+      "duration": "PT29M52S",
+      "views": 199398
+    },
+    "kmY-Ej1RHhM": {
+      "title": "Diego Garcia: America's Most Secretive Base",
+      "published": "2026-07-23T17:08:16Z",
+      "duration": "PT32M27S",
+      "views": 48165
+    },
+    "kpTUOhyFyvw": {
+      "title": "How an Indian Merchant Became Cambodia's First King",
+      "published": "2022-07-31T07:46:48Z",
+      "duration": "PT12M11S",
+      "views": 2126039
+    },
+    "l-6Pm-112io": {
+      "title": "How CJP defeated BJP at Jantar Mantar Protests? | Full Story of 20th July | Dhruv Rathee",
+      "published": "2026-07-24T17:26:34Z",
+      "duration": "PT17M51S",
+      "views": 10027313
+    },
+    "lLGO6vKzbOo": {
+      "title": "What Ancient Alexandria Really Looked Like Under Cleopatra",
+      "published": "2026-08-31T14:00:24Z",
+      "duration": "PT19M40S",
+      "views": 34285
+    },
+    "lSXEd6t7n6A": {
+      "title": "5 Wildest Predictions for the 21st Century from History",
+      "published": "2025-05-30T15:20:48Z",
+      "duration": "PT29M5S",
+      "views": 72139
+    },
+    "lVVssATPQPE": {
+      "title": "Parveen Babi: Bollywood’s Most Tragic Mental Health Story",
+      "published": "2026-08-09T05:06:10Z",
+      "duration": "PT27M46S",
+      "views": 1000692
+    },
+    "lkPZPu7t38c": {
+      "title": "How a Company Hooked China on Opium - Tea Led to the Opium War",
+      "published": "2026-09-17T12:59:58Z",
+      "duration": "PT23M29S",
+      "views": 336343
+    },
+    "mF1Th5E9KUg": {
+      "title": "Cockroach Janta Party has started a REVOLUTION! | Dhruv Rathee",
+      "published": "2026-09-02T16:02:30Z",
+      "duration": "PT17M49S",
+      "views": 13137649
+    },
+    "m_4zaXSLW5U": {
+      "title": "The Most Dangerous ISS Mission",
+      "published": "2025-06-29T13:01:22Z",
+      "duration": "PT16M35S",
+      "views": 2077662
+    },
+    "meSctH_a7HM": {
+      "title": "Carthage vs Greece: The War Before Rome - Sicilian Wars DOCUMENTARY",
+      "published": "2026-10-01T12:59:47Z",
+      "duration": "PT19M32S",
+      "views": 268838
+    },
+    "n4OH4-NZXCg": {
+      "title": "Jewish Pirates | Extra History Complete",
+      "published": "2026-08-29T17:29:52Z",
+      "duration": "PT39M29S",
+      "views": 322565
+    },
+    "nU-zv99vOzY": {
+      "title": "Elon Musk Starlink controversy explained in Hindi | Abhi and Niyu",
+      "published": "2026-10-10T12:53:47Z",
+      "duration": "PT18M7S",
+      "views": 2152149
+    },
+    "nWc3c1Lvp1Q": {
+      "title": "Ram Mandir Dispute Explained",
+      "published": "2024-01-22T08:45:16Z",
+      "duration": "PT40M34S",
+      "views": 35395271
+    },
+    "o9sr8sviSIs": {
+      "title": "Mỹ Lai Massacre",
+      "published": "2026-09-20T16:57:48Z",
+      "duration": "PT11M34S",
+      "views": 408582
+    },
+    "oeH0fOSJuX8": {
+      "title": "Ram Mandir Scam is WORSE Than You Think | Dhruv Rathee",
+      "published": "2026-07-04T15:36:47Z",
+      "duration": "PT16M26S",
+      "views": 10674574
+    },
+    "p4DRbMRrL-k": {
+      "title": "Four Dead in Ohio | Kent State Shootings 2 | U.S. History",
+      "published": "2026-09-05T17:29:46Z",
+      "duration": "PT18M",
+      "views": 412074
+    },
+    "p9IIGdg91fE": {
+      "title": "The ENTIRE History of India in 16 Minutes",
+      "published": "2026-09-30T19:27:22Z",
+      "duration": "PT16M42S",
+      "views": 595268
+    },
+    "p9bAfKkR6yY": {
+      "title": "What Cusco Really Looked Like Before the Spanish Conquest",
+      "published": "2026-09-14T14:00:27Z",
+      "duration": "PT18M9S",
+      "views": 18001
+    },
+    "pGQWq_q1gnM": {
+      "title": "IGBTs Took Silicon Power to the Next Level",
+      "published": "2026-10-15T23:00:03Z",
+      "duration": "PT23M3S",
+      "views": 205028
+    },
+    "pK5yZqDOPKg": {
+      "title": "State Street - The $57 Trillion Financial Monster | Documentary",
+      "published": "2026-04-28T14:00:02Z",
+      "duration": "PT45M18S",
+      "views": 508374
+    },
+    "pk6IhPOWHLo": {
+      "title": "The Truth Behind FCRA Bill 2026",
+      "published": "2026-08-18T11:12:48Z",
+      "duration": "PT13M9S",
+      "views": 113844
+    },
+    "pn68y5rEDxk": {
+      "title": "How William the Conqueror’s Sons Tore England Apart",
+      "published": "2026-10-11T12:59:52Z",
+      "duration": "PT19M17S",
+      "views": 435716
+    },
+    "q678XLOueN8": {
+      "title": "Deep Sea Mysteries That Science Can't Explain! | Dhruv Rathee",
+      "published": "2026-09-18T12:42:13Z",
+      "duration": "PT28M57S",
+      "views": 18468968
+    },
+    "q8kFcpGgqZ0": {
+      "title": "Andes Plane Crash Survivor",
+      "published": "2024-08-03T14:30:11Z",
+      "duration": "PT31M8S",
+      "views": 7290645
+    },
+    "qFDN4TJyBc4": {
+      "title": "That Time the Portuguese Brought an Inquisition to India | Goan History",
+      "published": "2020-11-15T08:39:12Z",
+      "duration": "PT12M35S",
+      "views": 258792
+    },
+    "qM3hpKi_744": {
+      "title": "What It Was Really Like to Live in a Medieval Castle",
+      "published": "2026-04-27T14:01:24Z",
+      "duration": "PT17M32S",
+      "views": 1718
+    },
+    "qSfFq02pK4s": {
+      "title": "15. The Nabataeans - The Last Days Of Petra",
+      "published": "2022-07-17T12:40:03Z",
+      "duration": "PT2H1M35S",
+      "views": 6104197
+    },
+    "qbE0fzZ2Nfo": {
+      "title": "Kolkata Doctor Case",
+      "published": "2024-08-27T14:30:11Z",
+      "duration": "PT31M48S",
+      "views": 19247883
+    },
+    "qeS2Sfvrd5Y": {
+      "title": "Why is Vulgar Content trending in India? | Abhi and Niyu",
+      "published": "2026-09-29T12:30:27Z",
+      "duration": "PT23M27S",
+      "views": 1335527
+    },
+    "qjIw4sJ9y2Q": {
+      "title": "Why are Indian women FAT",
+      "published": "2023-08-31T13:37:13Z",
+      "duration": "PT24M50S",
+      "views": 3637017
+    },
+    "qqJSXoa5ZtQ": {
+      "title": "The Most Secret Building in Manhattan",
+      "published": "2025-08-05T16:01:33Z",
+      "duration": "PT17M31S",
+      "views": 5612140
+    },
+    "rJJmrDAZAFc": {
+      "title": "Indian War Elephants: a deep dive into these ancient tanks",
+      "published": "2020-07-17T11:29:37Z",
+      "duration": "PT14M14S",
+      "views": 247925
+    },
+    "rSo1HrlbXKw": {
+      "title": "That Time a South Indian Empire Conquered the Heart of North India",
+      "published": "2020-10-02T17:00:09Z",
+      "duration": "PT14M56S",
+      "views": 231793
+    },
+    "rcT7MJ89TvQ": {
+      "title": "Bangladesh Crisis Explained",
+      "published": "2024-08-18T09:43:43Z",
+      "duration": "PT42M35S",
+      "views": 6808287
+    },
+    "rvQpgJ7WnNE": {
+      "title": "The Most Underrated Law in Physics History",
+      "published": "2026-09-07T18:27:13Z",
+      "duration": "PT21M8S",
+      "views": 111051
+    },
+    "sEr5vEF6_ec": {
+      "title": "The Bizarre Kidnapping of Aldi’s CEO",
+      "published": "2025-08-17T13:01:36Z",
+      "duration": "PT33M35S",
+      "views": 3751209
+    },
+    "sM34lfjEos4": {
+      "title": "The Entire History of Japan",
+      "published": "2024-04-26T11:00:56Z",
+      "duration": "PT21M36S",
+      "views": 3217769
+    },
+    "sZ3XogmwkaM": {
+      "title": "Nathuram Godse | What They Never Told You!  | Dhruv Rathee",
+      "published": "2025-02-13T16:17:29Z",
+      "duration": "PT32M59S",
+      "views": 15442330
+    },
+    "szvRHq5gPQk": {
+      "title": "The Bone Wars | World History",
+      "published": "2026-08-08T17:29:52Z",
+      "duration": "PT16M40S",
+      "views": 242932
+    },
+    "tB1YR-8M1Vs": {
+      "title": "How medical tourism can make India rich? | Abhi and Niyu",
+      "published": "2026-09-26T12:31:21Z",
+      "duration": "PT17M3S",
+      "views": 438857
+    },
+    "tSbmnkWP5E4": {
+      "title": "I Investigated India’s Most Powerful Godman",
+      "published": "2025-10-16T12:31:14Z",
+      "duration": "PT29M44S",
+      "views": 3927761
+    },
+    "tjWhCMvE3ck": {
+      "title": "How Cyrus the Great Built the Persian Empire - Battle of Thymbra 547 BC",
+      "published": "2026-07-18T16:10:14Z",
+      "duration": "PT29M30S",
+      "views": 175702
+    },
+    "tpy5BMhMYYw": {
+      "title": "History Of Ancient China | Dynasties, Confucius, And The First Emperor",
+      "published": "2019-12-02T15:37:44Z",
+      "duration": "PT23M31S",
+      "views": 1754089
+    },
+    "tqDMIKIGULo": {
+      "title": "The Four Horsemen of the Apocalypse | The Prophecy That Shaped the World | Biblical History",
+      "published": "2026-09-29T00:15:35Z",
+      "duration": "PT1H20M54S",
+      "views": 134784
+    },
+    "twbBcGY6n70": {
+      "title": "Why are Indians Taking Dating Courses",
+      "published": "2023-10-19T12:30:35Z",
+      "duration": "PT14M45S",
+      "views": 1060369
+    },
+    "tysFpLAK20s": {
+      "title": "The Integral That Changed Mathematics Forever",
+      "published": "2026-08-09T20:11:03Z",
+      "duration": "PT17M9S",
+      "views": 95856
+    },
+    "uEWfDKCI6s8": {
+      "title": "Israel's Pager Attack",
+      "published": "2024-10-01T14:30:26Z",
+      "duration": "PT28M26S",
+      "views": 10005509
+    },
+    "v-fwewqzfnk": {
+      "title": "No Cure, No Escape… Why Medieval Plagues Were So Deadly",
+      "published": "2026-04-02T14:01:27Z",
+      "duration": "PT9M28S",
+      "views": 500
+    },
+    "vKcHKPB-Tlo": {
+      "title": "How Bollywood Movies Earn Money?",
+      "published": "2023-07-30T14:30:25Z",
+      "duration": "PT20M55S",
+      "views": 8457830
+    },
+    "vPy9uwL-VbM": {
+      "title": "The History of the Real Pirates of the Caribbean",
+      "published": "2022-01-22T15:17:16Z",
+      "duration": "PT20M52S",
+      "views": 1080736
+    },
+    "vQAD3JMx1_E": {
+      "title": "Jane Street  - The $40 Billion Ghost of Wall Street",
+      "published": "2026-09-24T13:59:32Z",
+      "duration": "PT50M43S",
+      "views": 736591
+    },
+    "va4GOYAAu2A": {
+      "title": "India's Worst Himalayan Disaster | Kedarnath 2013 True Story | Dhruv Rathee",
+      "published": "2026-09-25T16:13:12Z",
+      "duration": "PT22M58S",
+      "views": 18118732
+    },
+    "vaBagyuwRhk": {
+      "title": "Untold Story of Major Mohit Sharma | Nitish Rajput",
+      "published": "2026-09-14T14:30:24Z",
+      "duration": "PT33M25S",
+      "views": 15159067
+    },
+    "vbTG561YYt0": {
+      "title": "How Laplace Solved The Gaussian Integral",
+      "published": "2026-10-03T17:31:34Z",
+      "duration": "PT15M54S",
+      "views": 80904
+    },
+    "viHdS9WmoiA": {
+      "title": "How the NEET 2026 Paper Was Actually Leaked | CBI Chargesheet",
+      "published": "2026-08-27T14:49:23Z",
+      "duration": "PT20M26S",
+      "views": 2365921
+    },
+    "vzlK59IG5K4": {
+      "title": "Why Are You ALWAYS Tired? | India's Vitamin D & B12 Crisis | Jaago Grahak Jaago | Dhruv Rathee",
+      "published": "2026-10-08T15:19:35Z",
+      "duration": "PT19M5S",
+      "views": 23890670
+    },
+    "wFIlDhg7igE": {
+      "title": "How This Gujarati Village Ran India’s Craziest Scam",
+      "published": "2025-09-09T15:32:36Z",
+      "duration": "PT21M30S",
+      "views": 1824963
+    },
+    "wJRfoWXTU80": {
+      "title": "Is TSMC Coming to Texas?",
+      "published": "2026-10-08T23:00:23Z",
+      "duration": "PT13M37S",
+      "views": 160305
+    },
+    "wURBlYkXvMo": {
+      "title": "The Mysterious History of Tarot | The History, Symbols & Meanings of All 78 Cards",
+      "published": "2026-08-25T00:15:00Z",
+      "duration": "PT2H54M3S",
+      "views": 328847
+    },
+    "wWIJNCU8OOs": {
+      "title": "Reality of Dhurandhar Film | Dhruv Rathee",
+      "published": "2025-12-20T17:44:34Z",
+      "duration": "PT29M22S",
+      "views": 25316896
+    },
+    "x8QP9oXgahA": {
+      "title": "Silicon Valley’s Starving for Compute",
+      "published": "2026-09-13T23:00:33Z",
+      "duration": "PT20M55S",
+      "views": 332491
+    },
+    "xHxs1RIe7j4": {
+      "title": "Homeless Boy Created Louis Vuitton",
+      "published": "2025-01-20T14:30:11Z",
+      "duration": "PT41M55S",
+      "views": 6989443
+    },
+    "xQ3lxbRGgLY": {
+      "title": "A TSUNAMI in the Himalayas | How Nepal's Worst Disaster Happened? | Dhruv Rathee",
+      "published": "2026-09-05T15:14:14Z",
+      "duration": "PT14M41S",
+      "views": 16391701
+    },
+    "xR_LKdVSS6U": {
+      "title": "Nabonidus: The King Who Dug Up Babylon's Secret Past (556–539 BC)",
+      "published": "2026-07-22T20:21:12Z",
+      "duration": "PT13M37S",
+      "views": 30673
+    },
+    "xdjvlfTkCAM": {
+      "title": "We investigated Asia’s richest country - Singapore | Abhi and Niyu",
+      "published": "2026-09-10T12:30:31Z",
+      "duration": "PT13M49S",
+      "views": 864923
+    },
+    "xnCG-x0fA7I": {
+      "title": "Tenerife Plane Crash | Nitish Rajput",
+      "published": "2026-08-11T15:44:08Z",
+      "duration": "PT25M49S",
+      "views": 6448890
+    },
+    "xrqQJT-sAuk": {
+      "title": "What Venice Really Looked Like in the 1700s (AI Reconstruction)",
+      "published": "2026-03-09T14:01:31Z",
+      "duration": "PT15M18S",
+      "views": 17485
+    },
+    "yLt6KKTftXE": {
+      "title": "Biggest Match-Fixing Of Cricket",
+      "published": "2023-07-21T14:30:11Z",
+      "duration": "PT25M32S",
+      "views": 13396010
+    },
+    "yLvj0KEDsDc": {
+      "title": "Overpopulation Crisis | Why does India Have So Many People? | Dhruv Rathee",
+      "published": "2026-01-31T17:31:44Z",
+      "duration": "PT19M39S",
+      "views": 9901134
+    },
+    "yaubz2p8r0M": {
+      "title": "The Dark Reality of Diamonds | Jaago Grahak Jaago | Dhruv Rathee",
+      "published": "2025-03-10T15:44:32Z",
+      "duration": "PT24M21S",
+      "views": 9530373
+    },
+    "yvDlnXOQjuI": {
+      "title": "Al Nahyans - Trillionaire Family That Built UAE | 2026 Documentary",
+      "published": "2026-03-07T17:30:02Z",
+      "duration": "PT48M42S",
+      "views": 830744
+    },
+    "z2kLow3O0jQ": {
+      "title": "The Most Powerful R&AW Officer",
+      "published": "2025-09-25T12:31:21Z",
+      "duration": "PT27M57S",
+      "views": 2318421
+    },
+    "zn6QjaEq_4E": {
+      "title": "What did cities in Ancient India ACTUALLY look like?",
+      "published": "2024-11-30T15:36:06Z",
+      "duration": "PT21M17S",
+      "views": 1524217
+    },
+    "zy6ZN1qM3sY": {
+      "title": "The Unsolved Murder in Room 1046",
+      "published": "2026-08-19T14:00:03Z",
+      "duration": "PT35M33S",
+      "views": 6185061
+    }
+  },
+  "emerging_screen": {
+    "videos": [
+      {
+        "kind": "youtube#video",
+        "etag": "FpFGZK7kZeYh9cqsBWqCgb2aA-s",
+        "id": "EH8rYPDqUfM",
+        "snippet": {
+          "publishedAt": "2026-10-04T14:30:08Z",
+          "channelId": "UCqXVm5DgKJ56G69e-YwEx2g",
+          "title": "The Famine Britain Ignored — 1876, India's Darkest Chapter | Full Documentary",
+          "description": "The Famine Britain Ignored — 1876, India's Darkest Chapter | Full Documentary\n\nIn 1876, while millions of Indians were dying of starvation, a lavish ceremony was being held in Delhi to crown Queen Victoria as \"Empress of India.\" This documentary tells the complete, harrowing story of the Great Famine — how free-market policies, continued grain exports, and administrative negligence turned a natural drought into one of the deadliest humanitarian tragedies in history. Discover how this crisis gave rise to thinkers like Dadabhai Naoroji, whose \"Drain of Wealth\" theory became a foundational argument for India's independence movement.\n\n⚠️ Disclaimer: This video is based on historical events and available historical records. AI-generated visuals have been used to present the information in an engaging and accessible way. Viewers are encouraged to verify historical facts from authoritative sources.\n\n**© Jayansh Insight. All rights reserved.** This content, including the script, narration, and visuals, is the intellectual property of Jayansh Insight and may not be reproduced, redistributed, or repurposed in any form without explicit written permission from the copyright holder.\n\nIf you found this story important, please like the video, subscribe to the channel, and let us know in the comments which forgotten chapter of history you'd like us to cover next.\n\n#GreatFamine1876 #IndianHistory #BritishRaj #DelhiDurbar #DadabhaiNaoroji #FamineHistory #ColonialIndia #HistoryDocumentary #HiddenHistory #TrueStory",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/EH8rYPDqUfM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/EH8rYPDqUfM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/EH8rYPDqUfM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/EH8rYPDqUfM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/EH8rYPDqUfM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Jayansh Insight",
+          "tags": [
+            "Great Famine 1876",
+            "1876 India famine",
+            "Delhi Durbar",
+            "British Raj",
+            "colonial India history",
+            "Dadabhai Naoroji",
+            "Drain of Wealth",
+            "Queen Victoria India",
+            "famine history",
+            "Indian independence movement",
+            "British colonial policy",
+            "Madras famine",
+            "Bombay Presidency famine",
+            "Indian history documentary",
+            "hidden history",
+            "forgotten history",
+            "true story",
+            "history in hindi",
+            "Jayansh Insight"
+          ],
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en-IN",
+          "localized": {
+            "title": "The Famine Britain Ignored — 1876, India's Darkest Chapter | Full Documentary",
+            "description": "The Famine Britain Ignored — 1876, India's Darkest Chapter | Full Documentary\n\nIn 1876, while millions of Indians were dying of starvation, a lavish ceremony was being held in Delhi to crown Queen Victoria as \"Empress of India.\" This documentary tells the complete, harrowing story of the Great Famine — how free-market policies, continued grain exports, and administrative negligence turned a natural drought into one of the deadliest humanitarian tragedies in history. Discover how this crisis gave rise to thinkers like Dadabhai Naoroji, whose \"Drain of Wealth\" theory became a foundational argument for India's independence movement.\n\n⚠️ Disclaimer: This video is based on historical events and available historical records. AI-generated visuals have been used to present the information in an engaging and accessible way. Viewers are encouraged to verify historical facts from authoritative sources.\n\n**© Jayansh Insight. All rights reserved.** This content, including the script, narration, and visuals, is the intellectual property of Jayansh Insight and may not be reproduced, redistributed, or repurposed in any form without explicit written permission from the copyright holder.\n\nIf you found this story important, please like the video, subscribe to the channel, and let us know in the comments which forgotten chapter of history you'd like us to cover next.\n\n#GreatFamine1876 #IndianHistory #BritishRaj #DelhiDurbar #DadabhaiNaoroji #FamineHistory #ColonialIndia #HistoryDocumentary #HiddenHistory #TrueStory"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT16M33S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "4192067",
+          "likeCount": "5341",
+          "favoriteCount": "0",
+          "commentCount": "28"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Cm31Fseor0TnUld_fWyqE7LyUeU",
+        "id": "qTURzqIduq8",
+        "snippet": {
+          "publishedAt": "2026-10-17T14:36:09Z",
+          "channelId": "UCLe1rvgvvNh-DbGM2y0ekEw",
+          "title": "भारत में इंसानों के बीच ऊँच-नीच कैसे पैदा हुई? जाति और छुआछूत का संपूर्ण इतिहास",
+          "description": "🔥 भारत में छुआछूत की शुरुआत कब और कैसे हुई? | The Untold History of Untouchability in India\n\nEk 6 saal ka bachcha… pyaas se tadap raha hai. 💔\n\nSaamne ek kuaan hai, jisme saaf paani bhara hua hai. Lekin us bachche ko us kuaan se paani peene ki ijazat nahi…\n\nKyun? Kyunki uska janm ek aisi jaati mein hua tha, jise samaaj ne \"Achhoot\" maan liya tha.\n\nLekin sawaal ye hai ki Bharat mein ChhuaChhut ki shuruaat aakhir kab hui? Kisne iski shuruaat ki? Aur kaise insaan ko sirf uske janm ke aadhaar par ooncha aur neecha samjha jaane laga?\n\nIs Historical Documentary mein hum hazaaron saal peeche jaakar isi sawaal ka jawaab dhoondhne ki koshish karenge.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 🎬 ABOUT THIS DOCUMENTARY\n\nभारत में छुआछूत की शुरुआत कब और कैसे हुई?\n\nUnknown Itihaas ki is research-based Hindi Historical Documentary mein hum Ancient India se lekar Modern India tak Untouchability aur Caste Discrimination ke itihaas ko explore karenge.\n\nRigveda, Dharmasutras, Manusmriti, Chinese Traveller Fa-Hien ke historical accounts, Bhakti Movement, social reformers, Dr. B. R. Ambedkar aur Indian Constitution ke Article 17 tak ki poori historical journey.\n\nKya ChhuaChhut hamesha se Bharat mein thi? Ya ye vyavastha dheere-dheere samay ke saath viksit hui?\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 📜 WHAT YOU WILL DISCOVER\n\n🔸 Ancient India: Rigveda aur Purusha Sukta mein Varna Vyavastha ka kya zikr milta hai?\n\n🔸 Ancient Texts: Apastamba Dharmasutra aur Manusmriti mein Chandal communities ke baare mein kya likha gaya tha?\n\n🔸 Fa-Hien's Account: Lagbhag 1600 saal pehle Chinese traveller ne Bharat ke samaaj ke baare mein kya dekha aur likha?\n\n🔸 Caste Discrimination: Purane Bharat mein alag bastiyan, alag bartan aur social exclusion ki prathaon ka itihaas.\n\n🔸 Peshwa Period: Maharashtra mein caste-based restrictions ke historical descriptions.\n\n🔸 Social Reformers: Jyotirao Phule, Savitribai Phule, Sant Ravidas, Kabir aur Guru Nanak jaise reformers ke vichaar aur yogdaan.\n\n🔸 Kerala Movements: Sri Narayana Guru, Ayyankali, Periyar aur Vaikom Satyagraha ki kahani.\n\n🔸 Dr. B. R. Ambedkar: Bachpan mein jhele gaye bhedbhaav se lekar equality ke liye unke sangharsh tak.\n\n🔸 Mahad Satyagraha (1927): Ek public water tank se paani peene ka adhikaar itna bada aandolan kaise bana?\n\n🔸 Manusmriti Dahan: 25 December 1927 ko Mahad mein Manusmriti jalane ke peeche kya sandesh tha?\n\n🔸 Article 17: Indian Constitution ne Untouchability ko lekar kya kanooni pravadhan kiya?\n\n🔸 Modern India: Kanoon banne ke baad bhi caste discrimination ke sawaal kyun bane rahe?\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 📚 COMPLETE RESEARCH & SOURCES REPORT\n\n🔎 Every Claim Deserves Evidence.\n\nIs documentary mein discuss kiye gaye historical references, important dates, ancient texts, social movements, legal provisions aur research data ke sources hum ek separate detailed PDF Research Report mein provide karenge.\n\nIs report mein aapko milenge:\n\n📖 Ancient historical texts aur unke references\n\n📜 Manusmriti aur Dharmasutra ke relevant passages\n\n🌏 Foreign travellers ke historical accounts\n\n⚖️ Dr. Ambedkar, Mahad Satyagraha aur constitutional history ke sources\n\n📊 Modern research, surveys aur relevant legal references\n\n🔍 Historical facts, interpretations aur scholarly disagreements ko samajhne ke liye additional context\n\n📥 COMPLETE HISTORICAL RESEARCH REPORT\n\n🔗 [https://untouchabilitiyinindia.netlify.app]\n\nNote: Report ko publish karne se pehle sabhi references, quotations aur data ko original sources se verify kiya jayega.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## ⚖️ IMPORTANT DISCLAIMER\n\nThis documentary is created for Educational, Historical Research and Public Awareness purposes only.\n\nHamara maksad kisi bhi Religion, Caste ya Community ki bhavnaon ko thes pahunchana nahi hai.\n\nHum historical texts, documented incidents aur research findings ko unke historical context mein samajhne ki koshish karte hain.\n\nIs video mein dikhaye gaye kuch visuals AI-generated historical reconstructions hain. Inhe original archival footage na samjhein.\nUntouchability ke origins aur historical development ke baare mein historians ke alag-alag views hain. Kisi ancient text mein likhe niyam ko har historical period ki actual social practice ke barabar nahi maana jaana chahiye.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 🏷 HASHTAGS\n\n#Untouchability #IndianHistory #DrBRAmbedkar #CasteSystem #MahadSatyagraha #Manusmriti #Article17 #DalitHistory #IndianConstitution #HistoryDocumentary #HindiDocumentary #UnknownItihaas",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/qTURzqIduq8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/qTURzqIduq8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/qTURzqIduq8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/qTURzqIduq8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/qTURzqIduq8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "uhd": {
+              "url": "https://i.ytimg.com/vi/qTURzqIduq8/uhddefault.jpg",
+              "width": 3840,
+              "height": 2160
+            }
+          },
+          "channelTitle": "𝗨𝗻𝗸𝗻𝗼𝘄𝗻 𝗜𝘁𝗶𝗵𝗮𝗮𝘀",
+          "tags": [
+            "untouchability in India",
+            "history of untouchability",
+            "origin of untouchability",
+            "caste system in India",
+            "caste system history",
+            "untouchability history in Hindi",
+            "Indian history documentary",
+            "BR Ambedkar history",
+            "Dr Babasaheb Ambedkar",
+            "Mahad Satyagraha",
+            "Manusmriti history",
+            "Manusmriti Dahan",
+            "Article 17 Indian Constitution",
+            "Herbert Risley",
+            "Jyotirao Phule",
+            "Savitribai Phule",
+            "Vaikom Satyagraha",
+            "Indian social history",
+            "ancient Indian history",
+            "untouchability explained",
+            "Unknown Itihaas"
+          ],
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "भारत में इंसानों के बीच ऊँच-नीच कैसे पैदा हुई? जाति और छुआछूत का संपूर्ण इतिहास",
+            "description": "🔥 भारत में छुआछूत की शुरुआत कब और कैसे हुई? | The Untold History of Untouchability in India\n\nEk 6 saal ka bachcha… pyaas se tadap raha hai. 💔\n\nSaamne ek kuaan hai, jisme saaf paani bhara hua hai. Lekin us bachche ko us kuaan se paani peene ki ijazat nahi…\n\nKyun? Kyunki uska janm ek aisi jaati mein hua tha, jise samaaj ne \"Achhoot\" maan liya tha.\n\nLekin sawaal ye hai ki Bharat mein ChhuaChhut ki shuruaat aakhir kab hui? Kisne iski shuruaat ki? Aur kaise insaan ko sirf uske janm ke aadhaar par ooncha aur neecha samjha jaane laga?\n\nIs Historical Documentary mein hum hazaaron saal peeche jaakar isi sawaal ka jawaab dhoondhne ki koshish karenge.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 🎬 ABOUT THIS DOCUMENTARY\n\nभारत में छुआछूत की शुरुआत कब और कैसे हुई?\n\nUnknown Itihaas ki is research-based Hindi Historical Documentary mein hum Ancient India se lekar Modern India tak Untouchability aur Caste Discrimination ke itihaas ko explore karenge.\n\nRigveda, Dharmasutras, Manusmriti, Chinese Traveller Fa-Hien ke historical accounts, Bhakti Movement, social reformers, Dr. B. R. Ambedkar aur Indian Constitution ke Article 17 tak ki poori historical journey.\n\nKya ChhuaChhut hamesha se Bharat mein thi? Ya ye vyavastha dheere-dheere samay ke saath viksit hui?\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 📜 WHAT YOU WILL DISCOVER\n\n🔸 Ancient India: Rigveda aur Purusha Sukta mein Varna Vyavastha ka kya zikr milta hai?\n\n🔸 Ancient Texts: Apastamba Dharmasutra aur Manusmriti mein Chandal communities ke baare mein kya likha gaya tha?\n\n🔸 Fa-Hien's Account: Lagbhag 1600 saal pehle Chinese traveller ne Bharat ke samaaj ke baare mein kya dekha aur likha?\n\n🔸 Caste Discrimination: Purane Bharat mein alag bastiyan, alag bartan aur social exclusion ki prathaon ka itihaas.\n\n🔸 Peshwa Period: Maharashtra mein caste-based restrictions ke historical descriptions.\n\n🔸 Social Reformers: Jyotirao Phule, Savitribai Phule, Sant Ravidas, Kabir aur Guru Nanak jaise reformers ke vichaar aur yogdaan.\n\n🔸 Kerala Movements: Sri Narayana Guru, Ayyankali, Periyar aur Vaikom Satyagraha ki kahani.\n\n🔸 Dr. B. R. Ambedkar: Bachpan mein jhele gaye bhedbhaav se lekar equality ke liye unke sangharsh tak.\n\n🔸 Mahad Satyagraha (1927): Ek public water tank se paani peene ka adhikaar itna bada aandolan kaise bana?\n\n🔸 Manusmriti Dahan: 25 December 1927 ko Mahad mein Manusmriti jalane ke peeche kya sandesh tha?\n\n🔸 Article 17: Indian Constitution ne Untouchability ko lekar kya kanooni pravadhan kiya?\n\n🔸 Modern India: Kanoon banne ke baad bhi caste discrimination ke sawaal kyun bane rahe?\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 📚 COMPLETE RESEARCH & SOURCES REPORT\n\n🔎 Every Claim Deserves Evidence.\n\nIs documentary mein discuss kiye gaye historical references, important dates, ancient texts, social movements, legal provisions aur research data ke sources hum ek separate detailed PDF Research Report mein provide karenge.\n\nIs report mein aapko milenge:\n\n📖 Ancient historical texts aur unke references\n\n📜 Manusmriti aur Dharmasutra ke relevant passages\n\n🌏 Foreign travellers ke historical accounts\n\n⚖️ Dr. Ambedkar, Mahad Satyagraha aur constitutional history ke sources\n\n📊 Modern research, surveys aur relevant legal references\n\n🔍 Historical facts, interpretations aur scholarly disagreements ko samajhne ke liye additional context\n\n📥 COMPLETE HISTORICAL RESEARCH REPORT\n\n🔗 [https://untouchabilitiyinindia.netlify.app]\n\nNote: Report ko publish karne se pehle sabhi references, quotations aur data ko original sources se verify kiya jayega.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## ⚖️ IMPORTANT DISCLAIMER\n\nThis documentary is created for Educational, Historical Research and Public Awareness purposes only.\n\nHamara maksad kisi bhi Religion, Caste ya Community ki bhavnaon ko thes pahunchana nahi hai.\n\nHum historical texts, documented incidents aur research findings ko unke historical context mein samajhne ki koshish karte hain.\n\nIs video mein dikhaye gaye kuch visuals AI-generated historical reconstructions hain. Inhe original archival footage na samjhein.\nUntouchability ke origins aur historical development ke baare mein historians ke alag-alag views hain. Kisi ancient text mein likhe niyam ko har historical period ki actual social practice ke barabar nahi maana jaana chahiye.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n## 🏷 HASHTAGS\n\n#Untouchability #IndianHistory #DrBRAmbedkar #CasteSystem #MahadSatyagraha #Manusmriti #Article17 #DalitHistory #IndianConstitution #HistoryDocumentary #HindiDocumentary #UnknownItihaas"
+          },
+          "defaultAudioLanguage": "hi"
+        },
+        "contentDetails": {
+          "duration": "PT27M57S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "2429464",
+          "likeCount": "12518",
+          "favoriteCount": "0",
+          "commentCount": "821"
+        }
+      }
+    ],
+    "calls": {
+      "videos": 1
+    }
+  }
+}

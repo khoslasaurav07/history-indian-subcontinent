@@ -1,5 +1,7 @@
 # Milestone 0 — Audience Research First Pass
 
+> **Second-pass correction — 2026-10-31:** This historical first-pass snapshot is qualified by the [YouTube API cross-verification](https://github.com/khoslasaurav07/history-indian-subcontinent/blob/main/research/audience/milestone-0-second-pass-2026-10-31.md). Abhi and Niyu’s Indus video has 2.34M views and is 1.76× its matched comparison median; withdraw the earlier negative-control claim. Views/subscribers is reach, not channel-relative breakout. The revised five-finalist audience-development order is **East India Company → Indus → Ramanujan → Chola → Vijayanagara**. EIC remains provisional launch leader; Indus remains Prototype B; public Episode 1 is not locked. Earlier numerical scores remain historical estimates, and production/editorial difficulty stays separate. Thumbnail concepts remain untested proposals unless explicitly documented as observed.
+
 **Date:** 2026-10-31  
 **Status:** First-pass evidence scan; not a final Episode 1 lock.  
 **Scope:** English + Hindi/India explainer markets; launch-topic demand, breakout behavior, packaging, and channel positioning.
