@@ -6,6 +6,16 @@ This repository is the canonical project source for the **History of Indian Subc
 
 Any AI assistant working on this repository should orient itself from the repository before making project-level recommendations or changes.
 
+## Mandatory filesystem and deletion boundaries — all agent workflows
+
+- The only authorized local project working root is `D:\history-indian-subcontinent`. These rules apply to every agent, delegated agent, script, computer-use action, and automation flow, including n8n.
+- Do not access unrelated files or create, modify, move, rename, or otherwise operate on files/folders outside this repository. Keep project outputs, scratch work, extraction, caches, and tool environments inside the repository. If an operation requires another location or system-wide changes, stop and obtain the creator's explicit permission first.
+- The sole standing exception is the user's Downloads folder: agents may download files required for this project there and read/copy those specific downloads into the repository. Verify the actual Downloads location; do not assume an arbitrary external folder is allowed. This exception does not permit changing unrelated downloads, installing software outside the repository, or deleting downloaded files.
+- **Never remove or delete any file without the creator's explicit permission**, including files inside the repository or Downloads, generated outputs, temporary files, caches, backups, and files created by the agent itself. Permission must cover the specific files or clearly defined set being removed; general task approval is not deletion approval.
+- Deletion includes recycle-bin operations, cleanup commands, destructive Git operations, mirror/sync jobs that remove files, and tools/scripts that delete files as a side effect. Do not use overwrite, truncation, or replacement as a workaround to discard existing files without permission. Preserve originals and use new versioned filenames when replacement would destroy existing work.
+- Resolve and check absolute paths before file operations, including junction/symlink targets. Do not escape the allowed root through relative paths, links, subprocesses, or delegated tools. Configure workflows to avoid automatic cleanup; if a tool cannot honor these boundaries, stop and ask before using it.
+- These are behavioral instructions, not an OS-level security boundary. Existing platform permissions still apply; do not bypass them.
+
 ## Start-of-session protocol
 
 1. Read `strategy/STRATEGY.md` first.
