@@ -28,7 +28,8 @@ Any AI assistant working on this repository should orient itself from the reposi
 
 ## Current strategic constraints
 
-- Manual-first documentary production; do not build heavy orchestration before the workflow is proven.
+- Reuse-first production and agent-first execution under strategy v2.3. Search and validate existing licensed/open-source assets, adapt/kitbash, then custom-build only for gaps; maintain the asset ledger.
+- Human-directed, lightweight workflow; maximize existing agents/computer-use for repetitive execution, but do not build heavy orchestration, custom backend, large n8n, or multi-agent infrastructure before the workflow is proven.
 - Public upload order does not need to follow historical chronology.
 - `Before India Existed` is the geological technical prototype / possible later prologue, not committed public Episode 1.
 - Public Episode 1 remains undecided until Milestone 0 audience research is complete.
@@ -36,7 +37,7 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Use the local Windows 11 workstation and RTX 5060 8 GB VRAM as a hard production constraint.
 - Prefer GPlates/pyGPlates for geological reconstruction, Blender for 3D/maps, and selective cloud AI media rather than assuming local large generative video.
 - English is primary; Hindi is an adaptation/audio workflow where platform eligibility and production economics make it practical.
-- Human review remains required for historical claims, sensitive depictions, final scripts, and publication.
+- Human approval remains required for historical/editorial judgments, sensitive depictions, final scripts, publication, and irreversible or consequential decisions.
 
 ## Evidence and editorial rules
 
@@ -53,7 +54,7 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Use scene-by-scene production and respect the 8 GB VRAM limit.
 - Prefer Eevee for many shots and selective Cycles/OptiX where the visual gain justifies cost.
 - Avoid overbuilding Class B historical environments or Class C character animation before methods are proven.
-- Automate only repeated, measured bottlenecks.
+- Automate repeated, measured bottlenecks; small n8n or similar pilots may address concrete production needs when benefits justify setup/maintenance. Keep them narrow and reviewable; the large-system deferral remains.
 
 ## File placement
 

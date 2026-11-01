@@ -2,9 +2,22 @@
 
 This file records material strategy revisions. Smaller wording and implementation edits should normally remain visible through Git commit history without creating a new strategy version.
 
-## v2.2 — 2026-10-31
+## v2.3 — 2026-10-31
 
 Current approved strategy.
+
+Material changes from v2.2:
+
+1. Make reuse-first production explicit for Prototype B and future work: search licensed/open-source assets, validate licensing and historical fit, adapt/kitbash, then custom-build only for gaps.
+2. Require a versioned asset ledger covering source, creator, license, acquisition date, attribution, modifications, and historical confidence with supporting evidence.
+3. Maximize existing AI agents and computer-use for repetitive/tool-heavy execution while preserving human authority over historical/editorial approval, sensitive depictions, final scripts, publication, and irreversible or consequential decisions.
+4. Clarify “manual-first” as lightweight and human-directed, retaining the deferral of heavy orchestration, custom backends, large n8n, and multi-agent infrastructure until the workflow is proven.
+5. Allow narrowly scoped n8n or similar infrastructure pilots for concrete production needs when benefits justify setup/maintenance; retain the large-system deferral.
+6. Apply these requirements to the Indus / Harappan Prototype B with reviewable outputs and measured total reuse/agent costs; preserve existing budgets, hardware constraints, launch decisions, and unrelated strategy.
+
+## v2.2 — 2026-10-31
+
+Previously approved strategy.
 
 Material changes from v2.1:
 

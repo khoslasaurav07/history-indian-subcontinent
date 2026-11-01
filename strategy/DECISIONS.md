@@ -17,6 +17,8 @@ Use this file for consequential decisions that future revisions or AI reviewers 
 
 ## 2026-10-31 — Keep production manual-first; defer heavy automation
 
+**v2.3 clarification:** The infrastructure deferral below remains approved. “Manual-first” now means a lightweight, human-directed workflow with agent-first execution, not a requirement for the creator to perform repetitive tool work personally.
+
 **Status:** Approved  
 **Category:** Strategy
 
@@ -77,3 +79,35 @@ Use this file for consequential decisions that future revisions or AI reviewers 
 **Rationale:** Early distribution for a new YouTube channel is noisy. A future business review should use CTR, retention, returning viewers, subscriber conversion, production hours/cost, and performance trend rather than one absolute view threshold.
 
 **Revisit when:** Several public videos provide enough actual channel data to set useful decision thresholds.
+
+---
+
+## 2026-10-31 — Reuse-first production for Prototype B and future work
+
+**Status:** Approved for v2.3  
+**Category:** Production
+
+**Decision:** Search existing licensed/open-source assets first; validate actual reuse rights and historical fit; adapt/kitbash second; custom-build only for documented gaps. Maintain a versioned asset ledger containing source, creator, license, acquisition date, attribution, modifications, and historical confidence with supporting evidence. No specific asset is cleared by this decision.
+
+**Rationale:** Reusing suitable work can reduce modeling effort and creator learning time while preserving original storytelling. Licensing, archaeological validation, cleanup, and integration remain real work and costs.
+
+**Trigger/evidence:** Creator-approved refinement following Prototype B planning; savings remain to be measured rather than assumed.
+
+**Revisit when:** Prototype measurements show adaptation costs exceed custom work or rights/historical fit prevent useful reuse.
+
+---
+
+## 2026-10-31 — Agent-first execution with human decision authority
+
+**Status:** Approved for v2.3  
+**Category:** Strategy / Production
+
+**Decision:** Maximize existing AI agents and computer-use for repetitive and tool-heavy execution, particularly Prototype B. Humans retain historical/editorial approval, sensitive-depiction decisions, final scripts, publication, and irreversible or consequential decisions. Use bounded tasks, checkpoints, reviewable outputs, and lightweight scripts; do not build heavy orchestration frameworks, a custom backend, large n8n workflows, or multi-agent infrastructure until the workflow is proven.
+
+**Rationale:** Reduce the creator's learning and execution burden without transferring editorial accountability or reintroducing the infrastructure-heavy v1 approach.
+
+**Trigger/evidence:** Creator-approved refinement and availability of computer/disk/desktop access; agent effectiveness and supervision costs must be measured.
+
+**Revisit when:** Measured supervision/rework outweighs time saved, or repeated proven workflow bottlenecks justify narrowly scoped automation.
+
+**Infrastructure clarification:** The creator is open to small n8n workflows and similar targeted infrastructure updates for concrete production needs. Keep pilots narrow, reviewable, and reversible; measure setup, maintenance, and supervision cost against benefit. The deferral of large systems remains in force.

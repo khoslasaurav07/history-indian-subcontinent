@@ -1,6 +1,6 @@
 # History of Indian Subcontinent — Project Strategy
 
-**Current approved version:** 2.2  
+**Current approved version:** 2.3  
 **Prepared:** 31 October 2026  
 **Status:** Lean, creator-first production plan. Public launch order remains intentionally undecided until audience research. No concept-level cancellation threshold is locked without creator approval.
 
@@ -13,7 +13,7 @@ The project will build a high-quality, AI-assisted historical documentary channe
 The governing strategy is:
 
 1. Do not build a SaaS-like production platform before publishing.
-2. Build and validate a repeatable manual documentary-production workflow first.
+2. Build and validate a repeatable, human-directed documentary-production workflow with agent-first execution and reuse-first assets.
 3. Use a short geological technical test and a separate representative historical mini-documentary to de-risk different production problems.
 4. Measure active creator hours, render time, VRAM, storage, rework, and cash cost.
 5. Treat two ~20-minute videos per month as a later aspiration, not a launch promise.
@@ -196,7 +196,13 @@ Operational consequences:
 - Do not assume large local generative-video models are practical.
 - Use cloud AI video selectively as an accent, not the foundation of every scene.
 
-## 8. Production architecture — manual first
+## 8. Production architecture — agent-first execution, lightweight workflow
+
+Maximize use of existing AI agents and computer-use capabilities for repetitive and tool-heavy work, especially Prototype B. Use available desktop/disk access and small scripts to execute bounded tasks such as asset discovery and ledger preparation, file organization, imports, Blender scene setup, material adaptation, camera/render setup, exports, assembly, and technical checks. Keep inspectable outputs, checkpoints, and concise handoff notes so work can be reviewed and resumed.
+
+The human remains responsible for historical/editorial approval, sensitive depictions, final scripts, publication, and any irreversible or consequential decisions, including purchases or commitments. Agents prepare evidence and reviewable outputs; they do not assume those approvals.
+
+The earlier “manual-first” principle means proving a lightweight workflow before building infrastructure; it does not require the creator to perform repetitive desktop work personally. Agent-first execution does not authorize building multi-agent infrastructure.
 
 Defer at launch:
 
@@ -214,11 +220,22 @@ Allowed early automation:
 - render helpers;
 - validation scripts;
 - FFmpeg assembly helpers;
-- small utilities that save proven repeated effort.
+- small utilities that save proven repeated effort;
+- small, targeted n8n workflows or similar infrastructure updates when they address a concrete production need, have a clear benefit over their setup/maintenance cost, and remain easy to inspect, stop, and recover. Pilot narrowly and measure the result; this openness is not approval for large orchestration systems.
 
 Build infrastructure only when a stable workflow has created a measurable bottleneck.
 
 ## 9. Visual system
+
+### Reuse-first production — Prototype B and future work
+
+Follow this order: **search existing licensed/open-source assets → validate licensing and historical fit → adapt/kitbash → custom-build only for documented gaps**. Apply it to environments, objects, materials, maps/data, imagery, audio, and reusable production tools where relevant. Do not start a reconstruction from an empty scene before checking suitable existing work.
+
+Downloadability is not proof of reuse rights, and a detailed model is not archaeological authority. Check the actual license and permitted uses, attribution/modification obligations, and the asset's period, geography, evidence, and speculative elements. Record unresolved rights or historical-fit questions before production use; do not treat unverified candidates as cleared assets. No particular internet asset is approved by this strategy.
+
+Maintain a versioned asset ledger alongside prototype/episode work, with at least: asset identifier, source URL, creator, license (including version/terms and retained evidence), acquisition date, required attribution, modifications, and historical confidence with supporting references and reconstruction caveats. Track intended shot/use and clearance/review status so credits and human review can be checked against the final edit. Keep large source assets outside Git; commit the ledger and references.
+
+Judge reuse by total acquisition, validation, cleanup, adaptation, rendering, and review cost. Measure actual human hours, agent/tool cost, rework, and cash spending; expected savings are a hypothesis, not a guaranteed percentage. Existing cash caps remain unchanged.
 
 ### Class A — maps, geology, explanatory graphics
 
@@ -234,7 +251,7 @@ AI must not invent plate geometry, historical borders, map labels, or dates.
 Initial approach:
 
 - verify asset availability before assuming suitable South Asian packs exist;
-- modular/custom low-detail reconstruction;
+- adapt validated reusable assets into modular low-detail reconstruction; custom-build only missing or unsuitable elements;
 - kitbashing where historically appropriate;
 - simple geometry;
 - strong atmosphere, fog, lighting, depth, and controlled camera angles;
@@ -279,7 +296,7 @@ If it fails, simplify geometry/materials or use more Eevee before considering ha
 
 ### Prototype B — representative production test
 
-Approximately 90 seconds to 3 minutes of a historical topic likely to transfer into a real episode.
+Approximately 90 seconds to 3 minutes of an Indus / Harappan micro-story, consistent with the current Prototype B recommendation. Start with an asset search and license/historical-fit audit, then adapt a minimal scene before committing to custom geometry. Use agent-first execution under section 8, with human editorial checkpoints.
 
 Must test a meaningful combination of:
 
@@ -293,6 +310,8 @@ Must test a meaningful combination of:
 - editorial/research workflow.
 
 Working cash cap: about $100–150.
+
+Deliver a populated asset ledger, a reuse/adapt/custom-build rationale for the chosen shots, reviewable scene/render outputs, and a measured time/cost/rework comparison. Record human approvals for historical claims, sensitive visuals, and the final script; publication remains a separate human decision.
 
 GO only if the result is plausibly publishable, repeatable, historically defensible, and within a sustainable time/cost method.
 
@@ -451,9 +470,9 @@ Notion is the project-management layer for tasks, topic pipeline, audience resea
 2. Research before scripting; verify sources, do not trust generated citations.
 3. Let scientific and historical evidence constrain the visuals.
 4. Use the local GPU for predictable rendering; cloud AI selectively.
-5. Build one tested workflow before automating it.
+5. Prove one lightweight workflow with agent-first execution before building orchestration infrastructure.
 6. Measure human hours, cash cost, render time, quality, and audience response.
 7. Design English/Hindi timing before picture lock.
 8. Maintain unique stories and meaningful educational value across episodes.
-9. Keep human approval for research, scripts, sensitive visuals, and publication.
+9. Keep human approval for historical/editorial judgments, final scripts, sensitive visuals, publication, and irreversible or consequential decisions.
 10. Scale cadence only when measured capacity and audience response justify it.
