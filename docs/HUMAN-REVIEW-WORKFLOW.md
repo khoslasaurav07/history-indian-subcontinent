@@ -69,6 +69,28 @@ When the creator says they have completed review and asks an agent to reload Not
 
 If comments request changes rather than approval, the agent should make those changes where authorized, update the review item, and return it to **Needs Review** or **Changes Requested** as appropriate.
 
+## Read-before-write / comment-capture safety
+
+Human review rows must be treated as creator-authored state. Before an agent changes **any** review-row property after the creator says review is complete, it must first capture the current creator-visible state.
+
+1. Read the row using a faithful page/row fetch, not only a compact SQL projection.
+2. Capture **Review Status** and **Human Comments** before performing any write to that row.
+3. If the creator supplied screenshots or other visible evidence of a comment but the Notion API returns the field blank, treat this as a synchronization/read inconsistency. **Do not overwrite or reinterpret the creator's decision from an empty API field.** Preserve the existing creator-selected status and continue only work that does not depend on the missing text.
+4. Where the screenshot text is clearly readable, the agent may use it as creator-supplied review input and should persist an accurate transcript back into the row before further edits. If the wording is not clearly readable, leave the item unresolved rather than guessing.
+5. When possible, check page/version history if a review value appears to have disappeared between reads.
+6. Agent-generated rewrites of **Decision / Approval Needed**, **Recommendation**, links, or status must never clear or replace **Human Comments**.
+7. After applying a creator comment, durable GitHub artifacts should record the resulting decision/boundary so the project does not depend on one Notion cell forever.
+
+This rule exists because the 2026-11-01 Prototype B review exposed a case where the Notion UI visibly showed creator comments while the API returned the `Human Comments` property as empty. The creator must not be asked to repeat work solely because of that connector inconsistency when the decision can be recovered reliably.
+
+## Review-status semantics
+
+- **Needs Review** — creator has not yet resolved the item.
+- **Approved** — proceed/use as proposed, including stated caveats.
+- **Changes Requested** — creator wants the item revised; dependent work stays blocked until the requested change is resolved.
+- **Hold / Do Not Use** — creator confirms the item should not be used in the current production; it remains documented and may be reconsidered later.
+- **Resolved** — the question became irrelevant, was superseded, or no longer requires a decision.
+
 ## Execution behavior while reviews are pending
 
 A blocking review item pauses only the work that depends on it. Agents should continue unrelated, reversible, non-gated work when practical.
