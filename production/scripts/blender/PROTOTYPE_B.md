@@ -94,3 +94,6 @@ The PowerShell wrapper additionally checks the output `.blend`, validation resul
 Inspect the four generated previews against `GEOMETRY-EVIDENCE.md` and record any visual/technical problems before texture/lookdev expansion.
 
 C004 and C009 are now backed by a completed deep-dive research note and are returned to the Human Review Queue for the creator's final framing decision. Their pending state does **not** prevent this greybox run, but factual foreground polish and locked narration remain gated by those decisions.
+## CP02.5 visual blockout v5 — 2026-11-01
+
+S02/S04 v5 is complete with **ADJUST**, not visual PASS. See `episodes/prototypes/prototype-b-indus/CP025-VISUAL-BLOCKOUT-V5-2026-11-01.md`. Run `production/scripts/blender/run_prototypeB_visual_blockout_v5.ps1`; outputs already exist, so use new repository-local `-RunFolder` and `-BlendPath` values for reruns. The launcher refuses to overwrite files. Builder reuses the canonical greybox helper file and requires six A003/A004 JPGs from `production/generated/assets/prototypeB_v5/`; API source JSON and acquisition hashes are retained. The saved blend packs its image textures. Technical success does not establish visual acceptance. Creator-confirmed C004/C009 approvals remain in force; older pending-review text above is historical.

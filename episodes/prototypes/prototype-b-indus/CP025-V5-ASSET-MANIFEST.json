@@ -1,0 +1,66 @@
+[
+  {
+    "file": "clay_plaster_diff_2k.jpg",
+    "bytes": 1621557,
+    "sha256": "E7ED1892B319D8A1DDB8B95242CC8B9D627BD2A558EC107DA174A463F3DBC561",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  },
+  {
+    "file": "clay_plaster_nor_gl_2k.jpg",
+    "bytes": 3241213,
+    "sha256": "126F8D299022ED26FA70E0FA213D2B34DB58E1F9ACED1EE571902B575DCED754",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  },
+  {
+    "file": "clay_plaster_rough_2k.jpg",
+    "bytes": 1238299,
+    "sha256": "56BB3E5A38F5D58227D53BDE1B7423A72169511D491F2C057B5D6BE153BEF51A",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  },
+  {
+    "file": "clay_plaster_source.json",
+    "bytes": 43701,
+    "sha256": "7FF338BB476C5D60B2802C6CC13DC16991AB43E43852FB697E18B155690E3331",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  },
+  {
+    "file": "sand_01_diff_2k.jpg",
+    "bytes": 1984816,
+    "sha256": "F311767AB68E132CB9DE4160493A71FF17EC765C699D411FACD5154D9A9A9C18",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  },
+  {
+    "file": "sand_01_nor_gl_2k.jpg",
+    "bytes": 2503853,
+    "sha256": "B784B6A0526B79C81635BF423BE9BC517AD36278AE5D68A4FF30F46EAC56F0E3",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  },
+  {
+    "file": "sand_01_rough_2k.jpg",
+    "bytes": 757435,
+    "sha256": "60EC73993D245BE5DAB83F9DEBB67CAB4303A0AF9D4CEC3F28868A58F939F8DB",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  },
+  {
+    "file": "sand_01_source.json",
+    "bytes": 38355,
+    "sha256": "2821A412E96D3AAEAB8D7340DF98B011DA7BEA3E76D5994774CFBA33CC7B62C6",
+    "source": "Poly Haven API / approved A003 or A004",
+    "license": "CC0 for assets; https://polyhaven.com/license",
+    "acquisition_date": "2026-11-01 America/Chicago"
+  }
+]

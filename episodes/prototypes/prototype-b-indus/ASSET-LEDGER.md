@@ -67,3 +67,7 @@ The creator approved the bounded custom-geometry approach. **A009 and A010 are e
 1. Archive license evidence locally when approved assets are actually acquired; this ledger records live evidence links but does not claim local downloads have occurred.
 2. Select one neutral music option only after narration rhythm exists; avoid Content-ID-friction candidates when an equivalent clean option exists.
 3. Re-open A013–A015 only if a concrete shot need justifies the validation time.
+
+## CP02.5 acquisition — 2026-11-01
+
+A003 Clay Plaster and A004 Sand 01 acquired as six 2K JPGs (diffuse, roughness, normal) under `production/generated/assets/prototypeB_v5/`. CC0 asset license verified at https://polyhaven.com/license; source API metadata retained locally, file hashes in `CP025-V5-ASSET-MANIFEST.json`. Used in S02/S04 v5 as muted generic provisional surface materials, never archaeological finish evidence. Six images packed in saved blend. Total asset cash $0. Original creators remain as listed above. A005/A006 not integrated in this still pass; A009/A010 remain Hold / Do Not Use. Canonical greybox helpers reused; custom work limited to approved facade/drain gaps. See `CP025-VISUAL-BLOCKOUT-V5-2026-11-01.md` for adaptation and technical limitations.

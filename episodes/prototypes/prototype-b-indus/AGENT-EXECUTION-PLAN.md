@@ -98,3 +98,6 @@ The greybox run is a technical execution step, not a new historical approval gat
 ## Expected creator involvement
 
 Creator activity remains concentrated at inspectable gates. Routine evidence collection, file preparation, Blender setup, render tests and assembly should remain agent/tool work whenever capabilities allow.
+## Operational update — CP02.5 v5, 2026-11-01
+
+Creator explicitly confirms C004/C009 Approved; G001–G006 specifications and S01–S07 remain Approved. v4 structural execution passed; full CP02 visual acceptance was incomplete. S02/S04 v5 now has inspected 1080p outputs and classification **ADJUST**. See `CP025-VISUAL-BLOCKOUT-V5-2026-11-01.md` for exact findings, paths, costs and bounded next work. This supersedes earlier execution-pending and C004/C009-pending descriptions without changing approved review statuses. WP3/WP5 remain in progress; no final lookdev, animation or publication approval is implied.
