@@ -55,39 +55,46 @@ Each queue item should contain:
 
 ## Creator interaction model
 
-The creator's primary input is **Human Comments**. Changing the Review Status manually is optional.
+The creator may provide review input in either of two Notion surfaces:
+
+1. the row's **Human Comments** property; or
+2. a **page discussion/comment** on that review item.
+
+Changing **Review Status** manually is optional unless the creator wants to make the disposition explicit themselves.
 
 When the creator says they have completed review and asks an agent to reload Notion/GitHub, the agent must:
 
 1. reload the Human Review Queue and relevant canonical GitHub artifacts;
-2. read the creator's comments exactly as written, item by item;
-3. interpret only explicit decisions or requested changes;
-4. update Review Status where the comment clearly resolves the item;
-5. apply requested revisions to the relevant artifacts;
-6. continue only past gates that are actually resolved;
-7. leave unresolved or ambiguous items blocked rather than inventing approval.
+2. for each relevant row, read both **Human Comments** and any unresolved page discussions/comments;
+3. read the creator's comments exactly as written, item by item;
+4. interpret only explicit decisions or requested changes;
+5. update Review Status where the creator's input clearly resolves the item;
+6. apply requested revisions to the relevant artifacts;
+7. continue only past gates that are actually resolved;
+8. leave unresolved or ambiguous items blocked rather than inventing approval.
 
-If comments request changes rather than approval, the agent should make those changes where authorized, update the review item, and return it to **Needs Review** or **Changes Requested** as appropriate.
+If comments request research or changes rather than approval, the agent should do that work where authorized, update the durable artifact, reply in the existing discussion when useful, and return the item to **Needs Review** or **Changes Requested** as appropriate. Do not resolve a creator discussion merely because the agent has replied; discussion resolution remains a separate creator/editorial action unless explicitly requested.
 
 ## Read-before-write / comment-capture safety
 
 Human review rows must be treated as creator-authored state. Before an agent changes **any** review-row property after the creator says review is complete, it must first capture the current creator-visible state.
 
 1. Read the row using a faithful page/row fetch, not only a compact SQL projection.
-2. Capture **Review Status** and **Human Comments** before performing any write to that row.
-3. If the creator supplied screenshots or other visible evidence of a comment but the Notion API returns the field blank, treat this as a synchronization/read inconsistency. **Do not overwrite or reinterpret the creator's decision from an empty API field.** Preserve the existing creator-selected status and continue only work that does not depend on the missing text.
-4. Where the screenshot text is clearly readable, the agent may use it as creator-supplied review input and should persist an accurate transcript back into the row before further edits. If the wording is not clearly readable, leave the item unresolved rather than guessing.
-5. When possible, check page/version history if a review value appears to have disappeared between reads.
-6. Agent-generated rewrites of **Decision / Approval Needed**, **Recommendation**, links, or status must never clear or replace **Human Comments**.
-7. After applying a creator comment, durable GitHub artifacts should record the resulting decision/boundary so the project does not depend on one Notion cell forever.
+2. Fetch/include **page discussions** as part of that read. A blank **Human Comments** property is not evidence that the creator gave no feedback.
+3. Capture **Review Status**, **Human Comments**, and the relevant creator discussion text before performing any write to that row.
+4. If the creator supplied screenshots or other visible evidence of a comment but the Notion API returns the property blank, first check the page discussion layer. Treat any remaining mismatch as a synchronization/read inconsistency. **Do not overwrite or reinterpret the creator's decision from an empty API field.**
+5. Where screenshot text is clearly readable and no connector representation is available, the agent may use it as creator-supplied review input and should persist an accurate transcript before further edits. If the wording is not clearly readable, leave the item unresolved rather than guessing.
+6. When possible, check page/version history if a review value appears to have disappeared between reads.
+7. Agent-generated rewrites of **Decision / Approval Needed**, **Recommendation**, links, or status must never clear or replace **Human Comments** or creator discussion content.
+8. After applying a creator comment, durable GitHub artifacts should record the resulting decision/boundary so the project does not depend on one Notion surface forever.
 
-This rule exists because the 2026-11-01 Prototype B review exposed a case where the Notion UI visibly showed creator comments while the API returned the `Human Comments` property as empty. The creator must not be asked to repeat work solely because of that connector inconsistency when the decision can be recovered reliably.
+This rule was strengthened on 2026-11-01 after Prototype B review comments appeared in the Notion page-discussion layer while the `Human Comments` property was empty. Review reloads must therefore read both surfaces.
 
 ## Review-status semantics
 
-- **Needs Review** — creator has not yet resolved the item.
+- **Needs Review** — creator has not yet resolved the item, or requested research/change work has been completed and returned for a fresh decision.
 - **Approved** — proceed/use as proposed, including stated caveats.
-- **Changes Requested** — creator wants the item revised; dependent work stays blocked until the requested change is resolved.
+- **Changes Requested** — creator wants the item revised/researched; dependent work stays blocked until the request is addressed and returned for review.
 - **Hold / Do Not Use** — creator confirms the item should not be used in the current production; it remains documented and may be reconsidered later.
 - **Resolved** — the question became irrelevant, was superseded, or no longer requires a decision.
 
@@ -102,5 +109,7 @@ Do not repeatedly ask for the same approval in chat while a queue item is pendin
 Prototype B uses this workflow for Checkpoint 01 and all later checkpoints.
 
 Checkpoint 01 is represented both by genuine checkpoint-level decisions and by granular source rows. Every currently reviewable `A###` asset, `C###` claim, and `S##` shot has its own queue row. Assets that are only reference/search locations and do not currently require a creator decision remain outside the review queue until their use becomes decision-bearing.
+
+Checkpoint 02 adds granular `G###` geometry rows. Specification approval and visual validation must remain distinct: approving a geometry specification authorizes the intended form/proxy boundary, but does not claim that an unrendered or uninspected Blender result is visually correct.
 
 Future Prototype B checkpoints should add separate queue rows for every newly reviewable evidence item, geometry/scene decision, human-depiction decision, narration/script decision, rough-cut issue, purchase, and closeout decision. Preserve any existing source IDs; create a clear checkpoint/workflow ID for review decisions that do not already have one.
