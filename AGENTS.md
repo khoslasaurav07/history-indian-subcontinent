@@ -23,8 +23,9 @@ Any AI assistant working on this repository should orient itself from the reposi
 3. Read `strategy/CHANGELOG.md` when version history matters.
 4. Inspect the relevant workstream folder before creating new files.
 5. Check the connected Notion project workspace for current execution state, tasks, episode pipeline, audience-research records, and time/cost logs when those are relevant.
-6. Treat GitHub as the canonical source for durable strategy, research documents, scripts, reusable production tooling, and revision history.
-7. Treat Notion as the operational project-management layer, not as an independently edited second copy of the strategy.
+6. When the workstream contains human approvals/decisions or the creator asks to reload reviews, read `docs/HUMAN-REVIEW-WORKFLOW.md` and follow it before writing to review rows.
+7. Treat GitHub as the canonical source for durable strategy, research documents, scripts, reusable production tooling, and revision history.
+8. Treat Notion as the operational project-management layer, not as an independently edited second copy of the strategy.
 
 ## Project governance
 
@@ -35,6 +36,7 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Record consequential approved decisions in `strategy/DECISIONS.md`.
 - Record material strategy-version changes in `strategy/CHANGELOG.md`.
 - Keep `strategy/STRATEGY.md` as the current approved strategy rather than creating a new canonical file for every minor edit.
+- Route human approval/decision gates through the Notion **Human Review Queue** according to `docs/HUMAN-REVIEW-WORKFLOW.md`. Preserve granular source IDs, read both the `Human Comments` property and page discussion comments, and do not ask the creator to repeat item-by-item approvals in chat.
 
 ## Current strategic constraints
 
