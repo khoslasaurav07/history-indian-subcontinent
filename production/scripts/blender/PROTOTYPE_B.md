@@ -7,10 +7,23 @@ Canonical evidence boundaries are in:
 - `episodes/prototypes/prototype-b-indus/CLAIM-LEDGER.md`
 - `episodes/prototypes/prototype-b-indus/GEOMETRY-EVIDENCE.md`
 - `episodes/prototypes/prototype-b-indus/SHOT-REQUIREMENTS.md`
+- `episodes/prototypes/prototype-b-indus/C004-C009-DEEP-DIVE.md`
 
-## Build
+## Preferred one-command run
 
 From repository root on the approved Windows workstation:
+
+```powershell
+& .\production\scripts\blender\run_prototypeB_greybox.ps1
+```
+
+The wrapper discovers Blender 5.2 from `BLENDER_EXE`, `PATH`, or the normal Blender Foundation installation directory, then runs the deterministic builder and verifies the expected outputs. A custom Blender path can be supplied with `-BlenderExe`.
+
+The wrapper does **not** delete project files. It writes only generated outputs under `production/generated/` unless explicit output paths are provided.
+
+## Direct Blender invocation
+
+The underlying command remains available for troubleshooting or automation:
 
 ```powershell
 $blender = 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe'
@@ -27,9 +40,14 @@ Generated files stay under the already-ignored `production/generated/` directory
 
 - `production/generated/blender/prototypeB_indus_greybox.blend`
 - `production/generated/blender/prototypeB_indus_greybox.validation.json`
-- four 640x360 preview PNGs for S02–S05 when `--preview-dir` is supplied
+- `production/generated/validation/prototypeB_indus_greybox/prototypeB_S02_greybox.png`
+- `production/generated/validation/prototypeB_indus_greybox/prototypeB_S03_greybox.png`
+- `production/generated/validation/prototypeB_indus_greybox/prototypeB_S04_greybox.png`
+- `production/generated/validation/prototypeB_indus_greybox/prototypeB_S05_greybox.png`
 
 The builder sets Eevee, 1920x1080 and 24 fps for the saved scene. Preview renders temporarily use 640x360 and restore the scene resolution before saving.
+
+The wrapper reports `RESULT: PASS` only when Blender exits successfully, the `.blend` and validation JSON exist, `validation.ok` is true, and all four expected previews exist.
 
 ## What the greybox tests
 
@@ -40,6 +58,8 @@ The builder sets Eevee, 1920x1080 and 24 fps for the saved scene. Preview render
 - G005 weight/bead prop scale;
 - G006 abstract human scale proxy;
 - separate S02/S03/S04/S05 cameras.
+
+The **specifications for G001–G006 are creator-approved**. This does not mean the generated frames are visually validated yet; the local run and preview inspection remain the execution half of Checkpoint 02.
 
 ## What it deliberately does not do
 
@@ -56,7 +76,7 @@ All numeric dimensions in the Python file are tagged as **greybox proxies** unle
 
 ## Validation / recovery
 
-The script owns only the `PrototypeB_Indus_Greybox` collection plus `PB_`-prefixed materials/lights/world data it creates. It removes/rebuilds its owned collection on rerun and does not intentionally delete unrelated scene objects.
+The Python builder owns only the `PrototypeB_Indus_Greybox` collection plus `PB_`-prefixed materials/lights/world data it creates. It removes/rebuilds its owned collection on rerun and does not intentionally delete unrelated scene objects.
 
 The validation JSON checks that:
 
@@ -67,8 +87,10 @@ The validation JSON checks that:
 - the greybox contains no seal/inscription geometry;
 - proxy dimensions and historical-boundary notes are written beside the build.
 
-If Blender fails before the `.blend` is saved, rerun the same background command. The output is deterministic procedural geometry; no manual repair of a partial file should be necessary.
+The PowerShell wrapper additionally checks the output `.blend`, validation result and all four preview images. If Blender fails before the `.blend` is saved, rerun the same wrapper. The output is deterministic procedural geometry; no manual repair of a partial scene should be necessary.
 
 ## Next step after a successful local run
 
-Checkpoint 02 should review the generated previews against `GEOMETRY-EVIDENCE.md`. Do not texture/polish factual foreground geometry until the relevant review items are approved, especially revised C004/C009 and G001–G006.
+Inspect the four generated previews against `GEOMETRY-EVIDENCE.md` and record any visual/technical problems before texture/lookdev expansion.
+
+C004 and C009 are now backed by a completed deep-dive research note and are returned to the Human Review Queue for the creator's final framing decision. Their pending state does **not** prevent this greybox run, but factual foreground polish and locked narration remain gated by those decisions.
