@@ -1,6 +1,6 @@
 # History of Indian Subcontinent — Project Strategy
 
-**Current approved version:** 2.4
+**Current approved version:** 2.5
 
 **Prepared:** 31 October 2026  
 **Updated / approved strategic change:** 7 November 2026
@@ -23,6 +23,7 @@ The governing strategy is:
 6. Automate only repeated, measured bottlenecks.
 7. Treat audience positioning, packaging, and distribution as part of production from the start.
 8. Do not force public upload order to follow historical chronology.
+9. Produce documentaries as **shot-driven mixed media**: AI-composed stills and videos, Blender-composed visuals, 2.5D layers and composites may each be primary or supporting, whichever gives the strongest historically defensible result per unit of time and cost.
 
 ## 2. Channel scope and format
 
@@ -199,7 +200,7 @@ Operational consequences:
 - Prefer Eevee for many shots and selective Cycles/OptiX for hero shots where value justifies cost.
 - Render scene-by-scene rather than relying on huge monolithic scenes.
 - Do not assume large local generative-video models are practical.
-- Use cloud AI video selectively as an accent, not the foundation of every scene.
+- Use cloud AI-generated video **as a first-class shot-production option**, including as a primary picture source where suitable; also use Blender, 2.5D and mixed composites. Select per shot rather than imposing a global AI/3D percentage or requiring AI only as an accent. Stay within approved cash, licensing, quality and editorial limits.
 
 ## 8. Production architecture — agent-first execution, lightweight workflow
 
@@ -242,19 +243,30 @@ Maintain a versioned asset ledger alongside prototype/episode work, with at leas
 
 Judge reuse by total acquisition, validation, cleanup, adaptation, rendering, and review cost. Measure actual human hours, agent/tool cost, rework, and cash spending; expected savings are a hypothesis, not a guaranteed percentage. Existing cash caps remain unchanged.
 
-### Default technique and creative authority — approved v2.4
+### Shot-driven AI + Blender mixed-media production — approved v2.5
 
-Use **hybrid 2.5D by default for cinematic environments and atmosphere**: layered imagery, depth maps, projection, parallax, cutouts, matte painting, photographic or illustrated reconstruction, and controlled camera moves. Reuse licensed archaeology photographs, maps, museum assets and sourced reference imagery. Use true 3D selectively when spatial interaction, demonstrable engineering, a changing perspective, an explanatory cutaway or an 'aha' movement provides a clear viewer advantage. Choose per shot by story value, verified sources, licensing, total effort and render cost within the 8 GB constraint, not by tool ideology. Blender and geometry remain available where justified.
+**Project-wide policy:** The finished documentary may combine AI-composed images, AI-generated motion/video, Blender-composed 3D scenes, 2.5D imagery with depth/parallax, motion graphics, maps, licensed archival/museum materials and editorial compositing. Each method is a **first-class production option**, not merely a fallback or an effect layer. AI-generated clips can constitute the main moving picture for a shot when they meet the same quality, rights, historical and budget bar as Blender shots. Blender can similarly lead entire shots, especially for spatially exact explanatory movement, data, maps, infrastructure, camera-consistent geometry and compositing passes. A **hybrid shot** can use an AI-generated environment as a background plate, Blender geometry/characters/lighting/objects as controlled foreground or explanatory layers, and compositing/FFmpeg/editorial tools for integration. The mix can change by episode and by shot; **do not impose a channel-wide AI-vs-Blender quota**.
 
-Allow 2D/2.5D image/video generation and art direction where appropriate, within existing authorized tools and budgets. Record AI provenance, source references, license/terms and modifications. Mark generated/AI reconstructions as **interpretations, never archaeological evidence**; cinematic reference is not historical proof.
+**Choose the method shot by shot, after choosing the visual target.** Consider:
+- **AI image-to-video / text-to-video:** Atmosphere, human-scale environments, broad motion or illustrative action that would be disproportionately expensive to model. Generate cheap keyframes first; use motion generation only after framing is selected. Inspect temporal artifacts, morphing, imagined details and camera consistency; regenerate, edit, or replace on failure.
+- **2.5D / layered stills:** Controlled parallax, projections, restrained push/truck, historic photographs/paintings and economical establishing shots. Beware cutout halos, flat-card artifacts, depth drift and disocclusion.
+- **Blender / procedural 3D:** Reveals of real spatial relations, mechanism-like explanatory cutaways, changing viewpoints, maps, geology, accurately constrained objects and reusable geometry. The viewer must gain understanding from actual 3D, not just pay the cost of it.
+- **AI + Blender compositing:** AI atmosphere/background with Blender foreground, object replacement, matched shadows/perspective or a 3D explanatory overlay; use when the composite is stronger and cheaper than either standalone method.
+- **Original/cleared source imagery and motion graphics:** Often the strongest choice for actual evidence, maps and artifact closeups. Generative illustrations do not replace authentic excavated or museum imagery when the factual object matters.
 
-**Freedom in composition, strictness in claims.** Agents may rearrange or rebuild reversible compositions, try different methods and make ordinary aesthetic/technical choices without fresh permission. Preserve prior files and use new output versions. Propose 2–3 genuinely distinct alternatives and choose on image quality and explanatory value, rather than incrementally patching a weak scene. Never invent unsupported period-specific buildings, ornaments, costumes, inscriptions, or religious/political claims. Verify source authenticity and rights; distinguish evidence, interpretation and atmosphere. Put consequential uncertainties in the Human Review Queue.
+The expected final product is **one visually coherent edited documentary**, not visibly disconnected media styles. At shot transitions, check look, palette, light direction, period ambiguity, camera movement, scale, color grade, frame rate, resolution, audio and viewer comprehension. Prefer consistency and storytelling over proving a particular software capability.
+
+**Truth and provenance are non-negotiable:** Generated visuals are **interpretations, never archaeological evidence**. Keep authentic sources and scholarly facts separate from generated artistic references. For consequential visible features, confirm historical fit or remove/de-emphasize them; do not invent named structures, contested costumes, religious/political symbols, Harappan writing, unsupported plumbing, mapped boundaries or historical events. AI motion may invent actions or mechanisms between frames: review the **entire clip**, not just the starting image. Do not treat a generated animation of water flow, a mechanism or an architectural detail as proof it existed. Use disclosure/labeling when required by applicable platform rules.
+
+**Rights and reproducibility:** For every final media source record source and source-rights status; for AI output record generator/provider, model/version when available, prompt or creative specification, input asset rights, generation date, seed/job ID if supplied, changes, intended use, historical-confidence notes, and disclosure status. Verify that tools and source assets permit the intended reuse and publication before picture lock. Store useful prompts, masks, layer splits, camera/project files, renders and attribution information in the asset/shot ledger or relevant versioned metadata. Track generated clips discarded, retry count, human supervision time, inference/API cost and render/encoding time, not just Blender seconds. Paid generations/subscriptions still require authorization under project budgets and governance.
+
+**Freedom in composition, strictness in claims.** Agents may explore substantially different creative solutions and combine AI media with Blender without requesting a new approval for routine reversible choices. Seek approvals in one meaningful composition batch, and individual decisions only for genuine material historical, rights, sensitive-depiction, final editorial or consequential risks. Do not silently turn visual experiments into historical facts. Preserve previous versions; avoid repeated weak incremental repairs. The v2.4 target-first, batched-review and three-try/switch-method rules remain in force.
 
 ### Mandatory production order — visual targets → pick composition → build scene
 
 1. **VISUAL TARGETS:** Gather credible source-grounded references separately from cinematic art references. Prepare 2–3 distinct visual concepts/compositions using cheap images, contact sheets or storyboards. State the quality bar, focal story beat, historical uncertainty and rights/provenance notes. No procedural geometry build before the target image is approved.
 2. **PICK COMPOSITION:** Compare single frames or cheap animatics side by side. Assess story focal point, depth, lighting, camera path, archaeological accuracy and effort. Recommend one winner in a single concise visual-direction review batch, with preview, alternatives, rationale and room for human comments. Obtain the creator's target/composition choice before scene construction; this is one meaningful visual gate, not approval for every experiment or ledger row.
-3. **BUILD SCENE:** Choose 2.5D, true 3D or hybrid to implement only the selected concept. Reuse validated assets; build only necessary gaps. Batch previews, inspect actual images/encoded motion against the target, and progress to polish only when composition works. Render completion or geometry checks never establish visual acceptance.
+3. **BUILD SCENE / SHOT:** Choose an AI-generated clip, 2.5D treatment, Blender scene, source-media edit or their composite based on the selected target and shot-specific tradeoffs. Reuse validated assets; build or generate only necessary gaps. Batch cheap previews, inspect actual **encoded motion** and combined edit against the target, and progress to polish only when picture and movement work. Render completion or geometry checks never establish visual acceptance.
 
 ### Efficient iteration and review
 
@@ -281,7 +293,7 @@ AI must not invent plate geometry, historical borders, map labels, or dates.
 
 ### Class B — historical environments
 
-Default to hybrid 2.5D under the mandatory workflow above. Selective geometry is a tool, not the starting assumption. Within the chosen composition:
+Select AI-generated video, 2.5D, Blender-built environments, cleared source imagery or composites **after** choosing the target; no technique has a forced default for every historical environment. Within the chosen composition:
 
 - verify asset availability before assuming suitable South Asian packs exist;
 - adapt validated reusable assets into modular low-detail reconstruction; custom-build only missing or unsuitable elements;
@@ -304,7 +316,7 @@ Use, where appropriate:
 - partial/obscured figures;
 - paintings/miniatures/illustrations with careful camera motion;
 - licensed archival imagery;
-- selective short AI cinematic inserts;
+- AI-generated video shots or sequences (not limited to inserts) when historically constrained and temporally inspected;
 - occasional hero sequences only where the story justifies them.
 
 ## 10. Prototype plan
@@ -339,7 +351,7 @@ Must test a meaningful combination of:
 - narration;
 - music/sound;
 - English and Hindi timing considerations;
-- selective AI media if useful;
+- **at least one evaluated AI-generated image/video production method and one evaluated Blender or Blender-composited method**, comparing quality, editing workload, historical validation, effort and cash cost. This is a workflow-method test, not a mandate that every final shot use both;
 - editorial/research workflow.
 
 Working cash cap: about $100–150.
