@@ -6,6 +6,12 @@
 
 **Objective:** Minimize creator execution/learning time while retaining human authority over historical/editorial choices and consequential actions.
 
+## Latest operational state — CP03 rough cut, 2026-11-07
+
+This update supersedes older pending-execution/current-transition wording below without changing historical approvals. The creator authorized the complete story rough cut after reviewing the gap between the 11-second test and Prototype B's full goal. A 124.75-second seven-section 720p/24fps English rough cut now exists, with temporary narration, original placeholder sound bed, explanatory graphics, reused AI/Blender S02/S04 footage and the acquired CC0 authentic seal. See `CP03-STORY-V6-2026-11-07.md`, script, manifest and Hindi timing draft.
+
+WP6/WP7 have executed an initial English audio/timeline pilot; neither is accepted or complete for final delivery. WP4 human remains a mannequin proxy. Hindi audio, final sound, cinematic S03/S05 coverage, 1080p final render, perception/audience testing and complete labor/cost measurements remain open. Current classification **ADJUST**. Next gate is one CP03 rough-cut/editorial script review, not more isolated S02 procedural patching. Do not infer final script, visual acceptance or publication permission from technical completion. Existing claims/shot/specification/asset approvals and holds remain unchanged.
+
 ## Operating principle
 
 Use agents/scripts/computer-use for repetitive, bounded execution. Each task must leave inspectable outputs and a short recovery note. Do not create a new orchestration platform.

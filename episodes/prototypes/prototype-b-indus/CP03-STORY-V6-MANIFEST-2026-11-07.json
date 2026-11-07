@@ -1,0 +1,534 @@
+{
+  "timeline": [
+    {
+      "id": "S01",
+      "minimum_seconds": 12,
+      "title": "A CITY WE CAN SEE",
+      "narration": "How much of a city can we understand when we cannot read its words? The Indus civilization leaves us buildings, objects, and questions.",
+      "claims": "C001,C005",
+      "seconds": 12.0,
+      "start": 0,
+      "end": 12.0,
+      "voice_seconds": 9.972879818594103
+    },
+    {
+      "id": "S02",
+      "minimum_seconds": 16,
+      "title": "ENTER THE STREET",
+      "narration": "At Mohenjo-daro, streets, brick buildings, wells and drains survive in the archaeological record. This street is an illustrative reconstruction. Its surfaces and passing figure help us imagine a living place.",
+      "claims": "C001,C007,C008",
+      "seconds": 16.75,
+      "start": 12.0,
+      "end": 28.75,
+      "voice_seconds": 15.326666666666666
+    },
+    {
+      "id": "S03",
+      "minimum_seconds": 16,
+      "title": "SHARED PROPORTIONS",
+      "narration": "Look closely at the bricks. Excavated examples show recurring proportions, close to one, two, four. Sizes varied across places and periods. Shared standards reveal coordination, without telling us exactly how it was organized.",
+      "claims": "C002,C009",
+      "seconds": 20.958333333333332,
+      "start": 28.75,
+      "end": 49.70833333333333,
+      "voice_seconds": 19.53156462585034
+    },
+    {
+      "id": "S04",
+      "minimum_seconds": 26,
+      "title": "BENEATH THE STREET",
+      "narration": "The engineering becomes clearer below the surface. Wells supplied water. Bathing platforms could drain towards larger street channels, many normally covered. Settling features could collect sediment for removal. Here, lifting the covers is an explanatory device. This is a representative arrangement, not one intact excavated system, and not proof of a modern sewer network.",
+      "claims": "C004",
+      "seconds": 29.958333333333332,
+      "start": 49.70833333333333,
+      "end": 79.66666666666666,
+      "voice_seconds": 28.549931972789114
+    },
+    {
+      "id": "S05",
+      "minimum_seconds": 16,
+      "title": "MAKING AND MEASURING",
+      "narration": "Beyond the street, small objects reveal another kind of order. Stone weights point to shared measurement practices. Bead making and other crafts connect this urban world to production and exchange.",
+      "claims": "C003,C006",
+      "seconds": 16.0,
+      "start": 79.66666666666666,
+      "end": 95.66666666666666,
+      "voice_seconds": 14.422176870748299
+    },
+    {
+      "id": "S06",
+      "minimum_seconds": 16,
+      "title": "WORDS WE CANNOT READ",
+      "narration": "Then there are the seals. This is an actual steatite seal in the Cleveland Museum of Art, dated to about two thousand BCE. Above the animal are signs of a script that remains undeciphered.",
+      "claims": "C005",
+      "seconds": 16.0,
+      "start": 95.66666666666666,
+      "end": 111.66666666666666,
+      "voice_seconds": 14.10204081632653
+    },
+    {
+      "id": "S07",
+      "minimum_seconds": 12,
+      "title": "EVIDENCE / RECONSTRUCTION / UNKNOWN",
+      "narration": "We can reconstruct parts of their physical world more confidently than we can read their words. The objects survive. Their full meaning remains beyond our reach.",
+      "claims": "C005,C008",
+      "seconds": 13.083333333333334,
+      "start": 111.66666666666666,
+      "end": 124.74999999999999,
+      "voice_seconds": 11.667528344671203
+    }
+  ],
+  "metrics": [
+    {
+      "step": "S01",
+      "seconds": 8.358199099999183,
+      "returncode": 0
+    },
+    {
+      "step": "S02",
+      "seconds": 1.4517342999988614,
+      "returncode": 0
+    },
+    {
+      "step": "S03",
+      "seconds": 2.84171090000018,
+      "returncode": 0
+    },
+    {
+      "step": "S04",
+      "seconds": 2.2140720000006695,
+      "returncode": 0
+    },
+    {
+      "step": "S05",
+      "seconds": 2.175060100000337,
+      "returncode": 0
+    },
+    {
+      "step": "S06",
+      "seconds": 10.938240700001188,
+      "returncode": 0
+    },
+    {
+      "step": "S07",
+      "seconds": 8.991357200000493,
+      "returncode": 0
+    },
+    {
+      "step": "assembly",
+      "seconds": 0.10615160000088508,
+      "returncode": 0
+    },
+    {
+      "step": "probe",
+      "seconds": 2.3171592999988206,
+      "returncode": 0
+    },
+    {
+      "step": "decode",
+      "seconds": 0.7478706999991118,
+      "returncode": 0
+    },
+    {
+      "step": "review",
+      "seconds": 0.7235608000009961,
+      "returncode": 0
+    }
+  ],
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuvj420p",
+        "level": 31,
+        "color_range": "pc",
+        "color_space": "bt470bg",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 4,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 262,
+        "start_time": "0.021322",
+        "duration_ts": 1532928,
+        "duration": "124.750000",
+        "bit_rate": "463239",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "2994",
+        "nb_read_frames": "2994",
+        "extradata_size": 49,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 5989024,
+        "duration": "124.771333",
+        "bit_rate": "159519",
+        "nb_frames": "5858",
+        "nb_read_frames": "5858",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\PrototypeB_complete_rough_cut_v6.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "124.771333",
+      "size": "9799041",
+      "bit_rate": "628287",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.102"
+      }
+    }
+  },
+  "total_seconds": 124.74999999999999,
+  "final_probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 4,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1532928,
+        "duration": "124.750000",
+        "bit_rate": "563732",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "2994",
+        "nb_read_frames": "2994",
+        "extradata_size": 47,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 5988000,
+        "duration": "124.750000",
+        "bit_rate": "159378",
+        "nb_frames": "5849",
+        "nb_read_frames": "5848",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\PrototypeB_complete_rough_cut_v6_review.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "124.750000",
+      "size": "11364332",
+      "bit_rate": "728774",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.102"
+      }
+    }
+  },
+  "final_metrics": [
+    {
+      "step": "final_assembly",
+      "seconds": 8.479451500001232,
+      "returncode": 0
+    },
+    {
+      "step": "final_probe",
+      "seconds": 1.9564558000001853,
+      "returncode": 0
+    },
+    {
+      "step": "final_decode",
+      "seconds": 0.5956943000001047,
+      "returncode": 0
+    },
+    {
+      "step": "final_review",
+      "seconds": 0.6228305000004184,
+      "returncode": 0
+    },
+    {
+      "step": "audio_check",
+      "seconds": 0.11330070000076375,
+      "returncode": 0
+    }
+  ],
+  "final_movie": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\PrototypeB_complete_rough_cut_v6_review.mp4",
+  "sha256": "b1327d864ef006ade42d10a5dfdb9a4b611a3eea77f541991b364836f68516be",
+  "caption_timing": "sentence-length estimate, not forced-aligned",
+  "review": "Initial stream-copy assembly retained; final re-encoded with normalized streams to avoid filter reinitialization and AAC boundary timestamp warnings.",
+  "files": [
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\seal_1973_160.jpg",
+      "bytes": 1157460,
+      "sha256": "eaf45beeb6b3e4b33b076eaf0e8591c31a04bcffc5680e9529d942f8131620aa"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\cma_metadata.json",
+      "bytes": 7408,
+      "sha256": "f69a655ba0bcb8f33d6533c3212a787806274208546ae0bd681597b9feb3446e"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\cma_rights.html",
+      "bytes": 680471,
+      "sha256": "cbb7656d9d95a8bf5c306e43456ce02079ce02c9098dcd046355dc28f01668d1"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\PrototypeB_complete_rough_cut_v6_review.mp4",
+      "bytes": 11364332,
+      "sha256": "b1327d864ef006ade42d10a5dfdb9a4b611a3eea77f541991b364836f68516be"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\S01_voice.wav",
+      "bytes": 439850,
+      "sha256": "e2db7aad507acc9197396162d5403ac24e81aeda1b5e4c494847a5f1e5d8f741"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\S02_voice.wav",
+      "bytes": 675952,
+      "sha256": "a582e045e76cc81d4b83aed3389bc27cc144d536a8cae16e58e14f22778fca4a"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\S03_voice.wav",
+      "bytes": 861388,
+      "sha256": "f3badc7cb7cd78b657e1fd8d9e9e072ade17f3b441d43d7bf0c5aa1920975256"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\S04_voice.wav",
+      "bytes": 1259098,
+      "sha256": "31cc019346558186c6de6d664a9bbd86ed55316e65fbd7acd26e9270ba581bfb"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\S05_voice.wav",
+      "bytes": 636064,
+      "sha256": "c2da9ff8f859853d43737a54878d800a86e2a2c1960394d50e2a2f21fd7ffad2"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\S06_voice.wav",
+      "bytes": 621946,
+      "sha256": "5dead3135f652f4736a09b2e283ab5035b247343c86d9d940cf41c8e7519a3e3"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\validation\\prototypeB_story_v6_20261107\\S07_voice.wav",
+      "bytes": 514584,
+      "sha256": "303630cc421e686847090779627cc6fad751395c50597455c7fd70e5815c22af"
+    },
+    {
+      "path": "D:\\history-indian-subcontinent\\production\\generated\\blender\\prototypeB_v7_final_20261107.blend",
+      "bytes": 11801106,
+      "sha256": "bcedd8edbc144967e902f37a7f4f5593764c7c10f008882f0a2f0de266f19f26"
+    }
+  ],
+  "voice": {
+    "provider": "Windows System.Speech",
+    "voice": "Microsoft Zira Desktop",
+    "purpose": "temporary timing narration; not a final voice or authentic historical voice",
+    "rate": -1,
+    "seconds": 0.3768856
+  },
+  "cost": {
+    "external_purchases": 0,
+    "new_paid_generation_calls": 0,
+    "creator_hours": "unknown",
+    "agent_billing": "unknown",
+    "electricity": "unknown",
+    "prior_image_generation_cost": "unknown"
+  },
+  "qa": {
+    "decoded_frames": 2994,
+    "visual_review": "one frame per second across entire clip (125 samples), detailed S01/S03 frames; earlier v5 motion reviewed in full-frame sheets",
+    "audio": "non-silent; mean -22.9 dB, peak -4.2 dB; no real-time auditory or pronunciation review performed",
+    "status": "rough-cut review ready, not publishable or accepted",
+    "hindi": "draft adaptation, no spoken timing measured"
+  }
+}
