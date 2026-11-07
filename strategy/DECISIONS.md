@@ -131,3 +131,21 @@ Use this file for consequential decisions that future revisions or AI reviewers 
 **Operational effect:** S02 next stage is visual-target exploration, likely 2.5D; do not launch another default v8 patch. Preserve S04 reveal and its unresolved seam/caveats. Existing approvals/holds and shot IDs are unchanged. Preserve reuse-first, agent-first, evidence-led rigor, independent Episode 1 selection, Windows/RTX 5060 8 GB, existing budget caps and measured cadence. Reconcile completed Milestone 0 research without locking its provisional leader as Episode 1.
 
 **Revisit when:** Measured shot quality, comprehension and total production cost demonstrate that a different technique better serves a shot; changing the project-wide default again requires explicit creator direction.
+
+---
+
+## 2026-11-07 — Project-wide AI-generated video + Blender mixed-media production
+
+**Status:** Approved for v2.5 by explicit creator direction. This refines/supersedes the v2.4 *2.5D default* and *AI as selective supporting media*, but retains target-first composition, risk-based review, historical constraints and the 2.5D option.
+
+**Category:** Strategy / Production / Creative Workflow
+
+**Decision:** Produce documentary footage shot by shot using whichever mix of (a) AI-generated stills and AI video, (b) Blender-built 3D/animation/data visualizations, (c) 2.5D layered parallax/projection, (d) cleared source imagery, and (e) combined AI + Blender compositing most efficiently achieves high cinematic quality and defensible historical content. **AI video and Blender are both full-fledged sources of finished footage**, not merely accents; either can lead a sequence. Avoid fixed production ratios and make the method decision *after* visual targets and composition selection.
+
+**Rationale:** Creator confirmed project-wide acceptance of AI-composed motion combined with Blender-composed material to accelerate production. Earlier v4–v7 procedural S02 Blender revisions consumed many agent passes for limited visual gain, while illustrated visual targets became substantially stronger quickly. This supports testing generated-moving-footage workflows, not assuming generated motion will automatically succeed. Blender still adds controlled and repeatable value for scientifically bounded geometry, maps, and spatial aha reveals such as Prototype B S04.
+
+**Operating safeguards:** Evidence-led visual specifications; AI images/clips treated as interpretations rather than evidence; inspect motion for hallucinated action, historical features, temporal inconsistency and compositing defects; log provider/model/prompt/input provenance, rights and disclosures. Verify historical claims, source licensing, and platform rules; preserve creator authority over consequential interpretations, final scripts, purchases and publication. Batch visual reviews, give agents reversible creative autonomy, keep local GPU/cash limits, and record discarded generations, rework and total cost rather than only Blender render duration.
+
+**Prototype implication:** S02 can be implemented as generated video, 2.5D animation, a Blender + generated composite, or another winning method after selecting the target. S04 can retain existing genuine 3D explanatory movement, potentially composited into AI-generated backgrounds. Neither shot locks the channel-wide medium. The existing S02-VT-01 decision, source IDs and approvals remain valid and are not automatically approved by this strategy change.
+
+**Revisit when:** Comparable shot tests establish whether AI-native motion, mixed compositing or Blender-built footage meets visual/historical quality at a better *measured total cost per accepted second*. Do not require new strategy permission for ordinary shot-method choice.
