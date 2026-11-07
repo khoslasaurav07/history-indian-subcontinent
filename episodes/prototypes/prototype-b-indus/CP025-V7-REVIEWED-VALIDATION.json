@@ -1,0 +1,197 @@
+{
+  "classification": "ADJUST",
+  "technical_execution": "PASS",
+  "composition_gate": "FAIL - S02 far continuation not convincing",
+  "date": "2026-11-07 America/Chicago",
+  "run_id": "prototypeB_v7_final_20261107",
+  "iterations_used": 3,
+  "iteration_limit": 3,
+  "stopped": true,
+  "raw_technical_result": {
+    "classification": "UNASSESSED - inspect stills and reveal before choosing verdict",
+    "source_blend": "D:\\history-indian-subcontinent\\production\\generated\\blender\\prototypeB_indus_visual_blockout_v6.blend",
+    "source_sha256": "e85cf0a3f758e7e6f722027eaeac32456ded611726e1c26eb1ce190366ca77dc",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "render_engine": "BLENDER_EEVEE",
+    "still_seconds": {
+      "S02": 1.5512507999999343,
+      "S04": 1.0136852000000545,
+      "S04_covered": 1.0263548000000355
+    },
+    "reveal": {
+      "duration_seconds": 5,
+      "preview_size": [
+        1280,
+        720
+      ],
+      "sample_fps": 12,
+      "output_fps": 24,
+      "audio": false,
+      "technique": "six sequential cover visibility switches plus existing sump front-wall cutaway",
+      "render_seconds": 35.67361979999998,
+      "frame_count": 60
+    },
+    "asset_cost_usd": 0,
+    "creator_time": "unmeasured",
+    "peak_vram": "unmeasured",
+    "visual_checks_required": [
+      "S02 lane continues beyond offset return",
+      "S02 near/mid/far hierarchy and subordinate human",
+      "S04 platform-outlet-street drain-sump immediately clear",
+      "S04 covered continuation dominates",
+      "S04 reveal explains hidden infrastructure without implying moving slabs",
+      "No additional custom historical geometry needed to prove method"
+    ],
+    "technical_checks": {
+      "source_preserved": true,
+      "covers_present_at_start": true,
+      "opening_exposed_at_end": true,
+      "majority_run_covered_at_end": true,
+      "human_in_frame": true,
+      "1080p_stills": true
+    },
+    "ok": true,
+    "covered_fraction_end": 0.7188571478639331,
+    "human_screen_xy": [
+      0.3998071849346161,
+      0.47537609934806824
+    ],
+    "errors": [],
+    "total_build_render_save_seconds": 39.71150660000001
+  },
+  "saved_scene_audit": {
+    "blender_version": "5.2.3 LTS",
+    "packed_images": [
+      "clay_plaster_diff_2k.jpg",
+      "clay_plaster_nor_gl_2k.jpg",
+      "clay_plaster_rough_2k.jpg",
+      "sand_01_diff_2k.jpg",
+      "sand_01_nor_gl_2k.jpg",
+      "sand_01_rough_2k.jpg"
+    ],
+    "samples": {
+      "1": {
+        "visible_covers": 6,
+        "ground_near_y": -0.9699997901916504
+      },
+      "29": {
+        "visible_covers": 6,
+        "ground_near_y": -0.9699997901916504
+      },
+      "31": {
+        "visible_covers": 5,
+        "ground_near_y": -0.9699997901916504
+      },
+      "39": {
+        "visible_covers": 4,
+        "ground_near_y": -0.9699997901916504
+      },
+      "47": {
+        "visible_covers": 3,
+        "ground_near_y": -0.9699997901916504
+      },
+      "55": {
+        "visible_covers": 2,
+        "ground_near_y": -0.9699997901916504
+      },
+      "63": {
+        "visible_covers": 1,
+        "ground_near_y": -0.9699997901916504
+      },
+      "71": {
+        "visible_covers": 0,
+        "ground_near_y": -0.9699997901916504
+      },
+      "72": {
+        "visible_covers": 0,
+        "ground_near_y": -0.9699997901916504
+      },
+      "73": {
+        "visible_covers": 0,
+        "ground_near_y": -0.5999999046325684
+      },
+      "120": {
+        "visible_covers": 0,
+        "ground_near_y": -0.5999999046325684
+      }
+    },
+    "untouched_scene_checks": {
+      "Scene": true
+    },
+    "object_counts": {
+      "CP025_S02_v7": 169,
+      "CP025_S04_v7": 652,
+      "Scene": 3
+    },
+    "source_object_counts": {
+      "CP025_S02_v6": 169,
+      "CP025_S04_v6": 652,
+      "Scene": 3
+    },
+    "hero_settings": {
+      "CP025_S02_v7": [
+        1920,
+        1080,
+        24
+      ],
+      "CP025_S04_v7": [
+        1920,
+        1080,
+        24
+      ]
+    },
+    "sump_floor_dimensions": [
+      1.0699999332427979,
+      1.0699999332427979,
+      0.10000000149011612
+    ],
+    "source_sha256": "e85cf0a3f758e7e6f722027eaeac32456ded611726e1c26eb1ce190366ca77dc"
+  },
+  "video": {
+    "codec": "h264",
+    "size": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "frames": 120,
+    "seconds": 5.0,
+    "bytes": 213058,
+    "audio": false
+  },
+  "visual_checks": {
+    "S02_coherent_midground_massing": true,
+    "S02_convincing_continuation_past_return": false,
+    "S04_oversized_cover_defect_fixed": true,
+    "S04_ordinary_covered_opening": true,
+    "S04_platform_small_drain_street_drain_sump_readable": true,
+    "majority_physical_drain_covered": true,
+    "no_visible_open_seams": false,
+    "no_shot_spoiling_cover_overhang": true,
+    "no_obvious_camera_clipping": true
+  },
+  "remaining_blocker": "S02 far angled return still reads as a closing facade, with a narrow sky slit at its left edge. The image does not convincingly imply continuation; this is a composition/topology issue, not texture polish.",
+  "minor_defect": "S04 exposed sump/earth boundary retains a small blue-background seam (native crop included); main cover/readability correction works.",
+  "inspection": "Three 1920x1080 final stills; native-resolution defect crops; v6/v7 comparisons; 12 decoded samples each from both actual encoded MP4s, including reveal switches and front-wall/ground transition. Not a real-time playback or unbriefed audience test.",
+  "defer_to_lookdev": [
+    "Surface stretch/regularity",
+    "Final lighting atmosphere",
+    "Generic figure finish"
+  ],
+  "not_deferred": [
+    "S02 continuation silhouette",
+    "S04 small cutaway seam needs local technical closure before final render"
+  ],
+  "creator_approvals": "C004/C009, G001-G006, S01-S07, A001-A008 preserved with caveats; A009/A010 Hold / Do Not Use",
+  "new_historical_editorial_decisions": [],
+  "cash_asset_media_usd": 0,
+  "creator_hours": null,
+  "agent_billing_usd": null,
+  "electricity_usd": null,
+  "peak_vram": null,
+  "all_three_build_render_save_seconds": 48.0195115
+}
