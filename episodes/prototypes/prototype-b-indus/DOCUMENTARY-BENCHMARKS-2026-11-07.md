@@ -43,3 +43,19 @@ These timings and wording are a creative working specification, not a locked scr
 - Measurement: log total execution/rework and media spend as available; unknown creator/agent costs stay unknown. Public views do not establish our achievable cost or cadence.
 
 No reference footage, music, script or designs have been copied or acquired for reuse. Benchmarks guide original work. No purchase, strategy reversal, historical approval change or publication action occurs in this research checkpoint.
+
+## Creator refinement — prioritize disclosed AI visual production
+
+Creator then requested filtering for AI-created modern history videos. Interpreted in context as modern documentary presentation of historical subjects, retaining ancient-civilization relevance. The following **AI reference shortlist takes priority for production exploration**; the original trio remains supplementary spatial/narrative/explanation references. These are two documentary examples plus one explicitly identified dramatized vlog, not three conventional documentaries.
+
+| AI-disclosed reference | Public evidence retrieved 2026-11-07 | Intended use |
+|---|---|---|
+| **Pompeii: Before the Disaster (AI Reconstruction)** — Arthur Revives the Past. https://www.youtube.com/watch?v=wpoW-awJoRg | Indexed YouTube metadata: 640,762 views; published 2026-02-02. Creator describes AI reconstruction of inhabited streets/architecture and contrast with ruins. | Primary inhabited-city reference. Verified chapters: 02:02 Forum; 07:06 streets/daily life; 09:00 Villa of the Mysteries; 10:20 eruption; 14:16 comparison with today. |
+| **What IRAN Looked Like 2,500 Years Ago Before It Burned (AI Reconstruction)** — Arthur Revives the Past. https://www.youtube.com/watch?v=-tvrr0dbBeA | Indexed YouTube metadata: 877,659 views; published 2026-04-04. Creator explicitly describes using AI to reconstruct Persepolis. | Architecture within chronological storytelling. Verified chapters: 01:34 city in 522 BC; 05:15 city in 478 BC; 09:22 Nowruz gathering; 16:05 destruction; 21:04 surviving evidence. |
+| **I Time Traveled to Ancient China in 211 BC! (Vlog)** — The Unseen Past. https://www.youtube.com/watch?v=WD3riCBUUJU | Indexed YouTube metadata: 154,154 views; published 2026-08-11. Creator explicitly discloses AI-assisted cinematic visuals and dramatized dialogue. | Human-presence/journey reference, not a conventional documentary or authorization for a fictional presenter. No verified chapter timestamps. |
+
+Counts are potentially stale search-index snapshots, not live API measurements. Different mirrors report different later totals; do not combine them into invented current figures. Explicit AI visual use is verified; exact models, percentage of native AI motion versus animated stills, costs, retention and full-clip visual quality are unverified. No complete audiovisual viewing is claimed. The next bounded reference-inspection pass should examine the listed passages before treating their precise shot techniques as established.
+
+**Application:** center the next 20–30-second test on an inhabited street and a motivated discovery of drainage, using Pompeii as the main production reference. Keep controlled Blender cutaways. Preserve the existing evidence-led Indus micro-story; do not import disaster framing, Roman/Persian mechanisms, invented dialogue, costumes or unsupported water connections from these references. Each apparent causal connection must remain supported by C004. The earlier quality bar remains in force.
+
+Ancient editions' Indus video has dated API performance evidence but creator AI disclosure was not verified, so it is excluded from this strict AI subset. Odd Compass is retained as a non-AI spatial reference. No new subscription, render, generated image/video or copied media was produced by this research pass.
