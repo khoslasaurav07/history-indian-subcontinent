@@ -3,6 +3,8 @@
 **Status:** Standing project governance rule  
 **Effective:** 2026-11-01
 
+**Updated:** 2026-11-07 — approved strategy v2.4 risk-based batching
+
 ## Purpose
 
 Human approvals and decisions should be batched and handled in Notion rather than interrupted one-by-one in chat.
@@ -26,15 +28,16 @@ Create a Human Review Queue item when work reaches any of these gates:
 
 Do **not** create review items for routine reversible technical work unless that work crosses one of the gates above.
 
-## Granularity and source-ID rule
+## Batching and source-ID rule — v2.4
 
-Human review must map back to the exact underlying project item.
+Use **one concise consolidated visual-direction batch/shortlist** for a meaningful target/composition choice. Include 2–3 distinct previews or cheap animatics, a recommended winner, quality/effort comparison, source and uncertainty notes, and Human Comments. This is the target approval before procedural geometry; routine internal exploration does not require separate approval.
 
-- If an asset ledger, claim ledger, shot ledger, source ledger, scene ledger, script ledger, decision table, execution plan, or other project artifact gives an item an ID and that item requires human review, approval, or a creator decision, create a **separate Human Review Queue row for that exact ID**.
-- Preserve the source ID verbatim in the queue's **Source ID** field and identify its class in **Source Type**.
-- Do not collapse multiple reviewable ledger rows into one bundle approval merely because they belong to the same checkpoint. Checkpoint-level decisions may exist in addition to the granular rows when they are genuine higher-level choices.
-- A reference-only item that does not require a decision does not need a review row. If it later becomes proposed for production use, disputed, paid, sensitive, or otherwise decision-bearing, create its review row before dependent work proceeds.
-- If a source artifact is revised and adds a new reviewable ID, the agent maintaining that artifact must add the corresponding queue row in the same work cycle.
+- Preserve exact source IDs in ledgers and batch references. A batch may use a clear workflow/checkpoint Source ID and list its constituent IDs in the decision/artifact fields.
+- Create a separate claim/asset/shot/geometry row only when a concrete material risk needs an independent decision (for example disputed foreground interpretation, ambiguous rights, a purchase or a consequential claim). Explain that risk; an ID alone is not a gate.
+- Do not create review rows for every ledger entry, ordinary reversible rendering, camera, lighting, kitbashing, non-factual composition change or technical preview.
+- Keep final historical/editorial script review, sensitive foreground interpretation, publication, purchases/subscriptions and irreversible-action approval. Batch related choices where possible without obscuring material risks.
+- Already approved strategy changes are recorded and implemented, not resubmitted for approval.
+- Preserve all existing review rows, statuses, comments and IDs. This policy does not retroactively approve, resolve, merge or delete them.
 
 ## Required review-item fields
 
@@ -104,7 +107,7 @@ A blocking review item pauses only the work that depends on it. Agents should co
 
 Do not repeatedly ask for the same approval in chat while a queue item is pending. A concise chat note such as “review items are ready in Notion” is sufficient.
 
-## Prototype B application
+## Prototype B application — historical record and current transition
 
 Prototype B uses this workflow for Checkpoint 01 and all later checkpoints.
 
@@ -112,4 +115,4 @@ Checkpoint 01 is represented both by genuine checkpoint-level decisions and by g
 
 Checkpoint 02 adds granular `G###` geometry rows. Specification approval and visual validation must remain distinct: approving a geometry specification authorizes the intended form/proxy boundary, but does not claim that an unrendered or uninspected Blender result is visually correct.
 
-Future Prototype B checkpoints should add separate queue rows for every newly reviewable evidence item, geometry/scene decision, human-depiction decision, narration/script decision, rough-cut issue, purchase, and closeout decision. Preserve any existing source IDs; create a clear checkpoint/workflow ID for review decisions that do not already have one.
+The existing granular CP01/CP02 rows above remain historical review records with unchanged status. Future checkpoints follow v2.4 batching: one visual-direction shortlist, with separate risk-specific items only where needed. Preserve all source IDs and both comment surfaces. S02 next stage is target/composition exploration, not a new v8 build; S04 useful reveal work is retained. The approved strategy itself requires no new queue item.

@@ -36,15 +36,15 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Record consequential approved decisions in `strategy/DECISIONS.md`.
 - Record material strategy-version changes in `strategy/CHANGELOG.md`.
 - Keep `strategy/STRATEGY.md` as the current approved strategy rather than creating a new canonical file for every minor edit.
-- Route human approval/decision gates through the Notion **Human Review Queue** according to `docs/HUMAN-REVIEW-WORKFLOW.md`. Preserve granular source IDs, read both the `Human Comments` property and page discussion comments, and do not ask the creator to repeat item-by-item approvals in chat.
+- Route human approval/decision gates through the Notion **Human Review Queue** according to `docs/HUMAN-REVIEW-WORKFLOW.md`. Batch visual direction into one concise shortlist; separate ID-level rows only for concrete material risks requiring independent decisions. Preserve source IDs and existing review statuses, read both the `Human Comments` property and page discussion comments, and do not ask the creator to repeat item-by-item approvals in chat.
 
 ## Current strategic constraints
 
-- Reuse-first production and agent-first execution under strategy v2.3. Search and validate existing licensed/open-source assets, adapt/kitbash, then custom-build only for gaps; maintain the asset ledger.
+- Reuse-first production and agent-first execution under strategy v2.4. Search and validate existing licensed/open-source assets, adapt/kitbash, then custom-build only for gaps; maintain the asset ledger.
 - Human-directed, lightweight workflow; maximize existing agents/computer-use for repetitive execution, but do not build heavy orchestration, custom backend, large n8n, or multi-agent infrastructure before the workflow is proven.
 - Public upload order does not need to follow historical chronology.
 - `Before India Existed` is the geological technical prototype / possible later prologue, not committed public Episode 1.
-- Public Episode 1 remains undecided until Milestone 0 audience research is complete.
+- Milestone 0 audience research is complete; East India Company remains the provisional launch leader, not a locked public Episode 1. Production validation and final development review still govern the launch decision.
 - Separate **Audience Opportunity** from **Production & Editorial Difficulty** when evaluating launch topics.
 - Use the local Windows 11 workstation and RTX 5060 8 GB VRAM as a hard production constraint.
 - Prefer GPlates/pyGPlates for geological reconstruction, Blender for 3D/maps, and selective cloud AI media rather than assuming local large generative video.
@@ -59,6 +59,15 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Do not invent quotations or imply synthetic historical voices are authentic recordings.
 - Treat disputed borders, religiously/politically sensitive material, and living-memory events with additional review.
 - Re-check current YouTube policy and feature availability when publication decisions depend on them.
+
+## Approved v2.4 visual workflow and agent autonomy
+
+- Default to hybrid 2.5D environments/atmosphere (layered imagery, depth, projection, parallax, cutouts and matte painting). Select true 3D for spatial interaction, engineering, changing perspective or explanatory aha movement/cutaways. Do not assume a complete Blender city for a street shot.
+- Mandatory order: **VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE**. Prepare source-grounded references separately from cinematic references, 2–3 genuinely different concepts, a quality bar and uncertainty notes. Compare cheap frames/animatics; secure one consolidated target/composition choice before procedural geometry. Build only the selected concept, batch previews, then polish.
+- Freedom in composition, strictness in claims: agents may rebuild/rearrange reversible compositions and change methods without fresh permission. No unsupported period buildings, ornaments, costumes, inscriptions or political/religious claims. Verify sources/licenses; distinguish evidence, interpretation and atmosphere; label AI reconstruction as interpretation and retain provenance.
+- No approvals for every render, camera/light change, kitbash or ledger row. Retain final historical/editorial script review, sensitive foreground interpretation, publication, purchase/subscription and irreversible-action gates. Read Human Comments AND page discussions before resuming. Already approved strategic changes require implementation, not reapproval.
+- Explore cheaply side by side. Maximum three cheap attempts per method or the recorded time/cost allowance, whichever comes first; if unsuccessful, SWITCH METHOD rather than another ADJUST patch or reset count. Preserve all files, freeze useful results, checkpoint Git/Notion only at real milestones, and measure human time, agent effort, render cost and rework (unknown is not zero).
+- Prototype B: S02 v4–v7 is evidence to switch from procedural patching toward 2.5D target exploration; retain S04 true-3D drainage reveal value and documented caveats. No automatic v8 scene build. Preserve all approved shot/claim/specification IDs and holds. See strategy section 9 and the execution-plan transition.
 
 ## Production rules
 

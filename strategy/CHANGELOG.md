@@ -2,9 +2,21 @@
 
 This file records material strategy revisions. Smaller wording and implementation edits should normally remain visible through Git commit history without creating a new strategy version.
 
+## v2.4 — 2026-11-07
+
+Current approved strategy. Implements the creator's approved project-wide change.
+
+1. Default hybrid 2.5D for cinematic environments; selective true 3D for spatial/explanatory value and aha movement.
+2. Mandate VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE, with 2–3 cheap alternatives and one consolidated target/composition review before geometry.
+3. Expand reversible agent creative autonomy while preserving historical claims, authenticity, licensing, AI provenance and interpretation labeling.
+4. Replace blanket per-ID review rows with material-risk-based batching; preserve existing queue statuses/comments and final editorial, sensitive depiction, purchase, publication and irreversible-action gates.
+5. Cap internal retries at three attempts per method or the stated allowance; switch methods on failure. Checkpoint real milestones and measure total human/agent/render/rework cost.
+6. Transition Prototype B from S02 v4–v7 procedural patching to target exploration; retain S04 true-3D reveal, caveats and all previous outputs/approvals. No v8 scene build in this update.
+7. Reconcile later completed Milestone 0 state and provisional East India Company priority without locking Episode 1. Preserve budgets, 8 GB GPU, reuse-first/agent-first, evidence rigor, lightweight infrastructure and cadence.
+
 ## v2.3 — 2026-10-31
 
-Current approved strategy.
+Previously approved strategy.
 
 Material changes from v2.2:
 

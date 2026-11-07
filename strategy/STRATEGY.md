@@ -1,8 +1,11 @@
 # History of Indian Subcontinent — Project Strategy
 
-**Current approved version:** 2.3  
+**Current approved version:** 2.4
+
 **Prepared:** 31 October 2026  
-**Status:** Lean, creator-first production plan. Public launch order remains intentionally undecided until audience research. No concept-level cancellation threshold is locked without creator approval.
+**Updated / approved strategic change:** 7 November 2026
+
+**Status:** Lean, creator-first production plan. Public launch order remains intentionally unlocked after completed Milestone 0 audience research, pending production validation and final development review. No concept-level cancellation threshold is locked without creator approval.
 
 > This file is the canonical working strategy. Git commit history preserves revisions; `CHANGELOG.md` summarizes approved version changes and `DECISIONS.md` preserves consequential decisions and their rationale.
 
@@ -50,6 +53,8 @@ The first three full documentaries are production experiments. Cadence is measur
 - Not a rigidly chronological upload schedule.
 
 ## 4. Milestone 0 — audience and platform research
+
+**Current state:** Audience research is complete; see [Milestone 0 closeout](../research/audience/MILESTONE-0-COMPLETE.md). East India Company is the provisional launch leader; Indus remains Prototype B. Audience-development priority is East India Company → Indus → Ramanujan → Chola → Vijayanagara, not a committed upload order. Reopen broad research only for a specific decision. The research specification below remains the baseline; remaining platform eligibility checks are separate.
 
 The immediate business question is:
 
@@ -131,7 +136,7 @@ The deliverable is a shortlist of 2–3 topics worth serious development, not a 
 
 “Before India Existed” is the default geological technical prototype and may later become a chronological prologue. It is **not committed as public Episode 1**.
 
-The public launch topic and ordering remain undecided until Milestone 0 evidence is available.
+The public launch topic and ordering remain unlocked despite completed Milestone 0 research; production validation and final development review remain necessary.
 
 Production-fit hypotheses currently worth testing include:
 
@@ -237,6 +242,34 @@ Maintain a versioned asset ledger alongside prototype/episode work, with at leas
 
 Judge reuse by total acquisition, validation, cleanup, adaptation, rendering, and review cost. Measure actual human hours, agent/tool cost, rework, and cash spending; expected savings are a hypothesis, not a guaranteed percentage. Existing cash caps remain unchanged.
 
+### Default technique and creative authority — approved v2.4
+
+Use **hybrid 2.5D by default for cinematic environments and atmosphere**: layered imagery, depth maps, projection, parallax, cutouts, matte painting, photographic or illustrated reconstruction, and controlled camera moves. Reuse licensed archaeology photographs, maps, museum assets and sourced reference imagery. Use true 3D selectively when spatial interaction, demonstrable engineering, a changing perspective, an explanatory cutaway or an 'aha' movement provides a clear viewer advantage. Choose per shot by story value, verified sources, licensing, total effort and render cost within the 8 GB constraint, not by tool ideology. Blender and geometry remain available where justified.
+
+Allow 2D/2.5D image/video generation and art direction where appropriate, within existing authorized tools and budgets. Record AI provenance, source references, license/terms and modifications. Mark generated/AI reconstructions as **interpretations, never archaeological evidence**; cinematic reference is not historical proof.
+
+**Freedom in composition, strictness in claims.** Agents may rearrange or rebuild reversible compositions, try different methods and make ordinary aesthetic/technical choices without fresh permission. Preserve prior files and use new output versions. Propose 2–3 genuinely distinct alternatives and choose on image quality and explanatory value, rather than incrementally patching a weak scene. Never invent unsupported period-specific buildings, ornaments, costumes, inscriptions, or religious/political claims. Verify source authenticity and rights; distinguish evidence, interpretation and atmosphere. Put consequential uncertainties in the Human Review Queue.
+
+### Mandatory production order — visual targets → pick composition → build scene
+
+1. **VISUAL TARGETS:** Gather credible source-grounded references separately from cinematic art references. Prepare 2–3 distinct visual concepts/compositions using cheap images, contact sheets or storyboards. State the quality bar, focal story beat, historical uncertainty and rights/provenance notes. No procedural geometry build before the target image is approved.
+2. **PICK COMPOSITION:** Compare single frames or cheap animatics side by side. Assess story focal point, depth, lighting, camera path, archaeological accuracy and effort. Recommend one winner in a single concise visual-direction review batch, with preview, alternatives, rationale and room for human comments. Obtain the creator's target/composition choice before scene construction; this is one meaningful visual gate, not approval for every experiment or ledger row.
+3. **BUILD SCENE:** Choose 2.5D, true 3D or hybrid to implement only the selected concept. Reuse validated assets; build only necessary gaps. Batch previews, inspect actual images/encoded motion against the target, and progress to polish only when composition works. Render completion or geometry checks never establish visual acceptance.
+
+### Efficient iteration and review
+
+Use short autonomous internal loops; do not commit or update Notion for each tiny preview. Before a loop, record the target, acceptance criteria and time/cost allowance. Default maximum is **three cheap composition attempts per method, or the stated time/cost allowance, whichever comes first**. If the target still fails, **SWITCH METHOD** (for example procedural street → layered matte/projection), document the failure and compare genuinely different alternatives. Do not reset the retry count by renaming a patch or continue perpetual ADJUST. A revised target requiring a creator choice returns as one consolidated batch; low-risk method exploration within existing boundaries is autonomous.
+
+Freeze/reuse successful components. Checkpoint at real milestones: selected target, accepted scene preview, rough cut and closeout. Record active human time separately from agent effort, build/render/encoding time, cash cost and rework; mark unmeasured values unknown, not zero.
+
+Batch important human choices infrequently through [Human Review Workflow](../docs/HUMAN-REVIEW-WORKFLOW.md). Use individual claim/asset IDs as separate queue rows only for a concrete material risk requiring its own decision; retain all IDs and evidence in ledgers and batch references. No fresh permission for routine reversible rendering, camera, lighting, kitbashing or non-factual composition changes. Read both Human Comments and page discussions before resuming. Final historical/editorial script review, sensitive foreground interpretations, publication, purchases/subscriptions and irreversible actions retain explicit human authority. This approved strategy itself needs no new approval gate.
+
+### Prototype B evidence and transition
+
+S02 v4–v7 shows that repeated procedural patching underperformed the intended visual quality despite technical passes; see the [v5 comparison](../episodes/prototypes/prototype-b-indus/CP025-VISUAL-BLOCKOUT-V5-2026-11-01.md), [v6 report](../episodes/prototypes/prototype-b-indus/CP025-V6-REPORT-2026-11-07.md) and [v7 report](../episodes/prototypes/prototype-b-indus/CP025-V7-REPORT-2026-11-07.md). This supports a workflow/method change, not an unsupported conclusion about model capability. S02 street is a strong 2.5D candidate: prepare targets and alternatives, not another default v8 geometry patch.
+
+S04 drainage reveal demonstrates value-added true 3D: retain its useful cutaway and covered opening, with the documented sump-edge seam still unresolved. It does not validate hydraulic performance, historical cover movement, unbriefed comprehension or final pacing. Freeze/reuse good work and preserve prior outputs. Existing claim/shot/specification approvals and holds remain unchanged; strategy approval is not final visual acceptance.
+
 ### Class A — maps, geology, explanatory graphics
 
 Preferred tools:
@@ -248,7 +281,7 @@ AI must not invent plate geometry, historical borders, map labels, or dates.
 
 ### Class B — historical environments
 
-Initial approach:
+Default to hybrid 2.5D under the mandatory workflow above. Selective geometry is a tool, not the starting assumption. Within the chosen composition:
 
 - verify asset availability before assuming suitable South Asian packs exist;
 - adapt validated reusable assets into modular low-detail reconstruction; custom-build only missing or unsuitable elements;
@@ -258,7 +291,7 @@ Initial approach:
 - matte/illustrative backgrounds where useful;
 - selective hero assets rather than complete photoreal cities.
 
-Fallback: if suitable packs do not exist, reduce geometric detail and lean into stylized reconstruction rather than buying endless cloud generations or hand-building entire cities.
+If suitable packs do not exist, explore licensed imagery, illustrated reconstruction, matte painting and layered projection before custom geometry. Street and establishing shots do not inherently require a complete Blender city.
 
 ### Class C — humans and action
 
@@ -296,7 +329,7 @@ If it fails, simplify geometry/materials or use more Eevee before considering ha
 
 ### Prototype B — representative production test
 
-Approximately 90 seconds to 3 minutes of an Indus / Harappan micro-story, consistent with the current Prototype B recommendation. Start with an asset search and license/historical-fit audit, then adapt a minimal scene before committing to custom geometry. Use agent-first execution under section 8, with human editorial checkpoints.
+Approximately 90 seconds to 3 minutes of an Indus / Harappan micro-story, consistent with the current Prototype B recommendation. Start with source/asset licensing and historical-fit checks, then follow VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE; do not begin geometry before target approval. Use agent-first execution under section 8, with human editorial checkpoints.
 
 Must test a meaningful combination of:
 
@@ -456,7 +489,7 @@ Notion is the project-management layer for tasks, topic pipeline, audience resea
 
 ## 19. Immediate sequence
 
-1. Complete Milestone 0 audience/platform research.
+1. Use completed Milestone 0 audience research; close remaining platform eligibility checks and reopen research only for specific decisions.
 2. Run Prototype A: 20–30 second GPlates/Blender “Before India Existed” smoke test.
 3. Produce Prototype B: 90-second to 3-minute historical mini-documentary based on one of the stronger launch candidates.
 4. Measure actual time, cost, visual difficulty, and rework.

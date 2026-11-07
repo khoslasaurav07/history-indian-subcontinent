@@ -111,3 +111,23 @@ Use this file for consequential decisions that future revisions or AI reviewers 
 **Revisit when:** Measured supervision/rework outweighs time saved, or repeated proven workflow bottlenecks justify narrowly scoped automation.
 
 **Infrastructure clarification:** The creator is open to small n8n workflows and similar targeted infrastructure updates for concrete production needs. Keep pilots narrow, reviewable, and reversible; measure setup, maintenance, and supervision cost against benefit. The deferral of large systems remains in force.
+
+---
+
+## 2026-11-07 — Hybrid 2.5D default, targets before scenes, creative autonomy and batched review
+
+**Status:** Approved for v2.4 by the creator's explicit strategic directive; no new approval gate.
+
+**Category:** Strategy / Production / Governance
+
+**Decision:** Default cinematic environments/atmosphere to hybrid 2.5D; use true 3D for demonstrable spatial/explanatory advantage and aha movement. Mandate VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE: source-grounded and cinematic references kept distinct, 2–3 alternatives, one consolidated target/composition review, then implement only the selected concept. Permit reversible creative rebuilds and technical choices autonomously; enforce source authenticity, rights, evidence/interpretation/atmosphere distinctions and AI provenance.
+
+**Approval change:** Supersede the 2026-11-01 blanket separate-row requirement with risk-based batching. Preserve underlying IDs, creator comments and existing queue statuses; separate items only for material risks requiring independent decisions. Retain historical/editorial final-script review, sensitive foreground interpretation, publication, purchases/subscriptions and irreversible-action approval. Read both comment surfaces before resuming.
+
+**Efficiency rule:** Cheap side-by-side exploration first; at most three attempts per method or the recorded time/cost allowance, whichever comes first, then SWITCH METHOD if failing. No endless ADJUST or relabeled retry reset. Reuse good work and checkpoint meaningful milestones with measured human/agent/render/cash/rework cost.
+
+**Rationale / trigger:** Creator requested 2.5D with selective 3D, visual targets before composition before building, more creative autonomy without hallucination, and fewer interruptions. Prototype B S02 v4–v7 repeatedly passed technical checks without meeting composition quality; S04's drainage cutaway demonstrates a useful true-3D exception. Reports support changing method, not attributing failure to a particular model.
+
+**Operational effect:** S02 next stage is visual-target exploration, likely 2.5D; do not launch another default v8 patch. Preserve S04 reveal and its unresolved seam/caveats. Existing approvals/holds and shot IDs are unchanged. Preserve reuse-first, agent-first, evidence-led rigor, independent Episode 1 selection, Windows/RTX 5060 8 GB, existing budget caps and measured cadence. Reconcile completed Milestone 0 research without locking its provisional leader as Episode 1.
+
+**Revisit when:** Measured shot quality, comprehension and total production cost demonstrate that a different technique better serves a shot; changing the project-wide default again requires explicit creator direction.
