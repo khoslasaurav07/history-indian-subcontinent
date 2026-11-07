@@ -2,6 +2,16 @@
 
 This file records material strategy revisions. Smaller wording and implementation edits should normally remain visible through Git commit history without creating a new strategy version.
 
+## v2.5 — 2026-11-07
+
+Current approved project-wide refinement, explicitly directed by the creator. Supersedes v2.4's *2.5D-default / limited AI-motion role* without reversing its target-first, evidence, autonomy or batched-review principles.
+
+1. Promote **AI-composed full motion/video** alongside Blender-built 3D, 2.5D and original cleared media as first-class finished footage; AI video may lead whole shots, not just serve as atmospheric accents.
+2. Explicitly authorize **AI + Blender compositing within a shot**: generated matte/scene plates combined with Blender-controlled geometry, camera/parallax, maps, objects, cutaways, lighting or graphics; choose method per shot, not fixed channel quota.
+3. Keep **VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE/SHOT**. Agent tests cheap visual/motion alternatives and selects method based on final cinematic quality, historical defensibility, editability/reproducibility, speed and total cost.
+4. Strengthen full-clip temporal/historical QA, AI provenance (model/tool, inputs, prompts where available, rights), output labeling, and measurement of rejected generations, human supervision and per-accepted-second cost.
+5. Retain reuse-first assets, RTX 5060 8 GB workstation, existing budget/cadence, sensitive/editorial/purchase/publication gates, risk-based batched review, all previous outputs and approved historical claims. No new scene construction is authorized merely by changing the strategy.
+
 ## v2.4 — 2026-11-07
 
 Current approved strategy. Implements the creator's approved project-wide change.
