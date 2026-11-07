@@ -59,3 +59,7 @@ Counts are potentially stale search-index snapshots, not live API measurements. 
 **Application:** center the next 20–30-second test on an inhabited street and a motivated discovery of drainage, using Pompeii as the main production reference. Keep controlled Blender cutaways. Preserve the existing evidence-led Indus micro-story; do not import disaster framing, Roman/Persian mechanisms, invented dialogue, costumes or unsupported water connections from these references. Each apparent causal connection must remain supported by C004. The earlier quality bar remains in force.
 
 Ancient editions' Indus video has dated API performance evidence but creator AI disclosure was not verified, so it is excluded from this strict AI subset. Odd Compass is retained as a non-AI spatial reference. No new subscription, render, generated image/video or copied media was produced by this research pass.
+
+## Latest method preference
+
+Creator explicitly directs AI-first execution with Blender only when genuinely necessary or when it saves overall effort/tokens. This supersedes the brief's implied mandatory controlled-Blender component. Existing footage may be reused if it earns its place; do not rerender for tool completeness. See AI-FIRST-MOTION-TEST-V7-2026-11-07.md for the prepared motion test and verified provider-connection dependency. Token savings are not yet measured.
