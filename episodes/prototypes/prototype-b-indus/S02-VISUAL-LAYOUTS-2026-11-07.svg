@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 660" width="1800" height="660" role="img" aria-label="Prototype B S02 visual direction comparison of three composition layouts">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9cabb2"/><stop offset="1" stop-color="#e9c49d"/></linearGradient>
+<linearGradient id="earth" x2="0" y2="1"><stop stop-color="#bb845d"/><stop offset="1" stop-color="#604330"/></linearGradient>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#d19a72"/><stop offset="1" stop-color="#8e5b3e"/></linearGradient>
+</defs>
+<rect width="1800" height="660" fill="#101a29"/>
+<text x="36" y="40" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#f4e6d5">Prototype B — S02 composition alternatives</text>
+<text x="36" y="65" font-family="Arial,sans-serif" font-size="15" fill="#bac6d0">Screen-space sketches only · not archaeology or finished AI imagery · choose one target before 2.5D construction</text>
+<g transform="translate(18 92)">
+  <rect width="568" height="536" rx="17" fill="#202d3b" stroke="#8bb5a9" stroke-width="3"/>
+  <text x="22" y="34" fill="#ecf6ec" font-family="Arial" font-size="22" font-weight="bold">A · Right-turn reveal</text>
+  <text x="22" y="57" fill="#9fe0c2" font-family="Arial" font-size="15">Preferred: hide continuation behind corner</text>
+  <g transform="translate(18 75)">
+    <rect width="532" height="353" fill="url(#sky)"/>
+    <polygon points="0,353 530,353 357,202 214,205" fill="url(#earth)"/>
+    <polygon points="0,0 196,0 240,195 125,353 0,353" fill="url(#wall)"/>
+    <polygon points="532,0 350,0 336,210 532,353" fill="#a3704d"/>
+    <polygon points="190,72 257,60 254,205 240,200" fill="#ae7951"/>
+    <polygon points="345,70 394,83 392,186 336,207" fill="#b7815d"/>
+    <polygon points="335,205 475,160 532,194 532,353 424,267" fill="#815338"/>
+    <polygon points="355,204 475,160 508,172 410,255" fill="#dfb484"/>
+    <path d="M 218 353 Q 264 271 345 225 L 410 255" fill="none" stroke="#ffe4a9" stroke-width="4" opacity=".75"/>
+    <path d="M 387 268 Q 435 238 474 215" fill="none" stroke="#9de4c2" stroke-width="5" stroke-dasharray="13 10"/>
+    <text x="343" y="291" font-size="17" font-family="Arial" font-weight="bold" fill="#e9ffe9">OPEN TURN</text>
+    <text x="14" y="328" font-family="Arial" font-size="14" fill="#fff3d6">Near occluder</text>
+  </g>
+  <text x="22" y="458" fill="#e9dfd1" font-family="Arial" font-size="16">Near masonry → facades → corner → distance</text>
+  <text x="22" y="483" fill="#cbd4db" font-family="Arial" font-size="14">Camera: slight truck + push · low complexity</text>
+</g>
+<g transform="translate(616 92)">
+  <rect width="568" height="536" rx="17" fill="#202d3b" stroke="#617284" stroke-width="2"/>
+  <text x="22" y="34" fill="#f0e8dd" font-family="Arial" font-size="22" font-weight="bold">B · Oblique cross-street</text>
+  <text x="22" y="57" fill="#c5d0da" font-family="Arial" font-size="15">Crossing lines imply larger urban fabric</text>
+  <g transform="translate(18 75)">
+    <rect width="532" height="353" fill="url(#sky)"/>
+    <polygon points="0,353 532,353 390,202 140,205" fill="#a77753"/>
+    <polygon points="0,0 188,0 176,216 0,272" fill="#b8805b"/>
+    <polygon points="532,0 380,0 382,213 532,280" fill="#986642"/>
+    <polygon points="173,215 243,139 294,139 365,210" fill="#cf9970"/>
+    <polygon points="243,139 294,139 290,210 237,210" fill="#8c5c42"/>
+    <path d="M 0 282 L 532 272" stroke="#f3d5a2" stroke-width="39" opacity=".5"/>
+    <path d="M 65 308 L 460 308" stroke="#68452f" stroke-width="7" opacity=".5"/>
+    <polygon points="205,150 231,134 240,237 203,259" fill="#d8a97a"/>
+    <path d="M 270 348 Q 286 274 279 205" stroke="#a6f2d2" stroke-dasharray="13 10" stroke-width="5" fill="none"/>
+    <text x="293" y="255" font-family="Arial" font-weight="bold" font-size="16" fill="#fcf1e6">CROSSING</text>
+  </g>
+  <text x="22" y="458" fill="#e9dfd1" font-family="Arial" font-size="16">Foreground corner → crossing → distant lane</text>
+  <text x="22" y="483" fill="#cbd4db" font-family="Arial" font-size="14">Camera: lateral reveal · moderate seam risk</text>
+</g>
+<g transform="translate(1214 92)">
+  <rect width="568" height="536" rx="17" fill="#202d3b" stroke="#617284" stroke-width="2"/>
+  <text x="22" y="34" fill="#f0e8dd" font-family="Arial" font-size="22" font-weight="bold">C · Threshold-to-lane</text>
+  <text x="22" y="57" fill="#c5d0da" font-family="Arial" font-size="15">Shadow-to-light reveals settlement</text>
+  <g transform="translate(18 75)">
+    <rect width="532" height="353" fill="url(#sky)"/>
+    <polygon points="82,353 455,353 348,195 181,195" fill="url(#earth)"/>
+    <polygon points="0,0 155,0 187,353 0,353" fill="#6b4938"/>
+    <polygon points="532,0 393,0 361,353 532,353" fill="#543b30"/>
+    <polygon points="0,0 532,0 419,91 121,91" fill="#785342"/>
+    <polygon points="160,90 250,77 247,196 178,202" fill="#b88460"/>
+    <polygon points="284,76 393,93 362,209 289,198" fill="#a36e48"/>
+    <polygon points="240,145 300,145 306,208 228,208" fill="#7d563a"/>
+    <polygon points="187,203 343,201 440,353 82,353" fill="#bb8d66"/>
+    <path d="M 265 353 Q 268 271 268 198" stroke="#9de4c2" stroke-width="5" stroke-dasharray="13 10" fill="none"/>
+    <text x="14" y="328" font-family="Arial" font-size="14" fill="#fff3d6">Shaded threshold</text>
+  </g>
+  <text x="22" y="458" fill="#e9dfd1" font-family="Arial" font-size="16">Heavy interior frame → public lane → skyline</text>
+  <text x="22" y="483" fill="#cbd4db" font-family="Arial" font-size="14">Camera: slide into light · more factual caution</text>
+</g>
+</svg>
