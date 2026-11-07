@@ -1,0 +1,66 @@
+{
+  "classification": "ADJUST",
+  "source_blend": "D:\\history-indian-subcontinent\\production\\generated\\blender\\prototypeB_indus_visual_blockout_v5.blend",
+  "source_sha256": "e9ae6a2b7863f41b007537c8f7e3aa98dd435e6b2bb361492f3364b0993f30ff",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "render_engine": "BLENDER_EEVEE",
+  "still_seconds": {
+    "S02": 17.919794400000683,
+    "S04": 1.0184038000006694
+  },
+  "reveal": {
+    "duration_seconds": 5,
+    "preview_size": [
+      1280,
+      720
+    ],
+    "sample_fps": 12,
+    "output_fps": 24,
+    "audio": false,
+    "technique": "six sequential cover visibility switches plus existing sump front-wall cutaway",
+    "render_seconds": 33.929307499998686,
+    "frame_count": 60
+  },
+  "asset_cost_usd": 0,
+  "creator_time": "unmeasured",
+  "peak_vram": "unmeasured",
+  "visual_checks_required": [
+    "S02 lane continues beyond offset return",
+    "S02 near/mid/far hierarchy and subordinate human",
+    "S04 platform-outlet-street drain-sump immediately clear",
+    "S04 covered continuation dominates",
+    "S04 reveal explains hidden infrastructure without implying moving slabs",
+    "No additional custom historical geometry needed to prove method"
+  ],
+  "technical_checks": {
+    "source_preserved": true,
+    "covers_present_at_start": true,
+    "opening_exposed_at_end": true,
+    "majority_run_covered_at_end": true,
+    "human_in_frame": true,
+    "1080p_stills": true
+  },
+  "ok": true,
+  "covered_fraction_end": 0.7188571478639331,
+  "human_screen_xy": [
+    0.4179421365261078,
+    0.4775141179561615
+  ],
+  "errors": [],
+  "total_build_render_save_seconds": 53.49023870000019,
+  "visual_review": {
+    "date": "2026-11-07 America/Chicago",
+    "method": "Inspected final stills, v5/v6 comparisons and sampled reveal transition frames/contact sheet; verified encoded video metadata. No audience test.",
+    "S02": "Facade repetition reduced and depth retained; offset far wall still reads as a terminal set wall. Existing return/camera adjustment remains necessary.",
+    "S04": "Platform-outlet-channel-sump more legible, sump bottom enlarged in frame. Oversized temporary sump covers weaken normal-looking opening; settling function not self-explanatory without editorial guidance.",
+    "reveal": "Viable cheap progressive cutaway: covered hold, six cover switches, sump front slice, exposed hold. No physical slab-motion or water-flow claim.",
+    "strict_pass": "Not met: remaining composition and cover-readability defects are bounded; full lookdev not started.",
+    "creator_approvals": "Unchanged",
+    "saved_scene_reopen": "Active S04 scene confirmed visible covers: frame 1=6, 31=5, 71=0, 120=0; six packed images; 1920x1080 and 24 fps",
+    "video": "H264, 1280x720, 120 frames at 24 fps, 5.000 seconds, no audio. 60 rendered frames sampled at 12 fps."
+  }
+}

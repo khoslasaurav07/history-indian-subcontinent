@@ -1,0 +1,37 @@
+[
+  {
+    "path": "production/scripts/blender/build_prototypeB_indus_visual_blockout_v6.py",
+    "bytes": 9563,
+    "sha256": "924154D401EF1859E690665A89B6EA85EFEFA9983CF9954D1BD9DF7A6296CC3E"
+  },
+  {
+    "path": "production/scripts/blender/run_prototypeB_visual_blockout_v6.ps1",
+    "bytes": 1104,
+    "sha256": "AB97F6DA3F1169DAC25495B9A4535E690C6B0CCC5DD6A1150EE645A892AC819F"
+  },
+  {
+    "path": "production/generated/blender/prototypeB_indus_visual_blockout_v6.blend",
+    "bytes": 11799592,
+    "sha256": "E85CF0A3F758E7E6F722027EAEAC32456DED611726E1C26EB1CE190366CA77DC"
+  },
+  {
+    "path": "production/generated/blender/prototypeB_indus_visual_blockout_v6.validation.json",
+    "bytes": 1768,
+    "sha256": "7C56D8ACB7394C2AD9A9BDD7D9D575C699DB8E75C89E21E7722ABB33B743BC65"
+  },
+  {
+    "path": "production/generated/validation/prototypeB_indus_visual_blockout_v6/prototypeB_S02_visual_blockout_v6.png",
+    "bytes": 2065294,
+    "sha256": "ACED2960C133BC900FA89587AD83ED00723D725CB89257296F914C62FDA99BD6"
+  },
+  {
+    "path": "production/generated/validation/prototypeB_indus_visual_blockout_v6/prototypeB_S04_visual_blockout_v6.png",
+    "bytes": 2730754,
+    "sha256": "0F8A42E025788A6E382D6B9659F9D31FCBE1FC3EEF40015DE19A448F787D6B60"
+  },
+  {
+    "path": "production/generated/validation/prototypeB_indus_visual_blockout_v6/prototypeB_S04_reveal_v6.mp4",
+    "bytes": 208014,
+    "sha256": "69FE8543E7BAFDA12DA2FE0B1DE6E9667E932B1B5A54F9F73FE80421252CB96C"
+  }
+]
