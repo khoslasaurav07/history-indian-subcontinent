@@ -40,14 +40,14 @@ Any AI assistant working on this repository should orient itself from the reposi
 
 ## Current strategic constraints
 
-- Reuse-first production and agent-first execution under strategy v2.4. Search and validate existing licensed/open-source assets, adapt/kitbash, then custom-build only for gaps; maintain the asset ledger.
+- Reuse-first production and agent-first execution under strategy v2.5. Search and validate existing licensed/open-source assets, adapt/kitbash, then custom-build only for gaps; maintain the asset ledger.
 - Human-directed, lightweight workflow; maximize existing agents/computer-use for repetitive execution, but do not build heavy orchestration, custom backend, large n8n, or multi-agent infrastructure before the workflow is proven.
 - Public upload order does not need to follow historical chronology.
 - `Before India Existed` is the geological technical prototype / possible later prologue, not committed public Episode 1.
 - Milestone 0 audience research is complete; East India Company remains the provisional launch leader, not a locked public Episode 1. Production validation and final development review still govern the launch decision.
 - Separate **Audience Opportunity** from **Production & Editorial Difficulty** when evaluating launch topics.
 - Use the local Windows 11 workstation and RTX 5060 8 GB VRAM as a hard production constraint.
-- Prefer GPlates/pyGPlates for geological reconstruction, Blender for 3D/maps, and selective cloud AI media rather than assuming local large generative video.
+- Prefer GPlates/pyGPlates for scientific plate motion; use **AI-generated video, AI imagery, 2.5D, Blender 3D and mixed AI+Blender composites as equally available shot-production options**. Select based on visual target, historical accuracy, quality, total time and cash. Cloud AI video can lead full sequences; do not assume local large generative video is practical.
 - English is primary; Hindi is an adaptation/audio workflow where platform eligibility and production economics make it practical.
 - Human approval remains required for historical/editorial judgments, sensitive depictions, final scripts, publication, and irreversible or consequential decisions.
 
@@ -60,14 +60,15 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Treat disputed borders, religiously/politically sensitive material, and living-memory events with additional review.
 - Re-check current YouTube policy and feature availability when publication decisions depend on them.
 
-## Approved v2.4 visual workflow and agent autonomy
+## Approved v2.5 mixed-media workflow and v2.4 target-first autonomy
 
-- Default to hybrid 2.5D environments/atmosphere (layered imagery, depth, projection, parallax, cutouts and matte painting). Select true 3D for spatial interaction, engineering, changing perspective or explanatory aha movement/cutaways. Do not assume a complete Blender city for a street shot.
-- Mandatory order: **VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE**. Prepare source-grounded references separately from cinematic references, 2–3 genuinely different concepts, a quality bar and uncertainty notes. Compare cheap frames/animatics; secure one consolidated target/composition choice before procedural geometry. Build only the selected concept, batch previews, then polish.
-- Freedom in composition, strictness in claims: agents may rebuild/rearrange reversible compositions and change methods without fresh permission. No unsupported period buildings, ornaments, costumes, inscriptions or political/religious claims. Verify sources/licenses; distinguish evidence, interpretation and atmosphere; label AI reconstruction as interpretation and retain provenance.
+- **Project-wide mixed media:** AI-composed full-motion video, generated stills/image-to-video, Blender 3D/animation, 2.5D depth/parallax, cleared real media and editorial compositing are all first-class. AI-generated footage can be the main shot; Blender can be the main shot; use AI-generated environments plus Blender objects, maps, cutaways and compositing in the same shot. No fixed AI/Blender ratio or blanket 2.5D requirement. Choose only after defining the visual target and composition.
+- Blender remains preferred where *actual* spatial control, repeatable engineering, geography/data, multi-angle perspective or aha movement matters; generated video can carry atmospheric environments or stylized action if full-motion historical/visual QA passes. Do not build an entire Blender city by default for street shots; do not force AI motion into shots that need precise physical or factual control.
+- Mandatory order: **VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE/SHOT**. Prepare source-grounded references separately from cinematic references, 2–3 genuinely different concepts, a quality bar and uncertainty notes. Compare cheap frames/animatics; secure one consolidated target/composition choice before procedural geometry. Build only the selected concept, batch previews, then polish.
+- Freedom in composition, strictness in claims: agents may rebuild/rearrange reversible compositions, switch between generative video/Blender/2.5D and combine methods without fresh permission. No unsupported period buildings, ornaments, costumes, inscriptions or political/religious claims. Verify sources/licenses; distinguish evidence, interpretation and atmosphere; label AI reconstruction as interpretation. **Review entire AI video clips**, not just first/last frames, for hallucinated objects/actions, temporal identity drift, invented mechanisms, morphing, and visual discontinuity. Keep source, licensing, AI model/provider, prompt/specification, input rights, generation IDs when available, edits and disclosure provenance.
 - No approvals for every render, camera/light change, kitbash or ledger row. Retain final historical/editorial script review, sensitive foreground interpretation, publication, purchase/subscription and irreversible-action gates. Read Human Comments AND page discussions before resuming. Already approved strategic changes require implementation, not reapproval.
-- Explore cheaply side by side. Maximum three cheap attempts per method or the recorded time/cost allowance, whichever comes first; if unsuccessful, SWITCH METHOD rather than another ADJUST patch or reset count. Preserve all files, freeze useful results, checkpoint Git/Notion only at real milestones, and measure human time, agent effort, render cost and rework (unknown is not zero).
-- Prototype B: S02 v4–v7 is evidence to switch from procedural patching toward 2.5D target exploration; retain S04 true-3D drainage reveal value and documented caveats. No automatic v8 scene build. Preserve all approved shot/claim/specification IDs and holds. See strategy section 9 and the execution-plan transition.
+- Explore cheap keyframes and motion tests side by side. Maximum three cheap attempts per method or the recorded time/cost allowance, whichever comes first; if unsuccessful, SWITCH METHOD rather than another ADJUST patch or reset count. Preserve all files, freeze useful results, checkpoint Git/Notion only at real milestones, and measure human time, agent effort, media-generation spend, failed generations, render/encoding cost and rework (unknown is not zero).
+- Prototype B: S02 v4–v7 is evidence to switch from procedural patching toward **AI-video, 2.5D and/or mixed-media target exploration**; retain S04 true-3D drainage reveal value and documented caveats. Do not mandate AI or Blender for either shot until the target/motion test wins. No automatic v8 scene build. Preserve all approved shot/claim/specification IDs and holds. See strategy section 9 and the execution-plan transition.
 
 ## Production rules
 
