@@ -1,8 +1,8 @@
 # Prototype B — S02 hybrid visual-target shortlist
 
 **Date:** 2026-11-07  
-**Strategy:** v2.4 — VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE  
-**Status:** Visual exploration complete enough for **one consolidated composition review**; no scene-construction approval or 2.5D motion validation claimed.  
+**Strategy:** v2.5 — project-wide AI video + Blender + 2.5D mixed media; VISUAL TARGETS → PICK COMPOSITION → BUILD SCENE/SHOT  
+**Status:** Notion item `S02-VT-01` now shows **Approved** with no alternate choice in Human Comments or page discussions; under the recorded decision rule, this approves recommended **A (right-turn street reveal)** as the composition only. It does **not** lock 2.5D as the medium, approve any historically specific generated details, or constitute scene/motion validation.  
 **Scope:** S02 only. Retain S04 v7 explanatory 3D drainage reveal, with a known small sump/earth seam needing technical closure. This is not another v8 procedural-facade patch.
 
 ## Why change method
@@ -31,21 +31,26 @@ These three alternatives describe distinct camera/foreground/vanishing-point cho
 | **S02-VT-B** | **Oblique intersection:** foreground corner across lower-left; a transverse lane crosses the frame; an offset narrow lane recedes from intersection | Truck behind corner to reveal crossing, with 3–4 stable depth planes | Strong city-grid context without fake sprawling city | **Medium:** more distinct geometry/surface seams to handle | Alternate |
 | **S02-VT-C** | **Courtyard/threshold-to-lane:** an unlabelled residential opening frames a public lane beyond; camera drifts sideways from deep foreground shadow | Heavy foreground occluder ≫ threshold/wall ≫ lane ≫ distance | Strong cinematic parallax and a visible “entering the city” moment | **Medium–high:** foreground doorway/courtyard depiction may require extra documented context; do not invent exact historical interior | Alternate |
 
-## Provisional 2.5D technical brief for S02-VT-A — only after creator selection
+## Execution methods for approved S02-VT-A composition — choose by test, not ideology
 
-1. Reconstruct the approved composition from historically restrained source-grounded imagery. Do **not** paste the concept art into final production without evaluating provenance, rights, obvious fictional details and suitability.
-2. Plan at least four separable image/depth layers: foreground left occluding masonry; midground residential facades and lane; corner/return and farther walls; sky/atmosphere. If a single generated image is used, first produce coherent inpainting/backfills for revealed edges.
-3. Camera: human eye-height feeling, low-parallax push/truck 4–6 seconds, no implausible large orbit. Test for cardboard layers, stretched perspective, halos, and depth discontinuities with actual moving-frame inspection.
-4. Link S02 visually to S04 using compatible palette/sun direction and an editorial cut (not forced 3D spatial continuity across different reconstructions). S04's covers reveal is explanatory, **not** ancient moving infrastructure; leave the v7 scene frozen until the technical seam fix.
-5. Validate 1080p still + 720p exploratory 4–6s motion, then a short S02→S04 assembly. Do not polish S03/S05, full narration or human animation at this gate.
-6. Performance/budget: reuse existing approved assets where appropriate; $0 new purchases; keep under 8GB VRAM; three cheap tries per method or switch. Measure actual agent/human effort separately from render time.
+S02-VT-A **composition is approved**, but the production medium is **not locked**. New strategy v2.5 treats AI-generated full motion, layered 2.5D, Blender-built shots and AI+Blender composites as first-class methods. An agent may run cheap comparative tests autonomously:
+
+1. **AI image-to-video:** Use the selected cinematic still as a constrained target reference (verify rights and historical details first); generate a 4–6 second restrained camera/drift clip. Review every frame for changing bricks, phantom objects, altered architecture, impossible bends and temporal seams.
+2. **Layered 2.5D:** Split near-wall masonry, middle architecture, bend/return, distant depth and sky; inpaint reveal holes and use a small lateral push/truck. Watch for stretched perspective, cardboard motion and edge halos.
+3. **AI + Blender composite:** Use the AI environment as a matte/background motion plate and add Blender-controlled foreground cutouts/objects, camera correction, lighting or a transition element only if this improves consistency or explanatory value. Do not force a full city build.
+
+Choose the method with the strongest **accepted movement per total generation/modeling/rework time and cost**. No fixed ratio and no automatic v8 procedural patch. A true 3D method may be selected if it actually wins on accuracy, quality and cost.
+
+Link S02 visually to the existing S04 true-3D drainage reveal using palette, sun direction and an editorial cut; S04 is an explanatory reconstruction, not historical moving infrastructure. Ensure camera motion is compatible with selected composition and do not imply exact site-wide continuity.
+
+Validate a 1080p keyframe, cheap encoded 4–6 second motion sample, and brief S02→S04 cut. Generated images and videos are **interpretations, not archaeological evidence**; no invented Harappan script, unsupported costume, named monument, or hydraulics. Retain generator/provider/model, prompts/input rights, IDs when available, layer/project assets, and full-clip historical/temporal QA. Preserve previous files; no new purchases without approval. Per-method three-try/stop rule remains.
 
 ## Consolidated creator choice and gate
 
-**One** Notion Human Review Queue item: `S02-VT-01` (Visual Direction). Creator chooses A, B, C, or comments on changes. Recommendation A. This is a meaningful composition gate required by approved v2.4, not another per-object approval request. Routine technical rendering, camera placement, masking and material adjustments need no separate approvals once the target is chosen.
+**One** Notion Human Review Queue item: `S02-VT-01` (Visual Direction), now **Approved**. No B/C selection appeared in Human Comments or page discussions, so the row's recorded approval rule selects **A**. This clears the composition gate only; v2.5 empowers agents to evaluate AI video, Blender-composed shots, 2.5D and hybrids as reversible production methods without more approvals. Historic/rights/purchase/final-script/publication gates still apply.
 
-**Do not claim:** 2.5D scene built, motion tested, concept image historically approved, final script approved, or S02 visual GO. Those all remain future milestones.
+**Do not claim:** AI video or 2.5D scene built, motion tested, concept image historically approved, final script approved, or S02 visual GO. Those all remain future milestones.
 
 ## Current execution limitation
 
-The Windows workstation handoff was declined in this conversation. Canonical text planning and comparison were done through the connected GitHub/Notion services; the local Blender/2.5D scene and S02→S04 preview **were not run** here. Preserve existing v1–v7 outputs.
+The Windows workstation handoff was declined in this conversation. Canonical text planning and comparison were done through the connected GitHub/Notion services; the local Blender/AI-video/2.5D scene and S02→S04 preview **were not run** here. Preserve existing v1–v7 outputs.
