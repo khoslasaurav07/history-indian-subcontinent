@@ -1,0 +1,168 @@
+{
+  "version": "0.1",
+  "episode": "prototype-b-indus",
+  "source_commit": "05bc897051cf36b8d5c3adb54eeadb48c290456d",
+  "scope": "Planning-only dry run: CP03 v6 S01–S04, 79.67-second excerpt; V9 is a separate 22-second editorial candidate. No new media or approvals.",
+  "stage": "planning",
+  "duration_s": 79.67,
+  "budget": {
+    "authorized_new_spend_usd": 0,
+    "proposed_new_spend_usd": 0
+  },
+  "approvals": [
+    {
+      "id": "PB-CP03",
+      "scope": "124.75-second rough cut and draft narration only; prior report records Approved; blocking checkbox and discussion completeness unresolved",
+      "status": "reported_approved_not_reverified"
+    },
+    {
+      "id": "PB-CINEMATIC-V9",
+      "scope": "22-second edit pacing, exact-word listening and viewpoint review",
+      "status": "needs_review_unverified"
+    },
+    {
+      "id": "C004",
+      "scope": "representative drainage chain, not intact excavated network",
+      "status": "reported_approved_not_reverified"
+    },
+    {
+      "id": "C009",
+      "scope": "coordination only; omit rulers/government",
+      "status": "reported_approved_not_reverified"
+    }
+  ],
+  "held_assets": [
+    "A009",
+    "A010",
+    "A013"
+  ],
+  "continuity": {
+    "visual_grammar": "evidence → labeled reconstruction → analytical reveal",
+    "period": "Mature Harappan context; do not imply exact street/day",
+    "palette": "proposed warm clay/brick, restrained dust, matched grade; not approved target",
+    "anchors": "street/well/brick module; preserve deliberate analytical cut where geometry mismatch",
+    "audio": "English review narration; Hindi timing unmeasured, exact Flow voice words not confirmed",
+    "references": [
+      "SHOT-REQUIREMENTS.md",
+      "CP03-STORY-V6-SCRIPT-2026-11-07.md",
+      "CP03-STORY-V6-HINDI-TIMING-2026-11-07.md",
+      "DIRECTOR-V9-REVIEW-2026-11-25.md"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_s": 0,
+      "end_s": 12,
+      "beat": "Establish curiosity and evidence-first promise",
+      "claims": [
+        "C001",
+        "C005"
+      ],
+      "assets": [],
+      "evidence_class": "direct evidence",
+      "visual_target": "Evidence board/actual ruins → street match; no falsely authentic reconstruction",
+      "camera": "Measured slow push, match directional motion",
+      "transition": "Match cut only if geometry and rights validated",
+      "alternatives": [
+        "Cleared ruin image with slow push",
+        "Simple evidence-board graphic"
+      ],
+      "method": "cleared evidence / motion graphics",
+      "status": "blocked",
+      "blockers": [
+        "Source-image rights not established; select cleared media before integration"
+      ],
+      "qa": "Planning only; source image unselected; prior English voice 9.97s; Hindi unmeasured.",
+      "attempt_count": null
+    },
+    {
+      "id": "S02",
+      "start_s": 12,
+      "end_s": 28.75,
+      "beat": "Enter living city; make scale tangible",
+      "claims": [
+        "C001",
+        "C007",
+        "C008"
+      ],
+      "assets": [],
+      "evidence_class": "evidence-led reconstruction",
+      "visual_target": "Restrained brick/plaster street, one distant anonymous figure; label reconstruction",
+      "camera": "Eye-level forward motion with street depth",
+      "transition": "Cut to brick detail; match palette and wall position",
+      "alternatives": [
+        "Existing native Flow street take as review candidate",
+        "Existing parallax street plate/Blender composite"
+      ],
+      "method": "reuse AI video candidate / compare 2.5D",
+      "status": "review_candidate",
+      "blockers": [
+        "Confirm current V9 review, provenance and full-motion continuity; do not extend by freezing"
+      ],
+      "qa": "V9 uses 0–6s native street; no new clip inspected here. Proposed excerpt length exceeds that take; use existing CP03 edit or plan alternate cuts, not fabricated duration. Prior English 15.33s.",
+      "attempt_count": null
+    },
+    {
+      "id": "S03",
+      "start_s": 28.75,
+      "end_s": 49.71,
+      "beat": "Reveal recurring brick proportions and coordination",
+      "claims": [
+        "C002",
+        "C009"
+      ],
+      "assets": [],
+      "evidence_class": "evidence-led reconstruction",
+      "visual_target": "Brick detail and approximate 1:2:4 schematic, no universal dimensions or rulers",
+      "camera": "Stable macro / readable graphic, restrained motion",
+      "transition": "Bridge brick material to drainage cross-section",
+      "alternatives": [
+        "Reuse CP03 brick explanation",
+        "Simple labeled diagram over existing wall"
+      ],
+      "method": "reuse Blender / motion graphics",
+      "status": "review_candidate",
+      "blockers": [
+        "Reconcile C009 review scope before final lock; Hindi timing dense"
+      ],
+      "qa": "Prior English 19.53s; no new render or media inspection.",
+      "attempt_count": null
+    },
+    {
+      "id": "S04",
+      "start_s": 49.71,
+      "end_s": 79.67,
+      "beat": "Reveal how water/drainage features relate; distinguish interpretation",
+      "claims": [
+        "C004"
+      ],
+      "assets": [],
+      "evidence_class": "evidence-led reconstruction",
+      "visual_target": "Well/platform → representative covered street drain → settling feature; analytical reveal labeled, no proven hydraulic behavior",
+      "camera": "Controlled 3D reveal; deliberate cut rather than false seamless view",
+      "transition": "End on labeled schematic; later S05 craft beat outside excerpt",
+      "alternatives": [
+        "Reuse controlled Blender cutaway and CP03 narration",
+        "Compare V9 existing well motion + analytical cut"
+      ],
+      "method": "reuse Blender / mixed AI video candidate",
+      "status": "review_candidate",
+      "blockers": [
+        "Sump-edge seam, representative-label visibility, scale discontinuity, creator review, exact audio and Hindi timing"
+      ],
+      "qa": "V9 preserves 7s reveal; prior English 28.55s; cannot stretch V9 to 29.96s without additional existing cut decisions; no new playback inspected.",
+      "attempt_count": null
+    }
+  ],
+  "metrics": {
+    "new_provider_spend_usd": 0,
+    "new_generations": 0,
+    "accepted_seconds": null,
+    "creator_minutes": null,
+    "agent_minutes": null,
+    "render_seconds": null,
+    "cost_per_accepted_second": null
+  },
+  "next_action": "Reconcile existing Notion discussions and V9 review; then inspect existing CP03/V9 media locally, compare two no-new-spend editorial variants using same excerpt, and route only material unresolved decisions through existing queue. No new generation or picture lock."
+}
