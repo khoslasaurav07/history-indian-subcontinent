@@ -126,6 +126,72 @@ class PixelQA(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.result([self.row(1,0),self.row(2,.25,"floor")])
 
+    def test_open_visible_domain_passes_with_static_occluder_and_fails_closed(self):
+        v30 = np.zeros_like(self.mask)
+        v30[:3, :] = True  # 30% of 10x10 intended target visible
+        rows = [
+            measure(
+                self.c + (self.o - self.c) * p, self.c, self.o, self.mask, v30,
+                self.meta(f, "floor"), **self.kw,
+                support_domain="open_visible", min_visible_fraction=0.25,
+            )
+            for f, p in enumerate([0, .25, .5, .75, 1], 1)
+        ]
+        self.assertTrue(all(r["coverage_complete"] for r in rows))
+        self.assertEqual(rows[0]["support_fraction"], 1.0)
+        self.assertAlmostEqual(rows[0]["visible_fraction"], 0.30)
+        self.assertEqual(self.result(rows)["status"], "NO_CANDIDATES_IN_SAMPLES")
+
+        # Fail closed when visible pixels >= min_pixels (20) but < min_visible_fraction (0.25)
+        v20 = np.zeros_like(self.mask)
+        v20[:2, :] = True
+        low_frac = measure(
+            self.c, self.c, self.o, self.mask, v20, self.meta(1, "floor"),
+            **self.kw, support_domain="open_visible", min_visible_fraction=0.25,
+        )
+        self.assertFalse(low_frac["coverage_complete"])
+        self.assertEqual(low_frac["status"], "INSUFFICIENT_VISIBLE_SURFACE")
+
+    def test_expected_occluded_honors_geometry_and_never_hides_defects(self):
+        v0 = np.zeros_like(self.mask)
+        v30 = np.zeros_like(self.mask)
+        v30[:3, :] = True
+        r1 = measure(self.o, self.c, self.o, self.mask, v0, self.meta(1, "floor"),
+                     **self.kw, support_domain="open_visible", min_visible_fraction=0.20,
+                     expected_occluded=True)
+        r2 = measure(self.o, self.c, self.o, self.mask, v0, self.meta(2, "floor"),
+                     **self.kw, support_domain="open_visible", min_visible_fraction=0.20,
+                     expected_occluded=True)
+        self.assertEqual(r1["status"], "EXPECTED_GEOMETRICALLY_OCCLUDED")
+        rows = [r1, r2] + [
+            measure(self.c + (self.o - self.c) * p, self.c, self.o, self.mask, v30,
+                    self.meta(f, "floor"), **self.kw,
+                    support_domain="open_visible", min_visible_fraction=0.20)
+            for f, p in [(3, .5), (4, .75), (5, 1.0)]
+        ]
+        res = evaluate(rows, self.policy, **self.settings, expected_occluded_frames=[1, 2])
+        self.assertEqual(res["status"], "NO_CANDIDATES_IN_SAMPLES")
+        self.assertEqual(res["expected_occluded_frames"], [1, 2])
+
+        # Fail-safe 1: missing row even inside expected_occluded_frames stays incomplete
+        missing = evaluate(rows[1:], self.policy, **self.settings, expected_occluded_frames=[1, 2])
+        self.assertEqual(missing["status"], "PARTIAL_COVERAGE_INCONCLUSIVE")
+        self.assertEqual(missing["missing_or_incomplete_frames"], [1])
+
+        # Fail-safe 2: if actually visible despite expected_occluded=True, defect MUST flag
+        visible_leak = measure(self.o, self.c, self.o, self.mask, v30, self.meta(1, "floor"),
+                               **self.kw, support_domain="open_visible", min_visible_fraction=0.20,
+                               expected_occluded=True)
+        leaked = evaluate([visible_leak] + rows[1:], self.policy, **self.settings,
+                          expected_occluded_frames=[1, 2])
+        self.assertIn("PREMATURE_REVEAL", {item["kind"] for item in leaked["findings"]})
+
+        # Pair summary skips verified occluded frames without hiding missing frames
+        brick = self.smooth()
+        pair = evaluate_pair(brick, rows, range(1, 6), max_gap=.1, expected_occluded_frames=[1, 2])
+        self.assertEqual(pair["status"], "NO_CANDIDATES_IN_SAMPLES")
+        self.assertEqual(pair["expected_occluded_frames"], [1, 2])
+
 
 if __name__ == "__main__":
     unittest.main()

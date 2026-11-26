@@ -1,0 +1,190 @@
+{
+  "increment": "2.4",
+  "date_local": "2026-11-26",
+  "branch": "qa/increment-2-4-pixel-validation",
+  "base_engineering_commit": "d47bca7023b0f3400fa90df4ca896c6408936cd0",
+  "canonical_main_commit": "4977205ca33ae5d6ed0c4134f5fde931ec4f34a6",
+  "scope_constraints": {
+    "no_production_changes": true,
+    "no_auto_merge_to_main": true,
+    "paid_api_calls": 0,
+    "audio_work": false,
+    "v11_regression_repeated": false,
+    "v11_skip_reason": "Shared qa_reveal.py, qa_scene.py, and qa_audio_periodicity.py remain byte-identical to Increment 2.2/2.3.",
+    "frozen_numeric_thresholds_preserved": true
+  },
+  "artifacts_and_hashes": {
+    "PROTOTYPE-B-PIXEL-REVEAL-V2.json": {
+      "path": "director/benchmarks/PROTOTYPE-B-PIXEL-REVEAL-V2.json",
+      "sha256": "95699abb67fdddb6fe00751fd45ca9569d493a7685dfb592afe3a262d340b2d0"
+    },
+    "QA-INCREMENT-2-4-P0D-CONTRACT-2026-11-26.json": {
+      "path": "episodes/prototypes/prototype-b-indus/QA-INCREMENT-2-4-P0D-CONTRACT-2026-11-26.json",
+      "sha256": "59426cfaa458eaaca8c91788b4a1151aea6e6be81e3dedf31669231265456f83"
+    },
+    "qa_render_reference.py": {
+      "path": "production/scripts/director/qa_render_reference.py",
+      "sha256": "e31ccd34a9e4254df5c35010e388e130da9e265e6962abc1913b007c81c2046d"
+    },
+    "qa_pixel_reveal.py": {
+      "path": "production/scripts/director/qa_pixel_reveal.py",
+      "sha256": "d1346d7bbccfd552db6b1504573bbf25fd754c68935df37078460eac7d47b6a3"
+    },
+    "qa_pixel_texture.py": {
+      "path": "production/scripts/director/qa_pixel_texture.py",
+      "sha256": "e0860edf0d53453f8026d1e5196c12981519066be82019b06bd0e717720d1523"
+    },
+    "qa_build_clean_holdout.py": {
+      "path": "production/scripts/director/qa_build_clean_holdout.py",
+      "sha256": "bf4faf8cb8a2e91d62a8c96c7cc41e4454db2c9819cf1706b5e6d942177ec2b6"
+    },
+    "test_qa_render_reference.py": {
+      "path": "production/scripts/director/test_qa_render_reference.py",
+      "sha256": "ba0ba2576cd1c4114790c8fcf03af23006a243211f68c45abf854b0c60fa14bf"
+    },
+    "test_qa_pixel_texture.py": {
+      "path": "production/scripts/director/test_qa_pixel_texture.py",
+      "sha256": "1065ae6599e5a42360e50306779a0655028fa74239ed16319277fac54b2e191f"
+    },
+    "clean_holdout_png": {
+      "path": "production/generated/validation/qa_increment_2_4_engineering_20261126/holdout/detail_open_ground_clean_holdout_v1.png",
+      "sha256": "b7dc0342376a8925470146f03d9bda2696159a9c58bb8c5c482fbd17fcfa6db1"
+    },
+    "holdout_manifest": {
+      "path": "production/generated/validation/qa_increment_2_4_engineering_20261126/holdout/holdout_manifest.json",
+      "sha256": "727fc627a39c557d3b23c51eb9070ee31352e2ef59ed2d1f7af7a842a756648d"
+    }
+  },
+  "p0c_reveal_validation": {
+    "v13_all_6_covers": {
+      "report_path": "production/generated/validation/qa_increment_2_4_engineering_20261126/reveal_v13_all6_v3/reveal_report.json",
+      "report_sha256": "47feead4082beff5368c158bed2d940d641fde46079fe250d44cd13ed18af62f",
+      "blend": "production/generated/blender/prototypeB_clean_cutaway_v8_r2_repair_preview_20261126.blend",
+      "blend_sha256": "3c5c533b915d0740c30f85ae8d96525f7ad2d3cc525b647738ea7c5340be528a",
+      "native_frames": "production/generated/validation/prototypeB_clean_cutaway_v13_20261126/frames",
+      "status": "NO_CANDIDATES_IN_SAMPLES",
+      "candidate_status": "NO_CANDIDATES_IN_SAMPLES",
+      "coverage_complete": true,
+      "exit_code": 0,
+      "total_cover_frame_observations": 148,
+      "reused_renders": 296,
+      "fresh_renders": 0,
+      "elapsed_seconds": 135.65,
+      "per_cover": {
+        "V7_explanatory_cover_00": {"frames": 28, "brick": "28/28 NO_CANDIDATES", "floor_open_visible": "28/28 NO_CANDIDATES", "pair": "28/28 NO_CANDIDATES"},
+        "V7_explanatory_cover_01": {"frames": 24, "brick": "24/24 NO_CANDIDATES", "floor_open_visible": "24/24 NO_CANDIDATES", "pair": "24/24 NO_CANDIDATES"},
+        "V7_explanatory_cover_02": {"frames": 24, "brick": "24/24 NO_CANDIDATES", "floor_open_visible": "24/24 NO_CANDIDATES", "pair": "24/24 NO_CANDIDATES"},
+        "V7_explanatory_cover_03": {"frames": 24, "brick": "24/24 NO_CANDIDATES", "floor_open_visible": "24/24 NO_CANDIDATES", "pair": "24/24 NO_CANDIDATES"},
+        "V7_explanatory_cover_04": {"frames": 24, "brick": "24/24 NO_CANDIDATES", "sump_brick": "24/24 NO_CANDIDATES", "floor": "24/24 NO_CANDIDATES", "pairs": "24/24 NO_CANDIDATES"},
+        "V7_explanatory_cover_05": {"frames": 24, "brick": "24/24 NO_CANDIDATES", "floor_open_visible": "10/24 measured + 14/24 EXPECTED_GEOMETRICALLY_OCCLUDED (f71..84, vis 0..15<24)", "pair": "10/24 measured + 14/24 occluded NO_CANDIDATES"}
+      }
+    },
+    "v12_positive_control_v2_contract": {
+      "report_path": "production/generated/validation/qa_increment_2_4_engineering_20261126/reveal_v12_v2_ctrl/reveal_report.json",
+      "report_sha256": "e48c54361f6f8349649a527423c287f4e17b906faede5f5c279f545138e509ae",
+      "status": "PARTIAL_COVERAGE_INCONCLUSIVE",
+      "candidate_status": "CANDIDATES",
+      "exit_code": 2,
+      "reused_renders": 58,
+      "fresh_renders": 2,
+      "elapsed_seconds": 34.64,
+      "note": "cover_01 floor measured cleanly (vis_frac 0.270-0.273, support 1.000) while preserving SPLIT_RATE_REVEAL on cover_01 (f37,43,44: +0.116..+0.251) and cover_04 (f67..79: +0.115..+0.252) and failing closed on incomplete cover_01 sampling (6/24)."
+    }
+  },
+  "p0d_texture_and_parallax": {
+    "root_cause_findings": {
+      "attempt_1_baked_overhang": "Within a bounded 32px Voronoi halo around physical 3D cover/continuation silhouettes, V12 out-of-projector ground deviations match detail_open_ai_plate / detail_covered_ai_plate (UNEXPECTED_TEXTURE_DEVIATION dropped to 0 px on ground_0_0, ground_0_3, ground_0_4, ground_1_0, ground_1_4, and ground_2_4 across f96/152/204, and from 611/1731/1868 px to 12/0/0 px on ground_3_0).",
+      "attempt_2_slab_3d_parallax_envelope": "True 3D slab-height corner parallax on Z=0 ground across f96..204 is only 0.21-0.76 px across all 17 covers/continuations, explaining 0-1 pixels; >99.9% of the 3-35 px ground halo on V12 lies strictly beyond the 3D physical slab silhouette (baked AI-plate boundary overhang, not unmodeled 3D parallax)."
+    },
+    "v12_control": {
+      "report_path": "production/generated/validation/qa_increment_2_4_engineering_20261126/texture_v12_v2/texture_report.json",
+      "report_sha256": "fb9f223df241b8c68743f5470f6f4a485818c444f6977cfbf1bdf53ef3f0f4d1",
+      "incomplete_sampled_frames": [],
+      "candidate_count": 331,
+      "summary_status": "PARTIAL_COVERAGE_INCONCLUSIVE",
+      "exit_code": 2,
+      "reused_renders": 12,
+      "fresh_renders": 0,
+      "elapsed_seconds": 144.048
+    },
+    "v13_canonical_control": {
+      "report_path": "production/generated/validation/qa_increment_2_4_engineering_20261126/texture_v13_v3/texture_report.json",
+      "report_sha256": "a2947fe10ace7574534ad02e6eb7d2fb364588481e8c0e74ca9c70d1ffce09ec",
+      "incomplete_sampled_frames": [],
+      "candidate_count": 0,
+      "ground_deviation_pixels": {"96": 0, "152": 0, "204": 0},
+      "summary_status": "PARTIAL_COVERAGE_INCONCLUSIVE",
+      "exit_code": 2,
+      "reused_renders": 12,
+      "fresh_renders": 0,
+      "elapsed_seconds": 132.21
+    }
+  },
+  "independent_clean_holdout": {
+    "method": "deterministic_non_laplace_earth_patch_cloning_v1",
+    "hole_pixels": 400585,
+    "clean_source_pool_pixels": 1160045,
+    "halo_px": 36,
+    "v12_holdout": {
+      "report_path": "production/generated/validation/qa_increment_2_4_engineering_20261126/texture_v12_holdout/texture_report.json",
+      "report_sha256": "5ec43832be0ecd2267c6141853aef9c9370ea8974d14ab145442c86f6d9fdf99",
+      "candidate_count": 448,
+      "incomplete_sampled_frames": [],
+      "dev_pct": {"96": 13.25, "152": 11.82, "204": 11.14},
+      "residual_cover_projection_px": {"96": 20465, "152": 21503, "204": 20815},
+      "delayed_material_transition_px": {"96": 499},
+      "reused_renders": 9,
+      "fresh_renders": 3,
+      "elapsed_seconds": 157.064
+    },
+    "v13_holdout": {
+      "report_path": "production/generated/validation/qa_increment_2_4_engineering_20261126/texture_v13_holdout/texture_report.json",
+      "report_sha256": "34b910a4e9945d6c2ad8ee9db9c402ebe5c4162393696c9fc566a0d83ec0cd63",
+      "candidate_count": 326,
+      "incomplete_sampled_frames": [],
+      "dev_pct": {"96": 12.97, "152": 11.36, "204": 10.72},
+      "residual_cover_projection_px": {"96": 5202, "152": 4097, "204": 3879},
+      "delayed_material_transition_px": {"96": 0},
+      "reused_renders": 9,
+      "fresh_renders": 3,
+      "elapsed_seconds": 156.668
+    },
+    "assessment": "Local non-Laplace earth-patch cloning preserves 4.0-5.4x separation on RESIDUAL_COVER_PROJECTION (20,465-21,503 vs 3,879-5,202 px) and 499 vs 0 px on DELAYED_MATERIAL_TRANSITION, but induces 10.72-12.97% pixel-level false positives on V13 due to natural earth albedo variance (>0.06 linear RGB) across the 400,585-pixel inpainted region, plus halo spillover onto clean ground_2_0 (4.7-5.5%). Without tuning toward v8_r8, random patch cloning is unsuitable as a standalone pass/fail gate at frozen 0.06 RGB tolerance."
+  },
+  "runtime_and_economics": {
+    "p0c_measured": {
+      "fresh_renders_sample_count": 242,
+      "mean_render_seconds": 3.211,
+      "median_render_seconds": 3.206,
+      "mean_mask_seconds": 0.376,
+      "mean_measure_seconds": 0.137,
+      "mean_png_mb": 1.308,
+      "full_148_obs_cold_projected_min": 17.1,
+      "full_148_obs_cold_disk_mb": 387.2,
+      "full_148_obs_reused_seconds": 135.65,
+      "full_148_obs_reused_disk_mb": 2.8,
+      "sparse_30_obs_projected_min": 3.5
+    },
+    "p0d_measured": {
+      "fresh_renders_sample_count": 30,
+      "mean_render_seconds": 3.384,
+      "median_render_seconds": 3.414,
+      "mean_mask_voronoi_seconds": 37.2,
+      "mean_measure_seconds": 9.7,
+      "mean_png_mb": 1.31,
+      "full_111_frames_cold_projected_renders": 444,
+      "full_111_frames_cold_projected_min": 111.7,
+      "full_111_frames_cold_projected_disk_mb": 581.6,
+      "every_frame_economically_practical": false,
+      "recommended_tiered_strategy": "Full 111-frame plate_timing() (<2s) + 3-5 sampled P0-D frames (approx 4-6 min cold, 2.2 min hash-reused); run full 148-frame P0-C only for final regression certification with --reuse-dir."
+    }
+  },
+  "unit_tests": {
+    "command": ".\\.venv\\Scripts\\python.exe -B -m unittest discover -s production/scripts/director -p test_qa_*.py -v",
+    "ran": 33,
+    "passed": 33,
+    "failed": 0,
+    "skipped": 0,
+    "elapsed_seconds": 0.184
+  }
+}

@@ -69,7 +69,8 @@ def probe_mask(points_xy, visible, shape, radius=0):
 def measure(actual, covered, opened, target_mask, valid_mask, metadata, *,
             min_contrast, min_pixels, min_support_fraction,
             covered_cutoff, open_cutoff, max_residual, max_open_distance,
-            probe_counts=None):
+            probe_counts=None, support_domain="target_interior",
+            min_visible_fraction=None, expected_occluded=False):
     """Measure empirical RGB progress and clean-reference residuals.
 
     valid_mask must exclude pixels not on the target in every relevant
@@ -83,6 +84,11 @@ def measure(actual, covered, opened, target_mask, valid_mask, metadata, *,
             or m.shape != a.shape[:2] or v.shape != m.shape
             or m.dtype != np.bool_ or v.dtype != np.bool_):
         raise ValueError("Expected aligned HxWx3 RGB and boolean masks")
+    if support_domain not in {"target_interior", "open_visible"}:
+        raise ValueError(f"Unsupported support_domain: {support_domain}")
+    if min_visible_fraction is not None:
+        if not np.isfinite(min_visible_fraction) or not 0 < min_visible_fraction <= 1:
+            raise ValueError("Invalid min_visible_fraction policy")
     values = (min_contrast, min_support_fraction, covered_cutoff, open_cutoff,
               max_residual, max_open_distance)
     if (not np.isfinite(values).all() or min_contrast <= 0 or
@@ -98,6 +104,9 @@ def measure(actual, covered, opened, target_mask, valid_mask, metadata, *,
     contrast = np.linalg.norm(axis, axis=-1)
     supported = contrast >= min_contrast
     n, total, visible = int(supported.sum()), int(m.sum()), int(valid.sum())
+    visible_fraction = visible / total if total else 0.0
+    domain_total = visible if support_domain == "open_visible" else total
+    support_fraction = n / domain_total if domain_total else 0.0
     probe_ok = True
     if probe_counts is not None:
         keys = ("required", "valid", "offscreen", "occluded", "nonfinite")
@@ -105,12 +114,35 @@ def measure(actual, covered, opened, target_mask, valid_mask, metadata, *,
                 or probe_counts["required"] != sum(probe_counts[k] for k in keys[1:])):
             raise ValueError("Invalid probe coverage accounting")
         probe_ok = probe_counts["required"] > 0 and probe_counts["valid"] == probe_counts["required"]
-    complete = bool(total and n >= min_pixels and n/total >= min_support_fraction and probe_ok)
+    if support_domain == "open_visible":
+        vis_ok = bool(total and visible >= min_pixels and
+                      (min_visible_fraction is None or visible_fraction >= min_visible_fraction))
+        geometrically_occluded = bool(expected_occluded and visible < min_pixels)
+        complete = bool((not geometrically_occluded) and vis_ok and n >= min_pixels and
+                        support_fraction >= min_support_fraction and probe_ok)
+        insufficient_status = (
+            "EXPECTED_GEOMETRICALLY_OCCLUDED" if geometrically_occluded
+            else ("INSUFFICIENT_VISIBLE_SURFACE" if not vis_ok else "INSUFFICIENT_REFERENCE_SUPPORT")
+        )
+    else:
+        vis_ok = True
+        geometrically_occluded = False
+        complete = bool(total and n >= min_pixels and n/total >= min_support_fraction and probe_ok)
+        insufficient_status = "INSUFFICIENT_REFERENCE_SUPPORT"
     report = dict(version=VERSION, **registration,
                   source_sha256={k: metadata[k]["source_sha256"] for k in _INPUTS},
                   mask_pixels=total, visible_pixels=visible, reference_pixels=n,
-                  support_fraction=n/total if total else 0., probe_counts=probe_counts,
-                  coverage_complete=complete, status="INSUFFICIENT_REFERENCE_SUPPORT")
+                  support_fraction=support_fraction, probe_counts=probe_counts,
+                  coverage_complete=complete, status=insufficient_status)
+    if support_domain == "open_visible":
+        report["support_domain"] = support_domain
+        report["visible_fraction"] = float(visible_fraction)
+        if min_visible_fraction is not None:
+            report["min_visible_fraction"] = float(min_visible_fraction)
+        if expected_occluded:
+            report["expected_occluded"] = True
+    if geometrically_occluded:
+        return report
     if visible >= min_pixels:
         distance = np.linalg.norm(a[valid]-o[valid], axis=-1)
         report["open_deviation_fraction"] = float((distance > max_open_distance).mean())
@@ -126,7 +158,9 @@ def measure(actual, covered, opened, target_mask, valid_mask, metadata, *,
     ys, xs = np.nonzero(valid)
     xs, ys = xs[supported][cover_like], ys[supported][cover_like]
     q = np.quantile(p, [.1, .5, .9])
-    return {**report, "status": "MEASURED" if complete else "PARTIAL_SURFACE_SUPPORT",
+    measured_status = "MEASURED" if complete else (
+        "INSUFFICIENT_VISIBLE_SURFACE" if not vis_ok else "PARTIAL_SURFACE_SUPPORT")
+    return {**report, "status": measured_status,
             "progress_p10": float(q[0]), "progress": float(q[1]), "progress_p90": float(q[2]),
             "covered_like_fraction": float(cover_like.mean()),
             "open_like_fraction": float(open_like.mean()),
@@ -152,15 +186,18 @@ def _rows(rows, required):
     return by
 
 
-def _summary(required, incomplete, measured, findings):
-    complete = not incomplete
+def _summary(required, incomplete, measured, findings, *, occluded=()):
+    complete = not incomplete and measured > 0
     candidate = "CANDIDATES" if findings else "NO_CANDIDATES_IN_SAMPLES"
-    return dict(version=VERSION, coverage_complete=complete,
-                status=candidate if complete else
-                ("PARTIAL_COVERAGE_INCONCLUSIVE" if measured else "INCONCLUSIVE"),
-                candidate_status=candidate if measured or findings else "NOT_MEASURED",
-                required_frames=len(required), measurable_frames=measured,
-                missing_or_incomplete_frames=incomplete, findings=findings)
+    out = dict(version=VERSION, coverage_complete=complete,
+               status=candidate if complete else
+               ("PARTIAL_COVERAGE_INCONCLUSIVE" if measured else "INCONCLUSIVE"),
+               candidate_status=candidate if measured or findings else "NOT_MEASURED",
+               required_frames=len(required), measurable_frames=measured,
+               missing_or_incomplete_frames=incomplete, findings=findings)
+    if occluded:
+        out["expected_occluded_frames"] = list(occluded)
+    return out
 
 
 def _limits(*values):
@@ -169,7 +206,8 @@ def _limits(*values):
 
 
 def evaluate(rows, policy, *, max_jump, max_reversal,
-             max_covered_fraction, max_mismatch_fraction, max_open_deviation_fraction):
+             max_covered_fraction, max_mismatch_fraction, max_open_deviation_fraction,
+             expected_occluded_frames=None):
     """Policy includes every required frame, not just available samples.
 
     Set gradual=True on each noninitial frame of a consecutive fade window.
@@ -180,6 +218,7 @@ def evaluate(rows, policy, *, max_jump, max_reversal,
     if not policy or any(type(f) is not int or f < 1 for f in policy):
         raise ValueError("Require explicit nonempty frame policy")
     frames = sorted(policy)
+    occluded_allowed = set(expected_occluded_frames or ())
     for f in frames:
         spec = policy[f]
         if spec.get("gradual") and f-1 not in policy:
@@ -190,11 +229,17 @@ def evaluate(rows, policy, *, max_jump, max_reversal,
         if spec.get("min_progress", -np.inf) > spec.get("max_progress", np.inf):
             raise ValueError("Reversed progress bounds")
     by = _rows(rows, policy)
-    findings, incomplete = [], []
+    findings, incomplete, occluded = [], [], []
     measured = 0
     for f in frames:
         row, spec = by.get(f), policy[f]
-        if row is None or not row.get("coverage_complete"):
+        is_expected_occluded = (
+            row is not None and f in occluded_allowed and
+            row.get("status") == "EXPECTED_GEOMETRICALLY_OCCLUDED"
+        )
+        if is_expected_occluded:
+            occluded.append(f)
+        elif row is None or not row.get("coverage_complete"):
             incomplete.append(f)
         if row is None:
             continue
@@ -209,7 +254,8 @@ def evaluate(rows, policy, *, max_jump, max_reversal,
             if p < spec.get("min_progress", -np.inf):
                 flag("DELAYED_REVEAL", p)
             prior = by.get(f-1, {})
-            if spec.get("gradual") and row.get("coverage_complete") and prior.get("coverage_complete"):
+            if (spec.get("gradual") and row.get("coverage_complete") and
+                    prior.get("coverage_complete") and "progress" in prior):
                 change = p-prior["progress"]
                 if change > max_jump:
                     flag("ABRUPT_REVEAL", change)
@@ -224,10 +270,11 @@ def evaluate(rows, policy, *, max_jump, max_reversal,
                 ("open_deviation_fraction", max_open_deviation_fraction, "OPEN_REFERENCE_DEVIATION")):
                 if field in row and row[field] > limit:
                     flag(kind, row[field])
-    return _summary(frames, incomplete, measured, findings)
+    return _summary(frames, incomplete, measured, findings, occluded=occluded)
 
 
-def evaluate_pair(brick_rows, floor_rows, required_frames, *, max_gap):
+def evaluate_pair(brick_rows, floor_rows, required_frames, *, max_gap,
+                  expected_occluded_frames=None):
     """Compare matched per-frame appearance progress across two surfaces."""
     _limits(max_gap)
     required = list(required_frames)
@@ -235,10 +282,19 @@ def evaluate_pair(brick_rows, floor_rows, required_frames, *, max_gap):
             or len(set(required)) != len(required)):
         raise ValueError("Invalid required frames")
     b, d = _rows(brick_rows, required), _rows(floor_rows, required)
-    incomplete, findings = [], []
+    occluded_allowed = set(expected_occluded_frames or ())
+    incomplete, findings, occluded = [], [], []
     measured = 0
     for f in sorted(required):
         r, s = b.get(f), d.get(f)
+        floor_occluded = (
+            s is not None and f in occluded_allowed and
+            s.get("status") == "EXPECTED_GEOMETRICALLY_OCCLUDED" and
+            r is not None and r.get("coverage_complete")
+        )
+        if floor_occluded:
+            occluded.append(f)
+            continue
         if r is None or s is None or not r.get("coverage_complete") or not s.get("coverage_complete"):
             incomplete.append(f)
         if r is None or s is None or "progress" not in r or "progress" not in s:
@@ -252,4 +308,4 @@ def evaluate_pair(brick_rows, floor_rows, required_frames, *, max_gap):
         if abs(gap) > max_gap:
             findings.append(dict(frame=f, kind="SPLIT_RATE_REVEAL", value=float(gap),
                                  brick_surface=r["surface_id"], floor_surface=s["surface_id"]))
-    return _summary(required, incomplete, measured, findings)
+    return _summary(required, incomplete, measured, findings, occluded=occluded)

@@ -170,14 +170,24 @@ def mask_surface(view, cover, objects, deps, *, padding, edge_radius):
     return interior, valid, points, geometry
 
 
-def pick_anchor(scene, deps, valid, points, radius):
+def pick_anchor(scene, deps, valid, points, radius, *, verify_view=None, verify_valid=None, verify_deps=None):
     ys, xs = np.nonzero(_erode(valid, radius))
     if not len(xs):
         return None
     center = (xs.mean(), ys.mean())
-    index = np.argmin((xs - center[0]) ** 2 + (ys - center[1]) ** 2)
-    owner, point = points[xs[index], ys[index]]
-    return owner, scene.objects[owner].evaluated_get(deps).matrix_world.inverted() @ point
+    order = np.argsort((xs - center[0]) ** 2 + (ys - center[1]) ** 2)
+    fallback = None
+    for index in order:
+        owner, point = points[int(xs[index]), int(ys[index])]
+        candidate = (owner, scene.objects[owner].evaluated_get(deps).matrix_world.inverted() @ point)
+        if fallback is None:
+            fallback = candidate
+        if verify_view is None or verify_valid is None or verify_deps is None:
+            return candidate
+        counts, _ = anchor_coverage(verify_view, scene, verify_deps, candidate, verify_valid, radius)
+        if counts["valid"] == 1:
+            return candidate
+    return fallback
 
 
 def verify_probe(view, point, owner):
@@ -242,7 +252,74 @@ def early_exposure(view, cover_view, mask, actual, opened, covered, limit, min_p
                 bbox_xyxy=[min(xs), min(ys), max(xs) + 1, max(ys) + 1])
 
 
-def run_cover(capture, spec, config, source, frame_filter, replay_frames):
+def _index_cover_reuse(index, reuse_dir, cover):
+    cname = cover.get("cover")
+    rows_by_frame = {}
+    for surf_rows in cover.get("rows", {}).values():
+        for row in surf_rows:
+            rows_by_frame[int(row["frame"])] = (
+                row.get("camera_sha256"),
+                row.get("settings_sha256"),
+            )
+    for fkey, art in cover.get("framed_artifacts", {}).items():
+        frame = int(fkey)
+        cam_sha, set_sha = rows_by_frame.get(frame, (None, None))
+        if not cam_sha or not set_sha:
+            continue
+        for kind in ("covered", "opened"):
+            src_raw = art.get(kind)
+            sha = art.get(f"{kind}_sha256")
+            if not src_raw or not sha:
+                continue
+            src = Path(src_raw)
+            if not src.is_file():
+                candidate = reuse_dir / src.name
+                if candidate.is_file():
+                    src = candidate
+            if src.is_file():
+                index[(cname, frame, kind)] = {
+                    "path": src,
+                    "sha256": sha,
+                    "camera_sha256": cam_sha,
+                    "settings_sha256": set_sha,
+                }
+
+
+def _load_reuse_index(reuse_dirs, scene_sha256):
+    index = {}
+    for reuse_dir in reuse_dirs:
+        report_path = reuse_dir / "reveal_report.json"
+        if report_path.is_file():
+            report = json.loads(report_path.read_text(encoding="utf-8"))
+            if report.get("scene_sha256") != scene_sha256:
+                continue
+            for cover in report.get("covers", ()):
+                _index_cover_reuse(index, reuse_dir, cover)
+            continue
+        meas_files = sorted(reuse_dir.glob("*_measurements.json"))
+        if not meas_files:
+            raise ValueError(f"Reuse directory missing reveal_report.json and *_measurements.json: {reuse_dir}")
+        for mpath in meas_files:
+            cover = json.loads(mpath.read_text(encoding="utf-8"))
+            _index_cover_reuse(index, reuse_dir, cover)
+    return index
+
+
+def _try_reuse(capture, reuse_index, cover_name, frame, kind):
+    entry = reuse_index.get((cover_name, frame, kind))
+    if not entry:
+        return None
+    cur_frame, cur_cam, cur_set = capture._registration()
+    if (cur_frame, cur_cam, cur_set) != (frame, entry["camera_sha256"], entry["settings_sha256"]):
+        return None
+    loaded = capture.load(entry["path"])
+    if (loaded.sha256 != entry["sha256"] or loaded.frame != frame or
+            loaded.camera_sha256 != cur_cam or loaded.settings_sha256 != cur_set):
+        return None
+    return loaded
+
+
+def run_cover(capture, spec, config, source, frame_filter, replay_frames, reuse_index=None):
     scene = capture.scene
     cover = scene.objects[spec['cover']]
     controls = visibility_controls(cover, config['visibility_control'])
@@ -253,14 +330,20 @@ def run_cover(capture, spec, config, source, frame_filter, replay_frames):
     if used_elsewhere:
         raise ValueError(f"Cover override would affect other objects: {sorted(used_elsewhere)}")
     policy = frame_policy(*spec['fade'], config['max_early_progress'])
+    surface_vis = spec.get('surface_visibility', {})
     records = {surface: [] for surface in spec['surfaces']}
-    anchors, controls_evidence, acquisition = {}, [], {}
+    anchors, end_checks, controls_evidence, acquisition = {}, {}, [], {}
+    reuse_index = reuse_index or {}
+    rendered_count = 0
+    reused_count = 0
+    end_frame = int(spec['fade'][1])
     for frame in policy:
         if frame_filter is not None and frame not in frame_filter:
             continue
         native = source / f'{frame:04d}.png'
         if not native.is_file():
             continue
+        t_mask_start = time.perf_counter()
         capture.frame(frame)
         deps = bpy.context.evaluated_depsgraph_get()
         view = capture.view(ignored=(cover.name,))
@@ -270,12 +353,28 @@ def run_cover(capture, spec, config, source, frame_filter, replay_frames):
                 closed_view = capture.view()
             deps = bpy.context.evaluated_depsgraph_get()
         masks = {}
+        min_pixels = config['measurement']['min_pixels']
         for label, names in spec['surfaces'].items():
+            target_objs = [scene.objects[name] for name in names]
             target, valid, points, geometry = mask_surface(
-                view, cover, [scene.objects[name] for name in names], deps,
+                view, cover, target_objs, deps,
                 padding=spec.get('lateral_padding', 0), edge_radius=config['edge_radius'])
-            if label not in anchors:
-                anchor = pick_anchor(scene, deps, valid, points, config['probe_radius'])
+            if label not in anchors and int(valid.sum()) >= min_pixels:
+                verify_args = {}
+                if frame != end_frame and end_frame in policy:
+                    if label not in end_checks:
+                        capture.frame(end_frame)
+                        end_deps = bpy.context.evaluated_depsgraph_get()
+                        end_view = capture.view(ignored=(cover.name,))
+                        _, end_valid, _, _ = mask_surface(
+                            end_view, cover, target_objs, end_deps,
+                            padding=spec.get('lateral_padding', 0), edge_radius=config['edge_radius'])
+                        end_checks[label] = (end_view, end_valid, end_deps)
+                        capture.frame(frame)
+                        deps = bpy.context.evaluated_depsgraph_get()
+                    v_view, v_valid, v_deps = end_checks[label]
+                    verify_args = dict(verify_view=v_view, verify_valid=v_valid, verify_deps=v_deps)
+                anchor = pick_anchor(scene, deps, valid, points, config['probe_radius'], **verify_args)
                 if anchor is not None:
                     anchors[label] = anchor
             counts, anchor_info = anchor_coverage(view, scene, deps, anchors.get(label), valid,
@@ -291,6 +390,7 @@ def run_cover(capture, spec, config, source, frame_filter, replay_frames):
                                           projected_xy=[projected.x*view.width-.5,
                                                         (1-projected.y)*view.height-.5],
                                           pixel=list(pixel) if all(math.isfinite(v) for v in pixel) else None))
+        mask_seconds = time.perf_counter() - t_mask_start
         actual = capture.load(native)
         timer = time.perf_counter()
         replay_info = {}
@@ -301,11 +401,26 @@ def run_cover(capture, spec, config, source, frame_filter, replay_frames):
                                p99=float(np.quantile(errors, .99)), max=float(errors.max()))
             if replay_info['p99'] > .01:
                 raise ValueError(f'Native rerender mismatch: {replay_info}')
-        with override_visibility(controls, 1.0):
-            covered = capture.render(f'{cover.name}_{frame:04d}_covered')
-        with override_visibility(controls, 0.0):
-            opened = capture.render(f'{cover.name}_{frame:04d}_opened')
-        acquisition[frame] = dict(seconds=time.perf_counter() - timer,
+        covered = _try_reuse(capture, reuse_index, cover.name, frame, 'covered')
+        covered_reused = covered is not None
+        if covered is None:
+            with override_visibility(controls, 1.0):
+                covered = capture.render(f'{cover.name}_{frame:04d}_covered')
+            rendered_count += 1
+        else:
+            reused_count += 1
+        opened = _try_reuse(capture, reuse_index, cover.name, frame, 'opened')
+        opened_reused = opened is not None
+        if opened is None:
+            with override_visibility(controls, 0.0):
+                opened = capture.render(f'{cover.name}_{frame:04d}_opened')
+            rendered_count += 1
+        else:
+            reused_count += 1
+        render_seconds = time.perf_counter() - timer
+        t_meas_start = time.perf_counter()
+        acquisition[frame] = dict(seconds=render_seconds, mask_seconds=mask_seconds,
+                                  covered_reused=covered_reused, opened_reused=opened_reused,
                                   native=str(actual.path), covered=str(covered.path), opened=str(opened.path),
                                   native_sha256=actual.sha256, covered_sha256=covered.sha256,
                                   opened_sha256=opened.sha256)
@@ -322,8 +437,14 @@ def run_cover(capture, spec, config, source, frame_filter, replay_frames):
             geometry_hash = hashlib.sha256(json.dumps(geometry, sort_keys=True).encode()).hexdigest()
             surface_id = f'{cover.name}/{label}'
             metadata = capture.register(surface_id, geometry_hash, actual, covered, opened, target, valid)
+            vis_cfg = surface_vis.get(label, {})
+            support_domain = vis_cfg.get('support_domain', 'target_interior')
+            min_vf = vis_cfg.get('min_visible_fraction')
+            occ_frames = set(vis_cfg.get('expected_occluded_frames', ()))
             row = measure(actual.rgb, covered.rgb, opened.rgb, target, valid, metadata,
-                          probe_counts=counts, **config['measurement'])
+                          probe_counts=counts, support_domain=support_domain,
+                          min_visible_fraction=min_vf, expected_occluded=(frame in occ_frames),
+                          **config['measurement'])
             row['anchor'] = anchor_info
             row['objects'] = spec['surfaces'][label]
             if closed_view:
@@ -331,7 +452,11 @@ def run_cover(capture, spec, config, source, frame_filter, replay_frames):
                     view, closed_view, valid, actual, opened, covered,
                     config['measurement']['max_open_distance'], config['early_min_leak_pixels'])
             records[label].append(row)
-    results = {surface: evaluate(rows, policy, **config['temporal']) for surface, rows in records.items()}
+        acquisition[frame]['measure_seconds'] = time.perf_counter() - t_meas_start
+    results = {}
+    for surface, rows in records.items():
+        occ_frames = surface_vis.get(surface, {}).get('expected_occluded_frames', ())
+        results[surface] = evaluate(rows, policy, expected_occluded_frames=occ_frames, **config['temporal'])
     for surface, rows in records.items():
         for row in rows:
             if row.get('early_exposure'):
@@ -339,11 +464,16 @@ def run_cover(capture, spec, config, source, frame_filter, replay_frames):
                 results[surface]['candidate_status'] = 'CANDIDATES'
                 if results[surface]['coverage_complete']:
                     results[surface]['status'] = 'CANDIDATES'
-    pairs = {f'{brick}/{floor}': evaluate_pair(records[brick], records[floor], policy,
-                                              max_gap=config['max_split_gap'])
-             for brick, floor in spec['pairs']}
+    pairs = {}
+    for brick, floor in spec['pairs']:
+        pair_occ = set(surface_vis.get(brick, {}).get('expected_occluded_frames', ())) | set(
+            surface_vis.get(floor, {}).get('expected_occluded_frames', ()))
+        pairs[f'{brick}/{floor}'] = evaluate_pair(records[brick], records[floor], policy,
+                                                  max_gap=config['max_split_gap'],
+                                                  expected_occluded_frames=pair_occ)
     return dict(cover=cover.name, required_policy=policy, framed_artifacts=acquisition, surfaces=results,
-                surface_pairs=pairs, rows=records, rejected_probe_controls=controls_evidence)
+                surface_pairs=pairs, rows=records, rejected_probe_controls=controls_evidence,
+                acquisition_counts=dict(rendered=rendered_count, reused=reused_count))
 
 
 def _inside(root, name):
@@ -369,11 +499,14 @@ def main(argv):
     parser.add_argument('--frames', type=_frames, help='Limit acquisition, never the required policy')
     parser.add_argument('--replay-frames', type=_frames, help='Also rerender native state to verify preserved pixels')
     parser.add_argument('--covers', help='Comma-separated cover names, for scoped diagnostic runs')
+    parser.add_argument('--reuse-dir', type=Path, action='append', default=[],
+                        help='Hash-verified prior P0-C output directory from which covered/opened renders may be reused')
     args = parser.parse_args(argv)
     root = Path(__file__).resolve().parents[3]
     contract = _inside(root, args.contract)
     source = _inside(root, args.source)
     output = _inside(root, args.output)
+    reuse_dirs = [_inside(root, d) for d in args.reuse_dir]
     blend = _inside(root, Path(bpy.data.filepath))
     with blend.open('rb') as handle:
         digest = hashlib.file_digest(handle, 'sha256').hexdigest()
@@ -381,6 +514,7 @@ def main(argv):
     if (digest, source.relative_to(root).as_posix()) not in {
             (source_info['scene_sha256'], source_info['native_frames']) for source_info in config['sources']}:
         raise ValueError("Source scene and native frames are not a registered pair")
+    reuse_index = _load_reuse_index(reuse_dirs, digest) if reuse_dirs else {}
     output.mkdir(parents=True, exist_ok=False)
     capture = Capture(output)
     devices = configure_optix(capture.scene)
@@ -391,11 +525,14 @@ def main(argv):
     report = dict(contract=str(contract), contract_sha256=hashlib.sha256(contract.read_bytes()).hexdigest(),
                   scene=str(blend), scene_sha256=digest, native_frames=str(source),
                   color_domain='display-linear RGB from same-settings native sRGB PNGs',
+                  reuse_dirs=[str(d) for d in reuse_dirs],
                   devices=devices, covers=[])
     for spec in config['covers']:
         if spec['cover'] not in requested:
             continue
-        cover = run_cover(capture, spec, config, source, args.frames, args.replay_frames)
+        t_cov = time.perf_counter()
+        cover = run_cover(capture, spec, config, source, args.frames, args.replay_frames, reuse_index)
+        cover['seconds'] = time.perf_counter() - t_cov
         report['covers'].append(cover)
         with (output / f"{spec['cover']}_measurements.json").open('x', encoding='utf-8') as handle:
             json.dump(cover, handle, indent=2, allow_nan=False)

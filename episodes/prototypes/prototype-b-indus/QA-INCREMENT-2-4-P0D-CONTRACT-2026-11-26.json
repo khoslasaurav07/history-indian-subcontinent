@@ -1,0 +1,170 @@
+{
+  "schema": "qa-pixel-texture-v2",
+  "scope": "Post-reveal Prototype B ground and continuation signatures (Increment 2.4). Preserves frozen Increment 2.3 TexturePolicy thresholds, registers V13 as corrected regression control, enables Attempt 1/2 baked boundary overhang + 3D parallax envelope attribution, and declares explicit frame-window ground visibility and reference support expectations without weakening fail-safe checks.",
+  "reference_basis": "The independently inspected v8_r2 r8 open ground plate provides the baseline clean texture; Increment 2.4 additionally evaluates a $0 non-Laplace clean holdout plate via --clean-plate. Re-render each native scene and frame with matching geometry, camera, color management, and cover-hidden intervention.",
+  "reference_limit": "Under the canonical clean plate, v8_r2/V13 and the clean plate share texture bytes. Under the independent non-Laplace clean holdout, local patch cloning introduces earth texture variance inside the inpainted band. Matched positive injections isolate V12 vs V13 sensitivity across both references.",
+  "render_profile": {
+    "samples": 24,
+    "use_adaptive_sampling": false,
+    "use_denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "use_animated_seed": false,
+    "seed": 251126
+  },
+  "source_reports": [
+    "DIRECTOR-V02-DIR02E-V12-REOPENED-VISUAL-QA-2026-11-26.md",
+    "DIRECTOR-V02-DIR02D-V12-VISUAL-REPAIR-PREVIEW-2026-11-26.md",
+    "DIRECTOR-V02-DIR02E-V8R2-PREVIEW-QA-REPORT-2026-11-26.md",
+    "DIRECTOR-V02-DIR02E-V13-INDEPENDENT-QA-REPORT-2026-11-26.md"
+  ],
+  "projector": "V4_fixed_texture_projector",
+  "ground_prefixes": ["ground_"],
+  "legitimate_stone_prefixes": ["drain_wall_"],
+  "cover_prefixes": ["V7_explanatory_cover_", "covered_continuation_"],
+  "ground_objects": [
+    "ground_0_0", "ground_0_1", "ground_0_2", "ground_0_3", "ground_0_4",
+    "ground_1_0", "ground_1_1", "ground_1_3", "ground_1_4",
+    "ground_2_0", "ground_2_4",
+    "ground_3_0", "ground_3_1", "ground_3_3", "ground_3_4",
+    "ground_4_0", "ground_4_1", "ground_4_2", "ground_4_3", "ground_4_4"
+  ],
+  "required_visible_objects": [
+    "ground_0_2", "ground_1_0", "ground_1_1", "ground_3_0", "ground_3_1"
+  ],
+  "required_visible_from": {
+    "ground_0_1": 120
+  },
+  "visibility_exempt_from": {
+    "ground_2_4": 152
+  },
+  "overhang_radius_px": 32,
+  "required_reference_roles": {
+    "ground_0_1": {"role": "covered_plate", "support_domain": "projector"},
+    "ground_0_2": {"role": "covered_plate", "support_domain": "projector"},
+    "ground_1_0": {"role": "baked_open_plate", "support_domain": "overhang_halo"},
+    "ground_1_1": {"role": "baked_open_plate", "support_domain": "projector"},
+    "ground_2_4": {"role": "covered_plate", "support_domain": "overhang_halo"},
+    "ground_3_0": {"role": "baked_open_plate", "support_domain": "projector_or_overhang"},
+    "ground_3_1": {"role": "baked_open_plate", "support_domain": "projector"}
+  },
+  "transition_target": "ground_2_4",
+  "transition_covers": ["V7_explanatory_cover_04", "V7_explanatory_cover_05"],
+  "required_frame_range": [94, 205],
+  "hypothesis_covers": {
+    "covered_plate": [
+      "V7_explanatory_cover_00", "V7_explanatory_cover_01", "V7_explanatory_cover_02",
+      "V7_explanatory_cover_03", "V7_explanatory_cover_04", "V7_explanatory_cover_05",
+      "covered_continuation_-7_0", "covered_continuation_-7_1", "covered_continuation_-7_2",
+      "covered_continuation_-7_3", "covered_continuation_-7_4", "covered_continuation_-7_5",
+      "covered_continuation_-7_6", "covered_continuation_-7_7", "covered_continuation_-7_8",
+      "covered_continuation_2.25_0", "covered_continuation_2.25_1"
+    ],
+    "baked_open_plate": [
+      "covered_continuation_-7_0", "covered_continuation_-7_1", "covered_continuation_-7_2",
+      "covered_continuation_-7_3", "covered_continuation_-7_4", "covered_continuation_-7_5",
+      "covered_continuation_-7_6", "covered_continuation_-7_7", "covered_continuation_-7_8",
+      "covered_continuation_2.25_0", "covered_continuation_2.25_1"
+    ]
+  },
+  "policy": {
+    "min_visible_pixels": 32,
+    "min_component_pixels": 8,
+    "min_deviation": 0.06,
+    "min_reference_contrast": 0.06,
+    "min_hypothesis_progress": 0.60,
+    "max_hypothesis_progress": 1.40,
+    "max_axis_residual": 0.35,
+    "b1_replay_tolerance": 0.02
+  },
+  "policy_basis": "Preserves all frozen TexturePolicy thresholds from qa-pixel-texture-v1. Adds nearest-cover BAKED_COVER_BOUNDARY_OVERHANG within 32px around 3D cover/continuation silhouettes plus 3D slab-top parallax envelope decomposition, and explicitly enforces frame-windowed ground_0_1 (>=f120) and ground_2_4 (<f152) visibility plus overhang support domains.",
+  "plates": {
+    "clean": {
+      "path": "production/generated/validation/prototypeB_v12_visual_repair_preview_20261126/detail_open_ground_clean_v8_r8.png",
+      "sha256": "3d95e1c9ed4d265e8d195ef1a4251f73d96bdaec34d02cc6968af267c5b83ef4"
+    },
+    "covered_plate": {
+      "path": "production/generated/validation/prototypeB_lived_in_v5_20261107/assets/detail_covered_ai_plate.png",
+      "sha256": "dd54472dcb1d4360ad39569269e012e6084d3f338b91bee912cfcd6e026c9937"
+    },
+    "baked_open_plate": {
+      "path": "production/generated/validation/prototypeB_lived_in_v5_20261107/assets/detail_open_ai_plate.png",
+      "sha256": "59ee79fcb57103e4184a02c3363eae18cac84bf2ef3558fbe1e99f16d949704c"
+    }
+  },
+  "fixtures": {
+    "V12": {
+      "blend": {
+        "path": "production/generated/blender/prototypeB_clean_cutaway_v7_detail_v5_20261126.blend",
+        "sha256": "36dfe236e498bd2d900aa2944c802dadffa1c6f6b4eaab178ea85fe111baf933"
+      },
+      "preserved_b1": {
+        "96": {
+          "path": "production/generated/validation/prototypeB_dir02e_v12_reopened_qa_20261126/taskB_diag_no_covers_f096.png",
+          "sha256": "20bf2e5b9ab040e85a0cd46ed7cef940c4de7db7f35ea251ccefa305a128e1d3"
+        },
+        "152": {
+          "path": "production/generated/validation/prototypeB_dir02e_v12_reopened_qa_20261126/taskB_diag_no_covers_f152.png",
+          "sha256": "c1ee37c47c5f25296360bf7fc8af7608f92633bec5064d910316bea2367dd18a"
+        },
+        "204": {
+          "path": "production/generated/validation/prototypeB_dir02e_v12_reopened_qa_20261126/taskB_diag_no_covers_f204.png",
+          "sha256": "899eb38f98aa23e35c783d773e94a2daef0458b142d42d70a90fb603d4111bf1"
+        }
+      }
+    },
+    "v8_r2": {
+      "blend": {
+        "path": "production/generated/blender/prototypeB_clean_cutaway_v8_r2_repair_preview_20261126.blend",
+        "sha256": "3c5c533b915d0740c30f85ae8d96525f7ad2d3cc525b647738ea7c5340be528a"
+      },
+      "preserved_b1": {
+        "96": {
+          "path": "production/generated/validation/prototypeB_dir02e_v8_r2_qa_20261126/v8_r2_diag_no_covers_f096.png",
+          "sha256": "807b084a9dbf09ddcbbc5516c95e9c2c806dd97293d5ee72d4a0cd4793ed1027"
+        },
+        "152": {
+          "path": "production/generated/validation/prototypeB_dir02e_v8_r2_qa_20261126/v8_r2_diag_no_covers_f152.png",
+          "sha256": "960fb066b4c679281d8a74aec3af4f388f2b081c83da7746db4e8c603c831e85"
+        },
+        "204": {
+          "path": "production/generated/validation/prototypeB_dir02e_v8_r2_qa_20261126/v8_r2_diag_no_covers_f204.png",
+          "sha256": "933cdd65f3338d0409bc36b0f95b1937f83772a982b4eaa60cd12753ffbe0ab5"
+        }
+      }
+    },
+    "V13": {
+      "blend": {
+        "path": "production/generated/blender/prototypeB_clean_cutaway_v8_r2_repair_preview_20261126.blend",
+        "sha256": "3c5c533b915d0740c30f85ae8d96525f7ad2d3cc525b647738ea7c5340be528a"
+      },
+      "native_frames_reference": {
+        "96": {
+          "path": "production/generated/validation/prototypeB_clean_cutaway_v13_20261126/frames/0096.png",
+          "sha256": "e5d06f7d70b03efb832bfb01a055613f7eeba878b47d2cf7b1fabdabf713dd1a"
+        },
+        "152": {
+          "path": "production/generated/validation/prototypeB_clean_cutaway_v13_20261126/frames/0152.png",
+          "sha256": "8ca8ace71fa6a66f3241c87f70cd389054e47372ed418bb889dd541deeb5eb6b"
+        },
+        "204": {
+          "path": "production/generated/validation/prototypeB_clean_cutaway_v13_20261126/frames/0204.png",
+          "sha256": "f9ec241819f73bdafd4ea9b7d8333bd7e0612385149339de457119ec75a01a43"
+        }
+      },
+      "preserved_b1": {
+        "96": {
+          "path": "production/generated/validation/prototypeB_dir02e_v8_r2_qa_20261126/v8_r2_diag_no_covers_f096.png",
+          "sha256": "807b084a9dbf09ddcbbc5516c95e9c2c806dd97293d5ee72d4a0cd4793ed1027"
+        },
+        "152": {
+          "path": "production/generated/validation/prototypeB_dir02e_v8_r2_qa_20261126/v8_r2_diag_no_covers_f152.png",
+          "sha256": "960fb066b4c679281d8a74aec3af4f388f2b081c83da7746db4e8c603c831e85"
+        },
+        "204": {
+          "path": "production/generated/validation/prototypeB_dir02e_v8_r2_qa_20261126/v8_r2_diag_no_covers_f204.png",
+          "sha256": "933cdd65f3338d0409bc36b0f95b1937f83772a982b4eaa60cd12753ffbe0ab5"
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,14 @@ import unittest
 
 import numpy as np
 
-from qa_pixel_texture import TexturePolicy, components, measure_texture, texture_summary
+from qa_build_clean_holdout import synthesize_holdout_plate
+from qa_pixel_texture import (
+    TexturePolicy,
+    _dilate_binary,
+    components,
+    measure_texture,
+    texture_summary,
+)
 from qa_pixel_texture_transition import assess
 
 
@@ -86,6 +93,47 @@ class TextureTests(unittest.TestCase):
         self.assertEqual(at(self.covered, 93, True)["findings"], [])
         self.assertEqual(at(self.clean, 96, True)["findings"], [])
         self.assertEqual(at(self.covered, 96, False)["findings"], [])
+
+    def test_baked_overhang_attributed_with_parallax_split_and_fail_safe(self):
+        mask = np.ones((16, 16), dtype=bool)
+        footprint = np.zeros((16, 16), dtype=bool)
+        footprint[4:8, 4:8] = True  # 16 px physical 3D cover projection
+        clean = np.full((16, 16, 3), (0.18, 0.10, 0.04), dtype=np.float32)
+        baked = clean.copy()
+        baked[4:12, 4:8] = (0.5, 0.45, 0.35)  # 4 px overhang into rows 8..11
+        halo = _dilate_binary(footprint, 5)  # extends to rows 0..12
+        actual = baked.copy()
+        # Add an unattributed anomaly strictly outside the 5px halo on [0:3, 12:15] (9 px >= 8)
+        actual[0:3, 12:15] = (0.10, 0.70, 0.15)
+        measured = measure_texture(
+            actual, clean, {"baked_open_plate": baked}, mask,
+            {"baked_open_plate": {"cover": footprint}}, mask, self.policy,
+            overhang_halos={"baked_open_plate": {"cover": {"halo": halo, "seed": footprint}}},
+            parallax_envelopes_px={"cover": 2.0}, overhang_radius_px=5,
+        )
+        by_kind = {row["kind"]: row for row in measured["findings"]}
+        self.assertIn("RESIDUAL_COVER_PROJECTION", by_kind)
+        self.assertEqual(by_kind["RESIDUAL_COVER_PROJECTION"]["component_pixels"], 16)
+        self.assertIn("BAKED_COVER_BOUNDARY_OVERHANG", by_kind)
+        ov = by_kind["BAKED_COVER_BOUNDARY_OVERHANG"]
+        self.assertEqual(ov["component_pixels"], 16)
+        self.assertEqual(ov["within_3d_parallax_pixels"], 8)   # rows 8..9 (dist <= 2.0)
+        self.assertEqual(ov["beyond_3d_silhouette_pixels"], 8)  # rows 10..11 (dist > 2.0)
+        self.assertIn("UNEXPECTED_TEXTURE_DEVIATION", by_kind)
+        self.assertEqual(by_kind["UNEXPECTED_TEXTURE_DEVIATION"]["component_pixels"], 9)
+
+    def test_holdout_synthesis_preserves_clean_pool_and_removes_baked_cover(self):
+        rng = np.random.default_rng(7)
+        plate = np.clip(0.28 + rng.normal(0.0, 0.015, (48, 48, 3)), 0.0, 1.0).astype(np.float32)
+        hole = np.zeros((48, 48), dtype=bool)
+        hole[16:32, 16:32] = True
+        contaminated = plate.copy()
+        contaminated[hole] = (0.85, 0.80, 0.65)
+        clean_pool = ~hole
+        synth = synthesize_holdout_plate(contaminated, hole, clean_pool, patch_radius=4, feather_radius=2)
+        self.assertTrue(np.array_equal(synth[clean_pool], contaminated[clean_pool]))
+        residual = np.linalg.norm(synth[hole] - np.array([0.85, 0.80, 0.65]), axis=-1)
+        self.assertGreater(float(residual.min()), 0.50)
 
 
 if __name__ == "__main__":
