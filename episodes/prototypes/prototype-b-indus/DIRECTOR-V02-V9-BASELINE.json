@@ -1,0 +1,93 @@
+{
+  "version": "0.2",
+  "candidate": "Prototype B Director V9",
+  "duration_s": 22,
+  "inspection": {
+    "frames": false,
+    "motion": false,
+    "audio": false,
+    "viewer_check": false,
+    "script_sources": true,
+    "rights_verified": false,
+    "note": "Report-only assessment. No local media viewed or heard in this session; prior report documents tile sheets and one detail, not full real-time playback."
+  },
+  "dimensions": {
+    "narrative": {
+      "score": null,
+      "evidence": []
+    },
+    "composition": {
+      "score": null,
+      "evidence": []
+    },
+    "motion": {
+      "score": null,
+      "evidence": []
+    },
+    "continuity": {
+      "score": null,
+      "evidence": []
+    },
+    "history": {
+      "score": null,
+      "evidence": []
+    },
+    "pacing": {
+      "score": null,
+      "evidence": []
+    },
+    "sound": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "gates": {
+    "historical": "unknown",
+    "rights": "unknown",
+    "holds": "reported_clear",
+    "spend": "reported_clear",
+    "composition": "reported_approved_scope_only",
+    "review": "pending",
+    "provenance": "unknown"
+  },
+  "defects": [
+    {
+      "shot": "S02",
+      "range": "0–6s",
+      "observation": "Prior report notes sparse human activity; actual composition not viewed here.",
+      "evidence": "DIRECTOR-V9-REVIEW-2026-11-25.md",
+      "action": "Inspect native clip; decide if absence of people harms viewer understanding before changing."
+    },
+    {
+      "shot": "S04",
+      "range": "6–15s",
+      "observation": "Prior report notes well/camera scale change; Flow test intended street but produced well.",
+      "evidence": "DIRECTOR-V9-REVIEW-2026-11-25.md; FLOW-AUDIO-TEST-2026-11-25.md",
+      "action": "Compare cut boundaries; test removing 12–15s insert against matched 22s excerpt without freeze or speed changes. If no valid matched-duration edit, compare shorter variants separately."
+    },
+    {
+      "shot": "S04",
+      "range": "15–22s",
+      "observation": "Schematic Blender appearance and unresolved seam; useful controlled reveal documented.",
+      "evidence": "DIRECTOR-V9-REVIEW-2026-11-25.md; S02-VISUAL-TARGETS-2026-11-07.md",
+      "action": "Check label legibility and comprehension; keep analytical cut if it clarifies; no rerender absent a diagnosed defect."
+    },
+    {
+      "shot": "sequence",
+      "range": "0–22s",
+      "observation": "Creator speech naturalness/clarity 5/5, exact words and mix unverified.",
+      "evidence": "DIRECTOR-V9-REVIEW-2026-11-25.md",
+      "action": "Listen to full clip and compare verbatim hook; note unwanted audio and whether sound leads attention."
+    }
+  ],
+  "metrics": {
+    "new_spend_usd": 0,
+    "new_generations": 0,
+    "accepted_seconds": null,
+    "creator_minutes": null,
+    "agent_minutes": null,
+    "cost_per_accepted_second": null
+  },
+  "status": "ADJUST — evidence missing",
+  "next": "Use locally retained original V9 and existing review sheets, full playback and audio. Compare against same-scope earlier footage where available; do not compare 124.75-second CP03 directly to 22-second V9 as an equal-length quality test. Reconcile existing PB-CINEMATIC-V9 review and discussions; no new generation."
+}
