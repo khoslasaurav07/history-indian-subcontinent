@@ -15,8 +15,13 @@
 | Native still frames | **Observed** | 5 native 1280×720 frames (`v9_native_3.png` @ 3.0s, `v9_native_6.png` @ 6.0s, `v9_native_12.png` @ 12.0s, `v9_native_15.png` @ 15.0s, `detail_18_8.png` @ 18.8s) + 22-tile 1fps `keyframes.png`. |
 | Multimodal video + audio | **Observed (partial)** | `PrototypeB_director_sequence_v9_review.mp4` read directly across 00:00–00:22 (1fps sampled video + embedded audio track). Spoken hook heard at `00:01–00:05`: *"What made this street work? The answer lies beneath its surface."* Voice ends before `00:06`; `00:06–00:22` has zero narration, only faint pink noise. **Not 24fps continuous playback and not human-ear signoff.** |
 | Prior records | **Reported only** | Creator speech naturalness/clarity `5/5` (not verbatim word/mix approval); offline Windows ASR inconclusive (`0.704`/`0.659`); PB-CP03 approved for rough-cut review only; A009/A010 held; C009 omit rulers/government. |
-| Live Notion & discussions | **Unknown (blocked)** | Notion MCP plugin not installed and `chrome_devtools` MCP unavailable in browser subagent; live status of Director task, `PB-CINEMATIC-V9` `Human Comments`, and page discussions could not be verified. Missing data is treated as **unknown, not approval**. |
-| Unverified gates | **Unknown** | 24fps continuous motion QA, human listening verbatim/artifact signoff, independent viewer comprehension check, Flow asset rights/provenance clearance, and Hindi timing/read. |
+| Live Notion & discussions | **Observed (reconciled)** | Fetched live via Notion MCP (`include_discussions: true` + `get-comments` `include_resolved: true`). Director task `424f022467708179adf6c68accdeb1a0` is `In progress` (0 discussions). `PB-CINEMATIC-V9` (`424f0224677081dfad71c4ac09aa1954`) is `Needs Review`, `Blocking: Yes`, `Human Comments` blank, with **3 unresolved inline creator discussions** (`total-count=3`, `shown-count=3`, `2026-11-26T02:28–02:40Z`; `suggested_edits_status=upgrade_required` affects Business suggested-edits only). **Creator confirmed exact verbatim speech line** and flagged jump/shake transitions, sudden volume drop with low white noise, and Blender drain-side flicker from `16s`. Not accepted. |
+| Unverified gates | **Unknown** | Agent 24fps continuous playback, final mix/artifact listening signoff, independent viewer comprehension check, Flow asset rights/provenance clearance, and Hindi timing/read. |
+
+### Reconciled live creator feedback (`PB-CINEMATIC-V9`, preserved untouched)
+- **Q1 (flow & drainage clarity, `2026-11-26T02:28:08Z`):** *"scene in to the drainage and suddenly shake and then zooms out view with drainingbeing removed. side of the draininge fllicker from 16 second time"*
+- **Q2 (exact speech & unwanted sound, `2026-11-26T02:29:41Z`):** *"I heard this during the street scene “What made this street work? The answer lies beneath its surface.” and then suddenly volume drop with low white noise"*
+- **Q3 (direction acceptance / changes, `2026-11-26T02:40:29Z`):** *"there are still flickers in the blender output, scenes transition needs to be improved."*
 
 ## 2. Rubric snapshot (v0.2 evidence-gated — no fabricated scores)
 
@@ -69,14 +74,14 @@
 - **Cheapest credible fix:** Increase disclaimer legibility (`18–20px`), add a subtle bottom gradient/semi-transparent dark backing (or use clean lower-frame safe band), and keep captions clear of the animated slab reveal.
 - **Owner / cap / retest:** Film Editor + FFmpeg | `$0`, 0 credits | Retest native 720p frames at `3s`, `8s`, `15s`, `18.8s` for instant readability.
 
-### D5 — 3-second static tail (`19.0–22.0s`), schematic CG finish, and unresolved audio/rights gates
-- **Shot / type:** S02 (`0–6s`) and S04 Blender cutaway (`15.0–22.0s`) | **Shot + edit problem** | **Severity:** Major
-- **Observed symptom:** In `0–6s`, the lane is stark/empty except one distant walker (`00:02–00:05`; safer than inventing unsupported figures under C007/C008, yet visibly sparse). In `15–22s`, the Blender cutaway cleanly demonstrates the covered brick channel, but once cover slabs finish fading by `~19.0s`, the final `3.0s` (`19–22s`) hold almost completely static; where the chute meets the open channel (`detail_18_8.png`), its brick base overhangs as a clean schematic block. Separately, verbatim speech accuracy, mix listening, Flow rights/provenance, and Hindi timing remain uncertified.
-- **Evidence:** `v9_native_3.png`, `v9_native_15.png`, `detail_18_8.png`, `keyframes.png` (tiles 16–22), `DIRECTOR-V9-REVIEW-2026-11-25.md`, `DIRECTOR-V02-V9-BASELINE.json`.
-- **Viewer impact:** The 3s static ending drains closing momentum, and schematic CG contrast reminds viewers they are looking at a 3D diagram unless tightly paced and intentionally framed.
-- **Root-cause hypothesis (hypothesis):** Full 168-frame (`7s`) Blender reveal sequence retained untrimmed; no new lighting/render authorized in V0.2.
-- **Cheapest credible fix:** Trim excess static hold at the end of the reveal (keeping enough dwell to read the closing caveat, ~1–1.5s rather than ~3s), retain the Blender cutaway's explanatory payoff without rerendering, and keep human listening/rights/Notion gates explicit before any GO/lock.
-- **Owner / cap / retest:** Film Editor + Historical Supervisor + Creator gates | `$0`, 0 credits | Retest final 4 seconds + creator full-AV listening.
+### D5 — Blender drain-side temporal flicker (`~16.0–19.0s`), 3-second static tail (`19.0–22.0s`), schematic CG finish, and unresolved rights/Hindi gates
+- **Shot / type:** S02 (`0–6s`) and S04 Blender cutaway (`15.0–22.0s`) | **Shot + edit problem** | **Severity:** Critical (creator-flagged visual defect)
+- **Observed symptom:** Creator real-time playback on `PB-CINEMATIC-V9` flagged *"side of the draininge fllicker from 16 second time"* and *"there are still flickers in the blender output"*. Deterministic FFmpeg `signalstats` on the drain crop (`640×400` @ `260,220`, `15.0–21.5s`) confirms elevated inter-frame luma change across `16.0–19.0s` (`YDIF` peaking at `1.41–2.28` around `17.5–18.4s` during slab fade/removal) followed by near-zero motion (`YDIF 0.21` at `20–21s`, `0.007` at `21–21.5s`) — a 3-second dead static hold (`19–22s`). In `0–6s`, the lane remains sparse (safer than unsupported figures under C007/C008). In `detail_18_8.png`, the brick chute base overhangs cleanly as a schematic block. Separately, Flow rights/provenance and Hindi timing remain uncertified (verbatim opening speech line is now creator-confirmed in `PB-CINEMATIC-V9`, while final mix signoff remains open).
+- **Evidence:** `PB-CINEMATIC-V9` inline comments (`424f0224-6770-801a-8298-001db2041e90`, `424f0224-6770-80cb-b140-001de3f8a8b8`), FFmpeg `signalstats` (`15–21.5s`), `v9_native_3.png`, `v9_native_15.png`, `detail_18_8.png`, `keyframes.png` (tiles 16–22).
+- **Viewer impact:** Sidewall flicker during the key cutaway reveal undermines documentary polish and credibility right at the payoff; the 3s static ending drains closing momentum.
+- **Root-cause hypothesis (hypothesis):** Existing `prototypeB_lived_in_v5` Blender Eevee cutaway render exhibits temporal shadow/alpha-blend or coplanar-face flicker along the drain sidewall as cover slabs fade out (`16–19s`), and all 168 frames (`7s`) were included untrimmed.
+- **Cheapest credible fix:** In `DIR-02C`, compare (a) `$0` edit-only remediation (trim static tail, test mild temporal denoise / cut timing, or decide whether flicker is acceptable for an interim edit test only) vs (b) a bounded `$0` local Blender cutaway fix/rerender (only if `DIR-02C` determines the sidewall flicker cannot be masked editorially and warrants a local Eevee/Cycles pass on RTX 5060). Preserve all original frames and keep rights/Hindi/listening gates explicit.
+- **Owner / cap / retest:** Film Editor / Blender Tech + Creator gates | `$0`, 0 credits | Retest 24fps playback across `15–22s` drain sidewalls + creator check.
 
 ## 4. Local untracked workspace reconciliation (preserved, not modified)
 
@@ -85,8 +90,8 @@ An untracked prior local run exists at `production/scripts/video/prototypeB_dire
 ## 5. Next task & handoff decision
 
 - **Next task: `DIR-02C` (Editorial choice)** — skip `DIR-02B` for now.
-- **Why skip `DIR-02B`:** All five material defects are internal edit, audio-continuity, transition-framing, typography, and tail-pacing issues already covered by `DOCUMENTARY-BENCHMARKS-2026-11-07.md` and `DIRECTOR-V02-STYLE-BIBLE.md`; live YouTube browser playback is also currently unavailable (`chrome_devtools` disconnected). Revisit `DIR-02B` only if `DIR-02C` identifies a concrete reference-technique gap or before any paid generation.
-- **Blockers / recovery:** Live Notion read & task update blocked (Notion plugin not installed; `chrome_devtools` unavailable). Reconcile `PB-CINEMATIC-V9` `Human Comments` + page discussions and update the Director task once Notion access is connected.
+- **Why skip `DIR-02B`:** All five material defects — now reinforced by the creator's live `PB-CINEMATIC-V9` feedback (jump/shake transitions, sudden volume drop/white noise, and Blender drain-side flicker from `16s`) — are concrete internal edit, audio, transition, typography, and local Blender-cutaway issues already covered by `DOCUMENTARY-BENCHMARKS-2026-11-07.md` and `DIRECTOR-V02-STYLE-BIBLE.md`. Revisit `DIR-02B` only if `DIR-02C` identifies a reference-technique gap or before any paid generation.
+- **Notion status (reconciled):** Live Notion Director task (`424f022467708179adf6c68accdeb1a0`) updated with `DIR-02A` delta; `PB-CINEMATIC-V9` (`424f0224677081dfad71c4ac09aa1954`) properties and all 3 creator discussions preserved untouched.
 
 ## 6. G02 telemetry
 
