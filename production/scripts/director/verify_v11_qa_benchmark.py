@@ -21,12 +21,14 @@ def evaluate(scene,audio,contract):
     results["source_video_sha"] = audio.get("source_sha256")==expected["video_sha256"]
     results["source_blend_path"] = str(scene.get("source","")).replace("\\","/").endswith("/"+expected["source_blend"])
     results["source_blend_sha"] = scene.get("source_sha256") == "6e421445303173317405a7b53fecb4296732329ba10fad8bea0005d53393e9b7"
-    results["visibility_decision_version"] = scene.get("visibility_decision_version") == "remaining-unblocked-v2"
+    results["visibility_decision_version"] = (scene.get("visibility_decision_version") == "remaining-unblocked-v2"
+        and scene.get("ray_traversal_version") == "opaque-bvh-fallback-v1")
     results["scene_contract_sha"] = scene.get("contract_sha256")==hashlib.sha256(CONTRACT.read_bytes()).hexdigest()
     by_target = {r["object"]:r for r in scene.get("visibility",[])}
     rules = {r["object"]:r for r in contract["visibility_rules"]}
-    results["visibility_targets_covered"] = targets <= set(by_target) and all(
-        by_target[n].get("measurable_frames",0) == rules[n]["end"]-rules[n]["start"]+1
+    results["visibility_targets_covered"] = scene.get("visibility_coverage_complete") is True and targets <= set(by_target) and all(
+        by_target[n].get("coverage",{}).get("complete") is True
+        and by_target[n].get("measurable_frames",0) == rules[n]["end"]-rules[n]["start"]+1
         and [s["frame"] for s in by_target[n].get("samples",[])] == list(range(rules[n]["start"],rules[n]["end"]+1))
         and all(s.get("eligible",0)>=rules[n].get("min_hits",2) and s.get("unresolved")==0
                 for s in by_target[n]["samples"]) for n in targets)
