@@ -37,7 +37,7 @@ def snapshot(obj, depsgraph):
     for slot in ev.material_slots:
         mat = slot.material
         row["materials"].append(mat.name if mat else None)
-        if mat and mat.use_nodes:
+        if mat and mat.node_tree is not None:
             for node in mat.node_tree.nodes:
                 if node.type == "VALUE" and "visibility" in node.name.lower():
                     row["fade"][mat.name + "/" + node.name] = round(float(node.outputs[0].default_value), 7)

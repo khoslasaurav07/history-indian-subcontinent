@@ -44,7 +44,9 @@ def main():
     tex=tree.nodes.new("ShaderNodeTexImage")
     tex.image=bpy.data.images.new("QA2_covered.png",2,2)
     tex.image.filepath="//QA2_covered.png"
-    bsdf=next(n for n in tree.nodes if n.type=="BSDF_PRINCIPLED")
+    bsdf=next((n for n in tree.nodes if n.type=="BSDF_PRINCIPLED"),None) or tree.nodes.new("ShaderNodeBsdfPrincipled")
+    output=next((n for n in tree.nodes if n.type=="OUTPUT_MATERIAL"),None) or tree.nodes.new("ShaderNodeOutputMaterial")
+    tree.links.new(bsdf.outputs["BSDF"],output.inputs["Surface"])
     tree.links.new(tex.outputs["Color"],bsdf.inputs["Base Color"])
     target.data.materials.append(mat)
     contract={"start":1,"end":3,

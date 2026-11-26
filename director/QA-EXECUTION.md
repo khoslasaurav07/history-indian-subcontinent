@@ -1,6 +1,6 @@
 # QA Head — incremental technical validation (QA-01 capability increment)
 
-Status: implementation staged in Git; local Blender/SDK smoke tests and actual footage QA pending. This is an operational extension of V0.2, not a new director milestone or approval. Creator assigned QA Head (ChatGPT) ownership of reusable QA engineering and integration; independent Quality Supervisor in VS Code executes footage QA and returns evidence to QA Head, Film Director and MAIN. Existing G02, v2.5 and DIR-02E scope/gates remain controlling.
+Status: Increment 1 smoke tests and SDK dry-run passed in DIR-02E V11; V11 was rejected. Increment 2 implemented, local replay pending. See [QA Increment 2](QA-INCREMENT-2.md). This is an operational extension of V0.2, not a new director milestone or approval. Creator assigned QA Head (ChatGPT) ownership of reusable QA engineering and integration; independent Quality Supervisor in VS Code executes footage QA and returns evidence to QA Head, Film Director and MAIN. Existing G02, v2.5 and DIR-02E scope/gates remain controlling.
 
 ## Evidence-driven workflow
 1. Verify local/remote SHA, media hashes and exact frame numbering. Preserve all originals. Reuse previous evidence only when scope and hash match. Run existing FFmpeg/decode/audio and sign-flip metrics; treat pixel changes during camera motion as candidates, not defects or exoneration.
@@ -26,7 +26,7 @@ Gemini dry run (no API call):
 ```powershell
 python production/scripts/director/qa_gemini_video.py --video $video --model gemini-4-hydrogen --fps 4 --mode technical --cache-dir $qaCache
 ```
-Use exact verified local model/config. Cache keyed by bytes hash, prompt, model, FPS, mode and output limit; cached observations are not independent evidence if shared. Whole supplied MP4 only; native start/end offsets unverified. For targeting, create new versioned local clips with frame-accurate mapping and retain source hash, offsets and actual decoded coverage. Never overwrite or delete. Inline cap 12 MB. No Files API upload.
+Use exact verified local model/config. Cache keyed by bytes hash, prompt, model, FPS, mode and output limit; cached observations are not independent evidence if shared. Whole supplied MP4 by default; optional native start/end offsets added in Increment 2, live behavior still unverified. For targeting, create new versioned local clips with frame-accurate mapping and retain source hash, offsets and actual decoded coverage. Never overwrite or delete. Inline cap 12 MB. No Files API upload.
 
 **Spending:** current DIR-02E has zero new provider credits/purchases. No new Gemini API call unless creator explicitly authorizes specific model, call count, acceptable spend and transmission of selected media. A local key or existing subscription is not authorization. Confirm pricing/limits and available quota; per-call output cap is not a dollar cap. After permission, append --execute --authorization-ref "actual decision reference" to one bounded call. Do not retry failures; billing unknown. Use existing authorized results if hash verified. Never expose key or commit media/credentials. Record SDK version and actual usage. If local tested script differs, compare adapters without a live call and report compatibility before using. Do not silently substitute endpoint/model.
 
@@ -37,7 +37,7 @@ Use exact verified local model/config. Cache keyed by bytes hash, prompt, model,
 - Existing independent QA report format and DIR-02E score rubric remain canonical; record unknowns. Do not generate V12, repair Blender or alter source media. Return bounded repair recommendations to Film Director; QA Head owns reusable validation changes.
 
 ## Validation status
-No local Blender, SDK or paid endpoint execution was performed in ChatGPT. Before trusting the utilities, run syntax checks, dry run and inventory; validate static-change and surface-contact behavior using a small controlled local fixture with expected clean/failing cases; verify a known static material mismatch by manual reference comparison. Check compatibility with installed SDK before any approved live call. Report failures without changing production scene. Do not claim a validated capability until actual evidence exists.
+Increment 1 local Blender fixture, SDK compatibility and dry-run were subsequently verified by the independent QA agent; see V11 report. No paid endpoint execution performed by QA Head. Increment 2 requires fresh local tests. Before trusting the utilities, run syntax checks, dry run and inventory; validate static-change and surface-contact behavior using a small controlled local fixture with expected clean/failing cases; verify a known static material mismatch by manual reference comparison. Check compatibility with installed SDK before any approved live call. Report failures without changing production scene. Do not claim a validated capability until actual evidence exists.
 
 ## Reproducible smoke tests (no paid calls)
 Run from root, with Python bytecode writes disabled (`-B` or `PYTHONDONTWRITEBYTECODE=1`), and Blender in factory startup with auto-execution disabled, not the production blend:
@@ -48,3 +48,6 @@ python -B production/scripts/director/test_qa_gemini_video.py
 ```
 
 Expected: Python unittest success and `QA_SCENE_FIXTURE_PASS`. These fixtures check selected contract primitives; they do not prove all Blender scenes, projection/material shaders, or audiovisual perception correct. The actual local run and report are required before claiming success. If a fixture fails, stop relying on that utility and return the trace to QA Head; do not patch production media or expand scope. Actual scene inventory/contract must use verified object names and relevant historical constraints.
+
+## Increment 2 — pre-render regression gate
+For explanatory reveals and repeated ambience, run [QA Increment 2](QA-INCREMENT-2.md). First replay the labeled V11 benchmark using the preserved scene/video; then use the same relevant rules or documented adapted contracts for the repaired candidate. Require actual detections on V11, adequate coverage on the candidate and no unresolved prohibited defects before recommending production-quality render. Do not substitute synthetic success or no-candidate output for actual regression evidence. This is a technical check, not final cinematic acceptance.
