@@ -206,6 +206,8 @@ def reocclusion_candidates(samples, min_hits=2, drop=0.5, blocker_gain=0.15):
     """Compare target-normalized visible fraction, not raw projected size.
     Keep best prior view; report only losses with increased named blocker hits.
     """
+    if min_hits < 1 or not 0 < drop <= 1 or not 0 < blocker_gain <= 1:
+        raise ValueError("Invalid visibility decision thresholds")
     peak = None
     findings = []
     for row in samples:
@@ -215,10 +217,22 @@ def reocclusion_candidates(samples, min_hits=2, drop=0.5, blocker_gain=0.15):
         visible = row["visible"]/total
         blocked = sum(row["blocked"].values())/total
         if peak is not None and row["blocked"] and sum(row["blocked"].values()) >= min_hits:
-            if visible <= peak["visible_fraction"]*(1-drop) and blocked >= peak["blocked_fraction"]+blocker_gain:
+            # A fixed percentage-point gain is impossible near saturation.
+            # Express named-blocker gain relative to the remaining unblocked
+            # portion at the prior visible peak; still require a strict increase.
+            remaining = max(0.0, 1.0-peak["blocked_fraction"])
+            gain = blocked-peak["blocked_fraction"]
+            required_gain = blocker_gain*remaining
+            if (visible <= peak["visible_fraction"]*(1-drop)
+                    and remaining > 0 and gain > 0
+                    and gain >= required_gain):
                 findings.append({"frame":row["frame"],"prior_frame":peak["frame"],
                                  "prior_visible_fraction":peak["visible_fraction"],
                                  "visible_fraction":visible,"blockers":row["blocked"],
+                                 "prior_blocked_fraction":peak["blocked_fraction"],
+                                 "blocked_fraction":blocked,
+                                 "blocker_gain_fraction_of_remaining":gain/remaining,
+                                 "required_blocker_gain_fraction":blocker_gain,
                                  "eligible":total})
         if row["visible"] >= min_hits and (peak is None or visible > peak["visible_fraction"]):
             peak = {"frame":row["frame"],"visible_fraction":visible,"blocked_fraction":blocked}
@@ -284,7 +298,8 @@ def run(scene, contract):
         results.append({"object":rule["object"],"rule":rule,"samples":rows,
                         "measurable_frames":measurable,"candidates":findings,
                         "status":"CANDIDATES" if findings else "NO_CANDIDATES_IN_SAMPLES" if measurable else "INCONCLUSIVE"})
-    return {"frames":[start,end],"material_samples":material_rows,"material_findings":material_findings,
+    return {"frames":[start,end],"visibility_decision_version":"remaining-unblocked-v2",
+            "material_samples":material_rows,"material_findings":material_findings,
             "visibility":results,"limitations":[
             "Ray visibility is a geometric opacity proxy, not rendered alpha, shadows, reflections or final pixels.",
             "Subpixel targets, near-plane intersections, render-only modifiers/collection exclusions and arbitrary shaders may differ; verify actual renders.",
