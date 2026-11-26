@@ -136,26 +136,37 @@ def camera_ray(camera, scene, x, y, width, height, frame):
     return origin, direction, distance
 
 
-def front_object(scene, deps, origin, direction, distance, opacity, threshold):
-    """First approximately opaque hit, skipping hidden and known faded meshes.
-    Unknown shaders are opaque proxies. Return unresolved on traversal cap.
+def opaque_surface(deps, threshold):
+    """Frame-local evaluated world BVH. Faded objects never enter traversal.
+    Includes evaluated instances; never changes scene visibility or ray origins.
+    Unknown material controls remain conservatively opaque.
     """
-    remaining = distance
-    for _ in range(48):
-        if remaining <= 0:
-            return None
-        hit, location, normal, index, obj, matrix = scene.ray_cast(deps, origin, direction, distance=remaining)
-        if not hit or obj is None:
-            return None
-        name = obj.original.name
-        if name not in opacity:
-            opacity[name] = opaque_proxy(obj.original, deps, threshold)
-        if opacity[name]:
-            return name
-        advance = (location-origin).length + 0.00001
-        origin = origin + direction*advance
-        remaining -= advance
-    return "__unresolved__"
+    vertices, faces, owners = [], [], []
+    for instance in deps.object_instances:
+        obj = instance.object
+        if obj.type != "MESH" or not instance.show_self or not opaque_proxy(obj, deps, threshold):
+            continue
+        mesh = obj.to_mesh()
+        try:
+            offset = len(vertices)
+            vertices.extend(instance.matrix_world @ v.co for v in mesh.vertices)
+            for polygon in mesh.polygons:
+                faces.append([offset + i for i in polygon.vertices])
+                owners.append(obj.original.name)
+        finally:
+            obj.to_mesh_clear()
+    return (BVHTree.FromPolygons(vertices, faces, all_triangles=False) if faces else None, owners)
+
+
+def front_object(scene, deps, origin, direction, distance, opacity, threshold):
+    # Cache belongs to one evaluated frame and one opacity threshold.
+    if "surface" not in opacity:
+        opacity["surface"] = opaque_surface(deps, threshold)
+    tree, owners = opacity["surface"]
+    if tree is None:
+        return None
+    point, normal, index, depth = tree.ray_cast(origin, direction, distance)
+    return owners[index] if point is not None else None
 
 
 def visibility_sample(scene, deps, camera, target, blockers, step, threshold, opacity):
@@ -198,8 +209,10 @@ def visibility_sample(scene, deps, camera, target, blockers, step, threshold, op
                 unresolved += 1
             else:
                 other += 1
+    offscreen = bounds[1] < 0 or bounds[0] > 1 or bounds[3] < 0 or bounds[2] > 1
+    coverage = "sampled" if eligible else "offscreen" if offscreen else "insufficient_samples"
     return {"eligible":eligible,"visible":visible,"blocked":dict(counts),"other":other,
-            "unresolved":unresolved,"coverage":"sampled" if eligible else "offscreen_or_subpixel"}
+            "unresolved":unresolved,"coverage":coverage}
 
 
 def reocclusion_candidates(samples, min_hits=2, drop=0.5, blocker_gain=0.15):
@@ -237,6 +250,48 @@ def reocclusion_candidates(samples, min_hits=2, drop=0.5, blocker_gain=0.15):
         if row["visible"] >= min_hits and (peak is None or visible > peak["visible_fraction"]):
             peak = {"frame":row["frame"],"visible_fraction":visible,"blocked_fraction":blocked}
     return findings
+
+
+def coverage_summary(rows, rule, findings):
+    """Required frames are fail-closed; offscreen exemptions must be explicit."""
+    expected = set(range(rule["start"], rule["end"] + 1))
+    exempt = set(rule.get("expected_offscreen_frames", []))
+    if not exempt <= expected:
+        raise ValueError("Offscreen exemption outside rule")
+    counts = Counter()
+    seen = set()
+    for row in rows:
+        frame = row["frame"]
+        if frame not in expected or frame in seen:
+            raise ValueError("Unexpected or duplicate sample frame")
+        seen.add(frame)
+        if row["unresolved"]:
+            kind = "unresolved"
+        elif row.get("coverage") == "offscreen" and frame in exempt:
+            kind = "expected_offscreen"
+        elif frame in exempt:
+            kind = "offscreen_expectation_mismatch"
+        elif row.get("coverage") == "offscreen":
+            kind = "unexpected_offscreen"
+        elif row["eligible"] < int(rule.get("min_hits", 2)):
+            kind = "insufficient_samples"
+        else:
+            kind = "measurable"
+        row["coverage_class"] = kind
+        counts[kind] += 1
+    counts["missing_frames"] = len(expected - seen)
+    required = len(expected - exempt)
+    complete = (counts["measurable"] == required and
+                counts["expected_offscreen"] == len(exempt) and not counts["missing_frames"])
+    status = ("PARTIAL_COVERAGE_INCONCLUSIVE" if not complete else
+              "INCONCLUSIVE_NO_REQUIRED_SAMPLES" if not required else
+              "CANDIDATES" if findings else "NO_CANDIDATES_IN_SAMPLES")
+    return {"status": status, "coverage_complete": complete,
+            "required_frames": required, "total_rule_frames": len(expected),
+            "measurable_frames": counts["measurable"],
+            "coverage_counts": dict(counts),
+            "unresolved_rays": sum(r["unresolved"] for r in rows),
+            "candidate_status": "CANDIDATES" if findings else "NO_CANDIDATES_IN_SAMPLES"}
 
 
 def run(scene, contract):
@@ -294,11 +349,13 @@ def run(scene, contract):
     for rule,rows in zip(visibility_rules,visibility_rows):
         findings = reocclusion_candidates(rows,int(rule.get("min_hits",2)),
             float(rule.get("relative_drop",0.5)),float(rule.get("blocker_gain",0.15)))
-        measurable = sum(row["eligible"] >= int(rule.get("min_hits",2)) and not row["unresolved"] for row in rows)
+        coverage = coverage_summary(rows, rule, findings)
         results.append({"object":rule["object"],"rule":rule,"samples":rows,
-                        "measurable_frames":measurable,"candidates":findings,
-                        "status":"CANDIDATES" if findings else "NO_CANDIDATES_IN_SAMPLES" if measurable else "INCONCLUSIVE"})
+                        "candidates":findings, **coverage})
     return {"frames":[start,end],"visibility_decision_version":"remaining-unblocked-v2",
+            "ray_traversal_version":"opaque-bvh-v1",
+            "coverage_version":"required-frames-v1",
+            "coverage_complete":all(r["coverage_complete"] for r in results),
             "material_samples":material_rows,"material_findings":material_findings,
             "visibility":results,"limitations":[
             "Ray visibility is a geometric opacity proxy, not rendered alpha, shadows, reflections or final pixels.",
@@ -331,7 +388,13 @@ def main():
     with output.open("x",encoding="utf-8") as f:
         json.dump(result,f,indent=2,allow_nan=False)
     print(json.dumps({"report":str(output),"material_findings":len(result["material_findings"]),
-                      "visibility_candidates":sum(len(x["candidates"]) for x in result["visibility"])}))
+                      "visibility_candidates":sum(len(x["candidates"]) for x in result["visibility"]),
+                      "coverage_complete":result["coverage_complete"],
+                      "coverage":[{k:r[k] for k in ("object","status","required_frames",
+                          "measurable_frames","unresolved_rays","candidate_status","coverage_counts")} for r in result["visibility"]]}))
+
+    if not result["coverage_complete"] or any(r["status"] == "INCONCLUSIVE_NO_REQUIRED_SAMPLES" for r in result["visibility"]):
+        raise SystemExit(2)
 
 if __name__ == "__main__":
     main()

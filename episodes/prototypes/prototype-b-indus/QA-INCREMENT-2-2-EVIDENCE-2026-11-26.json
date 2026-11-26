@@ -1,0 +1,577 @@
+{
+  "source_commit": "df4e50b09e1f241b9e656ae3ffe905b32a958323",
+  "scene_results": {
+    "v11_scene": {
+      "source_sha256": "6e421445303173317405a7b53fecb4296732329ba10fad8bea0005d53393e9b7",
+      "contract_sha256": "fc68ffc97f5c63577bbf8efba0b3fe297cf1c89636e0577d248c06ca0b0a6f1a",
+      "coverage_complete": true,
+      "ray_traversal_version": "opaque-bvh-v1",
+      "coverage_version": "required-frames-v1",
+      "material_findings": 318,
+      "targets": [
+        {
+          "object": "sump_side_-1.05_7_0",
+          "status": "CANDIDATES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": [
+            {
+              "frame": 72,
+              "prior_frame": 71,
+              "prior_visible_fraction": 0.02127659574468085,
+              "visible_fraction": 0.0,
+              "blockers": {
+                "V7_explanatory_cover_04": 151
+              },
+              "prior_blocked_fraction": 0.9787234042553191,
+              "blocked_fraction": 1.0,
+              "blocker_gain_fraction_of_remaining": 1.0,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 151
+            },
+            {
+              "frame": 75,
+              "prior_frame": 74,
+              "prior_visible_fraction": 0.022857142857142857,
+              "visible_fraction": 0.010810810810810811,
+              "blockers": {
+                "V7_explanatory_cover_04": 183
+              },
+              "prior_blocked_fraction": 0.9771428571428571,
+              "blocked_fraction": 0.9891891891891892,
+              "blocker_gain_fraction_of_remaining": 0.5270270270270281,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 185
+            },
+            {
+              "frame": 81,
+              "prior_frame": 78,
+              "prior_visible_fraction": 0.05357142857142857,
+              "visible_fraction": 0.011538461538461539,
+              "blockers": {
+                "V7_explanatory_cover_04": 257
+              },
+              "prior_blocked_fraction": 0.9464285714285714,
+              "blocked_fraction": 0.9884615384615385,
+              "blocker_gain_fraction_of_remaining": 0.7846153846153855,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 260
+            },
+            {
+              "frame": 82,
+              "prior_frame": 78,
+              "prior_visible_fraction": 0.05357142857142857,
+              "visible_fraction": 0.014705882352941176,
+              "blockers": {
+                "V7_explanatory_cover_04": 268
+              },
+              "prior_blocked_fraction": 0.9464285714285714,
+              "blocked_fraction": 0.9852941176470589,
+              "blocker_gain_fraction_of_remaining": 0.7254901960784325,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 272
+            },
+            {
+              "frame": 83,
+              "prior_frame": 78,
+              "prior_visible_fraction": 0.05357142857142857,
+              "visible_fraction": 0.017793594306049824,
+              "blockers": {
+                "V7_explanatory_cover_04": 276
+              },
+              "prior_blocked_fraction": 0.9464285714285714,
+              "blocked_fraction": 0.9822064056939501,
+              "blocker_gain_fraction_of_remaining": 0.6678529062870692,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 281
+            },
+            {
+              "frame": 84,
+              "prior_frame": 78,
+              "prior_visible_fraction": 0.05357142857142857,
+              "visible_fraction": 0.02348993288590604,
+              "blockers": {
+                "V7_explanatory_cover_04": 291
+              },
+              "prior_blocked_fraction": 0.9464285714285714,
+              "blocked_fraction": 0.9765100671140939,
+              "blocker_gain_fraction_of_remaining": 0.5615212527964204,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 298
+            }
+          ]
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_1_3",
+          "status": "CANDIDATES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": [
+            {
+              "frame": 87,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.22969187675070027,
+              "visible_fraction": 0.11275964391691394,
+              "blockers": {
+                "V7_explanatory_cover_03": 191
+              },
+              "prior_blocked_fraction": 0.21288515406162464,
+              "blocked_fraction": 0.5667655786350149,
+              "blocker_gain_fraction_of_remaining": 0.44959185613060604,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 337
+            },
+            {
+              "frame": 88,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.22969187675070027,
+              "visible_fraction": 0.1044776119402985,
+              "blockers": {
+                "V7_explanatory_cover_03": 204
+              },
+              "prior_blocked_fraction": 0.21288515406162464,
+              "blocked_fraction": 0.608955223880597,
+              "blocker_gain_fraction_of_remaining": 0.5031922239337121,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 335
+            },
+            {
+              "frame": 89,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.22969187675070027,
+              "visible_fraction": 0.09253731343283582,
+              "blockers": {
+                "V7_explanatory_cover_03": 216
+              },
+              "prior_blocked_fraction": 0.21288515406162464,
+              "blocked_fraction": 0.6447761194029851,
+              "blocker_gain_fraction_of_remaining": 0.5487013331916928,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 335
+            },
+            {
+              "frame": 90,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.22969187675070027,
+              "visible_fraction": 0.08682634730538923,
+              "blockers": {
+                "V7_explanatory_cover_03": 227
+              },
+              "prior_blocked_fraction": 0.21288515406162464,
+              "blocked_fraction": 0.6796407185628742,
+              "blocker_gain_fraction_of_remaining": 0.5929955036546124,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 334
+            }
+          ]
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_2_3",
+          "status": "CANDIDATES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": [
+            {
+              "frame": 90,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.2833333333333333,
+              "visible_fraction": 0.13649851632047477,
+              "blockers": {
+                "V7_explanatory_cover_03": 175
+              },
+              "prior_blocked_fraction": 0.05555555555555555,
+              "blocked_fraction": 0.5192878338278932,
+              "blocker_gain_fraction_of_remaining": 0.49101064758247515,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 337
+            }
+          ]
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_3_3",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_4_4",
+          "status": "CANDIDATES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": [
+            {
+              "frame": 83,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.13984168865435356,
+              "blockers": {
+                "V7_explanatory_cover_03": 326
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 0.8601583113456465,
+              "blocker_gain_fraction_of_remaining": 0.5760704714021566,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 379
+            },
+            {
+              "frame": 84,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.10106382978723404,
+              "blockers": {
+                "V7_explanatory_cover_03": 338
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 0.898936170212766,
+              "blocker_gain_fraction_of_remaining": 0.6936253978890936,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 376
+            },
+            {
+              "frame": 85,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.06914893617021277,
+              "blockers": {
+                "V7_explanatory_cover_03": 350
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 0.9308510638297872,
+              "blocker_gain_fraction_of_remaining": 0.7903752722399061,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 376
+            },
+            {
+              "frame": 86,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.0398936170212766,
+              "blockers": {
+                "V7_explanatory_cover_03": 361
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 0.9601063829787234,
+              "blocker_gain_fraction_of_remaining": 0.8790626570614843,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 376
+            },
+            {
+              "frame": 87,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.013368983957219251,
+              "blockers": {
+                "V7_explanatory_cover_03": 369
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 0.9866310160427807,
+              "blocker_gain_fraction_of_remaining": 0.9594719777674848,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 374
+            },
+            {
+              "frame": 88,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.0,
+              "blockers": {
+                "V7_explanatory_cover_03": 368
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 1.0,
+              "blocker_gain_fraction_of_remaining": 1.0,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 368
+            },
+            {
+              "frame": 89,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.0,
+              "blockers": {
+                "V7_explanatory_cover_03": 366
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 1.0,
+              "blocker_gain_fraction_of_remaining": 1.0,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 366
+            },
+            {
+              "frame": 90,
+              "prior_frame": 77,
+              "prior_visible_fraction": 0.32987012987012987,
+              "visible_fraction": 0.0,
+              "blockers": {
+                "V7_explanatory_cover_03": 364
+              },
+              "prior_blocked_fraction": 0.6701298701298701,
+              "blocked_fraction": 1.0,
+              "blocker_gain_fraction_of_remaining": 1.0,
+              "required_blocker_gain_fraction": 0.15,
+              "eligible": 364
+            }
+          ]
+        }
+      ]
+    },
+    "v12_scene": {
+      "source_sha256": "36dfe236e498bd2d900aa2944c802dadffa1c6f6b4eaab178ea85fe111baf933",
+      "contract_sha256": "fc68ffc97f5c63577bbf8efba0b3fe297cf1c89636e0577d248c06ca0b0a6f1a",
+      "coverage_complete": true,
+      "ray_traversal_version": "opaque-bvh-v1",
+      "coverage_version": "required-frames-v1",
+      "material_findings": 0,
+      "targets": [
+        {
+          "object": "sump_side_-1.05_7_0",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_1_3",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_2_3",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_3_3",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_4_4",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 49,
+          "measurable_frames": 49,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 49,
+            "missing_frames": 0
+          },
+          "candidates": []
+        }
+      ]
+    },
+    "v12_sump_61": {
+      "source_sha256": "36dfe236e498bd2d900aa2944c802dadffa1c6f6b4eaab178ea85fe111baf933",
+      "contract_sha256": "d034d7230e58f91801d09033afeffdce9e2a186a5b036049839976905ecdd3f3",
+      "coverage_complete": true,
+      "ray_traversal_version": "opaque-bvh-v1",
+      "coverage_version": "required-frames-v1",
+      "material_findings": 0,
+      "targets": [
+        {
+          "object": "sump_side_-1.05_7_0",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 61,
+          "measurable_frames": 61,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 61,
+            "missing_frames": 0
+          },
+          "candidates": []
+        }
+      ]
+    },
+    "v12_expanded": {
+      "source_sha256": "36dfe236e498bd2d900aa2944c802dadffa1c6f6b4eaab178ea85fe111baf933",
+      "contract_sha256": "f1343994c9a7a487981675349ac101cc59807d63de9211c74fbfb7d3cbd6bd03",
+      "coverage_complete": false,
+      "ray_traversal_version": "opaque-bvh-v1",
+      "coverage_version": "required-frames-v1",
+      "material_findings": 0,
+      "targets": [
+        {
+          "object": "sump_side_-1.05_7_0",
+          "status": "PARTIAL_COVERAGE_INCONCLUSIVE",
+          "required_frames": 91,
+          "measurable_frames": 61,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "unexpected_offscreen": 27,
+            "insufficient_samples": 3,
+            "measurable": 61,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_1_3",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 91,
+          "measurable_frames": 91,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 91,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_2_3",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 91,
+          "measurable_frames": 91,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 91,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_3_3",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 91,
+          "measurable_frames": 91,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 91,
+            "missing_frames": 0
+          },
+          "candidates": []
+        },
+        {
+          "object": "drain_wall_-1.8_-0.95_4_4",
+          "status": "NO_CANDIDATES_IN_SAMPLES",
+          "required_frames": 91,
+          "measurable_frames": 91,
+          "unresolved_rays": 0,
+          "coverage_counts": {
+            "measurable": 91,
+            "missing_frames": 0
+          },
+          "candidates": []
+        }
+      ]
+    }
+  },
+  "fixtures": [
+    {
+      "name": "test_qa_reveal_increment22",
+      "elapsed_s": 1.7246707000012975,
+      "exit_code": 0
+    },
+    {
+      "name": "test_qa_reveal",
+      "elapsed_s": 1.7469793999989633,
+      "exit_code": 0
+    },
+    {
+      "name": "test_qa_scene",
+      "elapsed_s": 2.095284900002298,
+      "exit_code": 0
+    }
+  ],
+  "replays": [
+    {
+      "name": "v11",
+      "elapsed_s": 8.395062299998244,
+      "exit_code": 0
+    },
+    {
+      "name": "v12",
+      "elapsed_s": 8.546833300002618,
+      "exit_code": 0
+    },
+    {
+      "name": "v12_sump_61",
+      "elapsed_s": 9.79603810000117,
+      "exit_code": 0
+    },
+    {
+      "name": "v12_expanded",
+      "elapsed_s": 22.084768100001384,
+      "exit_code": 2
+    }
+  ],
+  "file_sha256": {
+    "production/scripts/blender/qa_reveal.py": "541f5ca70a73bdb40bc647a258f97cbcb012a7731a799a0e5e004b817235583a",
+    "production/scripts/blender/test_qa_reveal_increment22.py": "9198f439cebe4ad6a0c8ecb59dace8659f95824c82f9be864de7f77bf7475a64",
+    "production/generated/validation/prototypeB_director_v11_20261125/PrototypeB_director_sequence_v11_review.mp4": "50456e4e061fd5288a9feb039676658e4ba7245873b5479803af36943ef08862",
+    "production/generated/validation/prototypeB_director_v12_20261126/PrototypeB_director_sequence_v12_review.mp4": "77396ddf04017ede2904358c54cea15546f1a36908efe4985f32569e049850b2",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\fixture_timing.json": "135708c5141055e3b5c077f60d1130477615a3552284663117a9fc6f7425f09d",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\replay_timing.json": "e79204b60b9e20668e80e8a5cbdd1e9594141dbfd78e0c275070071240edfd13",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\v11_benchmark.json": "398a380d7ff655af2c2657b9967db55a415e23facd84198a5b3b5e0ee9153794",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\v11_scene.json": "a5db819b786ef9d6d4bd3d54731b5dae1fe99c19f8512a9435312b1d3bed23f9",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\v12_expanded.json": "f9a7d3453b38d2e0d9ec7b20774aaf864f835ed4b93447d45d6e25ec4fe91351",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\v12_expanded_timing.json": "01a19e3b4219afdf643cdfdb08b75d7b80bf6dbdfff26be21462df143d1bf3d9",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\v12_scene.json": "c58e537e51234b5bf756ccbcf2acc76a89adcd07cc11450b8621e415ad32e706",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\v12_sump_61.json": "fdc08b388e6595a8fe511672b432522ec4aa788a74d5da369172bc32d2e6d4a4",
+    "production\\generated\\validation\\qa_inc22_20261126_1115\\v12_sump_61_timing.json": "45dabcf3c502a36daf3b497cae0eef95efa0a10620a19633b09fdf6bb0b4cc62"
+  },
+  "v11_checks": {
+    "source_video_sha": true,
+    "source_blend_path": true,
+    "source_blend_sha": true,
+    "visibility_decision_version": true,
+    "scene_contract_sha": true,
+    "visibility_targets_covered": true,
+    "QA-07": true,
+    "QA-07_bottom_near_81": true,
+    "QA-08": true,
+    "QA-09_window": true,
+    "QA-09": true
+  },
+  "measured_final_fixture_and_scene_seconds": 54.389636800005974
+}

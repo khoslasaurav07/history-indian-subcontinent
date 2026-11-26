@@ -1,0 +1,26 @@
+{
+  "start": 48,
+  "end": 108,
+  "material_rules": [],
+  "visibility_rules": [
+    {
+      "object": "sump_side_-1.05_7_0",
+      "start": 48,
+      "end": 108,
+      "blockers": [
+        "V7_explanatory_cover_00",
+        "V7_explanatory_cover_01",
+        "V7_explanatory_cover_02",
+        "V7_explanatory_cover_03",
+        "V7_explanatory_cover_04",
+        "V7_explanatory_cover_05"
+      ],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    }
+  ],
+  "control_status": "V12 mixed control; geometric coverage only. QA-07 gradual reveal and QA-08 projection remnants reopened by creator; not cinematic acceptance."
+}
