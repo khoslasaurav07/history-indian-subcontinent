@@ -1,0 +1,69 @@
+{
+  "version": "0.2",
+  "task": "DIR-02E",
+  "role": "Independent Quality Supervisor + Historical Supervisor",
+  "candidate": "Prototype B Director V11 (Concept B)",
+  "baseline": "Prototype B Director V9 (22s)",
+  "media_path": "production/generated/validation/prototypeB_director_v11_20261125/PrototypeB_director_sequence_v11_review.mp4",
+  "output_sha256": "50456e4e061fd5288a9feb039676658e4ba7245873b5479803af36943ef08862",
+  "duration_s": 20.5,
+  "inspection": {
+    "frames": true,
+    "motion": false,
+    "audio": false,
+    "viewer_check": false,
+    "script_sources": true,
+    "rights_verified": false,
+    "note": "Verified SHA256 hashes (V9, V11, 3 Flow sources, frames_v2/0001 and 0204), FFprobe/decode, ebur128/silencedetect/RMS/4.2s ambience autocorrelation, text-free YDIF, raw ROI pixel sign-flips, all 28 native frames frames_v2/0069..0096 plus 0001/0044/0097/0152/0204, 8 V11 native 720p stills, all_frames_01..04 tile sheets, 1fps multimodal MP4+audio, qa_scene.py inventory & 204-frame contract inspection, read-only Blender camera-ray/UV forensic proofs, and live Notion reconciliation. Continuous 24fps native playback, calibrated human-ear listening, independent viewer check, C004 creator re-review, Flow/image-gen rights/provenance, and Hindi timing remain unverified."
+  },
+  "dimensions": {
+    "narrative": {
+      "score": null,
+      "evidence": []
+    },
+    "composition": {
+      "score": 3,
+      "evidence": [
+        "v11_native_3.0/6.5/11.958/12.0/13.4/15.8/18.5.png, frames_v2/0069..0096/0152/0204.png: V11 eliminates V9's clipped 12-15s insert, matches 12.0s well-to-cutaway framing, places readable 20px disclosures in the bottom letterbox bar, and backs captions with clean black@0.62 scrims clear of the reveal zone; however, rear/outer sump ground tiles (ground_2_0, ground_1_3, ground_1_4) visibly retain pale stone cover-plate appearance after covers lift (0152-0204.png), opaque lifting cover_03/04 occlude drain/sump bricks (0070-0095.png), and schematic CG finish persists."
+      ]
+    },
+    "motion": {
+      "score": null,
+      "evidence": []
+    },
+    "continuity": {
+      "score": null,
+      "evidence": []
+    },
+    "history": {
+      "score": null,
+      "evidence": []
+    },
+    "pacing": {
+      "score": null,
+      "evidence": []
+    },
+    "sound": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "gates": {
+    "historical": "pending_c004_rereview",
+    "rights": "unknown",
+    "holds": "clear",
+    "spend": "clear",
+    "composition": "reported_approved_scope_only",
+    "review": "blocked_unresolved_defects_and_unverified_av",
+    "provenance": "unknown"
+  },
+  "metrics": {
+    "new_spend_usd": 0,
+    "new_generations": 0,
+    "accepted_seconds": 0,
+    "creator_minutes": null,
+    "agent_minutes": null,
+    "cost_per_accepted_second": null
+  },
+  "status": "ADJUST"
+}
