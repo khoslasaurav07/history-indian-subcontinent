@@ -1,0 +1,46 @@
+{
+  "review_type": "QA Increment 2.4 Independent Integration Review",
+  "date_local": "2026-11-26",
+  "verdict": "PASS",
+  "integration_disposition": "SCOPED_INTEGRATION_READY_PENDING_MAIN_MERGE_DECISION",
+  "audited_candidate": {
+    "branch": "qa/increment-2-4-reconciled-main",
+    "commit": "00cf2002548e1c8b080a85e46a89f01142276396"
+  },
+  "canonical_main": "5c3dab64d2b5d9ed5fa2ab4e6ae4f5c4b37fc07d",
+  "preserved_upstream_qa24": "074cdcc2e36ec05dab341fa0bf073415f1818896",
+  "checks": {
+    "1_includes_main_and_qa24": {"pass": true, "main_is_ancestor": true, "qa24_is_ancestor": true, "all_17_qa_files_byte_identical_to_074cdcc": true},
+    "2_inventory_no_unauthorized_production": {"pass": true, "changed_file_count": 19, "scopes": ["director/STATE.md", "director/HANDOFF.md", "director/benchmarks/PROTOTYPE-B-PIXEL-REVEAL*.json", "episodes/prototypes/prototype-b-indus/QA-INCREMENT-2-3-*", "episodes/prototypes/prototype-b-indus/QA-INCREMENT-2-4-*", "production/scripts/director/{qa_*,test_qa_*}"]},
+    "3_main_governance_preserved": {"pass": true, "only_appended_qa_bullets_after_main": true, "main_takeover_and_v03_brief_intact": true},
+    "4_unit_tests_33_of_33": {"pass": true, "ran": 33, "passed": 33, "elapsed_seconds": 0.045},
+    "5_v11_known_bad_11_of_11": {
+      "pass": true,
+      "path": "production/generated/validation/qa_increment_2_3_engineering_20261126/independent_regression/v11_known_bad.json",
+      "sha256": "398a380d7ff655af2c2657b9967db55a415e23facd84198a5b3b5e0ee9153794",
+      "status": "KNOWN_BAD_DETECTED",
+      "checks_passed": 11,
+      "checks_total": 11,
+      "shared_scripts_byte_identical_to_main": true
+    },
+    "6_fail_safe_coverage_behavior": {
+      "pass": true,
+      "live_module_check": "OK",
+      "p0c_v13_complete": {"report": "reveal_v13_all6_v3/reveal_report.json", "sha256": "47feead4082beff5368c158bed2d940d641fde46079fe250d44cd13ed18af62f", "status": "NO_CANDIDATES_IN_SAMPLES", "coverage_complete": true},
+      "p0c_v12_partial": {"report": "reveal_v12_v2_ctrl/reveal_report.json", "sha256": "e48c54361f6f8349649a527423c287f4e17b906faede5f5c279f545138e509ae", "status": "PARTIAL_COVERAGE_INCONCLUSIVE", "candidate_status": "CANDIDATES"},
+      "p0d_partial_reports_sha256": {
+        "texture_v12_v2": "fb9f223df241b8c68743f5470f6f4a485818c444f6977cfbf1bdf53ef3f0f4d1",
+        "texture_v13_v3": "a2947fe10ace7574534ad02e6eb7d2fb364588481e8c0e74ca9c70d1ffce09ec",
+        "texture_v12_holdout": "5ec43832be0ecd2267c6141853aef9c9370ea8974d14ab145442c86f6d9fdf99",
+        "texture_v13_holdout": "34b910a4e9945d6c2ad8ee9db9c402ebe5c4162393696c9fc566a0d83ec0cd63"
+      }
+    },
+    "7_p0c_scoped_acceptance": {"pass": true, "frozen_thresholds_preserved": true, "scope": "PROTOTYPE-B-PIXEL-REVEAL-V2.json validated cover fade windows only"},
+    "8_p0d_diagnostic_screening_only": {"pass": true, "not_unconditional_gate": true, "limitations": ["108/111 frames unsampled", "10.72-12.97% V13 holdout earth-variance false positives at frozen 0.06 RGB tolerance", "canonical v8_r8 clean plate shares V13 texture bytes"]},
+    "9_v13_freeze_approvals_holds_intact": {
+      "pass": true,
+      "v13_mp4_sha256": "38aa0dc80c71b7551fbdfd71c71a5c6c85c38bb09150a0d458bee03acc511728",
+      "notion_pb_cinematic_v9": {"status": "Approved", "blocking": true, "unresolved_discussions": 3}
+    }
+  }
+}
