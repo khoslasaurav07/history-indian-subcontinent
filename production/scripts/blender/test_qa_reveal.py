@@ -4,7 +4,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import bpy
 from mathutils import Vector
-from qa_reveal import run, material_state, policy_issues, reocclusion_candidates
+from qa_reveal import run, material_state, policy_issues, reocclusion_candidates, coverage_summary, coverage_status, opaque_index, front_object
 
 def cube(name, location, scale):
     bpy.ops.mesh.primitive_cube_add(size=2,location=location)
@@ -85,7 +85,53 @@ def main():
     # Unresolved rays and below-minimum visible support cannot seed a peak.
     assert not reocclusion_candidates([ray_row(1,200,1,199),ray_row(2,200,0,200)])
     assert not reocclusion_candidates([ray_row(1,200,10,190),ray_row(2,200,0,199,unresolved=1)])
-    print("QA_REVEAL_FIXTURE_PASS: material dependency, visible-hidden-visible, camera-size control, saturation and negative controls")
+    # Coplanar / near-coplanar fixture: cover top equals or narrowly precedes
+    # target top. The faded cover must not cause an epsilon step past target.
+    fade = bpy.data.materials.new("QA22_fade")
+    if fade.node_tree is None:
+        fade.use_nodes = True
+    control = fade.node_tree.nodes.new("ShaderNodeValue")
+    control.name = "QA22_visibility"
+    control.outputs[0].default_value = 0.25
+    blocker.data.materials.append(fade)
+    scene.frame_set(1)
+    # Bypass existing animation by setting frame 1 then updating location.
+    blocker.location.x = 0
+    blocker.scale = (0.7, 0.7, 0.15)
+    for gap in (0.0, 1e-7, 1e-6, 1e-5):
+        blocker.location.z = 0.5 - 0.15 + gap
+        bpy.context.view_layer.update()
+        deps = bpy.context.evaluated_depsgraph_get()
+        cache = {}
+        tree, owners = opaque_index(deps, cache, 0.5)
+        origin, direction = Vector((0,0,8)), Vector((0,0,-1))
+        _, _, face, _ = tree.ray_cast(origin, direction, 8)
+        assert owners[face] == target.name, (gap, owners[face])
+        assert cache[blocker.name] is False
+        assert front_object(scene,deps,origin,direction,8,{},0.5) == target.name, gap
+    # Restore opaque blocker at a clear positive separation.
+    control.outputs[0].default_value = 1.0
+    blocker.location.z = 0.7
+    bpy.context.view_layer.update()
+    deps = bpy.context.evaluated_depsgraph_get()
+    assert front_object(scene,deps,origin,direction,8,{},0.5) == blocker.name
+
+    # Coverage classifications and failure-safe summary, independent of renderer.
+    rule = {"start":1,"end":4,"min_hits":2,"expected_offscreen_ranges":[[1,1]]}
+    good = lambda f: {"frame":f,"eligible":10,"unresolved":0,"coverage":"sampled"}
+    off = {"frame":1,"eligible":0,"unresolved":0,"coverage":"offscreen"}
+    bad = {"frame":3,"eligible":10,"unresolved":1,"coverage":"sampled"}
+    summary = coverage_summary([off,good(2),bad,good(4)],rule)
+    assert summary["measurable_frames"] == 2 and summary["unresolved_rays"] == 1
+    assert summary["expected_offscreen_frames"] == 1 and not summary["complete"]
+    assert coverage_status(summary,[]) == "PARTIAL_COVERAGE_INCONCLUSIVE"
+    assert coverage_status(summary,[{"frame":2}]) == "CANDIDATES"
+    assert coverage_summary([off,good(2),good(3),good(4)],rule)["complete"]
+    assert coverage_summary([off,good(2),good(3)],rule)["missing_frames"] == 1
+    assert coverage_summary([off,good(2),{"frame":3,"eligible":1,"unresolved":0,
+           "coverage":"sampled"},good(4)],rule)["insufficient_sample_frames"] == 1
+    assert coverage_summary([off,good(2),{**off,"frame":3},good(4)],rule)["unexpected_offscreen_frames"] == 1
+    print("QA_REVEAL_FIXTURE_PASS: material dependency, visible-hidden-visible, camera-size control, saturation, negative controls, coplanar fixtures and coverage classification")
 
 if __name__=="__main__":
     main()
