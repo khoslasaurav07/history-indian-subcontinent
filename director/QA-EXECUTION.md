@@ -38,3 +38,13 @@ Use exact verified local model/config. Cache keyed by bytes hash, prompt, model,
 
 ## Validation status
 No local Blender, SDK or paid endpoint execution was performed in ChatGPT. Before trusting the utilities, run syntax checks, dry run and inventory; validate static-change and surface-contact behavior using a small controlled local fixture with expected clean/failing cases; verify a known static material mismatch by manual reference comparison. Check compatibility with installed SDK before any approved live call. Report failures without changing production scene. Do not claim a validated capability until actual evidence exists.
+
+## Reproducible smoke tests (no paid calls)
+Run from root, with Python bytecode writes disabled (`-B` or `PYTHONDONTWRITEBYTECODE=1`), and Blender in factory startup with auto-execution disabled, not the production blend:
+
+```powershell
+python -B production/scripts/director/test_qa_gemini_video.py
+& $blender --background --factory-startup --disable-autoexec --python-exit-code 2 --python production/scripts/blender/test_qa_scene.py
+```
+
+Expected: Python unittest success and `QA_SCENE_FIXTURE_PASS`. These fixtures check selected contract primitives; they do not prove all Blender scenes, projection/material shaders, or audiovisual perception correct. The actual local run and report are required before claiming success. If a fixture fails, stop relying on that utility and return the trace to QA Head; do not patch production media or expand scope. Actual scene inventory/contract must use verified object names and relevant historical constraints.
