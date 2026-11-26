@@ -1,0 +1,69 @@
+{
+  "version": "0.2",
+  "task": "DIR-02E",
+  "role": "Independent Quality Supervisor + Historical Supervisor",
+  "candidate": "Prototype B Director V13 (Full 204-frame candidate from verified v8_r2)",
+  "baseline": "Prototype B Director V9 (22s); immediate prior full candidate V12 (20.5s)",
+  "media_path": "production/generated/validation/prototypeB_director_v13_20261126/PrototypeB_director_sequence_v13_review.mp4",
+  "output_sha256": "38aa0dc80c71b7551fbdfd71c71a5c6c85c38bb09150a0d458bee03acc511728",
+  "duration_s": 20.5,
+  "inspection": {
+    "frames": true,
+    "motion": false,
+    "audio": false,
+    "viewer_check": false,
+    "script_sources": true,
+    "rights_verified": false,
+    "note": "Verified V13 MP4 (38aa0dc8...), 204/204 raw PNGs (0001: 1218d0dc..., 0204: f9ec2418...), 49/49 v8_r2 overlap parity (max_mean_abs_diff 0.000065, global max 1/255), preserved .blend (3c5c533b...) and V8_r8 plate (3d95e1c9...), bit-exact frozen V12 AAC stream copy (1,968,000 samples, max_abs_diff=0.0, diff_rms=0.0), accurate manifest.json (QA-06c and r6->r8 fixed), all 5 unmodified QA Increment 2.2 checks passing (qa_reveal V11 49/49x5 & V12-QA-COVERAGE 61/61 with 0 unresolved/candidates/material_findings; qa_scene 204 frames 0 static_changes/0 contacts; qa_audio_periodicity NO_CANDIDATE r=0.0415 ambience & r=0.0791 hook), full 1-frame consecutive progression across all 6 covers f18-94 (max |brick-floor| 0.0244-0.1118 on high-contrast targets; cover_02 zero-contrast artifact verified on drain_wall_-1.8_-0.95_4_3 with norm 0.8690 -> div 0.1118), 203-transition 204-frame stability (max 1f MAE 2.5649), identical-method BT.601 pixel flips (0188-0204 0 flips), full f95-204 pale-ground remnant scan (0 hits across 16 frames), V13 MP4 timestamp mapping, scrim removal (mean luma 53.162 -> 118.604), bottom-letterbox 16px disclosures, fade-out ramp, keyframes.png, 8 native stills, v13_covers_00_03_consecutive_strip.png, and v13_sump_cutaway_f114_154_strip.png. Continuous 24fps human AV playback, calibrated listening, independent viewer comprehension check, C004 re-review, Flow/plate rights & provenance, and Hindi timing remain unverified."
+  },
+  "dimensions": {
+    "narrative": {
+      "score": null,
+      "evidence": []
+    },
+    "composition": {
+      "score": 4,
+      "evidence": [
+        "frames/0001..0204, v13_covers_00_03_consecutive_strip.png, v13_sump_cutaway_f114_154_strip.png, v13_native_3.0/11.958/12.0/14.833/15.0/19.2.png, v13_mp4_fadeout_20.25s.png: V13 resolves all reopened V12 defects across the full 204-frame render (QA-07b smooth single-surface linear fades across all 6 covers; QA-08b 0 post-reveal pale ground cover remnants across f95-204; obstructing explanatory captions and lower-third scrim removed; clean 16px bottom-letterbox disclosures across 0-11.99s and 12.0-20.5s). Retains 4/5 rather than 5/5 purely for the intentional technical-prototype schematic Cycles CG vs sunlit Flow lighting shift at 12.0s (YDIF 36.15) and minor inherited cover_00 chute curbs / 2mm bevel seam."
+      ]
+    },
+    "motion": {
+      "score": null,
+      "evidence": []
+    },
+    "continuity": {
+      "score": null,
+      "evidence": []
+    },
+    "history": {
+      "score": null,
+      "evidence": []
+    },
+    "pacing": {
+      "score": null,
+      "evidence": []
+    },
+    "sound": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "gates": {
+    "historical": "pending_c004_rereview",
+    "rights": "unknown",
+    "holds": "clear",
+    "spend": "clear",
+    "composition": "reported_approved_scope_only",
+    "review": "pending_human_24fps_av_playback_and_viewer_check",
+    "provenance": "unknown"
+  },
+  "metrics": {
+    "new_spend_usd": 0,
+    "new_generations": 0,
+    "accepted_seconds": 0,
+    "creator_minutes": null,
+    "agent_minutes": null,
+    "cost_per_accepted_second": null
+  },
+  "status": "ADJUST"
+}

@@ -42,6 +42,15 @@ class PixelQA(unittest.TestCase):
         kinds={x["kind"] for x in self.result(rows)["findings"]}
         self.assertTrue({"ABRUPT_REVEAL","PREMATURE_REVEAL"} <= kinds)
 
+    def test_reversal_requires_consecutive_measured_frames(self):
+        rows = [self.row(f, progress) for f, progress in enumerate([0, .35, .10, .55, 1], 1)]
+        result = self.result(rows)
+        reversals = [item["frame"] for item in result["findings"] if item["kind"] == "REVEAL_REVERSAL"]
+        self.assertEqual(reversals, [3])
+        incomplete = self.result(rows[:1] + rows[2:])
+        self.assertFalse(incomplete["coverage_complete"])
+        self.assertNotIn("REVEAL_REVERSAL", {item["kind"] for item in incomplete["findings"]})
+
     def test_residual_patch(self):
         patch=self.o.copy()
         patch[:3,:4]=self.c[:3,:4]
@@ -102,6 +111,12 @@ class PixelQA(unittest.TestCase):
         partial=evaluate_pair(b,d[:3],range(1,6),max_gap=.1)
         self.assertEqual(partial["status"],"PARTIAL_COVERAGE_INCONCLUSIVE")
         self.assertEqual(partial["candidate_status"],"CANDIDATES")
+
+    def test_complete_pair_row_requires_progress(self):
+        brick = self.row(1, 0)
+        del brick["progress"]
+        with self.assertRaises(ValueError):
+            evaluate_pair([brick], [self.row(1, 0, "floor")], [1], max_gap=.1)
 
     def test_sparse_gradual_policy_rejected(self):
         with self.assertRaises(ValueError):

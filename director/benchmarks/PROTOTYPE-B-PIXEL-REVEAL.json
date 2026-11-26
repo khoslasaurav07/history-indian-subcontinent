@@ -1,0 +1,84 @@
+{
+  "version": "prototype-b-reveal-pixels-v1",
+  "policy_basis": [
+    "Same-frame opaque and transparent controls with the production camera, other cover opacities and lighting unchanged.",
+    "Fades require every frame from onset minus one through endpoint; preserved preview sampling does not relax that requirement.",
+    "A 0.10 split-gap is the reopened independent QA proposal. A 0.20 abrupt step is over four times the 22-frame nominal fade step and exceeds the previously documented largest repaired step of 0.1091. A 0.12 reversal is over twice the nominal step.",
+    "Start and end allow 0.10 normalized empirical progress slack. Contrast 0.025 and a one-pixel edge guard avoid near-identical references and raster edges; at least 24 pixels, at least half of the intended interior, and a verified three-by-three tracked probe are required.",
+    "Curbs above the cover are excluded from the intended below-cover surface; gaps beyond the declared cover extent are outside this contract. Candidate status is independent of coverage. The two rejected historic probes are diagnostic controls and never contribute to scoring."
+  ],
+  "visibility_control": "V5_visibility",
+  "edge_radius": 1,
+  "probe_radius": 1,
+  "max_early_progress": 0.10,
+  "max_split_gap": 0.10,
+  "early_min_leak_pixels": 24,
+  "measurement": {
+    "min_contrast": 0.025,
+    "min_pixels": 24,
+    "min_support_fraction": 0.5,
+    "covered_cutoff": 0.10,
+    "open_cutoff": 0.90,
+    "max_residual": 0.25,
+    "max_open_distance": 0.05
+  },
+  "temporal": {
+    "max_jump": 0.20,
+    "max_reversal": 0.12,
+    "max_covered_fraction": 0.10,
+    "max_mismatch_fraction": 0.25,
+    "max_open_deviation_fraction": 0.10
+  },
+  "sources": [
+    {
+      "scene_sha256": "36dfe236e498bd2d900aa2944c802dadffa1c6f6b4eaab178ea85fe111baf933",
+      "native_frames": "production/generated/validation/prototypeB_clean_cutaway_v7_20261126/frames"
+    },
+    {
+      "scene_sha256": "3c5c533b915d0740c30f85ae8d96525f7ad2d3cc525b647738ea7c5340be528a",
+      "native_frames": "production/generated/validation/prototypeB_v12_visual_repair_preview_20261126/frames_preview_r2"
+    }
+  ],
+  "covers": [
+    {
+      "cover": "V7_explanatory_cover_00", "fade": [18, 44],
+      "surfaces": {"brick": ["drain_wall_-1.16_-7_4_20"], "floor": ["street_drain_floor"]},
+      "pairs": [["brick", "floor"]],
+      "rejected_probe_controls": [
+        {"id": "c0_dw_18_4_0", "object": "drain_wall_-1.8_-7_4_0", "world_xyz": [-1.38, -1.80, 0.027], "frames": [18, 25, 31, 37, 44]}
+      ]
+    },
+    {
+      "cover": "V7_explanatory_cover_01", "fade": [32, 54],
+      "surfaces": {"brick": ["drain_wall_-1.16_-7_4_22"], "floor": ["street_drain_floor"]},
+      "pairs": [["brick", "floor"]]
+    },
+    {
+      "cover": "V7_explanatory_cover_02", "fade": [42, 64],
+      "surfaces": {"brick": ["drain_wall_-1.16_-7_4_24"], "floor": ["street_drain_floor"]},
+      "pairs": [["brick", "floor"]]
+    },
+    {
+      "cover": "V7_explanatory_cover_03", "fade": [52, 74],
+      "surfaces": {"brick": ["drain_wall_-1.8_-0.95_4_5"], "floor": ["street_drain_floor"]},
+      "pairs": [["brick", "floor"]]
+    },
+    {
+      "cover": "V7_explanatory_cover_04", "fade": [62, 84],
+      "surfaces": {
+        "brick": ["drain_wall_-1.16_-7_4_28"],
+        "sump_brick": ["sump_side_-1.91_7_0"],
+        "floor": ["street_drain_floor"]
+      },
+      "pairs": [["brick", "floor"], ["sump_brick", "floor"]],
+      "rejected_probe_controls": [
+        {"id": "sump_105_top", "object": "sump_side_-1.05_7_0", "world_xyz": [1.4, -1.05, 0.032], "frames": [62, 66, 70, 74, 76]}
+      ]
+    },
+    {
+      "cover": "V7_explanatory_cover_05", "fade": [72, 94],
+      "surfaces": {"brick": ["sump_side_-1.91_7_1"], "floor": ["street_drain_floor", "Settling_sump_deeper_floor"]},
+      "pairs": [["brick", "floor"]]
+    }
+  ]
+}

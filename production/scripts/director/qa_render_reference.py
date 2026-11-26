@@ -143,6 +143,8 @@ def _rows(rows, required):
             raise ValueError("Duplicate or unexpected frame")
         if row.get("version") != VERSION:
             raise ValueError("Unsupported measurement version")
+        if row.get("coverage_complete") and not np.isfinite(row.get("progress", np.nan)):
+            raise ValueError("A complete measurement requires finite rendered progress")
         by[f] = row
     if len({(r["surface_id"], r["settings_sha256"], r["color_space"])
             for r in by.values()}) > 1:
