@@ -1,5 +1,8 @@
 # Director changelog
 
+## 2026-11-25 — Governance G02 (token efficiency; no capability version change)
+Creator authorized targeted context retrieval and bounded execution. Added CONTEXT/TOKEN-POLICY, replaced exhaustive startup with task-focused reads, split V0.2 into DIR-02A–F, retained G01 architecture/roadmap/roles/decisions and safety/QA gates. Actual usage savings and local validation pending.
+
 ## 2026-11-25 — Governance G01 (not a director capability version)
 Creator authorized dedicated workspace, preservation of original architecture, permanent roadmap, mandatory session handoff, scope-specific chat routing, universal resume prompt and context-loss rules. Added these under director/, plus full role specifications, benchmark index and corrected main-branch local assignment; integrated AGENTS and existing chat starters. No strategy version change or cinematic validation.
 

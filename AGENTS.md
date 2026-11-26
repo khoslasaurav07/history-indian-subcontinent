@@ -18,14 +18,10 @@ Any AI assistant working on this repository should orient itself from the reposi
 
 ## Start-of-session protocol
 
-1. Read `strategy/STRATEGY.md` first.
-2. Read `strategy/DECISIONS.md` before proposing changes that could reverse or contradict prior decisions.
-3. Read `strategy/CHANGELOG.md` when version history matters.
-4. Inspect the relevant workstream folder before creating new files.
-5. Check the connected Notion project workspace for current execution state, tasks, episode pipeline, audience-research records, and time/cost logs when those are relevant.
-6. When the workstream contains human approvals/decisions or the creator asks to reload reviews, read `docs/HUMAN-REVIEW-WORKFLOW.md` and follow it before writing to review rows.
-7. Treat GitHub as the canonical source for durable strategy, research documents, scripts, reusable production tooling, and revision history.
-8. Treat Notion as the operational project-management layer, not as an independently edited second copy of the strategy.
+- For AI Film Director work, use G02 progressive retrieval: read this file (reuse unchanged loaded version), `director/CONTEXT.md`, `director/STATE.md` and only the active assignment. Check live Git/Notion, current relevant approvals and both comment surfaces; use `director/SESSION-PROTOCOL.md` and `director/TOKEN-POLICY.md` for details. Read HANDOFF if necessary; retrieve additional strategy, role, source, ledger or history sections only when task-relevant or when state changes/conflicts. For strategy-level changes read full current strategy and relevant decisions before acting. No blanket read-all instruction applies to director work.
+- For other workstreams, read strategy/STRATEGY.md first, strategy/DECISIONS.md before potentially contradictory changes and CHANGELOG.md when history matters. Inspect relevant workstream before creating files; check relevant Notion project tasks, episode pipeline, research and time/cost logs.
+- For human approvals/decisions and review writes, read docs/HUMAN-REVIEW-WORKFLOW.md, capture both Human Comments and page discussions; missing data is not approval.
+- GitHub main is canonical for durable project knowledge; Notion is operational. Check current source version and overlapping work. Preserve local changes and source IDs.
 
 ## Project governance
 
@@ -99,4 +95,4 @@ Any AI assistant working on this repository should orient itself from the reposi
 
 ## Director continuity and shared-session governance — G01
 
-For all AI Film Director work, begin at [director/README.md](director/README.md) and follow [director/SESSION-PROTOCOL.md](director/SESSION-PROTOCOL.md). The creator authorized the durable workspace and mandatory checkpoint protocol on 2026-11-25. Read architecture, roadmap, state, decisions, lessons, handoff, relevant role specifications and live Notion task/reviews before execution. Main is canonical. Check for overlapping/concurrent work and safely synchronize; never force push or discard local work. Preserve existing approvals, source IDs and strategy. At meaningful checkpoints and before session end, update director/STATE.md and director/HANDOFF.md, applicable lessons/decisions/roadmap, versioned evidence and Notion operational state; verify Git/Notion writes and report partial failures. Do not depend on prior chats or mark a milestone validated from instructions alone. Use scope routing and universal resume prompt in director/. These rules supplement, not replace, existing governance, no-deletion and human review constraints.
+For all AI Film Director work, begin at [director/README.md](director/README.md) and follow [director/SESSION-PROTOCOL.md](director/SESSION-PROTOCOL.md). The creator authorized the durable workspace and mandatory checkpoint protocol on 2026-11-25. G02 replaces the exhaustive G01 reading list: use CONTEXT, STATE and one active assignment, then targeted retrieval as required; consult architecture/roadmap/decisions/lessons/roles and handoff when relevant or changed. Live Notion gates remain mandatory where applicable. Main is canonical. Check for overlapping/concurrent work and safely synchronize; never force push or discard local work. Preserve existing approvals, source IDs and strategy. At meaningful checkpoints and before session end, update director/STATE.md and director/HANDOFF.md, applicable lessons/decisions/roadmap, versioned evidence and Notion operational state; verify Git/Notion writes and report partial failures. Do not depend on prior chats or mark a milestone validated from instructions alone. Use scope routing and universal resume prompt in director/. These rules supplement, not replace, existing governance, no-deletion and human review constraints.

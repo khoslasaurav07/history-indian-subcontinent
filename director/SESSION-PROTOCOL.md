@@ -1,22 +1,19 @@
-# Mandatory session protocol — prevent context loss
+# Mandatory session protocol — G02 progressive retrieval
+Preserves G01 continuity, source authority, role architecture and checkpoint requirements. Supersedes the exhaustive-read initialization, not any historical/rights/approval/file safety gate.
 
-## At session start
-- Re-read AGENTS and controlling strategy. Check remote main and local status; fetch and fast-forward only if safe. No reset/clean/forced checkout/force push, no deletion. Preserve dirty/diverged work and report conflicts; no implicit authority to discard. Record current source SHA and actual access.
-- Read director README, architecture, roadmap, state, decisions, lessons, changelog, handoff, relevant role specs, task and episode ledgers. Read Notion task and both review comment surfaces. If inaccessible, record unknown and continue independent reversible work only. Reconcile newer evidence against state before acting.
-- Identify chat scope, target milestone, current owner/active agent if known, approved boundaries, output paths, exact acceptance criteria and next task. Check Notion for duplicate/overlapping work; note active scope in task or durable handoff when starting consequential shared work. No stale snapshot overrides live feedback.
-- Work on one meaningful slice; use existing canonical files, versioned new media, existing IDs. If another agent is active on overlapping files, coordinate scope and avoid overwriting; no assumption of atomic cross-service locking.
+## Start
+1. Read AGENTS.md (if already loaded and unchanged, reuse), CONTEXT.md and STATE.md. Check actual local status and remote main; fetch and fast-forward only if safe, no destructive commands. Record source SHA; reconcile newer local/remote/Notion evidence. Do not reset dirty/diverged work.
+2. Check existing Notion director task/current relevant review rows, both Human Comments and discussions when decisions apply. Read docs/HUMAN-REVIEW-WORKFLOW.md before approval-dependent work or review edits. Missing review data is unknown, not approval; block only dependent actions. Check overlap with active agents.
+3. Load just STATE's current bounded assignment. Read HANDOFF if state lacks next-action/evidence detail, is stale or there is a conflict. Use CONTEXT retrieval map and TOKEN-POLICY for relevant role/rubric/ledger/source sections. If changed or ambiguous, consult authoritative strategy/decisions before action. No recursive mandatory reading; links are lookup, not commands. Confirm task limits, output, authority and next owner.
+4. Default one bounded task per invocation; continue additional explicitly requested tasks only if dependencies, gates and context allow. Routine autonomous actions require no new human approvals. Preserve IDs and originals, coordinate overlapping work.
 
-## During work
-- Store material user decisions and exact review references, not only chat summaries. Major design changes require creator authorization; routine reversible work stays autonomous. Retain original architecture and roadmap until explicit approved change. Use Notion queue only for risk-based batched human gates.
-- Evidence first: record what was actually read/watched/heard/run, concrete outputs, tests and missing capability. Use null/unknown, not zero for unmeasured metrics. Score footage only when evidence supports it. Keep history/rights/approval boundaries.
-- Checkpoint at meaningful milestones (target choice, preview, rough cut, review, closeout), before changing workstream or ending a session. Do not commit every minor preview. Version media/reports; do not delete prior outputs. No context window reliance.
+## Work
+Evidence first: actual read/watch/listen/run coverage, source hash/timecode, clear unknowns. Progressive media diagnosis is not final QA; full required motion/audio inspection before acceptance. No unsupported claims, rights violations or unapproved spend. Use deterministic scripts and narrow outputs; reuse verified evidence. Use role passes and independent review selectively. Record material decisions and exact review references; creator approves major changes. Checkpoint meaningful results, not every tool call.
 
-## At checkpoint / handoff
-1. Save episode outputs and reproducibility metadata; record test/QA coverage, cost/time/attempt counts and next action.
-2. Update STATE and HANDOFF with latest snapshot; add only evidenced lessons and consequential decisions, update roadmap/changelog when justified. Don't mark capability validated merely because instructions exist. Preserve prior versions in Git and versioned artifacts.
-3. Inspect main for concurrent commits; merge/reconcile safely within authorization, review diff, commit/push durable changes to main if possible. Verify remote commit and intended files. Keep generated media local unless explicitly authorized. Never force or delete.
-4. Update existing Notion task and appropriate review entries only after faithful comment capture per Human Review Workflow; no duplicate review queue or task. Include artifact links, state, blockers and next action. If one system fails, retain successful side, note exact unsynced state and recovery step; don't claim synchronization.
-5. Report GO/ADJUST/STOP (or blocked) with evidence and limitations. A new agent should be able to resume solely from the repo and Notion. Do not claim asynchronous work after session ends.
+## Checkpoint / handoff
+1. Save versioned evidence/outputs and reproducibility metadata, test/QA coverage, actual/unknown costs, token telemetry if available, time and attempts. Use one report/link, avoid duplicate prose.
+2. Update changed STATE and HANDOFF fields; add substantive lessons/decisions and adjust roadmap/changelog only when warranted. Retain Git history; do not mark capability validated by instructions.
+3. Check concurrent main changes, review diff, commit/push durable authorized changes; verify intended remote files. No force push, deletion or unauthorized media upload. Update existing Notion task with concise delta and link; only review writes after faithful capture per workflow. If either fails, record exact unsynced surface, SHA/artifact and recovery action.
+4. End with concise GO/ADJUST/STOP/blocked, evidence, limitations and exact next action. No asynchronous promise. Fresh agent should resume from STATE and relevant sources without chat; repair missing context before advancing.
 
-## Resume audit
-A fresh session can identify current milestone, next action, latest verified source, current approvals/holds, actual local media location, test evidence and outstanding blockers without the previous chat. If missing, repair the durable checkpoint before advancing. Treat the checkpoint as a snapshot, not a new approval. User need not repeat previous context.
+For full retrieval/telemetry defaults see TOKEN-POLICY.md. Architecture, roadmap and role specs stay intact; no second governance authority.

@@ -18,5 +18,8 @@ Status vocabulary: planned, implemented (artifact exists), in validation, valida
 ## Governance milestone G01 (cross-cutting)
 Implemented: durable workspace, role specifications, roadmap, session state/handoff, chat routing, resume and practical assignment, AGENTS integration and Notion linkage. Validate with repository readback and fresh-session bootstrap; actual cross-session execution validation remains pending. G01 does not skip V0.2 or prove director quality.
 
+## Governance G02 — token-efficient continuity
+Implemented progressive retrieval, compact context and bounded V0.2 task sequence; practical token savings and fresh-session execution remain unmeasured. Architecture and capability roadmap unchanged. See TOKEN-POLICY.md and SESSION-PROTOCOL.md.
+
 ## Current sequence
-Finish the V0.2 local practical assignment; reconcile existing reviews; review evidence and decide GO/ADJUST/STOP. Only then plan V0.3. Continue reversible unrelated work if gated. Episode 1 launch topic remains provisional; no strategy revision or purchase authorization.
+V0.2 practical validation is split into DIR-02A–F: diagnose, focused reference analysis, concepts, one candidate edit, independent comparison/QA, learning and milestone decision. See [task index](assignments/V02-PRACTICAL-EXECUTION.md); run first unfinished relevant task, reconcile newer evidence before repeating. Only then plan V0.3. Continue reversible unrelated work if gated. Episode 1 launch topic remains provisional; no strategy revision or purchase authorization.

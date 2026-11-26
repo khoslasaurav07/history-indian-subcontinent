@@ -12,4 +12,6 @@ Parent strategy and project-wide decisions remain in strategy/; this log does no
 | DIR-D006 / 2026-11-25 | Roadmap retained; V0.6–0.9 proposed increments conditional on evidence | Creator requested permanent roadmap; avoid infrastructure for its own sake | Validation of preceding stages |
 | DIR-D007 / 2026-11-25 | Active practical assignment bounded at $0 new provider spend, reuse-first; no final lock/publication | V0.2 assignment and current task | Explicit new authorization only |
 
+| DIR-D008 / 2026-11-25 | Approved: G02 progressive retrieval supersedes G01 exhaustive initialization; bounded tasks, media ladder, selective roles, delta checkpoints | Creator reported excessive tokens and authorized governance optimization; safety, QA and approvals unchanged | Compare actual usage, quality and rework on equivalent work; adjust if context recovery fails |
+
 Preserve decision IDs and add new entries or explicit supersession; do not silently rewrite rationale. Record fresh creator feedback in Notion and link durable decision here when appropriate.
