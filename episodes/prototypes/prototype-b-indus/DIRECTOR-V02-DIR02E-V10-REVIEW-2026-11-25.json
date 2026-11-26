@@ -1,0 +1,68 @@
+{
+  "version": "0.2",
+  "task": "DIR-02E",
+  "role": "Independent Quality Supervisor + Historical Supervisor",
+  "candidate": "Prototype B Director V10 (candidate)",
+  "media_path": "production/generated/validation/prototypeB_director_v10_20261125/PrototypeB_director_sequence_v10_review.mp4",
+  "output_sha256": "282b2f364e6e380f3b4ec755d229166579b696b734bf338c3460d2565cc9d4cb",
+  "duration_s": 19,
+  "inspection": {
+    "frames": true,
+    "motion": false,
+    "audio": false,
+    "viewer_check": false,
+    "script_sources": true,
+    "rights_verified": false,
+    "note": "Native 720p boundary/detail frames (5.958s, 6.0s, 11.958s, 12.0s, 15.8s, 18.5s), raw Blender PNGs (0035-0036, 0065-0068), contact sheets (all_frames_01/02), 1fps multimodal MP4+audio inspection, deterministic FFmpeg/Python AV/flicker metrics, and claim/asset ledgers verified. Continuous 24fps native-resolution playback, human calibrated listening check, independent viewer check, and Flow/image-gen rights verification remain unperformed."
+  },
+  "dimensions": {
+    "narrative": {
+      "score": null,
+      "evidence": []
+    },
+    "composition": {
+      "score": 2,
+      "evidence": [
+        "v10_native_5.958.png, v10_native_6.png, v10_native_11.958.png, v10_native_12.png, v10_native_15.8.png, v10_native_18.5.png, raw Blender 0035.png/0066.png: removes clipped 12-15s insert and increases disclaimers to 20px, but unbacked white Arial still loses contrast on bright stone slabs, lifted slab still collides with caption at 15.8s, BENEATH THE SURFACE overlaps well push-in at 11.0-11.958s, slab clips brick chute at 13.4s, and schematic CG reveal persists."
+      ]
+    },
+    "motion": {
+      "score": null,
+      "evidence": []
+    },
+    "continuity": {
+      "score": null,
+      "evidence": []
+    },
+    "history": {
+      "score": null,
+      "evidence": []
+    },
+    "pacing": {
+      "score": null,
+      "evidence": []
+    },
+    "sound": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "gates": {
+    "historical": "pending_c004_rereview",
+    "rights": "unknown",
+    "holds": "clear",
+    "spend": "clear",
+    "composition": "reported_approved_scope_only",
+    "review": "blocked_unresolved_creator_defects",
+    "provenance": "unknown"
+  },
+  "metrics": {
+    "new_spend_usd": 0,
+    "new_generations": 0,
+    "accepted_seconds": 0,
+    "creator_minutes": null,
+    "agent_minutes": null,
+    "cost_per_accepted_second": null
+  },
+  "status": "ADJUST"
+}

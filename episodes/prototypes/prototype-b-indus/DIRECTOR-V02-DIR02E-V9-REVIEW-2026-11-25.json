@@ -1,0 +1,68 @@
+{
+  "version": "0.2",
+  "task": "DIR-02E",
+  "role": "Independent Quality Supervisor + Historical Supervisor",
+  "candidate": "Prototype B Director V9 (baseline)",
+  "media_path": "production/generated/validation/prototypeB_director_v9_20261125/PrototypeB_director_sequence_v9_review.mp4",
+  "output_sha256": "1ad1eff08b00ac829b92a78005ddc8345cf56608c6ad64a940bfe453b9e23b8d",
+  "duration_s": 22,
+  "inspection": {
+    "frames": true,
+    "motion": false,
+    "audio": false,
+    "viewer_check": false,
+    "script_sources": true,
+    "rights_verified": false,
+    "note": "Native 720p boundary/detail frames, raw Blender PNGs (0035-0036, 0065-0068), contact sheets (all_frames_03), 1fps multimodal MP4+audio inspection, deterministic FFmpeg/Python AV/flicker metrics, and live Notion PB-CINEMATIC-V9 creator comments verified. Continuous 24fps native-resolution playback, human calibrated listening mix signoff, independent viewer check, and Flow/image-gen rights verification remain unperformed."
+  },
+  "dimensions": {
+    "narrative": {
+      "score": null,
+      "evidence": []
+    },
+    "composition": {
+      "score": 2,
+      "evidence": [
+        "v9_native_3.png (3.0s), v9_native_6.png (6.0s), v9_native_12.png (12.0s), v9_native_15.png (15.0s), detail_18_8.png (18.8s), raw Blender 0035.png/0066.png: clipped well rim in upscaled 12-15s crop, unbacked white Arial and 16px disclaimers lose contrast over sunlit slabs, lifted slab collides with text at 18.8s, slab clips brick chute at 16.4s, schematic CG reveal."
+      ]
+    },
+    "motion": {
+      "score": null,
+      "evidence": []
+    },
+    "continuity": {
+      "score": null,
+      "evidence": []
+    },
+    "history": {
+      "score": null,
+      "evidence": []
+    },
+    "pacing": {
+      "score": null,
+      "evidence": []
+    },
+    "sound": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "gates": {
+    "historical": "pending_c004_rereview",
+    "rights": "unknown",
+    "holds": "clear",
+    "spend": "clear",
+    "composition": "reported_approved_scope_only",
+    "review": "blocked_unresolved_creator_defects",
+    "provenance": "unknown"
+  },
+  "metrics": {
+    "new_spend_usd": 0,
+    "new_generations": 0,
+    "accepted_seconds": 0,
+    "creator_minutes": null,
+    "agent_minutes": null,
+    "cost_per_accepted_second": null
+  },
+  "status": "ADJUST"
+}
