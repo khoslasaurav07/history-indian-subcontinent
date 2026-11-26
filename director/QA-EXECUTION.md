@@ -1,0 +1,40 @@
+# QA Head — incremental technical validation (QA-01 capability increment)
+
+Status: implementation staged in Git; local Blender/SDK smoke tests and actual footage QA pending. This is an operational extension of V0.2, not a new director milestone or approval. Creator assigned QA Head (ChatGPT) ownership of reusable QA engineering and integration; independent Quality Supervisor in VS Code executes footage QA and returns evidence to QA Head, Film Director and MAIN. Existing G02, v2.5 and DIR-02E scope/gates remain controlling.
+
+## Evidence-driven workflow
+1. Verify local/remote SHA, media hashes and exact frame numbering. Preserve all originals. Reuse previous evidence only when scope and hash match. Run existing FFmpeg/decode/audio and sign-flip metrics; treat pixel changes during camera motion as candidates, not defects or exoneration.
+2. Use read-only scene inventory and explicit contracts (object identities, static invariants, intended motion, selected collision pairs). Compare actual material/UV/projection identities against references, not only first-frame consistency. Review every relevant evaluated frame; no render required. Use targeted diagnostic passes if evidence demands them. Do not modify the production scene during independent QA.
+3. Review cheap full-timeline motion previews before expensive rendering in subsequent production tasks; full-rate playback is distinct from model sampling. Preview at final renderer settings for shader-sensitive defects, and isolate one variable before correction. Three cheap attempts per method or stricter task cap; no automatic regeneration from QA.
+4. Gemini is an auxiliary perception tool: 1 FPS for semantic/audio/caption screening, 4 FPS for motion screening; 8–12 experimental only with approval and capability test. Use blind technical review first, then contract-informed localization if warranted. Full rate local footage review and actual listening gates remain; do not equate sampled model observations, ASR or metrics with those gates. Native frames and scene data establish localized evidence. Use explicit frame/time mapping and known clean controls. Do not fabricate detection/coverage.
+5. Record report evidence, actual/null cost/time/token usage, limitations and scores/null using existing rubric and score_review.mjs. Return GO_CANDIDATE_ONLY only if applicable gates and evidence allow; otherwise ADJUST/STOP/blocked. No new approvals/holds changes, no production changes during independent comparison.
+
+## Local use (from authorized repository root)
+First confirm exact local Blender executable, installed SDK, repository state and existing Gemini test utility. Do not install or upgrade system packages; use the existing environment. The adapter below is a new implementation of the tested inline+FPS method, not a claim that the untracked test script has been inspected or migrated.
+
+Scene inventory (no render, no save):
+```powershell
+& $blender -b $blend --python-exit-code 2 --python production/scripts/blender/qa_scene.py -- --inventory --output $newInventory
+```
+Use inventory to write a versioned JSON contract under generated/validation: {"start":1,"end":204,"objects":["actual names"],"static":["actual fixed object names"],"collision_pairs":[["actual moving cover","actual wall"]]}.
+Select relevant bricks/floor, covers, soil, projector and camera. Static excludes intended animated objects; explicit contact pairs must both be meshes. Evaluate whole 1–204, examine 70–95 (plus adjacent frames). Contacts are candidates only; first-frame consistency does not prove historical or visual correctness. Inspect shader/image assignment and projected UV on suspected surfaces.
+```powershell
+& $blender -b $blend --python-exit-code 2 --python production/scripts/blender/qa_scene.py -- --contract $contract --output $newReport
+```
+
+Gemini dry run (no API call):
+```powershell
+python production/scripts/director/qa_gemini_video.py --video $video --model gemini-4-hydrogen --fps 4 --mode technical --cache-dir $qaCache
+```
+Use exact verified local model/config. Cache keyed by bytes hash, prompt, model, FPS, mode and output limit; cached observations are not independent evidence if shared. Whole supplied MP4 only; native start/end offsets unverified. For targeting, create new versioned local clips with frame-accurate mapping and retain source hash, offsets and actual decoded coverage. Never overwrite or delete. Inline cap 12 MB. No Files API upload.
+
+**Spending:** current DIR-02E has zero new provider credits/purchases. No new Gemini API call unless creator explicitly authorizes specific model, call count, acceptable spend and transmission of selected media. A local key or existing subscription is not authorization. Confirm pricing/limits and available quota; per-call output cap is not a dollar cap. After permission, append --execute --authorization-ref "actual decision reference" to one bounded call. Do not retry failures; billing unknown. Use existing authorized results if hash verified. Never expose key or commit media/credentials. Record SDK version and actual usage. If local tested script differs, compare adapters without a live call and report compatibility before using. Do not silently substitute endpoint/model.
+
+## V11 immediate acceptance evidence
+- Raw Blender 204 frames from frames_v2; assembled 492 at 24fps. Under 1-based source indexing and unmodified 12s insertion, frame 70 starts 14.875s, frame 95 starts 15.9167s. Verify actual assembly mapping before citing.
+- Creator reports a bottom brick appearing/disappearing at 70–95 and cover-colored rear/underlying brick surfaces. Compare against approved geometry and previous material assignment correction in hybrid v4. V11 report's camera-parallax sign-flips 60–72 do not resolve either report.
+- Inspect original raw PNGs at native resolution through 69–96, then adjacent intervals and full sequence. Compare invariant object state, material slots/face assignments, UV/image mapping, fade values and BVH contact candidates. Classify likely cause vs proven cause; attach exact frames/object IDs. Existing V9–V10 QA-01–06 must remain in regression coverage.
+- Existing independent QA report format and DIR-02E score rubric remain canonical; record unknowns. Do not generate V12, repair Blender or alter source media. Return bounded repair recommendations to Film Director; QA Head owns reusable validation changes.
+
+## Validation status
+No local Blender, SDK or paid endpoint execution was performed in ChatGPT. Before trusting the utilities, run syntax checks, dry run and inventory; validate static-change and surface-contact behavior using a small controlled local fixture with expected clean/failing cases; verify a known static material mismatch by manual reference comparison. Check compatibility with installed SDK before any approved live call. Report failures without changing production scene. Do not claim a validated capability until actual evidence exists.
