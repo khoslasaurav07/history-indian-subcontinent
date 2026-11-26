@@ -1,0 +1,15 @@
+# Director-specific decisions
+
+Parent strategy and project-wide decisions remain in strategy/; this log does not supersede them. Record date, ID, status (approved/proposed/superseded), source, rationale, scope and revisit trigger. Reserve material changes for creator. 
+
+| ID/date | Status and decision | Source / rationale | Revisit |
+|---|---|---|---|
+| DIR-D001 / 2026-11-25 | Approved: build own project-aware director; retain executive producer, director, six specialist functions, tools, independent QA and finished documentary design | Creator explicitly requested build and preserve architecture; see ARCHITECTURE | Material scope change requires creator |
+| DIR-D002 / 2026-11-25 | Approved: main is canonical working branch; prior branch merged and retained | Creator "merge it then"; verified fast-forward d0cb545... | Risky experiments may use temporary branches; coordinate and merge only authorized work |
+| DIR-D003 / 2026-11-25 | Approved: dedicated director workspace and mandatory read/checkpoint/handoff, role-based chat scopes and universal resume | Creator requested all seven governance elements; avoids reliance on chat context | Fresh session bootstrap or concurrency failure |
+| DIR-D004 / 2026-11-25 | Implementation choice: initially one LLM doing role passes, optional independent specialist/QA subagents only when justified | Original director design; strategy defers heavy multi-agent infrastructure | V0.7 measured comparison |
+| DIR-D005 / 2026-11-25 | Pilot proposal: seven-dimension score, candidate GO >=80/100 and gate checks | V0.2 visual intelligence template; thresholds not final channel standard | Actual V0.2 calibration |
+| DIR-D006 / 2026-11-25 | Roadmap retained; V0.6–0.9 proposed increments conditional on evidence | Creator requested permanent roadmap; avoid infrastructure for its own sake | Validation of preceding stages |
+| DIR-D007 / 2026-11-25 | Active practical assignment bounded at $0 new provider spend, reuse-first; no final lock/publication | V0.2 assignment and current task | Explicit new authorization only |
+
+Preserve decision IDs and add new entries or explicit supersession; do not silently rewrite rationale. Record fresh creator feedback in Notion and link durable decision here when appropriate.

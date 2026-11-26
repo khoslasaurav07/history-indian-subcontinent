@@ -1,0 +1,22 @@
+# Master roadmap — director v0.1 to v1.0
+
+Status vocabulary: planned, implemented (artifact exists), in validation, validated (acceptance evidence recorded), blocked. No percentages without measured denominator. V0.1–V0.5 and V1.0 reflect the original direction; V0.6–V0.9 are now retained as proposed, conditional capability increments under creator's request to preserve the full roadmap. They do not authorize a heavy system or compel unnecessary work. Do not silently remove stages; revise with evidence and creator approval for material architecture/scope changes.
+
+| Version | Capability / status | Deliverables and dependencies | Acceptance criteria / evidence |
+|---|---|---|---|
+| V0.1 | Intelligent planning — implemented; practical validation pending | Core director instructions, plan format, validator, Prototype B 79.67s dry run | Valid plan references real IDs, timing, holds and budget; reject invalid fixtures. Seven synthetic checks reported; local CLI/practical plan execution not yet verified. |
+| V0.2 | Visual intelligence — implemented; in validation | Rubric, style bible, V9 baseline, score tool, reference observation and local execution assignment; depends on V0.1 | Actual comparable footage inspected, evidence-backed critique, credible alternative edit if possible, independent review and measured time/cost; documented inability to judge unsupported media. Five synthetic checks reported; no actual cinematic score. GO or justified ADJUST/STOP with actionable result; not final picture lock. |
+| V0.3 | Production execution — planned | Tool capability registry and per-shot execution briefs, inputs/rights/cost logs, existing tools only; V0.2 practical evaluation first | Demonstrate one end-to-end authorized shot task with reproducible input/output, actual provenance/QA, bounded attempts and cost. |
+| V0.4 | Film editing — planned | Take selection, versioned timelines, EN/HI narration timing, sound and encoding; V0.3 usable media | Assemble and inspect a coherent multi-shot sequence; no unsupported claims, stretched filler or hidden audio uncertainty. |
+| V0.5 | Autonomous critique — planned | Independent reviewer role and bounded critique/revision loop; V0.4 baseline | Detect real defects, choose effective fix or stop, compare inspected before/after, log effort; no self-certified approvals. |
+| V0.6 | Persistent production learning — proposed | Evidence-linked lesson index, calibration from creator feedback and metrics; V0.5 tests | A fresh agent applies a prior lesson to a new shot and demonstrates measurable benefit. No model training required. Governance foundation already established separately. |
+| V0.7 | Specialist coordination — proposed | Test single-agent passes vs independent specialists; V0.5/V0.6 evidence | Compare matched tasks for quality, cost and supervision; delegate only if net benefit, no mandatory multi-agent framework. |
+| V0.8 | Full documentary integration — proposed | Multi-chapter story/continuity, EN/HI picture timing, evidence and edit handoffs; prior sequence methods proven | Complete a representative long-form documentary candidate with chapter continuity and all applicable review artifacts; no publication without approval. |
+| V0.9 | Production optimization — proposed | Time/cash/rework bottleneck analysis; real production-cycle measurements | Demonstrate savings without quality/rights/history regression, assess sustainable cadence; avoid speculative automation. |
+| V1.0 | End-to-end director — target | Integrated workflow from research/script to final QA, with creator oversight; evidence from prior milestones | Repeatable publishable-quality documentary process within actual resources, human approvals, platform checks and measured costs; not guaranteed two 20-minute films/month. |
+
+## Governance milestone G01 (cross-cutting)
+Implemented: durable workspace, role specifications, roadmap, session state/handoff, chat routing, resume and practical assignment, AGENTS integration and Notion linkage. Validate with repository readback and fresh-session bootstrap; actual cross-session execution validation remains pending. G01 does not skip V0.2 or prove director quality.
+
+## Current sequence
+Finish the V0.2 local practical assignment; reconcile existing reviews; review evidence and decide GO/ADJUST/STOP. Only then plan V0.3. Continue reversible unrelated work if gated. Episode 1 launch topic remains provisional; no strategy revision or purchase authorization.

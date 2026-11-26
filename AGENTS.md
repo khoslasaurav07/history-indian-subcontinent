@@ -96,3 +96,7 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Prefer small, reviewable changes.
 - Keep important project knowledge out of ephemeral chat-only context.
 - When a workstream finishes, update the relevant durable artifact(s) so the next chat can re-ground from GitHub/Notion without needing the old conversation.
+
+## Director continuity and shared-session governance — G01
+
+For all AI Film Director work, begin at [director/README.md](director/README.md) and follow [director/SESSION-PROTOCOL.md](director/SESSION-PROTOCOL.md). The creator authorized the durable workspace and mandatory checkpoint protocol on 2026-11-25. Read architecture, roadmap, state, decisions, lessons, handoff, relevant role specifications and live Notion task/reviews before execution. Main is canonical. Check for overlapping/concurrent work and safely synchronize; never force push or discard local work. Preserve existing approvals, source IDs and strategy. At meaningful checkpoints and before session end, update director/STATE.md and director/HANDOFF.md, applicable lessons/decisions/roadmap, versioned evidence and Notion operational state; verify Git/Notion writes and report partial failures. Do not depend on prior chats or mark a milestone validated from instructions alone. Use scope routing and universal resume prompt in director/. These rules supplement, not replace, existing governance, no-deletion and human review constraints.

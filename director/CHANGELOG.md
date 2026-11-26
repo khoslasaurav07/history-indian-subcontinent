@@ -1,0 +1,12 @@
+# Director changelog
+
+## 2026-11-25 — Governance G01 (not a director capability version)
+Creator authorized dedicated workspace, preservation of original architecture, permanent roadmap, mandatory session handoff, scope-specific chat routing, universal resume prompt and context-loss rules. Added these under director/, plus full role specifications, benchmark index and corrected main-branch local assignment; integrated AGENTS and existing chat starters. No strategy version change or cinematic validation.
+
+## V0.2 — 2026-11-25
+Commit d0cb545a8c3b64d377cb3d487f04f54fb507f7af: visual intelligence rubric, working Indus continuity bible, V9 report-only baseline, scoring tool and chat starter. Five synthetic tests reported. Actual AV scores unknown. Merged into main by creator instruction.
+
+## V0.1 — 2026-11-25
+Commit 1d56a4b5c33ac9185ce851551424e636a3d5b251: agent instructions, plan validator, 79.67-second S01–S04 planning dry run and chat starter. Seven synthetic tests reported. No full directorial test yet.
+
+Director V9 refers to the Prototype B sequence revision, not reusable director software V0.9. Keep version namespaces distinct.
