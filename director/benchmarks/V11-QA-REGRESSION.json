@@ -1,0 +1,147 @@
+{
+  "start": 1,
+  "end": 204,
+  "material_rules": [
+    {
+      "object": "ground_2_0",
+      "start": 152,
+      "end": 204,
+      "forbidden_images": [
+        "detail_covered_ai_plate.png"
+      ]
+    },
+    {
+      "object": "ground_1_3",
+      "start": 152,
+      "end": 204,
+      "forbidden_images": [
+        "detail_covered_ai_plate.png"
+      ]
+    },
+    {
+      "object": "ground_1_4",
+      "start": 152,
+      "end": 204,
+      "forbidden_images": [
+        "detail_covered_ai_plate.png"
+      ]
+    },
+    {
+      "object": "ground_1_0",
+      "start": 152,
+      "end": 204,
+      "forbidden_images": [
+        "detail_covered_ai_plate.png"
+      ]
+    },
+    {
+      "object": "ground_3_0",
+      "start": 152,
+      "end": 204,
+      "forbidden_images": [
+        "detail_covered_ai_plate.png"
+      ]
+    },
+    {
+      "object": "ground_3_1",
+      "start": 152,
+      "end": 204,
+      "forbidden_images": [
+        "detail_covered_ai_plate.png"
+      ]
+    }
+  ],
+  "visibility_rules": [
+    {
+      "object": "sump_side_-1.05_7_0",
+      "start": 60,
+      "end": 108,
+      "blockers": [
+        "V7_explanatory_cover_03",
+        "V7_explanatory_cover_04"
+      ],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "drain_wall_-1.8_-0.95_1_3",
+      "start": 60,
+      "end": 108,
+      "blockers": [
+        "V7_explanatory_cover_03",
+        "V7_explanatory_cover_04"
+      ],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "drain_wall_-1.8_-0.95_2_3",
+      "start": 60,
+      "end": 108,
+      "blockers": [
+        "V7_explanatory_cover_03",
+        "V7_explanatory_cover_04"
+      ],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "drain_wall_-1.8_-0.95_3_3",
+      "start": 60,
+      "end": 108,
+      "blockers": [
+        "V7_explanatory_cover_03",
+        "V7_explanatory_cover_04"
+      ],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "drain_wall_-1.8_-0.95_4_4",
+      "start": 60,
+      "end": 108,
+      "blockers": [
+        "V7_explanatory_cover_03",
+        "V7_explanatory_cover_04"
+      ],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    }
+  ],
+  "benchmark": {
+    "source_report": "episodes/prototypes/prototype-b-indus/DIRECTOR-V02-DIR02E-V11-QA-REPORT-2026-11-26.md",
+    "source_commit": "1d953da9a5fecc046308e81dc8bc0b64d422e037",
+    "source_blend": "production/generated/blender/prototypeB_clean_cutaway_v6_detail_v2_20261125.blend",
+    "video": "production/generated/validation/prototypeB_director_v11_20261125/PrototypeB_director_sequence_v11_review.mp4",
+    "video_sha256": "50456e4e061fd5288a9feb039676658e4ba7245873b5479803af36943ef08862",
+    "expected": {
+      "QA_07": "At least one named target re-occlusion candidate attributed to cover_03/04 in frames 69–96; separately verify f81 bottom brick",
+      "QA_08": "Six named objects retain forbidden image dependency at f152–204; downstream intentionally covered continuation not included",
+      "QA_09": {
+        "window_s": [
+          6.5,
+          19
+        ],
+        "lag_s": 4.2,
+        "reference_correlation": 0.9999,
+        "threshold": 0.85
+      }
+    },
+    "status": "labeled from independent V11 report; actual detector replay pending"
+  }
+}
