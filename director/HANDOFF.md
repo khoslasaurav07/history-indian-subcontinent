@@ -1,5 +1,14 @@
 # Director handoff — latest checkpoint
 
+## Film Director — DIR-05C-VOICE-EXEC Complete (EN Narration Candidate Routed to QA) (2026-11-27)
+
+- **Unblock & Usage Summary (`DIR-D018`, `DIR-D013`, synced `main` @ `6b5d47d`):** Creator confirmed Paid-Tier billing (`2026-11-27T17:39:09-06:00`: `"yes Paid Tier billing is enabled"`). Executed `gemini-2.5-pro-preview-tts` (`v1beta`, `voice="Orus"`) via [pilot_dir05c_voice_exec_v2.py](../production/scripts/video/pilot_dir05c_voice_exec_v2.py) (`33c15dde...`): **`8 / 15` calls**, **`2,883 / 45,000`** output tokens, **`$0.05807` est. spend < `$2.00`** (`ide_tokens: null`, `creator_active_minutes: null`). Docs: [DIR-05C-VOICE-EXEC-REPORT-2026-11-27.md](pilots/DIR-05/DIR-05C-VOICE-EXEC-REPORT-2026-11-27.md) (`3fb7bb61...`), [DIR-05C-MEASURED-TIMING-PLAN-v1.json](pilots/DIR-05/DIR-05C-MEASURED-TIMING-PLAN-v1.json) (`83ae7929...`).
+- **Quality Checks & Master `v3`:** `Orus` won A/B audition (`02` vs `01 Charon`); listening caught `"forts in courts"` on `04` (`S02`), fixed by Call 8 pickup `08` (`4f183ce8...`). Preserved local leveling `v1`/`v2`; [pilot_dir05c_voice_assemble_v3.py](../production/scripts/video/pilot_dir05c_voice_assemble_v3.py) (`6eaa656e...`) built raw master `v3` (`758de61b...`, `-22.3 LUFS`) and leveled master `DIR05C_en_narration_leveled_v3.wav` (`6c8d3c7f...`, **`88.052s`**, **`-16.9 LUFS`**, **`TP = -1.8 dBFS <= -1.5`**, `LRA = 2.4 LU`, `qa_audio_periodicity = NO_CANDIDATE`, `0` time-stretch, `en_durations_measured: true`, `hi_estimates_measured: false`, `creator_human_listening_performed: false`).
+- **Split Handoff Summary (`DIR-D013`):**
+  - **Produced EN Narration Candidate:** `DIR05C_en_narration_leveled_v3.wav` + raw master + `6` locked beats + manifests + report → **Independent QA Supervisor** → **QA Head (`DIR-05C-VOICE-QA`)** → **MAIN** (+ Creator listening before narration lock).
+  - **Non-Content Measured-Timing Edit Plan:** `DIR-05C-MEASURED-TIMING-PLAN-v1.json` (`83ae7929...`) → **MAIN** directly (`v0` animatic gated on QA clearance, Creator listening, and MAIN bounded `v0` release).
+
+
 ## Film Director — DIR-05C-VOICE-EXEC BLOCKED (Pre-Generation Paid-Tier Billing Gate) (2026-11-27)
 
 - **Disposition & Spend (`DIR-D018`, `DIR-D013`, synced `main` @ `de43829`):** **`BLOCKED` prior to first generation call** (`$0.00` spent, `0` TTS/API calls, `0` WAV files, `0` QA edits; `ide_tokens: null`, `creator_active_minutes: null`) → [DIR-05C-VOICE-EXEC-BLOCKED-2026-11-27.md](pilots/DIR-05/DIR-05C-VOICE-EXEC-BLOCKED-2026-11-27.md) (`1e903bdb...`).

@@ -1,0 +1,206 @@
+{
+  "contract_version": "dir-v05-measured-timing-plan-v1",
+  "pilot_id": "DIR-05C",
+  "task_id": "DIR-05C-VOICE-EXEC",
+  "decision_ref_basis": [
+    "DIR-D013",
+    "DIR-D017",
+    "DIR-D018"
+  ],
+  "source_commit_base": "6b5d47d4993c1dec2ea3cd1f21daa88cff8ef2d8",
+  "v0_animatic_status": "GATED_PENDING_QA_CREATOR_LISTENING_AND_MAIN_RELEASE",
+  "paid_tier_billing_confirmation": "Creator chat confirmation 2026-11-27T17:39:09-06:00: yes Paid Tier billing is enabled",
+  "tts_execution_summary": {
+    "provider": "Google Gemini Developer API (v1beta)",
+    "selected_model": "gemini-2.5-pro-preview-tts",
+    "selected_voice": "Orus",
+    "total_api_calls": 8,
+    "max_calls_cap": 15,
+    "total_actual_input_tokens": 410,
+    "total_actual_output_audio_tokens": 2883,
+    "total_reserved_max_output_tokens": 16400,
+    "max_audio_output_tokens_cap": 45000,
+    "total_actual_estimated_cost_usd": 0.05807,
+    "total_reserved_worst_cost_usd": 0.328899,
+    "max_spend_usd_cap": 2.0,
+    "time_stretch_applied": false,
+    "creator_human_listening_performed": false,
+    "en_durations_measured": true,
+    "hi_estimates_measured": false
+  },
+  "audio_master_v3": {
+    "raw_master_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/master_v3/DIR05C_en_narration_raw_master_v3.wav",
+    "raw_master_sha256": "758de61b7a9fc1bfb3759df2266b9c6a9b4e8512c1bb16be6e7109db673c0fa6",
+    "raw_master_lufs": -22.3,
+    "raw_master_true_peak_dbfs": -3.7,
+    "leveled_master_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/master_v3/DIR05C_en_narration_leveled_v3.wav",
+    "leveled_master_sha256": "6c8d3c7f2551631f893b12a52624789bcd30dd0ccd4a7cfd3cce38e86543ee64",
+    "leveled_master_lufs": -16.9,
+    "leveled_master_true_peak_dbfs": -1.8,
+    "leveled_master_lra_lu": 2.4,
+    "periodicity_status": "NO_CANDIDATE",
+    "periodicity_best_correlation": 0.012657,
+    "voice_exec_manifest_v3": "production/generated/validation/pilot_dir05c_voice_exec_20261127/voice_exec_manifest_v3.json",
+    "voice_exec_manifest_v3_sha256": "966cee6f6f7538d1f84dfc182fdc68f988a629b9eb3707e4add2d62df5bab5b4",
+    "audio_diagnostics_v3": "production/generated/validation/pilot_dir05c_voice_exec_20261127/master_v3/audio_diagnostics_v3.json",
+    "audio_diagnostics_v3_sha256": "e51e5d3828a79994670774bcf0177284af6b903d131bf9944f279b2eb7c3a1aa",
+    "periodicity_json_v3": "production/generated/validation/pilot_dir05c_voice_exec_20261127/master_v3/qa_audio_periodicity_v3.json",
+    "periodicity_json_v3_sha256": "2441a5654cc9c7dd8ee6bdede676bf76f98c022c866d50cc431e81e49579acb5",
+    "usage_ledger_jsonl": "production/generated/validation/pilot_dir05c_voice_exec_20261127/usage_ledger.jsonl",
+    "usage_ledger_sha256": "d1c8c8df7146414ee257e218a429de301f89bfd12570ed831d2730a561656d3d"
+  },
+  "sequence_measured_spec": {
+    "duration_s": 88.052,
+    "fps": 24,
+    "total_frames": 2113,
+    "duration_band_s": [
+      45.0,
+      90.0
+    ],
+    "resolution": [
+      1280,
+      720
+    ],
+    "visual_target_basis": "Option A-led warm archival spine + Option B Rennell 1776 cartography + Option C contingent cycle graphic (carrying QA-SL-01..06)"
+  },
+  "shots": [
+    {
+      "shot_id": "DIR05C-S01",
+      "source_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/takes/02_audition_DIR05C-S01_Orus.wav",
+      "source_raw_sha256": "ffc6ca931cc6ad4e15bdea64b7a3bb14fa47a260ccbebedbb5bb5f47e7f5dca8",
+      "spoken_duration_s": 16.678,
+      "master_cue_s": [
+        0.4,
+        17.078
+      ],
+      "shot_timeline_s": [
+        0.0,
+        17.25
+      ],
+      "shot_frame_range": [
+        0,
+        414
+      ],
+      "shot_frame_count": 414,
+      "shot_duration_s": 17.25,
+      "provisional_hi_est_s": 20.0136,
+      "hi_estimates_measured": false,
+      "visual_target_notes": "Option A warm archival desk + EIC-A07 Benjamin West c.1818 (NOT EYEWITNESS; separate BL painting vs NAI 12 Aug Diwani grant citation per QA-SL-01)"
+    },
+    {
+      "shot_id": "DIR05C-S02",
+      "source_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/takes/08_pickup_DIR05C-S02_Orus_p1_and_courts.wav",
+      "source_raw_sha256": "4f183ce8468c082637b0f67c9e0993e641e9557c23a24648b4c6455f3a3bd0b3",
+      "spoken_duration_s": 11.327,
+      "master_cue_s": [
+        17.428,
+        28.755
+      ],
+      "shot_timeline_s": [
+        17.25,
+        28.9167
+      ],
+      "shot_frame_range": [
+        414,
+        694
+      ],
+      "shot_frame_count": 280,
+      "shot_duration_s": 11.6667,
+      "provisional_hi_est_s": 13.5924,
+      "hi_estimates_measured": false,
+      "visual_target_notes": "Option B dated Rennell 1776 cartography + EIC-A01 Fort William 1754 CC0; increase map contrast & label legibility (QA-SL-02, QA-SL-03)"
+    },
+    {
+      "shot_id": "DIR05C-S03A",
+      "source_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/takes/03_audition_DIR05C-S03A_Orus.wav",
+      "source_raw_sha256": "7878aa671e24c827d945381acfc749c1cdd767af4a38807fc1f9ef281eae048f",
+      "spoken_duration_s": 16.6,
+      "master_cue_s": [
+        29.105,
+        45.705
+      ],
+      "shot_timeline_s": [
+        28.9167,
+        45.875
+      ],
+      "shot_frame_range": [
+        694,
+        1101
+      ],
+      "shot_frame_count": 407,
+      "shot_duration_s": 16.9583,
+      "provisional_hi_est_s": 19.92,
+      "hi_estimates_measured": false,
+      "visual_target_notes": "EIC-A02 Calcutta 1756 operations plan + Plassey 1757 coalition callout on period Rennell corridor (QA-SL-01, QA-SL-02)"
+    },
+    {
+      "shot_id": "DIR05C-S03B",
+      "source_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/takes/05_beat_DIR05C-S03B_Orus.wav",
+      "source_raw_sha256": "b83a5b59bc032e8114259d7b3f875450b1cfae14e97ee54e0b03faa7411e8dd4",
+      "spoken_duration_s": 16.379,
+      "master_cue_s": [
+        46.055,
+        62.434
+      ],
+      "shot_timeline_s": [
+        45.875,
+        62.625
+      ],
+      "shot_frame_range": [
+        1101,
+        1503
+      ],
+      "shot_frame_count": 402,
+      "shot_duration_s": 16.75,
+      "provisional_hi_est_s": 19.6548,
+      "hi_estimates_measured": false,
+      "visual_target_notes": "Match visuals explicitly to 1763 Mir Qasim private inland-trade dispute & 1764 Buxar Indian sepoy force (QA-SL-04)"
+    },
+    {
+      "shot_id": "DIR05C-S04",
+      "source_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/takes/06_beat_DIR05C-S04_Orus.wav",
+      "source_raw_sha256": "6531d7c726444c673384f9b0b6856f65b25ff70726c6a04c267bdb6221f76243",
+      "spoken_duration_s": 12.847,
+      "master_cue_s": [
+        62.784,
+        75.631
+      ],
+      "shot_timeline_s": [
+        62.625,
+        75.7917
+      ],
+      "shot_frame_range": [
+        1503,
+        1819
+      ],
+      "shot_frame_count": 316,
+      "shot_duration_s": 13.1667,
+      "provisional_hi_est_s": 15.4164,
+      "hi_estimates_measured": false,
+      "visual_target_notes": "Option C graphic diagram: center boxes, use clean vector arrows, keep contingent cycle fractured by Debt & Private Profiteering (QA-SL-05)"
+    },
+    {
+      "shot_id": "DIR05C-S05",
+      "source_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/takes/07_beat_DIR05C-S05_Orus.wav",
+      "source_raw_sha256": "c630689491243a1f7cc844d6aac684f5b4fcf7e8ed472d98de615e22aab9d213",
+      "spoken_duration_s": 11.621,
+      "master_cue_s": [
+        75.981,
+        87.602
+      ],
+      "shot_timeline_s": [
+        75.7917,
+        88.0417
+      ],
+      "shot_frame_range": [
+        1819,
+        2113
+      ],
+      "shot_frame_count": 294,
+      "shot_duration_s": 12.25,
+      "provisional_hi_est_s": 13.9452,
+      "hi_estimates_measured": false,
+      "visual_target_notes": "Option A-led closing institutional continuity panel (EIC-A04 Bengal extent ref, EIC-A08 Treaty dropped); 0.25s picture fade before L010 bar"
+    }
+  ]
+}
