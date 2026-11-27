@@ -16,3 +16,6 @@ Director V9 refers to the Prototype B sequence revision, not reusable director s
 
 ## V0.3 — 2026-11-26 scoped workflow validation
 DIR-03A (`c6c672b`), hardening (`e9d1331`), independent delta QA (`4e8d82c`): reproducible bounded procedural shot workflow, $0 provider cost, 523.087s reported cumulative render/diagnostic wall time. MAIN scoped GO, P0-C partial/inconclusive; human playback/cinematic acceptance unperformed. V0.4 planning assigned, execution gated; frozen artifacts and rights unchanged.
+
+## V0.4 — 2026-11-27 scoped silent editing validation
+DIR-04A execution `37d4c70`, independent QA `aa7766a`, 10s/240f, 40% reuse, 456.64s render, $0 provider spend. MAIN scoped GO; creator one-time QA Head clearance waiver (DIR-D014), not a QA Head PASS. Audio, full human playback and viewer comprehension unvalidated. Candidate frozen; V0.5 planning assigned, standard QA chain restored.
