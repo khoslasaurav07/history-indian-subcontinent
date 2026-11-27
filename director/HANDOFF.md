@@ -1,5 +1,11 @@
 # Director handoff — latest checkpoint
 
+## QA Head — DIR-05B-QA synthesis complete (2026-11-27)
+
+- **COMPLETE — scoped critique workflow validated; overall V0.5 still unvalidated.** [QA Head synthesis](pilots/DIR-05/DIR-05B-QA-HEAD-SYNTHESIS-2026-11-27.md) at `60a8ff85f3a55c05cfe0d302839a9ce812caf6c9`; Supervisor sealed independent report `437db21` before comparison with FD `f8a8d66`. Same frozen V13 hash. Both corroborate narrative gap, pacing stall, audio cliff, unmotivated seam, weak hierarchy/cropped sump, unresolved tail and sterile opening. Supervisor adds depth ambiguity, ambience swap, historical anchor and disclosure-language hypothesis. Prior knowledge disclosed; no blind-discovery claim, no measured viewer impact/false-positive rate. Supervisor reports ~3 min inspection, direct multimodal audio and sampled video/contact sheets; human full-rate AV/calibrated listening/viewer response remain UNKNOWN. QA Head remote report comparison only.
+- **Recommendation to MAIN: RETAIN frozen V13; NO V14.** Apply complete narration-led timing, motivated cuts, clear explanatory hierarchy and evidence-led context/rights to DIR-05C if MAIN/creator authorize. Baseline + at most one material revision, independent sealed critique and actual AV/viewer evidence required before broader V0.5 acceptance. No new content, spend, QA engineering, rights/approval or hold changes. DIR-05A and DIR-05C planning remain separate; MAIN owns execution decision. DIR-D013 normal reporting chain restored; QA Head awaits MAIN direction.
+
+
 ## MAIN — creator-approved V0.5 expanded cinematic validation (2026-11-27)
 
 - **Decision DIR-D015:** Creator approved MAIN's three-increment V0.5 proposal ("this sounds good, lets go."). Supersedes the DIR-04A-only `DIR-05A-PLAN` scope; latest observed remote `21e0f73ff904e2dfe69d24a4dd0f44a162fc03d7` contains no newer Film Director plan. Reconcile any local-only work before execution; preserve previous work, V0.3/V0.4 scoped acceptances and all frozen media. No strategy v2.5, public launch, rights, holds, spending or human gate changes. V0.5 must demonstrate filmmaking judgment beyond technical QA, not just correcting documented defects. Do not claim full V0.5 validation until meaningful integrated historical AV critique evidence exists; scope remaining unknowns honestly.
