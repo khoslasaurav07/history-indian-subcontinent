@@ -1,0 +1,142 @@
+{
+  "pilot_id": "DIR-04A",
+  "task_id": "DIR-04A-QA",
+  "reviewed_task_id": "DIR-04A-EXEC",
+  "reviewed_commit": "37d4c7099939dbf0b5b160838c810aaefef0afa7",
+  "decision_ref": "DIR-D012",
+  "hierarchy_ref": "DIR-D013",
+  "reviewer_role": "Independent Quality Supervisor",
+  "verdict": "PASS",
+  "verdict_scope": "bounded_path_a_multishot_technical_and_continuity_verification",
+  "spend": {
+    "incremental_provider_spend_usd": 0.0,
+    "new_blender_renders": 0,
+    "paid_api_calls": 0,
+    "qa_library_edits": 0,
+    "production_edits": 0,
+    "ide_tokens": null,
+    "creator_active_minutes": null
+  },
+  "tool_timings_seconds": {
+    "qa_scene_s01": 2.202,
+    "qa_scene_s03_v3": 2.041,
+    "indep_blend_inspect": 1.796,
+    "indep_verify_all": 10.318
+  },
+  "baselines_verified_untouched": {
+    "v13_mp4_sha256": "38aa0dc80c71b7551fbdfd71c71a5c6c85c38bb09150a0d458bee03acc511728",
+    "dir03a_orig_blend_sha256": "bae22faf3210065278abd527d19ab5232e51dca324f1c47b23f6f7815c710f36",
+    "dir03a_orig_mp4_sha256": "34a7ea1b3686a71e040afaadf7cd381fe69cd75a9b07b16acfb2684c8989d4da",
+    "dir03a_harden_blend_sha256": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+    "dir03a_s02_96_pngs_match": true,
+    "dir03a_s02_mismatches": 0
+  },
+  "deliverable_hashes": {
+    "edl_v4_raw_sha256": "16715ec760272e44996e8e61e0809920617ba6f13860ccc3862801d963c9050a",
+    "s01_contract_raw_sha256": "6c057990448b204e579071deda67e51e7f70fa2830fd2188be6cc79e1d20fec5",
+    "s03_contract_raw_sha256": "6c057990448b204e579071deda67e51e7f70fa2830fd2188be6cc79e1d20fec5",
+    "shots_v3_py_raw_sha256": "8aa5a822c2e436fe485c005febe6f0406eedb51c2f972b157e8fd2c8c29ce6db",
+    "assemble_v2_py_raw_sha256": "a2f83e6ba8fee44935358eb070c9242afaf53d1ee9ed297e64d0bab3b3cfc71c",
+    "s01_blend_raw_sha256": "93751450b77739e5683a410ceaf9429a1a66cae3ef44c1992368d7be42a8b35a",
+    "s03_v3_blend_raw_sha256": "815a301fe271a40412e134e58d547c1a71e947f9aeb58530ad6e46315183b6f8",
+    "candidate_mp4_raw_sha256": "328196f8612478fb7f7521bf15ad4feda268fb0b29413f3a69fc6518b40e2d68",
+    "en_srt_raw_sha256": "6fe962227bb2b5d9977f90635e8a0e94d5bf5333d68599c980c357be726a856e",
+    "en_srt_lf_sha256": "e8d40650636e029b96f762abc600223f7e27b8ae2f67c1abd8d1c6389da33ad3",
+    "hi_srt_raw_sha256": "891271cfc20fdaeecbe06a372592980b594e6ae5016bf2622a3b88a6f9a7bd83",
+    "hi_srt_lf_sha256": "0effd81e4fd6a208a9cd24d73a66bdad74eca78330f178b027dcc623c42e3add",
+    "source_manifest_raw_sha256": "eed45c8f8741a9461c9a5b826e3ca61a957634520e7267987afb919841ef95b8",
+    "source_manifest_lf_sha256": "50aa7d8cb8bb75e3338883f09eb5f3db903d3623b9c50addc793fa2348b9325d",
+    "continuity_diag_raw_sha256": "8c5718a0bebc5cd729efbdea396e520a9d8c92488fa65d04ff66a2d1242b2216",
+    "continuity_diag_lf_sha256": "7b81c8e484f19fd13dc823c41475b00752d70fb42c7456d37d03dad683fb090a",
+    "manifest_raw_sha256": "18d69c866cd3a0bcc7932c850aa58db238c1817cd9fe21574691c1e4fd3531bc",
+    "manifest_lf_sha256": "cfad3584fbf71cb145f4b656e34c27f3fb506083c81b4b25f10e925a4c2fb686"
+  },
+  "qa_scene_repeatability": {
+    "s01": {
+      "returncode": 0,
+      "three_way_raw_exact": true,
+      "raw_sha256": "370ea936c28d19481ea25fe64669f36b6582085a0d6300ae2147b9ed41fe94d1",
+      "lf_sha256": "806ca480afe80156287a1bc1073caa9bbe5b78eeb7470a9bff988789f5994dc6",
+      "frame_count": 72,
+      "static_changes": 0,
+      "surface_contact_candidates": 0
+    },
+    "s03_v3": {
+      "returncode": 0,
+      "three_way_raw_exact": true,
+      "raw_sha256": "20d966b6e85cd18883ecf123ff966180503bcdb8a3a1f25bcc5133a6c71084e0",
+      "lf_sha256": "e9d99f1ce2b6367ede202da9a92d7ae4aeb40d1e0b7676cd0e1ad7c0eba0979c",
+      "frame_count": 72,
+      "static_changes": 0,
+      "surface_contact_candidates": 0
+    }
+  },
+  "blender_inspection": {
+    "hygiene_all_clean": true,
+    "lighting_world_parity_vs_hardened_base": true,
+    "left_to_right_ordered_all_sampled": true,
+    "s01_all_corners_hit_mesh": true,
+    "s03_all_corners_hit_mesh": true,
+    "s01_72f_cover_vis_1_0_exact": true,
+    "s03_72f_cover_vis_0_0_exact": true,
+    "cut1_azimuth_separation_deg": 35.08,
+    "cut2_azimuth_separation_deg": 56.788
+  },
+  "mp4_and_continuity_audit": {
+    "size_bytes": 1538443,
+    "nb_streams": 1,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1280,
+    "height": 720,
+    "fps": "24/1",
+    "nb_read_frames": 240,
+    "duration_s": 10.0,
+    "ffmpeg_decode_errors": 0,
+    "cut1_f72_to_f73_mae": 0.092301,
+    "cut2_f168_to_f169_mae": 0.090516,
+    "intra_s01_mae_range": [0.000123, 0.003666],
+    "intra_s02_mae_range": [0.000037, 0.0092],
+    "intra_s03_mae_range": [0.000182, 0.003631],
+    "min_active_luma_rec709_f7_to_f234": 0.50525,
+    "fade_in_luma_f1_to_f6": [0.0, 0.10562, 0.21375, 0.32487, 0.43268, 0.54371],
+    "fade_out_luma_f235_to_f240": [0.50522, 0.42008, 0.33568, 0.25216, 0.16536, 0.0813],
+    "disclosure_bar_max_mae_all_240_vs_f72": 0.000854,
+    "top_letterbox_max_u8": 8,
+    "edl_parity_10_frames_max_mae": 0.003482,
+    "preview_to_full_18_frames_max_mae": 0.0,
+    "preview_to_full_18_frames_max_abs": 0.003922,
+    "matches_reported_cut_stats": true,
+    "render_wall_seconds_total": 456.64,
+    "render_wall_cap_seconds": 720.0
+  },
+  "non_blocking_notes": [
+    "DIR-04A-EDL-PLAN-v4.json shots[1].source_frames_manifest points to pilot_dir04a_20261127/source_frames_sha256_manifest.json (exists=false) whereas actual Pass 2 manifest is in assembly_v2/source_frames_sha256_manifest.json.",
+    "Standard FFmpeg fade=t=out:st=9.75:d=0.25 leaves frame 240 active luma at 0.0813 (~1/6 brightness) while disclosure bar stays crisp.",
+    "S02 inherits top-corner horizon misses (f1/f48 tl/tr, f96 tl) from frozen DIR-03A.",
+    "node confirmed absent from local PATH (null); Python nonhistorical EDL structural check used without editing validate_plan.mjs."
+  ],
+  "limitations": {
+    "continuous_24fps_human_playback": false,
+    "audio_validated": false,
+    "audio_policy": "Path A intentionally silent video-only master (-an, 0 audio streams); ebur128, silencedetect, qa_audio_periodicity.py, real EN/HI voice timing, and calibrated human listening deferred",
+    "viewer_comprehension": "UNKNOWN",
+    "p0c_status": "PARTIAL_COVERAGE_INCONCLUSIVE on DIR-03A-HARDEN (not transferred to DIR-04A)",
+    "p0d_status": "N/A"
+  },
+  "handoff_summary_dir_d013": {
+    "task_id": "DIR-04A-QA",
+    "owner": "Independent Quality Supervisor",
+    "deliverables": [
+      "director/pilots/DIR-04A/DIR-04A-INDEPENDENT-QA-REVIEW-2026-11-27.md",
+      "director/pilots/DIR-04A/DIR-04A-INDEPENDENT-QA-REVIEW-2026-11-27.json",
+      "production/generated/validation/pilot_dir04a_independent_qa_20261127/"
+    ],
+    "status": "INDEPENDENT_QA_COMPLETE_PASS_PENDING_QA_HEAD_CLEARANCE",
+    "next_recipient": "QA Head (DIR-04A-QA) -> MAIN",
+    "blockers": [
+      "Pending QA Head (DIR-04A-QA) formal clearance disposition to MAIN",
+      "Continuous 24fps human playback, real EN/HI audio validation, and viewer comprehension deferred per DIR-D012"
+    ]
+  }
+}
