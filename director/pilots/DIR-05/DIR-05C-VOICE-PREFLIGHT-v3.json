@@ -1,0 +1,323 @@
+{
+  "contract_version": "dir-v05-voice-preflight-v3",
+  "pilot_id": "DIR-05C",
+  "task_id": "DIR-05C-VOICE-SHORTLIST",
+  "decision_ref_basis": [
+    "DIR-D013",
+    "DIR-D016",
+    "DIR-D017"
+  ],
+  "source_commit": "31d1dfa9d07bedd97f78f40a0487724e2f35a41d",
+  "supersedes_script": "director/pilots/DIR-05/DIR-05C-PREPROD-CONTRACT-v2.json",
+  "live_notion_gates_verified_2026_11_27": {
+    "DIR-05C-TOPIC": {
+      "url": "https://app.notion.com/p/425f022467708111ae01e8e267c9d54d",
+      "review_status": "Approved",
+      "discussion_comment": "Lets go with EIC"
+    },
+    "DIR-05C-BUDGET": {
+      "url": "https://app.notion.com/p/425f02246770817aae46e26303046bce",
+      "review_status": "Approved",
+      "discussion_comment": "Lets go with AI narration"
+    },
+    "DIR-05C-SCRIPT": {
+      "url": "https://app.notion.com/p/425f0224677081b897adfe424ee23b4e",
+      "review_status": "Approved",
+      "last_edited": "2026-11-27T22:26:27.274Z",
+      "human_comments": "",
+      "discussions_count": 0
+    },
+    "DIR-05C-VOICE-SPEND": {
+      "url": "https://app.notion.com/p/425f022467708108aa75e2a34d15f509",
+      "review_status": "Approved",
+      "last_edited": "2026-11-27T22:26:37.425Z",
+      "human_comments": "",
+      "discussions_count": 0
+    }
+  },
+  "audio_execution_gate": {
+    "authorized_spend_usd_now": 0.0,
+    "actual_spend_usd_now": 0.0,
+    "tts_calls_made": 0,
+    "audio_generation_blocked_pending_main_release": true,
+    "release_requirements": [
+      "MAIN reloads Approved statuses of DIR-05C-SCRIPT and DIR-05C-VOICE-SPEND",
+      "Creator confirms GEMINI_API_KEY project has active Google Cloud Billing (Paid Tier) in Google AI Studio",
+      "MAIN issues conditional audio release (<= $2.00 / <= 15 calls / <= 45,000 audio output tokens)"
+    ]
+  },
+  "voice_preflight": {
+    "sdk_package": "google-genai==3.6.1",
+    "tts_types_verified_offline": {
+      "SpeechConfig": true,
+      "VoiceConfig": true,
+      "PrebuiltVoiceConfig": true
+    },
+    "env_gemini_api_key_present": true,
+    "env_other_tts_keys_present": false,
+    "key_value_exposed": false,
+    "billing_tier_verified_offline": false,
+    "billing_verification_blocker": "Gemini Developer API provides no $0 key-only endpoint to inspect Cloud Billing Paid Tier status or enforce a hard dollar cap; Creator console check + client-side hard stop required.",
+    "pricing_and_terms_source": "ai.google.dev (verified 2026-11-27)",
+    "primary_model": {
+      "model_id": "gemini-2.5-pro-preview-tts",
+      "free_tier_available": false,
+      "paid_tier_input_text_usd_per_1m": 1.0,
+      "paid_tier_output_audio_usd_per_1m": 20.0,
+      "approx_audio_tokens_per_second": 32,
+      "estimated_single_80s_take_cost_usd": 0.052,
+      "commercial_rights": "Paid Tier required; data excluded from Google product training"
+    },
+    "fallback_model": {
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "free_tier_excluded_by_project": true,
+      "paid_tier_input_text_usd_per_1m": 0.5,
+      "paid_tier_output_audio_usd_per_1m": 10.0,
+      "commercial_rights": "Use ONLY on verified Paid Tier; Free tier non-commercial/training excluded"
+    },
+    "client_side_hard_caps": {
+      "max_total_calls": 15,
+      "max_total_output_audio_tokens": 45000,
+      "max_spend_usd": 2.0,
+      "auto_elevenlabs_fallback": false
+    }
+  },
+  "sequence_spec_v3": {
+    "duration_band_s": [
+      45.0,
+      90.0
+    ],
+    "provisional_duration_s": 86.0,
+    "fps": 24,
+    "provisional_total_frames": 2064,
+    "resolution": [
+      1280,
+      720
+    ],
+    "measured_audio_will_govern_timeline": true,
+    "no_forced_89s_padding": true,
+    "no_unnecessary_gaps": true,
+    "en_total_whitespace_words": 144,
+    "en_total_hyphen_dash_split_tokens": 148,
+    "provisional_pace_wps": 2.25,
+    "provisional_hi_headroom_factor": 1.2,
+    "min_cut_cushion_s": 0.4,
+    "estimates_measured": false,
+    "eic_a08_treaty_allahabad_dropped": true
+  },
+  "shots": [
+    {
+      "shot_id": "DIR05C-S01",
+      "en_script": "On August 12, 1765, Mughal Emperor Shah Alam II granted the East India Company the Diwani: revenue rights over Bengal, Bihar and Orissa. How did traders gain this power?",
+      "en_whitespace_words": 29,
+      "en_split_tokens": 29,
+      "hi_draft_script": "12 अगस्त 1765 को मुगल सम्राट शाह आलम द्वितीय ने ईस्ट इंडिया कंपनी को दीवानी—बंगाल, बिहार और उड़ीसा के राजस्व अधिकार—सौंपे। व्यापारियों को यह ताकत कैसे मिली?",
+      "provisional_timeline_s": [
+        0.0,
+        16.5
+      ],
+      "provisional_duration_s": 16.5,
+      "provisional_window_s": [
+        0.4,
+        16.1
+      ],
+      "provisional_window_duration_s": 15.7,
+      "provisional_en_est_s": 12.89,
+      "provisional_hi_est_s": 15.47,
+      "estimates_measured": false,
+      "claims": [
+        "C10",
+        "C15"
+      ],
+      "assets_verified": [
+        "EIC-A07",
+        "EIC-A04"
+      ]
+    },
+    {
+      "shot_id": "DIR05C-S02",
+      "en_script": "The Company already had forts and courts. A Mughal decree in 1717 granted trading privileges within Bengal's existing political order.",
+      "en_whitespace_words": 20,
+      "en_split_tokens": 20,
+      "hi_draft_script": "कंपनी के पास पहले से किले और अदालतें थीं। 1717 के एक मुगल फरमान ने बंगाल की मौजूदा राजनीतिक व्यवस्था में व्यापारिक विशेषाधिकार दिए थे।",
+      "provisional_timeline_s": [
+        16.5,
+        28.5
+      ],
+      "provisional_duration_s": 12.0,
+      "provisional_window_s": [
+        16.9,
+        28.1
+      ],
+      "provisional_window_duration_s": 11.2,
+      "provisional_en_est_s": 8.89,
+      "provisional_hi_est_s": 10.67,
+      "estimates_measured": false,
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "assets_verified": [
+        "EIC-A01",
+        "EIC-A04"
+      ]
+    },
+    {
+      "shot_id": "DIR05C-S03A",
+      "en_script": "In 1756, Nawab Siraj-ud-Daulah clashed with the Company over fortifications and privileges. At Plassey in 1757, a coalition helped replace him with Mir Jafar.",
+      "en_whitespace_words": 24,
+      "en_split_tokens": 26,
+      "hi_draft_script": "1756 में नवाब सिराजुद्दौला का किलेबंदी और विशेषाधिकारों पर कंपनी से टकराव हुआ। 1757 में प्लासी में एक गठबंधन ने उनकी जगह मीर जाफर को सत्ता दिलाई।",
+      "provisional_timeline_s": [
+        28.5,
+        43.5
+      ],
+      "provisional_duration_s": 15.0,
+      "provisional_window_s": [
+        28.9,
+        43.1
+      ],
+      "provisional_window_duration_s": 14.2,
+      "provisional_en_est_s": 11.56,
+      "provisional_hi_est_s": 13.87,
+      "estimates_measured": false,
+      "claims": [
+        "C03",
+        "C04",
+        "C05",
+        "C07"
+      ],
+      "assets_verified": [
+        "EIC-A02",
+        "EIC-A04"
+      ]
+    },
+    {
+      "shot_id": "DIR05C-S03B",
+      "en_script": "In 1763, Nawab Mir Qasim challenged Company servants' private inland trade. A year later at Buxar, Company armies—mostly Indian sepoys—defeated a wider regional coalition.",
+      "en_whitespace_words": 24,
+      "en_split_tokens": 26,
+      "hi_draft_script": "1763 में नवाब मीर कासिम ने कंपनी कर्मचारियों के निजी आंतरिक व्यापार को चुनौती दी। अगले वर्ष बक्सर में मुख्यतः भारतीय सिपाहियों वाली कंपनी सेनाओं ने व्यापक क्षेत्रीय गठबंधन को हराया।",
+      "provisional_timeline_s": [
+        43.5,
+        58.5
+      ],
+      "provisional_duration_s": 15.0,
+      "provisional_window_s": [
+        43.9,
+        58.1
+      ],
+      "provisional_window_duration_s": 14.2,
+      "provisional_en_est_s": 11.56,
+      "provisional_hi_est_s": 13.87,
+      "estimates_measured": false,
+      "claims": [
+        "C06",
+        "C08",
+        "C09"
+      ],
+      "assets_verified": [
+        "EIC-A04"
+      ]
+    },
+    {
+      "shot_id": "DIR05C-S04",
+      "en_script": "Military leverage opened access to revenue, and revenue funded armies. But debt and private profiteering complicated this cycle; it was no master plan.",
+      "en_whitespace_words": 23,
+      "en_split_tokens": 23,
+      "hi_draft_script": "सैन्य प्रभाव से राजस्व का रास्ता खुला, और राजस्व से सेनाएं बढ़ीं। लेकिन कर्ज और निजी मुनाफाखोरी ने इस चक्र को जटिल बनाया; यह कोई पूर्वनिर्धारित योजना नहीं थी।",
+      "provisional_timeline_s": [
+        58.5,
+        72.0
+      ],
+      "provisional_duration_s": 13.5,
+      "provisional_window_s": [
+        58.9,
+        71.6
+      ],
+      "provisional_window_duration_s": 12.7,
+      "provisional_en_est_s": 10.22,
+      "provisional_hi_est_s": 12.27,
+      "estimates_measured": false,
+      "claims": [
+        "C11",
+        "C12",
+        "C14"
+      ],
+      "assets_verified": [
+        "EIC-A02",
+        "EIC-A01"
+      ]
+    },
+    {
+      "shot_id": "DIR05C-S05",
+      "en_script": "The Company administered revenue through existing Indian institutions. It was still a corporation, but its fiscal and military power now reached far beyond trade.",
+      "en_whitespace_words": 24,
+      "en_split_tokens": 24,
+      "hi_draft_script": "कंपनी ने मौजूदा भारतीय संस्थाओं के माध्यम से राजस्व प्रशासन चलाया। वह अब भी एक कॉर्पोरेशन थी, पर उसकी वित्तीय और सैन्य शक्ति व्यापार से बहुत आगे निकल चुकी थी।",
+      "provisional_timeline_s": [
+        72.0,
+        86.0
+      ],
+      "provisional_duration_s": 14.0,
+      "provisional_window_s": [
+        72.4,
+        85.6
+      ],
+      "provisional_window_duration_s": 13.2,
+      "provisional_en_est_s": 10.67,
+      "provisional_hi_est_s": 12.8,
+      "estimates_measured": false,
+      "claims": [
+        "C13",
+        "C15"
+      ],
+      "assets_verified": [
+        "EIC-A04",
+        "EIC-A01"
+      ]
+    }
+  ],
+  "shortlist_rendered_v2": {
+    "manifest": "production/generated/validation/pilot_dir05c_shortlist_20261127/v2/shortlist_manifest_v2.json",
+    "manifest_sha256": "0c628d1f918aa5f3bbc31f1ded72485d30aa9cb8882be0241f1e4567feb5df19",
+    "attempt": 2,
+    "max_attempts": 3,
+    "v2_render_wall_seconds": 1.781,
+    "prior_v1_render_wall_seconds": 1.578,
+    "cumulative_render_wall_seconds": 3.359,
+    "max_render_wall_seconds": 180.0,
+    "frames": [
+      {
+        "option_id": "OPTION_A_ARCHIVAL_DESK",
+        "file": "production/generated/validation/pilot_dir05c_shortlist_20261127/v2/DIR05C_shortlist_optA_archival_desk_v2.png",
+        "raw_sha256": "c6cc4e4eb6ae19e0e6ebdaea7513eda2cf7a9185265d9af056ead9bea30aee69"
+      },
+      {
+        "option_id": "OPTION_B_MAP_TABLE",
+        "file": "production/generated/validation/pilot_dir05c_shortlist_20261127/v2/DIR05C_shortlist_optB_map_table_v2.png",
+        "raw_sha256": "7564a16bea85a6b741c330ca24c82fdfa35ea4e6552c083ff130bb71d9a3124c"
+      },
+      {
+        "option_id": "OPTION_C_GRAPHIC_EDITORIAL",
+        "file": "production/generated/validation/pilot_dir05c_shortlist_20261127/v2/DIR05C_shortlist_optC_editorial_graphic_v2.png",
+        "raw_sha256": "a2373db2ecbd033d80ab3d83eb391843888c803e2385a9091437038fd7089eb7"
+      }
+    ],
+    "prior_v1_preserved_discarded_sha256s": {
+      "optA_v1": "1f00f222a36238f514247ec942210183022d6db30f9863d81a89b1a9db4e7027",
+      "optB_v1": "548345a7295ba5360aa0fb5da71904e23d7a4bff45d5a3d85e638f8a4d9fce8c",
+      "optC_v1": "803a0979982205f5e8071a2490977bc79fd78cb6060fd334251f9e842c44473f"
+    }
+  },
+  "downloaded_source_assets": {
+    "manifest": "production/generated/assets/eic_shortlist_20261127/source_assets_manifest.json",
+    "manifest_sha256": "450e92f29f0e7b53025e5ec2372691f8bc9646597163645f1c5b5ef78ea7ed26",
+    "asset_sha256s": {
+      "EIC-A01": "1e1ce156b43733170fc299a6651d62ada6022ef727c439df8bc8775603839da3",
+      "EIC-A02": "66ec1ad1d002fc13f4f972bfc22529cf57ff792bdac2a3000cf9a482391dae8f",
+      "EIC-A04": "3b9a298429ad93c029d1ae75580c08f9d9e26c483e511352f84eb06c4266112d",
+      "EIC-A07": "46af41378f201f6fca62d3f3cfb9542a02da19fd2769020ce2e00b376288ecbb"
+    }
+  }
+}
