@@ -1,0 +1,104 @@
+{
+  "start": 1,
+  "end": 96,
+  "material_rules": [
+    {
+      "object": "pilot_ground_north",
+      "start": 1,
+      "end": 96,
+      "forbidden_images": ["detail_covered_ai_plate.png", "detail_open_ai_plate.png"]
+    },
+    {
+      "object": "pilot_ground_south",
+      "start": 1,
+      "end": 96,
+      "forbidden_images": ["detail_covered_ai_plate.png", "detail_open_ai_plate.png"]
+    },
+    {
+      "object": "pilot_floor_01",
+      "start": 1,
+      "end": 96,
+      "forbidden_images": ["detail_covered_ai_plate.png", "detail_open_ai_plate.png"]
+    },
+    {
+      "object": "pilot_floor_02",
+      "start": 1,
+      "end": 96,
+      "forbidden_images": ["detail_covered_ai_plate.png", "detail_open_ai_plate.png"]
+    },
+    {
+      "object": "pilot_floor_03",
+      "start": 1,
+      "end": 96,
+      "forbidden_images": ["detail_covered_ai_plate.png", "detail_open_ai_plate.png"]
+    }
+  ],
+  "visibility_rules": [
+    {
+      "object": "pilot_wall_north_01",
+      "start": 1,
+      "end": 96,
+      "blockers": ["pilot_cover_01"],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "pilot_floor_01",
+      "start": 1,
+      "end": 96,
+      "blockers": ["pilot_cover_01"],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "pilot_wall_north_02",
+      "start": 1,
+      "end": 96,
+      "blockers": ["pilot_cover_02"],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "pilot_floor_02",
+      "start": 1,
+      "end": 96,
+      "blockers": ["pilot_cover_02"],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "pilot_wall_north_03",
+      "start": 1,
+      "end": 96,
+      "blockers": ["pilot_cover_03"],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    },
+    {
+      "object": "pilot_floor_03",
+      "start": 1,
+      "end": 96,
+      "blockers": ["pilot_cover_03"],
+      "pixel_step": 2,
+      "min_hits": 2,
+      "opaque_threshold": 0.5,
+      "relative_drop": 0.5,
+      "blocker_gain": 0.15
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "start": 1,
+  "end": 96,
+  "objects": [
+    "pilot_ground_north",
+    "pilot_ground_south",
+    "pilot_cover_01",
+    "pilot_cover_02",
+    "pilot_cover_03",
+    "pilot_wall_north_01",
+    "pilot_wall_north_02",
+    "pilot_wall_north_03",
+    "pilot_wall_south_01",
+    "pilot_wall_south_02",
+    "pilot_wall_south_03",
+    "pilot_floor_01",
+    "pilot_floor_02",
+    "pilot_floor_03"
+  ],
+  "static": [
+    "pilot_ground_north",
+    "pilot_ground_south"
+  ],
+  "collision_pairs": [
+    ["pilot_cover_01", "pilot_wall_north_01"],
+    ["pilot_cover_01", "pilot_wall_south_01"],
+    ["pilot_cover_02", "pilot_wall_north_02"],
+    ["pilot_cover_02", "pilot_wall_south_02"],
+    ["pilot_cover_03", "pilot_wall_north_03"],
+    ["pilot_cover_03", "pilot_wall_south_03"]
+  ]
+}

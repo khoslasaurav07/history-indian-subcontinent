@@ -1,0 +1,69 @@
+{
+  "contract_version": "dir-v03-shot-execution-contract-v1",
+  "pilot_id": "DIR-03A",
+  "decision_ref": "DIR-D010",
+  "source_commit": "f45023c34b46f58415613041360cdc58d298ab57",
+  "episode_shot_id": null,
+  "nonhistorical": true,
+  "evidence_class": "schematic_test",
+  "claims": [],
+  "disclosure_label": "SCHEMATIC TEST — NOT A HISTORICAL RECONSTRUCTION",
+  "duration_s": 4.0,
+  "fps": 24,
+  "frame_count": 96,
+  "resolution": [1280, 720],
+  "audio_policy": "intentionally_silent_video_only",
+  "inputs": {
+    "source_type": "original_blender_procedural_primitives_and_shaders",
+    "external_assets": [],
+    "external_textures": [],
+    "a003_a004_used": false,
+    "rights_status": "original_local_code_zero_third_party_inputs",
+    "scripts": [
+      "production/scripts/blender/pilot_dir03a_cutaway.py",
+      "production/scripts/video/pilot_dir03a_assemble.py"
+    ]
+  },
+  "explicit_exclusions": [
+    "A009",
+    "A010",
+    "V13_scene_and_media",
+    "Google_Flow_assets",
+    "Codex_image_gen_plates",
+    "external_downloads",
+    "historical_claims",
+    "paid_api_calls",
+    "audio_or_narration_synthesis"
+  ],
+  "outputs": {
+    "blend": "production/generated/blender/pilot_dir03a_cutaway_v1_20261126.blend",
+    "validation_root": "production/generated/validation/pilot_dir03a_20261126",
+    "preview_frames": "production/generated/validation/pilot_dir03a_20261126/frames_preview",
+    "full_frames": "production/generated/validation/pilot_dir03a_20261126/frames",
+    "mp4": "production/generated/validation/pilot_dir03a_20261126/DIR03A_schematic_cutaway_v1.mp4",
+    "manifest": "production/generated/validation/pilot_dir03a_20261126/manifest.json",
+    "report": "director/pilots/DIR-03A/DIR-03A-PILOT-REPORT-2026-11-26.md"
+  },
+  "reveal_schedule": [
+    {"object": "pilot_cover_01", "fade": [15, 35], "mode": "in_place_single_surface_linear_fade"},
+    {"object": "pilot_cover_02", "fade": [31, 51], "mode": "in_place_single_surface_linear_fade"},
+    {"object": "pilot_cover_03", "fade": [47, 67], "mode": "in_place_single_surface_linear_fade"}
+  ],
+  "budget": {
+    "authorized_new_spend_usd": 0.0,
+    "proposed_new_spend_usd": 0.0
+  },
+  "caps": {
+    "max_cheap_attempts_per_method": 3,
+    "max_total_render_wall_minutes": 15
+  },
+  "testable_criteria": [
+    "Pre-render qa_scene.py reports 0 static_changes and 0 surface_contact_candidates across frames 1..96",
+    "Pre-render qa_reveal.py reports 96/96 measurable coverage, 0 unresolved rays, 0 visibility_candidates, and 0 material_findings",
+    "Deterministic repeatability verified by running qa_scene.py and qa_reveal.py twice with identical output SHA256 (no second full render)",
+    "Cheap 31-frame preview inspected visually for smooth cover reveals and unobstructed letterbox framing before full render",
+    "Final 96-frame render + encode stays below 15-minute total render cap, decodes with 0 errors, exactly 96 frames @ 24fps, 4.000s, and 0 audio streams",
+    "Pilot-specific P0-C pixel reveal check passes under frozen thresholds; P0-D explicitly recorded N/A (procedural materials, zero projected AI plates)",
+    "Independent Quality Supervisor receives full report and artifacts without self-certification"
+  ]
+}
