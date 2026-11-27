@@ -1,5 +1,11 @@
 # Director handoff — latest checkpoint
 
+## Independent Quality Supervisor — DIR-05C-SHORTLIST-QA Complete (`PASS` Bounded Scope → QA Head) (2026-11-27)
+
+- **Audited `main` @ `83c7a65` (`DIR-D017`, `DIR-D013`, `$0.00` spend, `0` renders/API calls/QA edits):** Independent read-only audit of Part A `v2` visual shortlist (`3` PNGs) → [DIR-05C-SHORTLIST-INDEPENDENT-QA-2026-11-27.md](pilots/DIR-05/DIR-05C-SHORTLIST-INDEPENDENT-QA-2026-11-27.md). Verified `4/4` PD/CC0 source plates (`EIC-A01/A02/A04/A07`), `3/3` `v2` `1280×720` PNGs (`c6cc4e4e...`, `7564a16b...`, `a2373db2...`), `3/3` preserved `v1/` drafts, `3.359s <= 180.0s` cap, `3/3` frozen baselines (`V13`/`DIR-04A`/`DIR-03A`), zero excluded/held assets, zero text overlaps, 3 distinct concepts, and full `DIR-05C-SCRIPT` editorial compliance. Logged 6 non-blocking `v0`/`v1` notes (`QA-SL-01..06`, no Pass-3 shortlist rerender needed).
+- **Handoff Summary (`DIR-D013`):** Task `DIR-05C-SHORTLIST-QA` | Owner: Independent Quality Supervisor | Deliverable: `DIR-05C-SHORTLIST-INDEPENDENT-QA-2026-11-27.md` | Status: `INDEPENDENT QA COMPLETE (PASS bounded scope; awaiting QA Head formal clearance)` | Next recipient: **QA Head (`DIR-05C-SHORTLIST-QA`)** → **MAIN** | Blockers: pending QA Head formal clearance; Part B audio gated on MAIN release; Notion untouched.
+
+
 ## Film Director — DIR-05C-VOICE-SHORTLIST (Authorized $0 Shortlist & Preflight Complete) (2026-11-27)
 
 - **Scope, Spend & Assets (`DIR-D017`, `DIR-D013`, synced `main` @ `31d1dfa`):** Executed ONLY the `$0` portion (`$0.00` spend, `0` TTS calls, `0` AI generations, `0` full 3D geometry, `0` QA edits; `ide_tokens: null`, `creator_active_minutes: null`). Verified & archived `4` Commons PD/CC0 plates (`EIC-A01`, `EIC-A02`, `EIC-A04`, `EIC-A07`; `EIC-A08` dropped) in [EIC-ASSET-LEDGER-v1.md](../episodes/east-india-company/EIC-ASSET-LEDGER-v1.md) (`5b1436df...`) & `source_assets_manifest.json` (`450e92f2...`).
