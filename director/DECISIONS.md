@@ -15,3 +15,5 @@ Parent strategy and project-wide decisions remain in strategy/; this log does no
 | DIR-D008 / 2026-11-25 | Approved: G02 progressive retrieval supersedes G01 exhaustive initialization; bounded tasks, media ladder, selective roles, delta checkpoints | Creator reported excessive tokens and authorized governance optimization; safety, QA and approvals unchanged | Compare actual usage, quality and rework on equivalent work; adjust if context recovery fails |
 
 Preserve decision IDs and add new entries or explicit supersession; do not silently rewrite rationale. Record fresh creator feedback in Notion and link durable decision here when appropriate.
+
+| DIR-D009 / 2026-11-26 | Approved: internal prototype-stage acceptance of V13; V0.2 practical evaluation scoped ADJUST, no candidate GO/lock | Executive Producer chat: "creater pending aprroved for now/ this stage"; independent DIR-02F report at 46e0a70. Actual playback/listening not attested; viewer testing deferred, rights block public release, narration/Hindi deferred; no new spend or held asset release | Before public release/full candidate acceptance; explicit V0.3 pilot authorization required |
