@@ -19,3 +19,6 @@ DIR-03A (`c6c672b`), hardening (`e9d1331`), independent delta QA (`4e8d82c`): re
 
 ## V0.4 — 2026-11-27 scoped silent editing validation
 DIR-04A execution `37d4c70`, independent QA `aa7766a`, 10s/240f, 40% reuse, 456.64s render, $0 provider spend. MAIN scoped GO; creator one-time QA Head clearance waiver (DIR-D014), not a QA Head PASS. Audio, full human playback and viewer comprehension unvalidated. Candidate frozen; V0.5 planning assigned, standard QA chain restored.
+
+## V0.5 — 2026-11-27 validation expansion
+Creator approved DIR-D015: three increments (DIR-04A smoke, V13 internal critique, shared 45–90s historical AV testbed). Read-only review and planning tasks assigned; actual production gated. Prior scoped technical acceptances and all frozen baselines preserved; no new spending.
