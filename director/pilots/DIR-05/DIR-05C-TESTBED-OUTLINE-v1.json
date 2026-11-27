@@ -1,0 +1,130 @@
+{
+  "contract_version": "dir-v05-testbed-outline-v1",
+  "pilot_id": "DIR-05C",
+  "task_id": "DIR-05C-TESTBED-PLAN",
+  "status": "PLANNING_ONLY_EXECUTION_GATED",
+  "decision_ref_basis": "DIR-D015",
+  "source_commit": "4d77412c5ab92945f5037b59ee0fc5b2d073b21d",
+  "recommended_topic": "East India Company (1756-1765): How a Private Company Got Bengal's Taxes",
+  "fallback_topic": "Indus Urban Water & Undeciphered Script (~60s CC0/PD rebuild)",
+  "sequence_spec": {
+    "duration_s": 64.0,
+    "fps": 24,
+    "total_frames": 1536,
+    "resolution": [1280, 720],
+    "en_word_target": "145-155 (tightened from 177w rough draft during human script lock)"
+  },
+  "shots": [
+    {
+      "shot_id": "DIR05C-S01",
+      "role": "hook_archival_macro",
+      "beat": "1765 Diwani paradox hook",
+      "timeline_s": [0.0, 10.0],
+      "duration_s": 10.0,
+      "frame_count": 240,
+      "method": "2.5D archival parallax (Treaty of Allahabad PD) + Blender date/seal title",
+      "claims": ["C10", "C15"],
+      "disclosure": "TREATY OF ALLAHABAD (16 AUG 1765) — PUBLIC DOMAIN"
+    },
+    {
+      "shot_id": "DIR05C-S02",
+      "role": "context_map_and_engraving",
+      "beat": "Pre-1757 fortified jurisdiction & 1717 farman inside Mughal Bengal",
+      "timeline_s": [10.0, 22.0],
+      "duration_s": 12.0,
+      "frame_count": 288,
+      "method": "2.5D 1754 Fort William (Rijksmuseum CC0) -> Blender Natural Earth A001 1756 Bengal map",
+      "claims": ["C01", "C02", "C03"],
+      "disclosure": "FORT WILLIAM (1754 ENGRAVING, CC0) / DATED HISTORICAL MAP (1756)"
+    },
+    {
+      "shot_id": "DIR05C-S03",
+      "role": "threshold_sequence",
+      "beat": "1756-1764 Plassey coalition, Mir Qasim trade conflict & Buxar sepoy force",
+      "timeline_s": [22.0, 38.0],
+      "duration_s": 16.0,
+      "frame_count": 384,
+      "method": "1756 Calcutta plan (PD) + Blender animated threshold map (+ optional gated Flow atmosphere)",
+      "claims": ["C04", "C06", "C08", "C09"],
+      "disclosure": "CALCUTTA PLAN (1756, PD) / THRESHOLD MAP (1757-1764)"
+    },
+    {
+      "shot_id": "DIR05C-S04",
+      "role": "explanatory_mechanism_diagram",
+      "beat": "Fiscal-military ratchet loop broken by 3 historical caveats",
+      "timeline_s": [38.0, 54.0],
+      "duration_s": 16.0,
+      "frame_count": 384,
+      "method": "Blender 3D kinetic diagram (Leverage -> Army -> Revenue) + 3 caveat callouts",
+      "claims": ["C11", "C12", "C13", "C14"],
+      "disclosure": "CONCEPTUAL MODEL — NOT A MASTER PLAN"
+    },
+    {
+      "shot_id": "DIR05C-S05",
+      "role": "narrative_payoff_resolve",
+      "beat": "1765 Bengal-Bihar-Orissa extent & corporate-state closing question",
+      "timeline_s": [54.0, 64.0],
+      "duration_s": 10.0,
+      "frame_count": 240,
+      "method": "2.5D pull-out from Benjamin West c.1818 painting (PD) -> Diwani extent map",
+      "claims": ["C14", "C15"],
+      "disclosure": "LATER PAINTING (c. 1818) — NOT EYEWITNESS"
+    }
+  ],
+  "en_hi_timing": {
+    "duration_estimates_measured": false,
+    "min_cut_cushion_s": 0.35,
+    "hi_headroom_factor": 1.2,
+    "second_hi_audio_deferred": true,
+    "cues": [
+      {"shot_id": "DIR05C-S01", "window_s": [0.40, 9.60], "window_duration_s": 9.20, "en_est_s": 7.40, "hi_est_s": 8.85, "estimates_measured": false},
+      {"shot_id": "DIR05C-S02", "window_s": [10.40, 21.60], "window_duration_s": 11.20, "en_est_s": 8.90, "hi_est_s": 10.70, "estimates_measured": false},
+      {"shot_id": "DIR05C-S03", "window_s": [22.40, 37.60], "window_duration_s": 15.20, "en_est_s": 12.10, "hi_est_s": 14.50, "estimates_measured": false},
+      {"shot_id": "DIR05C-S04", "window_s": [38.40, 53.60], "window_duration_s": 15.20, "en_est_s": 12.00, "hi_est_s": 14.40, "estimates_measured": false},
+      {"shot_id": "DIR05C-S05", "window_s": [54.40, 63.60], "window_duration_s": 9.20, "en_est_s": 7.30, "hi_est_s": 8.75, "estimates_measured": false}
+    ]
+  },
+  "explicit_exclusions": [
+    "A009",
+    "A010",
+    "NAM_1964_11_65_1_copyright",
+    "V13_Flow_and_image_gen_assets",
+    "Windows_Zira_TTS",
+    "Black_Hole_unverified_numbers",
+    "1770_famine_causality",
+    "master_plan_teleology"
+  ],
+  "budget_options": {
+    "authorized_new_spend_usd": 0.0,
+    "lean_option_proposed_usd": 0.0,
+    "hybrid_option_proposed_usd_range": [15.0, 35.0]
+  },
+  "caps": {
+    "max_cheap_attempts_per_shot": 3,
+    "max_total_render_wall_seconds": 1500,
+    "max_peak_vram_gb": 5.5,
+    "max_revisions": 1
+  },
+  "baseline_plus_one_revision_protocol": {
+    "sealed_supervisor_critique_before_fd_comparison": true,
+    "distinguish_novelty_vs_known_controls": true,
+    "avoid_false_blind_claims": true,
+    "human_24fps_av_playback_required": true,
+    "viewer_comprehension_sample": "2-3 unprompted viewers with 3 structured questions on v2"
+  },
+  "v06_v07_reusability": {
+    "v06_lesson_application": "Fresh agent applies DIR-05C v1->v2 lessons on a new 20-30s historical scene",
+    "v07_specialist_comparison": "Matched EIC asset test comparing single-agent role passes vs separated specialists"
+  },
+  "creator_gates": [
+    "Topic, script and EIC claims C01-C15 approval",
+    "Consolidated visual-target shortlist (2-3 style frames)",
+    "Asset rights & spend path approval (Lean $0 vs Hybrid $15-35)",
+    "Full-rate 24fps AV playback & 2-3 viewer comprehension check on v1 and v2"
+  ],
+  "reporting_hierarchy": {
+    "decision": "DIR-D013",
+    "plan_route": "Film Director -> MAIN",
+    "future_content_route": "Film Director -> Independent QA Supervisor -> QA Head -> MAIN"
+  }
+}
