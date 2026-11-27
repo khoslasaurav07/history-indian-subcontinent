@@ -22,3 +22,6 @@ DIR-04A execution `37d4c70`, independent QA `aa7766a`, 10s/240f, 40% reuse, 456.
 
 ## V0.5 — 2026-11-27 validation expansion
 Creator approved DIR-D015: three increments (DIR-04A smoke, V13 internal critique, shared 45–90s historical AV testbed). Read-only review and planning tasks assigned; actual production gated. Prior scoped technical acceptances and all frozen baselines preserved; no new spending.
+
+## V0.5 — 2026-11-27 critique findings accepted
+V0.5.1/2 scoped accepted, retain DIR-04A/V13 frozen. DIR-D016 assigns EIC working preproduction, corrected script/claim/provenance/audio plan; creator topic and budget decisions pending. No render/paid call/production authorization; V0.5.3 still pending.
