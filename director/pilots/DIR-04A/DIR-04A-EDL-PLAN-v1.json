@@ -1,0 +1,228 @@
+{
+  "contract_version": "dir-v04-multishot-edl-plan-v1",
+  "pilot_id": "DIR-04A",
+  "status": "PLANNING_ONLY_EXECUTION_GATED",
+  "decision_ref_basis": "DIR-D011",
+  "source_commit": "2db34c97a9f02e7e73ccadd0c93de020c5dd83df",
+  "nonhistorical": true,
+  "evidence_class": "schematic_test",
+  "episode_shot_ids": null,
+  "claims": [],
+  "disclosure_label": {
+    "text": "SCHEMATIC TEST — NOT A HISTORICAL RECONSTRUCTION",
+    "style": "16px Arial #D8D8D8 @ x=48, y=694 inside 36px top/bottom letterbox bars",
+    "render_stage": "drawn once across full assembled timeline after picture fades so label remains steady and legible across cuts"
+  },
+  "sequence_spec": {
+    "duration_s": 10.0,
+    "fps": 24,
+    "total_frames": 240,
+    "resolution": [1280, 720],
+    "reuse_ratio": "96/240 frames (40.0%) reused from frozen DIR-03A native PNGs; 144/240 new procedural frames across S01 and S03"
+  },
+  "narrative_beat_objective": "Three-beat nonhistorical explanatory visual arc with zero historical claims: (1) establish intact covered channel surface (S01), (2) reveal concealed 3-bay recessed channel sequentially via reused DIR-03A cutaway (S02), (3) inspect exposed interior walls and recessed floor up close (S03).",
+  "rejected_zero_render_alternatives": [
+    {
+      "option": "Reuse Prototype A geology renders",
+      "reason": "Unrelated geological subject matter; violates unified schematic channel narrative and scale continuity."
+    },
+    {
+      "option": "Slice or duplicate DIR-03A clips alone",
+      "reason": "Violates DIR-04A-PLAN rule against stretching filler or merely duplicating the same clip across 2-3 distinct shot roles."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "DIR04A-S01",
+      "role": "establishing_wide",
+      "beat": "Establish intact covered channel structure on earth apron before reveal",
+      "timeline_frames": [1, 72],
+      "timeline_s": [0.0, 3.0],
+      "duration_s": 3.0,
+      "frame_count": 72,
+      "source_mode": "new_procedural_from_hardened_dir03a_readonly",
+      "base_blend": "production/generated/blender/pilot_dir03a_cutaway_v1_hardened_20261126.blend",
+      "base_blend_sha256": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+      "derived_blend_planned": "production/generated/blender/pilot_dir04a_s01_establishing_v1_YYYYMMDD.blend",
+      "cover_state": "all_closed_vis_1.0",
+      "camera_plan": {
+        "frame_start": {"frame": 1, "location": [0.40, -3.10, 3.45], "lens_mm": 28.0},
+        "frame_end": {"frame": 72, "location": [0.15, -2.85, 3.25], "lens_mm": 29.0},
+        "target": [0.0, 0.0, -0.05],
+        "screen_axis": "Y < 0 (180-deg lock preserved; Bay 01->02->03 left-to-right)",
+        "azimuth_separation_vs_s02_deg": "> 30",
+        "framing_note": "Verify in cheap 9-frame preview that world-horizon sliver is excluded from frame"
+      },
+      "transition_in": "fade_in_picture_only_0.25s_before_letterbox_drawtext",
+      "transition_out": "straight_cut_to_S02_at_3.000s",
+      "take_selection": "Planned single take t1 after cheap 9-frame preview passes (cap <= 3 cheap attempts)"
+    },
+    {
+      "shot_id": "DIR04A-S02",
+      "role": "analytical_cutaway_reveal",
+      "beat": "Sequentially fade covers 01..03 to reveal concealed 3-bay channel interior",
+      "timeline_frames": [73, 168],
+      "timeline_s": [3.0, 7.0],
+      "duration_s": 4.0,
+      "frame_count": 96,
+      "source_mode": "reused_frozen_native_pngs_zero_rerender",
+      "source_frames_dir": "production/generated/validation/pilot_dir03a_20261126/frames",
+      "source_frame_range": [1, 96],
+      "first_frame_sha256": "0867fa79a86bf1a34dc212daba8d581b14ab23342f094df29ac7d9743573642e",
+      "last_frame_sha256": "d2c3997830606f227fc05db38ae9981c8b923fabfacfc327264cf8b022428a3f",
+      "camera_plan": {
+        "frame_start": {"frame": 1, "location": [-2.15, -3.55, 2.85], "lens_mm": 34.0},
+        "frame_end": {"frame": 96, "location": [-1.65, -3.20, 2.65], "lens_mm": 36.0},
+        "target": [0.0, 0.0, -0.16],
+        "screen_axis": "Y < 0 (frozen DIR-03A SW-to-NE drift)"
+      },
+      "reveal_timeline_frames": [
+        {"object": "pilot_cover_01", "timeline_frames": [87, 107], "timeline_s": [3.583, 4.417]},
+        {"object": "pilot_cover_02", "timeline_frames": [103, 123], "timeline_s": [4.250, 5.083]},
+        {"object": "pilot_cover_03", "timeline_frames": [119, 139], "timeline_s": [4.917, 5.750]}
+      ],
+      "transition_in": "straight_cut_from_S01_at_3.000s",
+      "transition_out": "straight_cut_to_S03_at_7.000s",
+      "why_native_pngs_over_mp4": "Avoids double H.264 re-encode and avoids frozen DIR-03A MP4 (34a7ea1b...) baked 0.25s tail fade that dims disclosure bar, while leaving frozen MP4 untouched."
+    },
+    {
+      "shot_id": "DIR04A-S03",
+      "role": "interior_detail_payoff",
+      "beat": "Inspect exposed interior channel walls and recessed floor up close",
+      "timeline_frames": [169, 240],
+      "timeline_s": [7.0, 10.0],
+      "duration_s": 3.0,
+      "frame_count": 72,
+      "source_mode": "new_procedural_from_hardened_dir03a_readonly",
+      "base_blend": "production/generated/blender/pilot_dir03a_cutaway_v1_hardened_20261126.blend",
+      "base_blend_sha256": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+      "derived_blend_planned": "production/generated/blender/pilot_dir04a_s03_detail_v1_YYYYMMDD.blend",
+      "cover_state": "all_open_vis_0.0",
+      "camera_plan": {
+        "frame_start": {"frame": 1, "location": [1.55, -2.05, 1.55], "lens_mm": 45.0},
+        "frame_end": {"frame": 72, "location": [1.05, -1.90, 1.45], "lens_mm": 46.0},
+        "target": [-0.20, 0.05, -0.25],
+        "screen_axis": "Y < 0 (180-deg lock preserved; Bay 01->02->03 left-to-right)",
+        "azimuth_separation_vs_s02_deg": "> 35"
+      },
+      "transition_in": "straight_cut_from_S02_at_7.000s",
+      "transition_out": "fade_out_picture_only_0.25s_at_9.750s_preserving_disclosure_readability",
+      "take_selection": "Planned single take t1 after cheap 9-frame preview passes (cap <= 3 cheap attempts)"
+    }
+  ],
+  "continuity_checks": [
+    "180-degree screen-direction lock: all 3 cameras remain strictly Y < 0 so Bay 01->02->03 reads consistently left-to-right.",
+    "30-degree angle and focal-length scale separation: 28-29mm wide (S01) -> 34-36mm medium cutaway (S02) -> 45-46mm tight detail (S03) to prevent jump cuts.",
+    "Shared lighting/world/AgX/shader pipeline (pilot_world, pilot_sun, pilot_fill, identical procedural materials, unified FFmpeg eq=saturation=0.96:contrast=1.02) and measured cut-boundary luma/chroma deltas (f72 vs f73, f168 vs f169).",
+    "Zero black flashes, zero duplicate boundary frames, exact 240 frames (10.000000s @ 24fps), exact 1:1 EDL-to-MP4 text-free MAD timestamp parity, and unified 36px letterbox/disclosure placement.",
+    "Scene-builder L008/L009 hygiene: render.use_sequencer=False, zero unused UVMap layers on Bevel meshes, 0 TEX_IMAGE/UVMAP nodes."
+  ],
+  "en_hi_timing": {
+    "purpose": "Nonhistorical descriptive beat cues (zero historical claims) paced for Hindi +15%-25% expansion with >= 0.25s silence cushions across cuts and zero mid-clause cuts.",
+    "export_artifacts": [
+      "en_timing.srt (timing specification only; never burned-in as obstructive captions)",
+      "hi_timing.srt (timing specification only; never burned-in as obstructive captions)"
+    ],
+    "cues": [
+      {
+        "shot_id": "DIR04A-S01",
+        "window_s": [0.35, 2.65],
+        "en_est_s": 2.1,
+        "hi_est_s": 2.5,
+        "cut_cushion_s": ">= 0.35s",
+        "cue_intent": "Establish intact covered channel surface (nonhistorical schematic beat 1)"
+      },
+      {
+        "shot_id": "DIR04A-S02",
+        "window_s": [3.30, 6.70],
+        "en_est_s": 3.1,
+        "hi_est_s": 3.6,
+        "cut_cushion_s": ">= 0.30s",
+        "cue_intent": "Sequential reveal of concealed 3-bay recessed channel synced to cover_01..02 fade (beat 2)"
+      },
+      {
+        "shot_id": "DIR04A-S03",
+        "window_s": [7.25, 9.55],
+        "en_est_s": 2.1,
+        "hi_est_s": 2.5,
+        "cut_cushion_s": ">= 0.25s entry / >= 0.45s tail",
+        "cue_intent": "Close inspection of exposed interior channel walls and recessed floor (beat 3)"
+      }
+    ]
+  },
+  "audio_policy": {
+    "default_path_a": {
+      "name": "Intentionally silent video-only master (-an, 0 audio streams) + EN/HI SRT timing specs",
+      "spend_usd": 0.0,
+      "rationale": "Rejects robotic Windows Zira TTS (DIR-02C), avoids paid AI voice calls, and excludes uncleared V13/Flow audio reuse.",
+      "honest_limitations": "Real audio mix, ebur128 loudness, silencedetect, qa_audio_periodicity.py, and calibrated human listening are explicitly NOT_VALIDATED / DEFERRED (zero hidden audio uncertainty)."
+    },
+    "optional_path_b_gated": {
+      "name": "Creator-supplied $0.00 local EN (and optionally HI) dry voice WAV(s) before assembly",
+      "spend_usd": 0.0,
+      "enables": "AAC mux (-c:a aac -b:a 192k), ebur128, silencedetect, and qa_audio_periodicity.py; calibrated human listening still required."
+    }
+  },
+  "explicit_exclusions": [
+    "A009",
+    "A010",
+    "V13_scene_and_media",
+    "PrototypeB_Flow_clips",
+    "Codex_image_gen_plates",
+    "PrototypeA_geology_unrelated_media",
+    "Windows_Zira_TTS",
+    "external_downloads",
+    "historical_claims",
+    "paid_api_calls",
+    "qa_library_edits"
+  ],
+  "budget_and_caps": {
+    "authorized_new_spend_usd": 0.0,
+    "proposed_new_spend_usd": 0.0,
+    "max_cheap_attempts_per_shot": 3,
+    "planned_preview_frames": 18,
+    "planned_preview_breakdown": "9 frames S01 + 9 frames S03 (~51s estimated @ ~2.81s/frame)",
+    "planned_full_new_frames": 144,
+    "planned_full_breakdown": "72 frames S01 + 72 frames S03 (~405s estimated @ ~2.81s/frame)",
+    "projected_total_render_seconds": 456,
+    "max_total_render_wall_seconds": 720,
+    "max_assembly_passes": 2
+  },
+  "qa_plan": {
+    "film_director_preflight_and_assembly": [
+      "Unmodified qa_scene.py (--python-exit-code 2) run twice on S01 and S03 derived blends -> 0 static_changes, 0 surface_contact_candidates, bit-exact raw-byte SHA256 (run1 == run2).",
+      "S02 reuses verified DIR-03A preflight (qa_scene 565fb1ac..., qa_reveal 368d8939...).",
+      "qa_reveal.py and P0-C explicitly N/A on static-cover S01/S03; S02 preserves frozen DIR-03A P0-C PARTIAL_COVERAGE_INCONCLUSIVE without rerender.",
+      "P0-D N/A across all 3 shots (100% procedural materials, zero projected AI plates).",
+      "FFprobe -count_frames, ffmpeg -v error zero-error decode, cut-boundary strips (f70-75, f166-171), 240-frame contact sheet, consecutive MAE profile, EDL-to-MP4 text-free MAD parity, EN/HI timing bounds check, and input SHA256 invariance."
+    ],
+    "independent_qa": "Independent Quality Supervisor review required post-execution (GO/ADJUST/STOP to MAIN; no self-certification). QA Head remains on standby."
+  },
+  "telemetry_rules": {
+    "ide_tokens": null,
+    "creator_active_minutes": null,
+    "primary_digest": "raw_bytes_sha256"
+  },
+  "blockers": [
+    {
+      "id": "BLK-01",
+      "owner": "MAIN",
+      "description": "Explicit MAIN execution authorization (new decision DIR-D012) required before any Blender build/render or FFmpeg assembly."
+    },
+    {
+      "id": "BLK-02",
+      "owner": "MAIN / Creator",
+      "description": "Confirm Audio Path A (silent video-only master + EN/HI timing specs, recommended $0 default) vs Path B (creator-supplied $0 local dry voice WAV)."
+    },
+    {
+      "id": "BLK-03",
+      "owner": "MAIN",
+      "description": "Confirm 144 new procedural frames (S01 + S03) + 96 reused DIR-03A frames within <= 720s (12 min) render wall cap as minimum non-filler multi-shot V0.4 scope."
+    },
+    {
+      "id": "BLK-04",
+      "owner": "Film Director (process note)",
+      "description": "validate_plan.mjs requires non-empty claims[] and node is absent from local PATH; structural validation of this nonhistorical plan uses Python .venv schema checks without modifying validate_plan.mjs."
+    }
+  ]
+}
