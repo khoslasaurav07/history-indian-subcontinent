@@ -1,0 +1,84 @@
+{
+  "pilot_id": "DIR-03A-HARDEN",
+  "reviewed_commit": "e9d13317bc50d36be38461973b214e469514b17b",
+  "review_date": "2026-11-26",
+  "reviewer_role": "Independent Quality Supervisor",
+  "delta_verdict": "PASS",
+  "workflow_recommendation_to_main": "SCOPED_V03_WORKFLOW_GO",
+  "costs": {
+    "incremental_spend_usd": 0.0,
+    "new_blender_renders": 0,
+    "paid_api_calls": 0,
+    "qa_library_edits": 0,
+    "ide_tokens": null,
+    "creator_active_minutes": null
+  },
+  "verified_hashes": {
+    "harden_script": "5f0924d7d355181ef3541e698afb06247bc001de40f14e929569138032471f52",
+    "hardened_contract": "bb45a525dbf41c991e2cab7de9c37ade7fa6a5db43c4472e3b3a6e631b83f620",
+    "derived_blend": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+    "frozen_source_blend": "bae22faf3210065278abd527d19ab5232e51dca324f1c47b23f6f7815c710f36",
+    "frozen_dir03a_mp4": "34a7ea1b3686a71e040afaadf7cd381fe69cd75a9b07b16acfb2684c8989d4da",
+    "frozen_v13_mp4": "38aa0dc80c71b7551fbdfd71c71a5c6c85c38bb09150a0d458bee03acc511728",
+    "f25_native_replay_png": "c537b747fcd618262fbb91ebc9ef6e5c1d75c825b327593e4e6853bed97f5959",
+    "qa_scene_3way_raw_crlf": "565fb1ac7c866d3d142fd2b5d6f5aa39a4250e75422c606bab9102fdbcd3e3d9",
+    "qa_scene_3way_lf": "4ac8bc96e13a4edf6186c8e2212de86dc1ff68c26b99cdb631f78edbac636740",
+    "qa_reveal_3way_raw_crlf": "368d8939a86146f5c09ab6eeb1dd1909fe57e31cedc7b048672e69f32af9bffd",
+    "qa_reveal_3way_lf": "5ac6378dd2285a526bf0951dedebc6b68f41374e6eadbf7e76a9326a39b87ca7"
+  },
+  "independent_checks": {
+    "derived_blend_introspection": {
+      "status": "PASS",
+      "use_sequencer": false,
+      "vse_strips": 0,
+      "cover_uv_layers": {"pilot_cover_01": [], "pilot_cover_02": [], "pilot_cover_03": []},
+      "images": 0,
+      "libraries": 0,
+      "tex_or_uvmap_nodes": 0
+    },
+    "qa_scene_replay": {
+      "status": "PASS_3WAY_RAW_BIT_EXACT",
+      "runtime_s": 1.969,
+      "exit_code": 0,
+      "static_changes": 0,
+      "contact_candidates": 0,
+      "raw_equal_vs_fd_run1": true
+    },
+    "qa_reveal_replay": {
+      "status": "PASS_3WAY_RAW_BIT_EXACT",
+      "runtime_s": 33.770,
+      "exit_code": 0,
+      "coverage_complete": true,
+      "targets": 6,
+      "measurable_frames_per_target": 96,
+      "unresolved_rays": 0,
+      "visibility_candidates": 0,
+      "material_findings": 0,
+      "raw_equal_vs_fd_run1": true
+    },
+    "p0c_stage_a_audit": {
+      "status": "PARTIAL_COVERAGE_INCONCLUSIVE",
+      "candidate_status": "NO_CANDIDATES_IN_SAMPLES",
+      "internal_seconds": 166.138,
+      "covers_present": ["pilot_cover_01"],
+      "stage_b_omitted_for_cap": true,
+      "f25_replay_parity": {"p99": 0.0, "max": 0.008119344711303711},
+      "wall": {"coverage_complete": true, "measurable_frames": 22, "findings": 0},
+      "floor": {
+        "coverage_complete": false,
+        "status": "PARTIAL_SURFACE_SUPPORT",
+        "support_fraction_range": [0.3938870729649937, 0.4004634966087094],
+        "visible_pixels_range": [29885, 33005],
+        "max_wall_floor_split": 0.010134308646834844,
+        "findings": 0,
+        "cause": "Foreground channel wall occlusion under default target_interior (not a QA library defect)"
+      }
+    }
+  },
+  "preserved_limitations": {
+    "continuous_24fps_human_playback": false,
+    "cinematic_acceptance": "unperformed",
+    "qa_head_escalation_needed": false,
+    "v04_authorized": false
+  }
+}
