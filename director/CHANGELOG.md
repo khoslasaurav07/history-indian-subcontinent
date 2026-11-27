@@ -13,3 +13,6 @@ Commit d0cb545a8c3b64d377cb3d487f04f54fb507f7af: visual intelligence rubric, wor
 Commit 1d56a4b5c33ac9185ce851551424e636a3d5b251: agent instructions, plan validator, 79.67-second S01–S04 planning dry run and chat starter. Seven synthetic tests reported. No full directorial test yet.
 
 Director V9 refers to the Prototype B sequence revision, not reusable director software V0.9. Keep version namespaces distinct.
+
+## V0.3 — 2026-11-26 scoped workflow validation
+DIR-03A (`c6c672b`), hardening (`e9d1331`), independent delta QA (`4e8d82c`): reproducible bounded procedural shot workflow, $0 provider cost, 523.087s reported cumulative render/diagnostic wall time. MAIN scoped GO, P0-C partial/inconclusive; human playback/cinematic acceptance unperformed. V0.4 planning assigned, execution gated; frozen artifacts and rights unchanged.
