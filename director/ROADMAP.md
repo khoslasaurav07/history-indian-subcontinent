@@ -44,3 +44,6 @@ DIR-D016 accepts read-only smoke STOP and V13 critique (retain frozen), EIC ~64s
 
 ## 2026-11-27 DIR-05C next stage
 DIR-D017 accepts EIC and AI narration decisions, preproduction with specific editorial amendments. Zero-cost visual shortlist/preflight assigned; script and exact voice trial authorization pending in Notion, full production gated. V0.5.3 remains in validation.
+
+## 2026-11-27 DIR-05C shortlist and voice release
+DIR-D018 accepts static shortlist for creator selection, script v3 and conditional $2 Gemini voice trial. Visual selection pending; voice preflight blockers must clear before calls. Actual narration, animatic and full AV testbed pending; V0.5 overall unvalidated.
