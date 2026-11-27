@@ -35,8 +35,9 @@ Every authorized V0.3 shot must produce one JSON/markdown brief referencing cano
 2. **Target, Method & Budget Before Execution:**
    - Separate source-grounded references vs cinematic references (`2–3` distinct cheap concepts when composition is not already approved; reuse approved targets without restarting Notion gates).
    - Chosen `method`, input paths + SHA256 hashes + rights status (`cleared` | `pending`), `authorized_new_spend_usd` (`0.00` default), `proposed_new_spend_usd`, and `attempt_count` (`<= 3` cheap attempts per method before mandatory `SWITCH METHOD`).
-3. **Two-Stage QA Gate (No Self-Certification):**
-   - **Pre-render:** cheap consecutive-frame preview around motion/transparency/collision intervals + `qa_scene.py` / `qa_reveal.py` preflight (for Blender cutaways).
+3. **Two-Stage QA Gate & Template Hygiene (No Self-Certification):**
+   - **Scene-builder hygiene (`L008` / `DIR-03A-HARDEN`):** When initializing procedural scenes from `bpy.ops.wm.read_factory_settings(use_empty=True)`, explicitly set `scene.render.use_sequencer = False` (when `0` VSE strips exist) so `qa_pixel_blender.py` registration passes cleanly, and omit unused `UVMap` layers on `Bevel`-modified procedural meshes whose shaders use `TexCoord.Object` so evaluated `qa_scene.py` raw-byte digests remain deterministic.
+   - **Pre-render & invocation hygiene:** Run a cheap consecutive-frame preview around motion/transparency/collision intervals plus `qa_scene.py` and `qa_reveal.py` preflight; always pass `--python-exit-code 2` on Blender QA invocations and record raw-byte SHA256 digests (`read_bytes()`) with any LF-normalized digests labeled separately.
    - **Post-render / post-encode:** `ffmpeg -v error` zero-error decode, `ffprobe -count_frames`, `ebur128`, `silencedetect`, `qa_audio_periodicity.py`, source SHA256 invariance verification, exact text-accurate `manifest.json` (preserving `QA-06b/c` & `r8` precision), and independent **Quality Supervisor** handoff (`ADJUST` / `STOP` / candidate `GO`).
 4. **Telemetry & Provenance (No Fake Zeros):**
    - Log provider/model/prompt/input-rights/job_id (if AI), `render_seconds`, `encode_qa_seconds`, `cash_spend_usd`, `failed_attempts`, `accepted_seconds`, `rework_count`, `ide_tokens` (`null` if unavailable), `creator_active_minutes` (`null` if unavailable), and explicit `open_gates[]`.

@@ -1,0 +1,66 @@
+{
+  "version": "dir03a-pixel-reveal-hardened-v1",
+  "policy_basis": [
+    "Applies frozen numeric reveal thresholds from PROTOTYPE-B-PIXEL-REVEAL-V2.json to hardened derived scene pilot_dir03a_cutaway_v1_hardened_20261126.blend without modifying detector thresholds or Prototype B scenes.",
+    "Native frames in production/generated/validation/pilot_dir03a_20261126/frames were rendered from frozen parent bae22faf...; matched equivalence between parent and derived fa5322dd... is established via equivalence_audit.json and P0-C native replay checks.",
+    "Nonhistorical synthetic workflow pilot; zero historical claims or external assets."
+  ],
+  "visibility_control": "V5_visibility",
+  "edge_radius": 1,
+  "probe_radius": 1,
+  "max_early_progress": 0.10,
+  "max_split_gap": 0.10,
+  "early_min_leak_pixels": 24,
+  "measurement": {
+    "min_contrast": 0.025,
+    "min_pixels": 24,
+    "min_support_fraction": 0.5,
+    "covered_cutoff": 0.10,
+    "open_cutoff": 0.90,
+    "max_residual": 0.25,
+    "max_open_distance": 0.05
+  },
+  "temporal": {
+    "max_jump": 0.20,
+    "max_reversal": 0.12,
+    "max_covered_fraction": 0.10,
+    "max_mismatch_fraction": 0.25,
+    "max_open_deviation_fraction": 0.10
+  },
+  "sources": [
+    {
+      "name": "DIR-03A-HARDENED",
+      "scene_sha256": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+      "native_frames": "production/generated/validation/pilot_dir03a_20261126/frames"
+    }
+  ],
+  "covers": [
+    {
+      "cover": "pilot_cover_01",
+      "fade": [15, 35],
+      "surfaces": {
+        "wall": ["pilot_wall_north_01"],
+        "floor": ["pilot_floor_01"]
+      },
+      "pairs": [["wall", "floor"]]
+    },
+    {
+      "cover": "pilot_cover_02",
+      "fade": [31, 51],
+      "surfaces": {
+        "wall": ["pilot_wall_north_02"],
+        "floor": ["pilot_floor_02"]
+      },
+      "pairs": [["wall", "floor"]]
+    },
+    {
+      "cover": "pilot_cover_03",
+      "fade": [47, 67],
+      "surfaces": {
+        "wall": ["pilot_wall_north_03"],
+        "floor": ["pilot_floor_03"]
+      },
+      "pairs": [["wall", "floor"]]
+    }
+  ]
+}
