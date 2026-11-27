@@ -1,0 +1,628 @@
+{
+  "contract_version": "dir-v05-preprod-contract-v2",
+  "pilot_id": "DIR-05C",
+  "task_id": "DIR-05C-PREPROD",
+  "status": "REVERSIBLE_PREPRODUCTION_EXECUTION_AND_SPEND_GATED",
+  "decision_ref_basis": [
+    "DIR-D013",
+    "DIR-D015",
+    "DIR-D016"
+  ],
+  "source_commit": "52ae385312c02aedc334ef007466d290ac7f2d60",
+  "supersedes_draft": "director/pilots/DIR-05/DIR-05C-TESTBED-OUTLINE-v1.json",
+  "live_creator_decisions": {
+    "DIR-05C-TOPIC": {
+      "notion_url": "https://app.notion.com/p/425f022467708111ae01e8e267c9d54d",
+      "review_status": "Approved",
+      "discussion_comment": "Lets go with EIC",
+      "episode_1_locked": false,
+      "script_v2_approved": false
+    },
+    "DIR-05C-BUDGET": {
+      "notion_url": "https://app.notion.com/p/425f02246770817aae46e26303046bce",
+      "review_status": "Approved",
+      "discussion_comment": "Lets go with AI narration",
+      "creator_recording_assumed": false,
+      "exact_spend_authorized": false
+    }
+  },
+  "sequence_spec": {
+    "title": "East India Company (1756-1765): How a Private Company Got Mughal Revenue Rights",
+    "duration_s": 89.0,
+    "fps": 24,
+    "total_frames": 2136,
+    "resolution": [
+      1280,
+      720
+    ],
+    "target_duration_band_s": [
+      45.0,
+      90.0
+    ],
+    "en_total_spoken_words": 145,
+    "en_total_hyphen_split_words": 152,
+    "en_max_word_ceiling": 155,
+    "en_target_pace_wpm": 135,
+    "en_target_pace_wps": 2.25,
+    "hi_headroom_factor": 1.2,
+    "min_cut_cushion_s": 0.4,
+    "estimates_measured": false
+  },
+  "main_corrections_applied": [
+    "Separate 12 Aug 1765 Diwani farman (S01) from 16 Aug 1765 Treaty of Allahabad (S05 only); forbid using Treaty engraving EIC-A08 in S01.",
+    "Split turning points into S03A (1756 Calcutta fortification/privilege crisis & 1757 Plassey coalition) and S03B (1763 Mir Qasim private inland-trade dispute & 1764 Buxar Indian sepoy army).",
+    "Replace sovereign treasury phrasing with Mughal revenue rights (Diwani office) administered through inherited Indian institutions.",
+    "Frame fiscal-military loop in S04 as a contingent causal cycle fractured by debt, private profiteering, and inherited officials rather than a 1600 master plan or closed machine.",
+    "Exclude modern Natural Earth political borders; anchor maps to 1776 Rennell-Dury / 1781 Rennell Bengal Atlas and 1756 Calcutta Plan.",
+    "Resolve 147w/177w draft mismatch to exact 145 whitespace words (152 hyphen/dash-split spoken tokens) across 89.0s with >= 0.40s cushions and <= window bounds for +20% Hindi headroom."
+  ],
+  "shots": [
+    {
+      "shot_id": "DIR05C-S01",
+      "role": "hook_diwani_paradox",
+      "beat": "12 August 1765 Diwani farman paradox (revenue rights over Bengal, Bihar, and Orissa)",
+      "timeline_s": [
+        0.0,
+        15.5
+      ],
+      "duration_s": 15.5,
+      "frame_count": 372,
+      "en_script": "On August 12, 1765, Mughal Emperor Shah Alam II granted a trading company the Diwani—revenue rights over Bengal, Bihar, and Orissa. How did merchants get here?",
+      "en_word_count": 26,
+      "en_hyphen_split_word_count": 27,
+      "hi_draft_script": "12 अगस्त 1765 को मुगल सम्राट शाह आलम द्वितीय ने एक व्यापारिक कंपनी को दीवानी—बंगाल, बिहार और उड़ीसा के राजस्व अधिकार—सौंपे। व्यापारी यहाँ तक कैसे पहुँचे?",
+      "window_s": [
+        0.4,
+        15.1
+      ],
+      "lead_cushion_s": 0.4,
+      "trail_cushion_s": 0.4,
+      "window_duration_s": 14.7,
+      "en_est_s": 12.0,
+      "hi_est_s": 14.4,
+      "estimates_measured": false,
+      "assets_primary": [
+        "EIC-A07",
+        "EIC-A09"
+      ],
+      "assets_optional": [],
+      "claims": [
+        "C10",
+        "C15"
+      ],
+      "sources": [
+        "NAI Home Public Consultations 9 Sept 1765 No. 2",
+        "BL Mss Eur G37/93/3",
+        "Travers (2007)",
+        "Marshall (2007)"
+      ],
+      "disclosure": "LATER PAINTING (c. 1818) — NOT EYEWITNESS | DIWANI FARMAN: 12 AUG 1765",
+      "caveat_guardrail": "Must NOT display EIC-A08 (16 Aug Treaty of Allahabad) as the 12 Aug Diwani grant document."
+    },
+    {
+      "shot_id": "DIR05C-S02",
+      "role": "context_fortified_jurisdiction",
+      "beat": "Pre-1757 Company fortifications, courts, and 1717 Mughal farman inside active Bengal politics",
+      "timeline_s": [
+        15.5,
+        29.5
+      ],
+      "duration_s": 14.0,
+      "frame_count": 336,
+      "en_script": "It did not start from nothing. Under a 1717 Mughal farman, the Company already fortified Calcutta and ran courts inside active Bengal politics.",
+      "en_word_count": 23,
+      "en_hyphen_split_word_count": 23,
+      "hi_draft_script": "यह शून्य से शुरू नहीं हुआ। 1717 के मुगल फरमान के तहत कंपनी ने कलकत्ता की किलेबंदी कर ली थी और बंगाल की सक्रिय राजनीति में अदालतें चलाती थी।",
+      "window_s": [
+        15.9,
+        29.1
+      ],
+      "lead_cushion_s": 0.4,
+      "trail_cushion_s": 0.4,
+      "window_duration_s": 13.2,
+      "en_est_s": 10.22,
+      "hi_est_s": 12.27,
+      "estimates_measured": false,
+      "assets_primary": [
+        "EIC-A01",
+        "EIC-A04"
+      ],
+      "assets_optional": [
+        "EIC-A03"
+      ],
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "sources": [
+        "Stern (2011)",
+        "BL IOR/H/630",
+        "BL IOR/H/628",
+        "BL Orme India VII",
+        "Kaicker (2024)",
+        "Eacott (2024)"
+      ],
+      "disclosure": "FORT WILLIAM (1754 ENGRAVING, CC0) | MAP REF: RENNELL (1776, PD)",
+      "caveat_guardrail": "Reject empty Mughal-vacuum framing; distinguish Company corporate customs privileges (1717) from later servants' private inland trade."
+    },
+    {
+      "shot_id": "DIR05C-S03A",
+      "role": "turning_point_a_1756_1757",
+      "beat": "1756 Calcutta fortification/privilege clash and 1757 Plassey Bengal coalition",
+      "timeline_s": [
+        29.5,
+        44.5
+      ],
+      "duration_s": 15.0,
+      "frame_count": 360,
+      "en_script": "In 1756, Nawab Siraj-ud-Daulah clashed with the Company over Calcutta's fortifications and privileges. At Plassey, a Bengal coalition and Company force backed Mir Jafar.",
+      "en_word_count": 24,
+      "en_hyphen_split_word_count": 26,
+      "hi_draft_script": "1756 में नवाब सिराजुद्दौला का कलकत्ता की किलेबंदी और विशेषाधिकारों पर कंपनी से टकराव हुआ। प्लासी में बंगाल के एक गठबंधन और कंपनी बल ने मीर जाफर का साथ दिया।",
+      "window_s": [
+        29.9,
+        44.1
+      ],
+      "lead_cushion_s": 0.4,
+      "trail_cushion_s": 0.4,
+      "window_duration_s": 14.2,
+      "en_est_s": 11.56,
+      "hi_est_s": 13.87,
+      "estimates_measured": false,
+      "assets_primary": [
+        "EIC-A02",
+        "EIC-A04"
+      ],
+      "assets_optional": [
+        "EIC-A03",
+        "EIC-A05"
+      ],
+      "claims": [
+        "C03",
+        "C04",
+        "C05",
+        "C07"
+      ],
+      "sources": [
+        "Bowen (1991)",
+        "Vaughn (2019)",
+        "Roy (2024)",
+        "JAS Bengal ruling group",
+        "Chaudhury"
+      ],
+      "disclosure": "CALCUTTA PLAN (1756, PD) | PLASSEY (1757): COALITION REGIME CHANGE",
+      "caveat_guardrail": "Exclude unverified Black Hole casualty counts; preserve Indian agency without 'traitor' caricature or monocausal banker thesis."
+    },
+    {
+      "shot_id": "DIR05C-S03B",
+      "role": "turning_point_b_1763_1764",
+      "beat": "1763 Mir Qasim private inland-trade dispute and 1764 Buxar Company sepoy force",
+      "timeline_s": [
+        44.5,
+        59.5
+      ],
+      "duration_s": 15.0,
+      "frame_count": 360,
+      "en_script": "In 1763, Nawab Mir Qasim challenged servants' private inland trade. A year later at Buxar, Company armies—mostly Indian sepoys—defeated a wider regional coalition.",
+      "en_word_count": 23,
+      "en_hyphen_split_word_count": 25,
+      "hi_draft_script": "1763 में नवाब मीर कासिम ने कंपनी कर्मचारियों के निजी आंतरिक व्यापार को चुनौती दी। अगले वर्ष बक्सर में मुख्यतः भारतीय सिपाहियों वाली कंपनी सेना ने व्यापक गठबंधन को हराया।",
+      "window_s": [
+        44.9,
+        58.6
+      ],
+      "lead_cushion_s": 0.4,
+      "trail_cushion_s": 0.9,
+      "window_duration_s": 13.7,
+      "en_est_s": 11.11,
+      "hi_est_s": 13.33,
+      "estimates_measured": false,
+      "assets_primary": [
+        "EIC-A04"
+      ],
+      "assets_optional": [
+        "EIC-A06"
+      ],
+      "claims": [
+        "C06",
+        "C08",
+        "C09"
+      ],
+      "sources": [
+        "Kuiters (Itinerario)",
+        "BL Mss Eur C463",
+        "Johnson",
+        "Welsch (2022)",
+        "Travers (2007)",
+        "BL IOR/H/198"
+      ],
+      "disclosure": "1763 PRIVATE INLAND-TRADE DISPUTE | BUXAR (1764): COMPANY SEPOY FORCE",
+      "caveat_guardrail": "Use 'Company armies—mostly Indian sepoys' rather than 'British army'; distinguish 1763 inland trade dispute from 1756 fortification clash."
+    },
+    {
+      "shot_id": "DIR05C-S04",
+      "role": "explanatory_mechanism_diagram",
+      "beat": "Contingent fiscal-military ratchet broken by debt, private profiteering, and inherited officials",
+      "timeline_s": [
+        59.5,
+        74.0
+      ],
+      "duration_s": 14.5,
+      "frame_count": 348,
+      "en_script": "This was no master plan, but a contingent cycle: leverage unlocked revenue, revenue funded armies—yet debt, private profiteering, and inherited local officials strained control.",
+      "en_word_count": 24,
+      "en_hyphen_split_word_count": 25,
+      "hi_draft_script": "यह कोई पूर्वनिर्धारित योजना नहीं, एक आकस्मिक चक्र था: राजनीतिक प्रभाव से राजस्व, राजस्व से बड़ी सेना—पर कर्ज, निजी मुनाफाखोरी और स्थानीय अधिकारियों ने नियंत्रण को सीमित रखा।",
+      "window_s": [
+        59.9,
+        73.6
+      ],
+      "lead_cushion_s": 0.4,
+      "trail_cushion_s": 0.4,
+      "window_duration_s": 13.7,
+      "en_est_s": 11.11,
+      "hi_est_s": 13.33,
+      "estimates_measured": false,
+      "assets_primary": [],
+      "assets_optional": [
+        "EIC-A04"
+      ],
+      "claims": [
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "sources": [
+        "Marshall (2007)",
+        "Bowen (1991)",
+        "Bayly",
+        "Stern (2011)",
+        "Travers (2007)"
+      ],
+      "disclosure": "CONTINGENT CAUSAL MODEL — NOT A MASTER PLAN OR CLOSED LOOP",
+      "caveat_guardrail": "Visually break closed-loop arrows when Debt, Private Profiteering, and Inherited Indian Officials appear."
+    },
+    {
+      "shot_id": "DIR05C-S05",
+      "role": "narrative_payoff_resolve",
+      "beat": "Separate 12 Aug Diwani / 16 Aug Treaty, Mughal revenue administration via Indian institutions, corporate-state question",
+      "timeline_s": [
+        74.0,
+        89.0
+      ],
+      "duration_s": 15.0,
+      "frame_count": 360,
+      "en_script": "After the August 12 Diwani and August 16 Allahabad treaty, a corporation administered Mughal revenue through Indian institutions—leaving Britain asking: was it still a company?",
+      "en_word_count": 25,
+      "en_hyphen_split_word_count": 26,
+      "hi_draft_script": "12 अगस्त की दीवानी और 16 अगस्त की इलाहाबाद संधि के बाद, एक कंपनी ने भारतीय संस्थाओं से मुगल राजस्व चलाया—जिससे ब्रिटेन पूछने लगा: क्या यह अब भी सिर्फ कंपनी थी?",
+      "window_s": [
+        74.4,
+        88.6
+      ],
+      "lead_cushion_s": 0.4,
+      "trail_cushion_s": 0.4,
+      "window_duration_s": 14.2,
+      "en_est_s": 11.56,
+      "hi_est_s": 13.87,
+      "estimates_measured": false,
+      "assets_primary": [
+        "EIC-A08",
+        "EIC-A04"
+      ],
+      "assets_optional": [
+        "EIC-A09"
+      ],
+      "claims": [
+        "C10",
+        "C13",
+        "C15"
+      ],
+      "sources": [
+        "NAI (12 Aug 1765)",
+        "BL Mss Eur G49 (16 Aug 1765)",
+        "Marshall (2007)",
+        "Bowen (1991)"
+      ],
+      "disclosure": "TREATY OF ALLAHABAD (16 AUG 1765, PD) — DISTINCT FROM 12 AUG DIWANI FARMAN",
+      "caveat_guardrail": "Preserve 0.25s picture-only fade to 0.0 black before steady 36px disclosure bar (L010)."
+    }
+  ],
+  "visual_concepts": [
+    {
+      "concept_id": "CONCEPT_A_ARCHIVAL_DESK",
+      "name": "Archival Desk & Period Cartography (Recommended Default)",
+      "method": "Blender Eevee 2.5D archival plates + period Rennell cartography + S04 Blender 3D kinetic diagram",
+      "estimated_extra_cash_usd": 0.0
+    },
+    {
+      "concept_id": "CONCEPT_B_TACTICAL_RELIEF",
+      "name": "Tactical Tabletop Relief & Monochrome Etchings",
+      "method": "Blender dark slate relief table referenced to 1776/1781 Rennell river courses + monochrome archival picture-in-picture insets",
+      "estimated_extra_cash_usd": 0.0
+    },
+    {
+      "concept_id": "CONCEPT_C_GATED_HYBRID",
+      "name": "Archival Spine + Selective Atmospheric Inserts (Gated)",
+      "method": "Concept A (~88%) + 1-2 short labeled Google Flow ambient plates only if separately justified and cleared",
+      "estimated_extra_cash_usd_range": [
+        10.0,
+        20.0
+      ]
+    }
+  ],
+  "asset_candidates": [
+    {
+      "asset_id": "EIC-A01",
+      "title": "Fort William in Calcutta (Jan van Ryne, 1754)",
+      "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Fort_William_te_Calcutta_Fort_William_in_the_kingdom_of_Bengal._Belonging_to_the_East_India_Company_of_England_(titel_op_object)_Nederzettingen_van_de_VOC_(serietitel),_RP-P-1932-440.jpg",
+      "secondary_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1932-440",
+      "license": "CC0 / Public Domain",
+      "date": "1754",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S02"
+      ]
+    },
+    {
+      "asset_id": "EIC-A02",
+      "title": "Plan of Calcutta, 1756 (John Call & J. Cheevers)",
+      "url": "https://commons.wikimedia.org/wiki/File:Calcutta,_1756.png",
+      "license": "Public Domain",
+      "date": "1756",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S03A"
+      ]
+    },
+    {
+      "asset_id": "EIC-A03",
+      "title": "Old Fort William / Calcutta in 1756 (Orme MSS / Wilson 1906)",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_Fort_William_plate9.jpg",
+      "license": "Public Domain (PD-1923)",
+      "date": "1756/1906",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S02",
+        "DIR05C-S03A"
+      ]
+    },
+    {
+      "asset_id": "EIC-A04",
+      "title": "1776 Rennell-Dury Wall Map of Bihar and Bengal & 1781 Bengal Atlas",
+      "url": "https://commons.wikimedia.org/wiki/File:1776_Rennell_-_Dury_Wall_Map_of_Bihar_and_Bengal,_India_-_Geographicus_-_BaharBengal-dury-1776.jpg",
+      "secondary_url": "https://lccn.loc.gov/map37000045",
+      "license": "Public Domain",
+      "date": "1776/1781",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S02",
+        "DIR05C-S03A",
+        "DIR05C-S03B",
+        "DIR05C-S04",
+        "DIR05C-S05"
+      ]
+    },
+    {
+      "asset_id": "EIC-A05",
+      "title": "Mir Jafar and Miran Delivering Treaty of 1757 to William Watts (Dixon c.1890)",
+      "url": "https://commons.wikimedia.org/wiki/File:Mir_Jafar_and_his_son_Miran_delivering_the_Treaty_of_1757_to_William_Watts.jpg",
+      "license": "Public Domain (PD-Art)",
+      "date": "c.1890 reproduction",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S03A"
+      ]
+    },
+    {
+      "asset_id": "EIC-A06",
+      "title": "Battle of Buxar, 1764 (Francis William Stubbs, 1877)",
+      "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Buxar,_1764.jpg",
+      "license": "PD-India (confirm US PD-1923 before import)",
+      "date": "1877 (non-eyewitness)",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S03B"
+      ]
+    },
+    {
+      "asset_id": "EIC-A07",
+      "title": "Shah Alam Conveying Grant of Diwani to Lord Clive (Benjamin West, c.1818)",
+      "url": "https://commons.wikimedia.org/wiki/File:Shah_%27Alam_conveying_the_grant_of_the_Diwani_to_Lord_Clive.jpg",
+      "license": "Public Domain (PD-Art / PD Mark)",
+      "date": "c.1818 (non-eyewitness)",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S01"
+      ]
+    },
+    {
+      "asset_id": "EIC-A08",
+      "title": "The Treaty of Allahabad, August 16, 1765 (Griggs 1909 / LoC)",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Treaty_of_Allahabad,_August_16,_1765.jpg",
+      "license": "Public Domain (PD-1923)",
+      "date": "1765/1909",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S05"
+      ]
+    },
+    {
+      "asset_id": "EIC-A09",
+      "title": "12 Aug 1765 Diwani Farman Primary Archive Citations (NAI / BL Mss Eur G37/93/3)",
+      "url": "https://searcharchives.bl.uk/catalog/041-000809836",
+      "secondary_url": "https://nationalarchives.nic.in/sites/default/files/2026-01/34.%20Our%20Heritage.pdf",
+      "license": "Provenance citation only (no copyrighted portal scraping)",
+      "date": "1765",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S01",
+        "DIR05C-S05"
+      ]
+    },
+    {
+      "asset_id": "EIC-A10",
+      "title": "CC0 Paper/Quill/River Foley & Optional No-Attribution Underscore",
+      "url": "https://freesound.org/",
+      "license": "CC0 / YouTube Audio Library No-Attribution",
+      "date": "N/A",
+      "imported_locally": false,
+      "shots": [
+        "DIR05C-S01",
+        "DIR05C-S02",
+        "DIR05C-S03A",
+        "DIR05C-S03B",
+        "DIR05C-S04",
+        "DIR05C-S05"
+      ]
+    }
+  ],
+  "local_entitlements_verified_2026_11_27": {
+    "venv_python": "3.12.10",
+    "relevant_packages_present": [
+      "google-genai==3.6.1",
+      "google-auth==2.63.1",
+      "numpy==2.5.4",
+      "pygplates==1.0.0",
+      "requests==2.34.2"
+    ],
+    "tools_absent": [
+      "Pillow",
+      "edge-tts",
+      "piper",
+      "espeak",
+      "espeak-ng",
+      "gcloud",
+      "gh",
+      "node"
+    ],
+    "env_vars_present_boolean_only": {
+      "GEMINI_API_KEY": true,
+      "GOOGLE_API_KEY": false,
+      "OPENAI_API_KEY": false,
+      "ELEVENLABS_API_KEY": false,
+      "ELEVEN_API_KEY": false,
+      "AZURE_SPEECH_KEY": false,
+      "GOOGLE_APPLICATION_CREDENTIALS": false
+    },
+    "gemini_paid_tier_verified": false,
+    "excluded_os_sapi_voices": [
+      "Microsoft David Desktop",
+      "Microsoft Zira Desktop"
+    ],
+    "blender_version": "5.2.3 LTS",
+    "ffmpeg_version": "9.0.2",
+    "gpu": "NVIDIA GeForce RTX 5060 8 GB VRAM"
+  },
+  "voice_provider_proposals_unpurchased": [
+    {
+      "option_id": "V1_ELEVENLABS_STARTER",
+      "recommended_quality_primary": true,
+      "provider": "ElevenLabs",
+      "model": "eleven_multilingual_v2",
+      "commercial_rights": "Included on Paid Starter tier ($6/mo); Free tier prohibited",
+      "call_cap": 12,
+      "credit_cap": 12000,
+      "max_cost_usd": 6.0,
+      "local_key_present": false
+    },
+    {
+      "option_id": "V2_GEMINI_PAID_TTS",
+      "recommended_low_cost_sdk": true,
+      "provider": "Google Gemini API (google-genai==3.6.1)",
+      "model": "gemini-2.5-pro-preview-tts",
+      "fallback_model": "gemini-2.5-flash-preview-tts",
+      "commercial_rights": "Paid Tier billing required in AI Studio / Vertex AI; Free tier excluded",
+      "call_cap": 15,
+      "estimated_output_audio_tokens_cap": 45000,
+      "max_cost_usd": 2.0,
+      "local_key_present": true,
+      "billing_tier_verified": false
+    },
+    {
+      "option_id": "V3_OPENAI_TTS_FALLBACK",
+      "provider": "OpenAI Speech",
+      "model": "gpt-4o-mini-tts",
+      "commercial_rights": "Output ownership under OpenAI Terms (scheduled Jan 2027 model retirement)",
+      "call_cap": 15,
+      "max_cost_usd": 1.0,
+      "local_key_present": false
+    }
+  ],
+  "budget_and_caps": {
+    "authorized_new_spend_usd": 0.0,
+    "provisional_envelope_usd_range": [
+      15.0,
+      35.0
+    ],
+    "proposed_narration_spend_cap_usd": 8.0,
+    "proposed_ai_video_spend_default_usd": 0.0,
+    "max_cheap_attempts_per_shot": 3,
+    "max_total_render_wall_seconds": 2100,
+    "max_peak_vram_gb": 5.5,
+    "max_revisions": 1,
+    "full_active_labor_estimate_hours": {
+      "baseline_v1_operator": [
+        8.0,
+        11.5
+      ],
+      "baseline_v1_qa_dir_d013": [
+        2.0,
+        3.0
+      ],
+      "baseline_v1_creator": [
+        2.25,
+        3.0
+      ],
+      "optional_v2_revision_total": [
+        3.75,
+        5.5
+      ]
+    }
+  },
+  "audio_first_and_qa_protocol": {
+    "measure_en_audio_before_visual_lock": true,
+    "audio_locked_animatic_v0_before_full_render": true,
+    "loudness_targets": {
+      "integrated_lufs_range": [
+        -16.0,
+        -14.0
+      ],
+      "true_peak_max_dbfs": -1.5,
+      "lra_max_lu": 10.0
+    },
+    "sealed_supervisor_critique_before_fd_comparison": true,
+    "reasoned_stop_if_baseline_adequate": true,
+    "human_24fps_av_playback_required": true,
+    "matched_viewer_test": {
+      "sample_size": "2-3 unprompted viewers",
+      "compare_baseline_vs_revision": true,
+      "log_order_and_familiarity_bias": true,
+      "statistical_retention_claimed": false,
+      "questions": [
+        "In one sentence, how did the East India Company end up administering Bengal's tax revenues?",
+        "Which 5-second moment felt rushed, visually unclear, or hard to follow?",
+        "Did any historical claim, map, or archival image feel overstated or unclearly labeled?"
+      ]
+    }
+  },
+  "explicit_exclusions": [
+    "A009",
+    "A010",
+    "NAM_1964_11_65_1_copyright",
+    "Siraj_ud-Daulah.jpg_unverified",
+    "Mir_Ja'afar.jpg_unverified",
+    "V13_Flow_and_Codex_assets",
+    "Windows_Zira_David_SAPI_TTS",
+    "Natural_Earth_modern_political_borders",
+    "Black_Hole_unverified_casualty_counts",
+    "1770_famine_causality",
+    "master_plan_teleology"
+  ],
+  "reporting_hierarchy": {
+    "decision": "DIR-D013",
+    "preprod_plan_route": "Film Director -> MAIN",
+    "future_content_route": "Film Director -> Independent QA Supervisor -> QA Head -> MAIN"
+  }
+}
