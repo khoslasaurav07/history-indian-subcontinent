@@ -41,3 +41,6 @@ DIR-D015 supersedes DIR-04A-only scope. V0.5.1 smoke, V0.5.2 deeper V13 internal
 
 ## 2026-11-27 V0.5 progress
 DIR-D016 accepts read-only smoke STOP and V13 critique (retain frozen), EIC ~64s working preproduction only. Actual AV testbed and viewer evidence remain pending; topic/budget gates in Notion, final script/visual and spend gates still apply. See HANDOFF.
+
+## 2026-11-27 DIR-05C next stage
+DIR-D017 accepts EIC and AI narration decisions, preproduction with specific editorial amendments. Zero-cost visual shortlist/preflight assigned; script and exact voice trial authorization pending in Notion, full production gated. V0.5.3 remains in validation.
