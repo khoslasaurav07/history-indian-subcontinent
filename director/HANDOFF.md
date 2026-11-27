@@ -1,5 +1,11 @@
 # Director handoff — latest checkpoint
 
+## QA Head — DIR-05C-SHORTLIST-QA formal clearance (2026-11-27)
+
+- **PASS — Part A v2 stills CLEARED FOR CREATOR VISUAL-TARGET SELECTION ONLY.** [QA Head clearance](pilots/DIR-05/DIR-05C-SHORTLIST-QA-HEAD-CLEARANCE-2026-11-27.md) at `5a98cb9`; reviewed Supervisor `4961816` and FD `83c7a65`. 3/3 final stills and 4/4 source plates verified by Supervisor; 3.359s across two passes (three v1 drafts preserved plus three v2 options), $0 spend. No Pass 3; six notes carried into applicable production, including map legibility, attribution, claim/timeline alignment, contingent cycle and separate publication-rights gate. Recommend A-led visual spine with B cartography/C explanatory graphics where useful, subject to MAIN/creator selection. QA Head reviewed remote reports, not native PNGs.
+- **Handoff to MAIN:** consolidate single visual-target review with exact v2 options; live SCRIPT and VOICE-SPEND properties Approved, conditional billing/model/rights/cost verification and MAIN release remain required before audio. No TTS, production/QA changes, new spend or approval changes. Motion/audio/AV/viewer evidence and overall V0.5 validation pending. Next produced content follows DIR-D013 Supervisor → QA Head → MAIN. Local sync unverified.
+
+
 ## Independent Quality Supervisor — DIR-05C-SHORTLIST-QA Complete (`PASS` Bounded Scope → QA Head) (2026-11-27)
 
 - **Audited `main` @ `83c7a65` (`DIR-D017`, `DIR-D013`, `$0.00` spend, `0` renders/API calls/QA edits):** Independent read-only audit of Part A `v2` visual shortlist (`3` PNGs) → [DIR-05C-SHORTLIST-INDEPENDENT-QA-2026-11-27.md](pilots/DIR-05/DIR-05C-SHORTLIST-INDEPENDENT-QA-2026-11-27.md). Verified `4/4` PD/CC0 source plates (`EIC-A01/A02/A04/A07`), `3/3` `v2` `1280×720` PNGs (`c6cc4e4e...`, `7564a16b...`, `a2373db2...`), `3/3` preserved `v1/` drafts, `3.359s <= 180.0s` cap, `3/3` frozen baselines (`V13`/`DIR-04A`/`DIR-03A`), zero excluded/held assets, zero text overlaps, 3 distinct concepts, and full `DIR-05C-SCRIPT` editorial compliance. Logged 6 non-blocking `v0`/`v1` notes (`QA-SL-01..06`, no Pass-3 shortlist rerender needed).
