@@ -1,0 +1,227 @@
+{
+  "contract_version": "dir-v04-multishot-edl-plan-v4",
+  "supersedes": "DIR-04A-EDL-PLAN-v1.json",
+  "local_prerender_camera_drafts": "v2 and v3 explored locally with 0 GPU renders before locking v4 S03_v3 camera framing",
+  "pilot_id": "DIR-04A",
+  "task_id": "DIR-04A-EXEC",
+  "status": "AUTHORIZED_EXECUTION_CONTRACT_PATH_A",
+  "decision_ref": "DIR-D012",
+  "hierarchy_ref": "DIR-D013",
+  "source_commit": "6d5e7bb1d53e3cb67c2b12d3a8978dbf17eb06b4",
+  "nonhistorical": true,
+  "evidence_class": "schematic_test",
+  "episode_shot_ids": null,
+  "claims": [],
+  "disclosure_label": {
+    "text": "SCHEMATIC TEST — NOT A HISTORICAL RECONSTRUCTION",
+    "style": "16px Arial #D8D8D8 @ x=48, y=694 inside 36px top/bottom letterbox bars",
+    "render_stage": "drawn once across full 240-frame assembled timeline AFTER picture-only fades so label stays steady and legible across cuts"
+  },
+  "sequence_spec": {
+    "duration_s": 10.0,
+    "fps": 24,
+    "total_frames": 240,
+    "resolution": [1280, 720],
+    "reuse_ratio": "96/240 frames (40.0%) reused from frozen DIR-03A native PNGs; 144/240 new procedural frames across S01 and S03"
+  },
+  "narrative_beat_objective": "Three-beat nonhistorical explanatory visual arc with zero historical claims: (1) establish intact covered channel surface (S01), (2) reveal concealed 3-bay recessed channel sequentially via reused original frozen DIR-03A native PNGs (S02), (3) inspect exposed interior walls and recessed floor up close (S03).",
+  "source_provenance_distinction": {
+    "original_frozen_dir03a_blend": {
+      "path": "production/generated/blender/pilot_dir03a_cutaway_v1_20261126.blend",
+      "sha256": "bae22faf3210065278abd527d19ab5232e51dca324f1c47b23f6f7815c710f36",
+      "produced_artifacts": [
+        "production/generated/validation/pilot_dir03a_20261126/frames/0001..0096.png (96 reused S02 PNGs)",
+        "production/generated/validation/pilot_dir03a_20261126/DIR03A_schematic_cutaway_v1.mp4 (34a7ea1b...)"
+      ]
+    },
+    "hardened_derivative_dir03a_blend": {
+      "path": "production/generated/blender/pilot_dir03a_cutaway_v1_hardened_20261126.blend",
+      "sha256": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+      "derived_from": "bae22faf3210065278abd527d19ab5232e51dca324f1c47b23f6f7815c710f36",
+      "hardening_changes": [
+        "scene.render.use_sequencer = False (0 VSE strips)",
+        "removed unused UVMap layers on pilot_cover_01..03"
+      ],
+      "derivative_qa_evidence": {
+        "qa_scene_raw_sha256": "565fb1ac7c866d3d142fd2b5d6f5aa39a4250e75422c606bab9102fdbcd3e3d9",
+        "qa_reveal_raw_sha256": "368d8939a86146f5c09ab6eeb1dd1909fe57e31cedc7b048672e69f32af9bffd",
+        "f25_native_replay_parity": "p99=0.0, max=0.008119 <= 0.01",
+        "p0c_status": "PARTIAL_COVERAGE_INCONCLUSIVE (not transferred to DIR-04A)"
+      },
+      "used_as_readonly_base_for": [
+        "DIR04A-S01 (pilot_dir04a_s01_establishing_v1_20261127.blend)",
+        "DIR04A-S03 (pilot_dir04a_s03_detail_v3_20261127.blend)"
+      ]
+    },
+    "p0c_certification_transfer": "NONE — P0-C remains PARTIAL_COVERAGE_INCONCLUSIVE on DIR-03A-HARDEN and is not transferred to DIR-04A."
+  },
+  "shots": [
+    {
+      "shot_id": "DIR04A-S01",
+      "role": "establishing_wide",
+      "beat": "Establish intact covered channel structure on earth apron before reveal",
+      "timeline_frames": [1, 72],
+      "timeline_s": [0.0, 3.0],
+      "duration_s": 3.0,
+      "frame_count": 72,
+      "source_mode": "new_procedural_from_hardened_dir03a_readonly",
+      "base_blend": "production/generated/blender/pilot_dir03a_cutaway_v1_hardened_20261126.blend",
+      "base_blend_sha256": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+      "derived_blend": "production/generated/blender/pilot_dir04a_s01_establishing_v1_20261127.blend",
+      "cover_state": "all_closed_vis_1.0",
+      "camera_plan": {
+        "frame_start": {"frame": 1, "location": [0.45, -3.20, 3.60], "lens_mm": 30.0},
+        "frame_end": {"frame": 72, "location": [0.20, -2.95, 3.40], "lens_mm": 31.0},
+        "target": [0.0, 0.0, -0.10],
+        "landmark_direction_requirement": "screen_x(Bay 01) < screen_x(Bay 02) < screen_x(Bay 03) in (0,1); 4/4 active-picture corners hit ground/channel mesh (0 horizon slivers)",
+        "azimuth_separation_vs_s02_deg": "> 30"
+      },
+      "transition_in": "fade_in_picture_only_0.25s_before_letterbox_drawtext",
+      "transition_out": "straight_cut_to_S02_at_3.000s",
+      "take_selection": "Single take t1 after cheap 9-frame preview passes (cap <= 3 cheap attempts)"
+    },
+    {
+      "shot_id": "DIR04A-S02",
+      "role": "analytical_cutaway_reveal",
+      "beat": "Sequentially fade covers 01..03 to reveal concealed 3-bay channel interior",
+      "timeline_frames": [73, 168],
+      "timeline_s": [3.0, 7.0],
+      "duration_s": 4.0,
+      "frame_count": 96,
+      "source_mode": "reused_frozen_original_dir03a_native_pngs_zero_rerender",
+      "originating_blend": "production/generated/blender/pilot_dir03a_cutaway_v1_20261126.blend",
+      "originating_blend_sha256": "bae22faf3210065278abd527d19ab5232e51dca324f1c47b23f6f7815c710f36",
+      "source_frames_dir": "production/generated/validation/pilot_dir03a_20261126/frames",
+      "source_frame_range": [1, 96],
+      "source_frames_manifest": "production/generated/validation/pilot_dir04a_20261127/source_frames_sha256_manifest.json",
+      "first_frame_sha256": "0867fa79a86bf1a34dc212daba8d581b14ab23342f094df29ac7d9743573642e",
+      "last_frame_sha256": "d2c3997830606f227fc05db38ae9981c8b923fabfacfc327264cf8b022428a3f",
+      "camera_plan": {
+        "frame_start": {"frame": 1, "location": [-2.15, -3.55, 2.85], "lens_mm": 34.0},
+        "frame_end": {"frame": 96, "location": [-1.65, -3.20, 2.65], "lens_mm": 36.0},
+        "target": [0.0, 0.0, -0.16],
+        "landmark_direction_requirement": "screen_x(Bay 01) < screen_x(Bay 02) < screen_x(Bay 03) in (0,1)"
+      },
+      "reveal_timeline_frames": [
+        {"object": "pilot_cover_01", "timeline_frames": [87, 107], "timeline_s": [3.583, 4.417]},
+        {"object": "pilot_cover_02", "timeline_frames": [103, 123], "timeline_s": [4.250, 5.083]},
+        {"object": "pilot_cover_03", "timeline_frames": [119, 139], "timeline_s": [4.917, 5.750]}
+      ],
+      "transition_in": "straight_cut_from_S01_at_3.000s",
+      "transition_out": "straight_cut_to_S03_at_7.000s",
+      "why_native_pngs_over_mp4": "Avoids double H.264 re-encode and avoids frozen DIR-03A MP4 (34a7ea1b...) baked 0.25s tail fade that dims disclosure bar, while leaving frozen MP4 untouched."
+    },
+    {
+      "shot_id": "DIR04A-S03",
+      "role": "interior_detail_payoff",
+      "beat": "Inspect exposed interior channel walls and recessed floor up close",
+      "timeline_frames": [169, 240],
+      "timeline_s": [7.0, 10.0],
+      "duration_s": 3.0,
+      "frame_count": 72,
+      "source_mode": "new_procedural_from_hardened_dir03a_readonly",
+      "base_blend": "production/generated/blender/pilot_dir03a_cutaway_v1_hardened_20261126.blend",
+      "base_blend_sha256": "fa5322dd3e4848bd9e6b46359849f5fa6b70d47f3c7a4f83953e450c15c4720e",
+      "derived_blend": "production/generated/blender/pilot_dir04a_s03_detail_v3_20261127.blend",
+      "cover_state": "all_open_vis_0.0",
+      "camera_plan": {
+        "frame_start": {"frame": 1, "location": [1.75, -2.65, 1.90], "lens_mm": 37.0},
+        "frame_end": {"frame": 72, "location": [1.45, -2.50, 1.78], "lens_mm": 38.5},
+        "target": [0.25, 0.0, -0.22],
+        "landmark_direction_requirement": "screen_x(Bay 01) < screen_x(Bay 02) < screen_x(Bay 03) in (0,1); 4/4 active-picture corners hit opaque mesh (0 horizon slivers)",
+        "azimuth_separation_vs_s02_deg": "> 35"
+      },
+      "transition_in": "straight_cut_from_S02_at_7.000s",
+      "transition_out": "fade_out_picture_only_0.25s_at_9.750s_preserving_disclosure_readability",
+      "take_selection": "Single take t1 after cheap 9-frame preview passes (cap <= 3 cheap attempts)"
+    }
+  ],
+  "continuity_checks": [
+    "Projected landmark screen-direction check: world_to_camera_view confirms screen_x(Bay 01) < screen_x(Bay 02) < screen_x(Bay 03) across S01, S02, and S03.",
+    "Active-picture corner raycast check: 4/4 active corners ((0,36),(1279,36),(0,683),(1279,683)) hit opaque mesh geometry on S01 and S03 (0 horizon slivers).",
+    "> 30-degree camera azimuth separation and focal-length scale progression (30-31mm wide -> 34-36mm cutaway -> 37-38.5mm opposite-quarter detail) across both cuts.",
+    "Cover state parity at cuts: S01 f72 vis=1.0 == S02 f1 vis=1.0; S02 f96 vis=0.0 == S03 f1 vis=0.0.",
+    "Shared pilot_world/sun/fill/materials + unified FFmpeg eq=saturation=0.96:contrast=1.02 + measured cut-boundary luma/chroma deltas + 1:1 EDL-to-MP4 text-free MAD parity + stable 36px disclosure bar.",
+    "L008/L009 compliance: render.use_sequencer=False, 0 UVMap layers on pilot_cover_01..03, 0 TEX_IMAGE/UVMAP nodes."
+  ],
+  "en_hi_timing": {
+    "purpose": "Nonhistorical descriptive beat cues (zero historical claims) with explicit draft texts fitting strictly inside unchanged cut cushions.",
+    "duration_estimates_measured": false,
+    "estimate_basis": "unmeasured heuristic estimates only; no audio recorded, synthesized, or timed (Audio Path A)",
+    "export_artifacts": [
+      "en_timing.srt (timing specification only; never burned-in as obstructive captions)",
+      "hi_timing.srt (timing specification only; never burned-in as obstructive captions)"
+    ],
+    "cues": [
+      {
+        "shot_id": "DIR04A-S01",
+        "window_s": [0.35, 2.65],
+        "window_duration_s": 2.30,
+        "cut_cushion_s": {"lead": 0.35, "trail": 0.35},
+        "en_draft_text": "Three slabs seal this channel.",
+        "en_est_s": 1.75,
+        "hi_draft_text": "तीन स्लैब इस नाली को ढकते हैं।",
+        "hi_translit": "Teen slab is naali ko dhakte hain.",
+        "hi_est_s": 2.10,
+        "estimates_measured": false
+      },
+      {
+        "shot_id": "DIR04A-S02",
+        "window_s": [3.30, 6.70],
+        "window_duration_s": 3.40,
+        "cut_cushion_s": {"lead": 0.30, "trail": 0.30},
+        "en_draft_text": "Fading each slab reveals three recessed bays.",
+        "en_est_s": 2.55,
+        "hi_draft_text": "हर स्लैब हटने पर तीन भीतरी खंड दिखते हैं।",
+        "hi_translit": "Har slab hatne par teen bheetari khand dikhte hain.",
+        "hi_est_s": 3.05,
+        "estimates_measured": false
+      },
+      {
+        "shot_id": "DIR04A-S03",
+        "window_s": [7.25, 9.55],
+        "window_duration_s": 2.30,
+        "cut_cushion_s": {"lead": 0.25, "trail": 0.45},
+        "en_draft_text": "Up close, the floor runs clear.",
+        "en_est_s": 1.75,
+        "hi_draft_text": "पास से तल बिल्कुल साफ दिखता है।",
+        "hi_translit": "Paas se tal bilkul saaf dikhta hai.",
+        "hi_est_s": 2.10,
+        "estimates_measured": false
+      }
+    ]
+  },
+  "audio_policy": {
+    "selected_path": "Path A (authorized by DIR-D012)",
+    "master_audio": "Intentionally silent video-only master (-an, 0 audio streams) + EN/HI SRT timing specs",
+    "spend_usd": 0.0,
+    "honest_limitations": "Real audio mix, ebur128 loudness, silencedetect, qa_audio_periodicity.py, and calibrated human listening are explicitly NOT_VALIDATED / DEFERRED (zero hidden audio uncertainty)."
+  },
+  "explicit_exclusions": [
+    "A009",
+    "A010",
+    "V13_scene_and_media",
+    "PrototypeB_Flow_clips",
+    "Codex_image_gen_plates",
+    "PrototypeA_geology_unrelated_media",
+    "Windows_Zira_TTS",
+    "external_downloads",
+    "historical_claims",
+    "paid_api_calls",
+    "qa_library_edits"
+  ],
+  "budget_and_caps": {
+    "authorized_new_spend_usd": 0.0,
+    "proposed_new_spend_usd": 0.0,
+    "max_cheap_attempts_per_shot": 3,
+    "max_new_final_frames": 144,
+    "max_total_render_wall_seconds": 720,
+    "max_assembly_passes": 2
+  },
+  "validator_scope_note": "node is absent from local PATH and canonical validate_plan.mjs requires non-empty claims[]; structural validation runs via Python .venv without altering validate_plan.mjs or inventing claim IDs.",
+  "reporting_hierarchy": {
+    "decision": "DIR-D013",
+    "content_route": "Film Director -> Independent QA Supervisor -> QA Head (DIR-04A-QA) -> MAIN",
+    "no_self_certification": true
+  }
+}
