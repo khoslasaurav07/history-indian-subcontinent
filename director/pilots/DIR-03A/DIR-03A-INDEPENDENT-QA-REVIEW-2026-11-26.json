@@ -1,0 +1,135 @@
+{
+  "pilot_id": "DIR-03A",
+  "decision_ref": "DIR-D010",
+  "reviewed_commit": "c6c672ba2e971e4920ffd4c5b5977a9641b82e3b",
+  "review_date": "2026-11-26",
+  "reviewer_role": "Independent Quality Supervisor",
+  "verdict": "ADJUST",
+  "visual_rerender_needed": false,
+  "scope": {
+    "nonhistorical": true,
+    "claims": [],
+    "duration_s": 4.0,
+    "fps": 24,
+    "frame_count": 96,
+    "resolution": [1280, 720],
+    "audio_policy": "intentionally_silent_video_only",
+    "external_assets_in_blend": 0,
+    "tex_image_nodes": 0,
+    "blender_images": 0,
+    "blender_libraries": 0,
+    "v13_preserved_sha256": "38aa0dc80c71b7551fbdfd71c71a5c6c85c38bb09150a0d458bee03acc511728"
+  },
+  "costs": {
+    "incremental_spend_usd": 0.0,
+    "new_blender_renders": 0,
+    "paid_api_calls": 0,
+    "qa_library_edits": 0,
+    "ide_tokens": null,
+    "creator_active_minutes": null
+  },
+  "verified_hashes": {
+    "execution_contract": "cc51d27a974f6338f34ab2fc06ff6a44ecf4017779342789e26332084034ca3b",
+    "blender_script": "caf4b4aff5f892aea864fdeed5b75df842cfe2b5865613ace6a18c7394ea7b1e",
+    "assemble_script": "133c3d650ec60b5f92415cc426ad4347d69162f431672b0cd72f83ba507a3a6b",
+    "blend": "bae22faf3210065278abd527d19ab5232e51dca324f1c47b23f6f7815c710f36",
+    "frame_0001": "0867fa79a86bf1a34dc212daba8d581b14ab23342f094df29ac7d9743573642e",
+    "frame_0096": "d2c3997830606f227fc05db38ae9981c8b923fabfacfc327264cf8b022428a3f",
+    "mp4": "34a7ea1b3686a71e040afaadf7cd381fe69cd75a9b07b16acfb2684c8989d4da",
+    "qa_reveal_raw_crlf": "ab0c1d74f928bf6213ccecc6460dfb47627916c62a80cedafea856adc7471dc",
+    "qa_reveal_lf_normalized": "dda79a817bb669fb92ce3fdb48e7393ae23113410103f9becf79c0ad4595f33d"
+  },
+  "independent_checks": {
+    "ffprobe_decode": {
+      "status": "PASS",
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec": "h264",
+      "resolution": [1280, 720],
+      "fps": "24/1",
+      "frames": 96,
+      "duration_s": 4.0,
+      "decode_errors": 0
+    },
+    "preview_vs_full_parity": {
+      "status": "PASS",
+      "overlap_frames": 31,
+      "max_mae": 0.000062,
+      "mean_mae": 0.000051,
+      "max_abs_pixel_diff": 1
+    },
+    "consecutive_motion_mae": {
+      "status": "PASS",
+      "transitions": 95,
+      "min_mae": 0.000116,
+      "max_mae": 0.007573,
+      "max_pair": [34, 35],
+      "post_reveal_max_mae_f68_96": 0.002493
+    },
+    "qa_reveal": {
+      "status": "PASS",
+      "runtime_s": 34.278,
+      "exit_code": 0,
+      "coverage_complete": true,
+      "targets": 6,
+      "measurable_frames_per_target": 96,
+      "unresolved_rays": 0,
+      "visibility_candidates": 0,
+      "material_findings": 0,
+      "byte_exact_vs_preflight_run1": true
+    },
+    "qa_scene": {
+      "status": "PASS_WITH_UVMAP_VARIANCE_NOTE",
+      "runtime_s": 2.108,
+      "exit_code": 0,
+      "frames": 96,
+      "static_changes": 0,
+      "surface_contact_candidates": 0,
+      "diff_vs_preflight_run1": "96 diffs confined solely to pilot_cover_01.mesh.uv.UVMap (Bevel modifier hash unused by TexCoord.Object)"
+    },
+    "wall_vs_floor_reveal_curves": {
+      "pilot_cover_01": {
+        "fade": [15, 35],
+        "max_wall_vs_floor_split": 0.0039,
+        "wall_reversals": 0,
+        "floor_reversals": 0
+      },
+      "pilot_cover_02": {
+        "fade": [31, 51],
+        "max_wall_vs_floor_split": 0.0121,
+        "wall_reversals": 0,
+        "floor_reversals": 0
+      },
+      "pilot_cover_03": {
+        "fade": [47, 67],
+        "max_wall_vs_floor_split": 0.0796,
+        "wall_reversals": 0,
+        "floor_reversals": 0
+      }
+    },
+    "p0c_pixel_reveal": {
+      "status": "NOT_ESTABLISHED",
+      "fail_closed": true,
+      "runtime_s": 2.008,
+      "error": "ValueError at qa_pixel_blender.py:176 (use_sequencer=True and sequence_editor is not None with 0 strips in Blender 5.2 factory scene)"
+    },
+    "p0d_pixel_texture": {
+      "status": "NA",
+      "reason": "Procedural shaders only; zero projected AI ground or cover plates"
+    }
+  },
+  "limitations": {
+    "continuous_24fps_human_playback": false,
+    "visual_inspection_basis": "9-frame 3x3 transition strip (f15,20,25,30,35,41,51,57,67), keyframes, all_frames overview, and native stills + 96-frame numpy/Blender projection telemetry",
+    "template_gaps_for_next_v03_shot": [
+      "Explicitly set scene.render.use_sequencer = False in factory procedural builders so P0-C Capture registration succeeds.",
+      "Exclude unused dynamic Bevel UVMap hashes from raw qa_scene repeatability diffs or stabilize UV generation.",
+      "Log raw-byte SHA256 digests consistently and invoke qa_pixel_reveal.py with --python-exit-code 2."
+    ],
+    "minor_schematic_observations": [
+      "2 cm inter-bay channel seams show thin ground hairlines",
+      "Top-left horizon sliver beyond 9m x 7m ground box in f1..50",
+      "End fade (3.75..4.00s) dims the bottom disclosure bar when applied after drawtext"
+    ]
+  }
+}
