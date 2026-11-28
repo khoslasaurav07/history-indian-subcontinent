@@ -1,0 +1,65 @@
+[
+  {
+    "id": "T01",
+    "name": "Reveal a consequence with a single prop",
+    "evidence": "R1 0:13 and 0:21; timed pictures + caption. The sound report places a folio impact near 0:13.",
+    "implementation": "Start close on the edge of an archival mount. Its lift changes what the viewer can read. Let the action complete before the explanatory phrase.",
+    "test": "Compare with an identically timed wipe. Ask what became visible, and why."
+  },
+  {
+    "id": "T02",
+    "name": "Repeat a place after its meaning changes",
+    "evidence": "R4 0:15 and 6:17; daylight encounter, then two homes at night. R1 8:44 revisits the recognizable figure.",
+    "implementation": "Return to the same archive desk once the revenue mechanism is understood. Maintain screen direction and one familiar object.",
+    "test": "Remove the second visit if it adds no new inference."
+  },
+  {
+    "id": "T03",
+    "name": "Change scale at an explanatory turn",
+    "evidence": "R2 0:47 uses two figures and an arrow; 5:27 shows burning architecture. R3 11:30 uses three heads on a map.",
+    "implementation": "Move from the specific grant to the region where it applied, then to an abstract mechanism. Choose the framing for the question each beat answers.",
+    "test": "On mute, can a viewer distinguish object, place and mechanism?"
+  },
+  {
+    "id": "T04",
+    "name": "Keep geography registered while the annotation changes",
+    "evidence": "R5 1:19 to 1:30 seek samples. Date at upper right, then one focal dot with a note and portrait. The exact entrance is unresolved.",
+    "implementation": "Freeze the map transform while a point, short name and leader appear in spoken order. Return the map to a simpler state before reframing.",
+    "test": "Compare base alignment across samples. At phone size, ask viewers to point to the named area."
+  },
+  {
+    "id": "T05",
+    "name": "Keep archive images recognizable when switching media",
+    "evidence": "R3 27:03 places a recurring drawn figure beside monochrome imagery. Its identity/rights are beyond this reference review.",
+    "implementation": "Carry a familiar margin or mount into the archive view. Give period, maker and interpretation directly in the shot once. Reserve extra metadata for the ledger.",
+    "test": "Ask which material is a later representation and which statement is a historical claim."
+  },
+  {
+    "id": "T06",
+    "name": "Use a pre-lap to motivate a cut",
+    "evidence": "Production hypothesis informed by R1 caption at 0:13 and provider-reported prop impacts. Reference pre-lap unverified.",
+    "implementation": "Test an original paper rustle starting three frames before the mount moves against an on-contact onset. Keep voice level and picture identical.",
+    "test": "Listen on a phone and headphones. Keep the cue that guides attention without masking a name or sounding like archival field audio."
+  },
+  {
+    "id": "T07",
+    "name": "Ease camera travel around a visible target",
+    "evidence": "R6 8:52–8:59, presenter reports a comparison of approximately 3 and 23 frames. His input examples use 30 fps.",
+    "implementation": "Translate duration: 23/30 s is about 18 frames at 24 fps. Look-at target stays on revealed edge; try a short ease-in, clearer middle travel and a settled frame.",
+    "test": "Compare to a locked camera with identical subject action. Reject an overshoot, collision or focus shift that hides the reveal."
+  },
+  {
+    "id": "T08",
+    "name": "Test compositing order before copying a look",
+    "evidence": "R6 8:36–8:52, presenter says blur suppressed intended outlines.",
+    "implementation": "Render test patches with the outline layer before and after defocus. Use a narrow patch covering the object/plate seam and a distant edge; keep physically distant edges soft where appropriate.",
+    "test": "Watch the whole insert for line shimmer. Favor readable contour and matching edge softness; the tutorial's line coverage is not an EIC target."
+  },
+  {
+    "id": "T09",
+    "name": "Use a contrasting beat without forcing continuous movement",
+    "evidence": "R4 10:41 samples a closer reaction following wider staging. Across R3 27:03 and neighboring tiles the presenter remains recognizable while images change.",
+    "implementation": "Hold the readable geographic name across its spoken mention, then change one explanatory layer. A deliberate hold lets a moving reveal register.",
+    "test": "Ask what changed and what it meant. Optical flow alone cannot answer either question."
+  }
+]

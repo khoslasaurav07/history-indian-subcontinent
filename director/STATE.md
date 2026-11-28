@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-REF — research handoff to MAIN (2026-11-28)
+
+DIR-D020 production STOP/HOLD. The cinematic research specialist submitted [six-reference research, data, Blender recipes, map specification, experiments and a 25-second EIC storyboard](pilots/DIR-05/DIR-05C-REF-v1/README.md). Six original timelines and timed captions inspected via sampling, 37 direct seek samples and 24 chapter images. Six vidIQ AV analyses completed using 150 creator-authorized renewable credits. The browser streams stalled; the 37 service-reported shot/scene windows are attributed, with conflicting details flagged. No production renders, paid generation, installations or local workstation validation. Next owner: MAIN for research review. Direct audio/frame-exact audit and RTX timing unverified; any recovery production remains subject to DIR-D020.
+
 ## MAIN — DIR-D020 Executive Halt & Root-Cause Investigation (2026-11-27)
 
 - **STOP / HOLD (`DIR-D020`, synced `main` @ `de2ec4e`, `$0.00` spent):** Executive Producer reviewed `DIR05C_v0_animatic_24fps.mp4` (`f3b5d0de...`, `88.0833s`, `2,114f`) and rated it **`1/10`** (*"no animations just still playing with really slow audio"*). MAIN immediately **HALTS `DIR-05C-VIDEO-STAGE` (`v1`) and `DIR-05C-VIDEO-QA` (`v0` QA)** — do NOT build `v1` on the broken `v0` slideshow/audio spine. Preserve `v0` intact as a negative control baseline; V0.5 remains **in validation**.
