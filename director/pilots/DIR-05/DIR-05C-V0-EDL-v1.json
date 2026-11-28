@@ -1,0 +1,219 @@
+{
+  "contract_version": "dir-v05c-v0-edl-v1",
+  "pilot_id": "DIR-05C",
+  "task_id": "DIR-05C-VIDEO-STAGE",
+  "decision_ref_basis": [
+    "DIR-D013",
+    "DIR-D017",
+    "DIR-D018",
+    "DIR-D019"
+  ],
+  "source_commit_base": "e2e8815ea2afe93cd14c7f332fd2e3c674259ed2",
+  "purpose": "Cheap internal audio-locked v0 timing and clarity animatic prior to cinematic v1 baseline",
+  "spend_usd": 0.0,
+  "new_provider_calls": 0,
+  "new_ai_generations": 0,
+  "sequence_spec": {
+    "fps": 24,
+    "resolution": [
+      1280,
+      720
+    ],
+    "total_frames": 2114,
+    "exact_video_duration_s": 88.083333,
+    "timing_correction_note": "Corrected from preliminary 2113 frames (88.041667s) to ceil(88.052 * 24) = 2114 frames (88.083333s) per DIR-D019 so speech is never truncated or time-stretched.",
+    "frame_indexing": "half_open_[start_frame, end_frame)",
+    "en_durations_measured": true,
+    "hi_estimates_measured": false,
+    "hi_shared_picture_timing": "NOT_VALIDATED_DEFERRED",
+    "hi_deferral_note": "Provisional +20% Hindi estimates exceed measured English shot windows; Hindi shared-picture timing is deferred with zero forced EN padding and zero Hindi audio synthesis.",
+    "no_forced_en_padding": true,
+    "time_stretch_applied": false,
+    "speech_truncation": false
+  },
+  "audio_source": {
+    "frozen_en_narration_wav": "production/generated/validation/pilot_dir05c_voice_exec_20261127/master_v3/DIR05C_en_narration_leveled_v3.wav",
+    "frozen_en_narration_sha256": "6c8d3c7f2551631f893b12a52624789bcd30dd0ccd4a7cfd3cce38e86543ee64",
+    "source_sample_rate_hz": 48000,
+    "source_samples": 4226496,
+    "source_duration_s": 88.052,
+    "padded_audio_samples": 4228000,
+    "subframe_tail_pad_samples": 1504,
+    "subframe_tail_pad_s": 0.031333,
+    "known_waivers_and_limitations": [
+      "QA-V01 (S02 Call 8 pronunciation of 'Bengal's'/'Mughal') waived by Creator for internal working v0/v1/optional v2 testbed only (not final audio or publication lock).",
+      "QA-V02 minor inter-beat timbre/breath and idiomatic date notes retained.",
+      "creator_calibrated_human_listening: false (pending stage-end Creator batched playback)",
+      "continuous_24fps_human_playback: false (pending stage-end Creator batched playback)"
+    ]
+  },
+  "visual_grammar_and_qa_carryforward": {
+    "approved_visual_target": "Option A-led warm archival desk spine + Option B lifted Rennell 1776 dated cartography + Option C contingent fiscal-military cycle diagram (Notion DIR-05C-VISUAL-TARGET Approved)",
+    "qa_sl_carryforward": {
+      "QA-SL-01": "Strip internal review headers (OPTION A/B/C, Claims:, SHOT Sxx) from viewer-facing frames; separate BL Foster 29 painting attribution (c.1818 West) from NAI Diwani grant citation (12 Aug 1765).",
+      "QA-SL-02": "Lift Rennell 1776 (EIC-A04) map midtones/contrast and add explicit regional corridor banners (no modern Natural Earth or invented 1756 borders).",
+      "QA-SL-03": "Describe EIC-A01 (1754 Fort William CC0) accurately as a warm hand-colored engraving rather than monochrome.",
+      "QA-SL-04": "Frame S03B explicitly around the 1763 Mir Qasim private inland-trade dispute and 1764 Buxar Indian sepoy victory along the Bihar-Ganga corridor; keep S04 left archival rail labeled as an earlier 1754-1756 trading-post baseline distinct from post-1765 fiscal scale.",
+      "QA-SL-05": "Replace ASCII '->' with anti-aliased RGBA vector arrows + dashed cycle return arc on S04, and horizontally center all box labels.",
+      "QA-SL-06": "Internal DIR-05C testbed scope only; public/commercial institutional scan clearance (notably EIC-A07 BL Foster 29 PD-Art) remains a separate release gate."
+    },
+    "excluded_assets": [
+      "EIC-A08 (Treaty of Allahabad)",
+      "NAM 1964-11-65-1",
+      "A009",
+      "A010",
+      "V13 Flow/Codex assets",
+      "Natural Earth (A001) modern political borders"
+    ]
+  },
+  "shots": [
+    {
+      "shot_id": "DIR05C-S01",
+      "half_open_frame_range": [
+        0,
+        414
+      ],
+      "frame_count": 414,
+      "shot_timeline_s": [
+        0.0,
+        17.25
+      ],
+      "shot_duration_s": 17.25,
+      "spoken_cue_global_s": [
+        0.4,
+        17.078
+      ],
+      "provisional_hi_est_s": 20.0136,
+      "hi_shared_picture_timing": "NOT_VALIDATED_DEFERRED",
+      "visual_method": "ffmpeg_2d_archival_desk",
+      "assets_used": [
+        "EIC-A07",
+        "EIC-A04"
+      ],
+      "beats_and_disclosures": "Option A warm desk + EIC-A07 (c.1818 West, NOT EYEWITNESS); separated BL Foster 29 painting vs NAI 12 Aug 1765 grant lines; timed reveal of opening hook question at 11.5s local."
+    },
+    {
+      "shot_id": "DIR05C-S02",
+      "half_open_frame_range": [
+        414,
+        694
+      ],
+      "frame_count": 280,
+      "shot_timeline_s": [
+        17.25,
+        28.9167
+      ],
+      "shot_duration_s": 11.6667,
+      "spoken_cue_global_s": [
+        17.428,
+        28.755
+      ],
+      "provisional_hi_est_s": 13.5924,
+      "hi_shared_picture_timing": "NOT_VALIDATED_DEFERRED",
+      "visual_method": "ffmpeg_2d_map_table",
+      "assets_used": [
+        "EIC-A04",
+        "EIC-A01"
+      ],
+      "beats_and_disclosures": "Option B dark-slate map table with lifted-contrast Rennell 1776 central Bengal corridor + EIC-A01 Fort William 1754 warm hand-colored engraving; timed bullets separating existing pre-1756 forts/courts from 1717 Mughal decree privileges."
+    },
+    {
+      "shot_id": "DIR05C-S03A",
+      "half_open_frame_range": [
+        694,
+        1101
+      ],
+      "frame_count": 407,
+      "shot_timeline_s": [
+        28.9167,
+        45.875
+      ],
+      "shot_duration_s": 16.9583,
+      "spoken_cue_global_s": [
+        29.105,
+        45.705
+      ],
+      "provisional_hi_est_s": 19.92,
+      "hi_shared_picture_timing": "NOT_VALIDATED_DEFERRED",
+      "visual_method": "ffmpeg_2d_dual_beat_split",
+      "assets_used": [
+        "EIC-A02",
+        "EIC-A04"
+      ],
+      "beats_and_disclosures": "Beat 1 (0.0-8.8s local): 1756 Siraj-ud-Daulah clash over fortifications/privileges (EIC-A02 Calcutta Plan 1756 PD); Beat 2 (8.8-16.96s local): 1757 Plassey coalition replacing him with Mir Jafar (lifted EIC-A04 central Bengal)."
+    },
+    {
+      "shot_id": "DIR05C-S03B",
+      "half_open_frame_range": [
+        1101,
+        1503
+      ],
+      "frame_count": 402,
+      "shot_timeline_s": [
+        45.875,
+        62.625
+      ],
+      "shot_duration_s": 16.75,
+      "spoken_cue_global_s": [
+        46.055,
+        62.434
+      ],
+      "provisional_hi_est_s": 19.6548,
+      "hi_shared_picture_timing": "NOT_VALIDATED_DEFERRED",
+      "visual_method": "ffmpeg_2d_map_table_western",
+      "assets_used": [
+        "EIC-A04"
+      ],
+      "beats_and_disclosures": "Explicit Bihar-Ganga western corridor crop of lifted EIC-A04 (distinct from 1754-1756 Calcutta); timed cards for 1763 Mir Qasim inland-trade challenge and 1764 Buxar victory by Company armies (mostly Indian sepoys)."
+    },
+    {
+      "shot_id": "DIR05C-S04",
+      "half_open_frame_range": [
+        1503,
+        1819
+      ],
+      "frame_count": 316,
+      "shot_timeline_s": [
+        62.625,
+        75.7917
+      ],
+      "shot_duration_s": 13.1667,
+      "spoken_cue_global_s": [
+        62.784,
+        75.631
+      ],
+      "provisional_hi_est_s": 15.4164,
+      "hi_shared_picture_timing": "NOT_VALIDATED_DEFERRED",
+      "visual_method": "ffmpeg_2d_editorial_cycle_vector",
+      "assets_used": [
+        "EIC-A02",
+        "EIC-A01"
+      ],
+      "beats_and_disclosures": "Option C graphic split with 1754-1756 trading-post baseline label on left rail; progressive 3-step cycle with numpy RGBA vector arrows + dashed return arc and centered text; strains strictly Debt & Private Profiteering."
+    },
+    {
+      "shot_id": "DIR05C-S05",
+      "half_open_frame_range": [
+        1819,
+        2114
+      ],
+      "frame_count": 295,
+      "shot_timeline_s": [
+        75.7917,
+        88.0833
+      ],
+      "shot_duration_s": 12.2917,
+      "spoken_cue_global_s": [
+        75.981,
+        87.602
+      ],
+      "provisional_hi_est_s": 13.9452,
+      "hi_shared_picture_timing": "NOT_VALIDATED_DEFERRED",
+      "visual_method": "ffmpeg_2d_archival_close",
+      "assets_used": [
+        "EIC-A04"
+      ],
+      "beats_and_disclosures": "Option A warm archival close (EIC-A08 Treaty dropped); timed reveals on inherited Indian institutions (neutral continuity) and corporate reach beyond trade; 0.25s (6f, [2108, 2114)) picture-only fade above steady 36px L010 bar."
+    }
+  ]
+}
