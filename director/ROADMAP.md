@@ -47,3 +47,6 @@ DIR-D017 accepts EIC and AI narration decisions, preproduction with specific edi
 
 ## 2026-11-27 DIR-05C shortlist and voice release
 DIR-D018 accepts static shortlist for creator selection, script v3 and conditional $2 Gemini voice trial. Visual selection pending; voice preflight blockers must clear before calls. Actual narration, animatic and full AV testbed pending; V0.5 overall unvalidated.
+
+## DIR-D019 — V0.5.3 delegated production stage
+Voice generated, technical QA PASS, creator QA-V01 waiver for internal video and QA Head clearance skipped. v0→v1→one evidence-backed v2 or STOP preauthorized, direct independent QA loop; MAIN stage-end clearance only or executive escalation. V0.5 remains in validation; actual AV/viewer evidence and final narration/publication gates remain open.
