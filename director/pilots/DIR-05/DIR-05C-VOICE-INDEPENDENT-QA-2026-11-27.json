@@ -1,0 +1,104 @@
+{
+  "pilot_id": "DIR-05C",
+  "task_id": "DIR-05C-VOICE-QA",
+  "reviewed_task_id": "DIR-05C-VOICE-EXEC",
+  "reviewed_commit": "1c5458e3ffaa77340456534859096fc270d9617d",
+  "decision_ref_basis": ["DIR-D013", "DIR-D017", "DIR-D018"],
+  "reviewer_role": "Independent Quality Supervisor",
+  "verdict": "ADJUST",
+  "verdict_summary": "Technical, hash, cap, loudness, periodicity, and verbatim script checks PASS; 1 actionable pronunciation regression (QA-V01) in locked S02 pickup 08 ('BENG-guls' for 'Bengal's' and 'MOH-gul' for 'Mughal') missed by Film Director.",
+  "spend": {
+    "incremental_provider_spend_usd": 0.0,
+    "new_tts_calls": 0,
+    "qa_library_edits": 0,
+    "production_edits": 0,
+    "ide_tokens": null,
+    "creator_active_minutes": null
+  },
+  "tool_timings_seconds": {
+    "qa_audio_periodicity_replay": 0.378,
+    "indep_voice_qa_script": 1.584
+  },
+  "baselines_and_deliverables": {
+    "baselines_all_match": true,
+    "deliverables_all_match": true,
+    "preserved_drafts_untouched": ["master/DIR05C_en_narration_leveled_v1.wav", "master/DIR05C_en_narration_raw_master_v1.wav", "master_v2/DIR05C_en_narration_leveled_v2.wav", "master_v2/DIR05C_en_narration_raw_master_v2.wav"],
+    "leveled_master_v3_sha256": "6c8d3c7f2551631f893b12a52624789bcd30dd0ccd4a7cfd3cce38e86543ee64",
+    "raw_master_v3_sha256": "758de61b7a9fc1bfb3759df2266b9c6a9b4e8512c1bb16be6e7109db673c0fa6",
+    "qa_audio_periodicity_replay_sha256": "2441a5654cc9c7dd8ee6bdede676bf76f98c022c866d50cc431e81e49579acb5",
+    "qa_audio_periodicity_raw_bit_exact": true
+  },
+  "usage_and_cap_audit": {
+    "total_calls": 8,
+    "max_calls_cap": 15,
+    "actual_input_tokens": 410,
+    "actual_output_audio_tokens": 2883,
+    "reserved_max_output_tokens": 16400,
+    "max_audio_output_tokens_cap": 45000,
+    "actual_estimated_cost_usd": 0.05807,
+    "reserved_worst_cost_usd": 0.328899,
+    "max_spend_usd_cap": 2.0,
+    "all_takes_verbatim": true,
+    "all_takes_hash_and_decode_ok": true,
+    "api_key_leak_hits": []
+  },
+  "audio_metrics_leveled_v3": {
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "duration_s": 88.052,
+    "frames_24fps": 2113,
+    "decode_errors": 0,
+    "integrated_lufs": -16.9,
+    "lra_lu": 2.4,
+    "true_peak_dbfs": -1.8,
+    "sample_peak_dbfs": -3.001,
+    "rms_dbfs": -17.334,
+    "clipped_samples_ge_32767": 0,
+    "per_beat_rms_dbfs_range": [-17.809, -16.704],
+    "gap_interior_max_abs_i16": 0,
+    "periodicity_status": "NO_CANDIDATE",
+    "periodicity_best_correlation": 0.012657,
+    "time_stretch_applied": false
+  },
+  "listening_findings": [
+    {
+      "id": "QA-V01",
+      "severity": "MODERATE_ACTIONABLE",
+      "shot_id": "DIR05C-S02",
+      "take": "08_pickup_DIR05C-S02_Orus_p1_and_courts.wav",
+      "master_v3_timecode_s": [17.428, 28.755],
+      "issue_time_approx_s": [25.5, 26.2],
+      "description": "Call 8 fixed 'forts and courts' cleanly, but mispronounced 'Bengal's' as 'BENG-guls' (first-syllable stress rhyming with 'bangles'/'Bengals', contradicting S01 'ben-GAWL' and DIR-05C-SCRIPT-v3 Section 2 guidance) and shifted 'Mughal' to 'MOH-gul' (vs S01 'MOO-gul'). Discarded take 04_beat pronounced both 'Mughal' and 'Bengal's' accurately.",
+      "recommended_action": "1 bounded S02 pickup call (slot 09/15, ~$0.006) targeting 'forts AND courts', 'MOO-gul', and 'ben-GAWLZ', then $0 master_v4 reassembly; or explicit QA Head/Creator waiver for v0 timing only."
+    },
+    {
+      "id": "QA-V02",
+      "severity": "MINOR_TO_MODERATE",
+      "shot_id": "ALL",
+      "description": "Independent per-beat TTS calls produce subtle inter-shot vocal proximity/timbre shifts (S02 drier/tighter; S03A softer/breathier with audible intake near ~38.5s; S03B fuller at 46.1s). Minor secondary pronunciation notes: S01 reads 'August twelve' (cardinal); S03A reads anglicized 'MEER JAF-fer'. All remaining proper nouns ('Shah Alam the Second', 'Diwani', 'Siraj-ud-Daulah', 'Mir Qasim', 'Buxar', 'Orissa', 'sepoys') are clear."
+    }
+  ],
+  "limitations": {
+    "agent_multimodal_audio_listening": true,
+    "creator_calibrated_human_listening": false,
+    "en_durations_measured": true,
+    "hi_estimates_measured": false,
+    "v0_animatic_status": "GATED_PENDING_QA_HEAD_AND_CREATOR_LISTENING"
+  },
+  "handoff_summary_dir_d013": {
+    "task_id": "DIR-05C-VOICE-QA",
+    "owner": "Independent Quality Supervisor",
+    "deliverables": [
+      "director/pilots/DIR-05/DIR-05C-VOICE-INDEPENDENT-QA-2026-11-27.md",
+      "director/pilots/DIR-05/DIR-05C-VOICE-INDEPENDENT-QA-2026-11-27.json",
+      "production/generated/validation/pilot_dir05c_voice_qa_20261127/"
+    ],
+    "status": "INDEPENDENT_QA_COMPLETE_ADJUST_AWAITING_QA_HEAD_DISPOSITION",
+    "next_recipient": "QA Head (DIR-05C-VOICE-QA) -> MAIN",
+    "blockers": [
+      "QA-V01 S02 pronunciation regression ('BENG-guls' / 'MOH-gul' in Call 8 pickup)",
+      "Pending QA Head formal disposition (1-call pickup vs v0-only waiver) and Creator calibrated human listening"
+    ]
+  }
+}
