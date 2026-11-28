@@ -1,5 +1,10 @@
 # Director architecture — agreed design, implementation status separate
 
+## Current operating policy — delegated production loop (DIR-D019, 2026-11-27)
+
+Creator directs MAIN involvement only for executive decisions or stage-end clearance, not every Film Director/QA handoff. Reporting hierarchy remains Executive Producer → MAIN → Film Director and QA Head; Independent QA Supervisor retains independent oversight and reports QA engineering/escalations to QA Head. **Routine candidate loop is Film Director ↔ Independent QA Supervisor directly**: Supervisor independently inspects content and issues scoped PASS/ADJUST/STOP; Film Director may correct and proceed to the next preauthorized step on scoped clearance or explicit creator waiver, within cumulative stage limits. Record all findings, waivers, evidence and handoffs in shared records; no self-certification. QA Head owns QA standards/tooling and handles genuine detector/tool issues, disputed or material QA risks and stage-level review when necessary, not mandatory serial signoff on each asset. MAIN receives a consolidated completed stage package or a material executive escalation (scope/budget/rights/historical/approval conflict, exhausted cap, unresolved material risk, genuine blocker). Ordinary plans, previews, fixes, audio/shot/assembly intermediate checkpoints do not require MAIN approval or creator chat relay when inside an authorized stage. Creator-reserved approvals still apply through existing Notion queue; verify both Human Comments and discussions, batch reviews, do not invent approvals. Do not bypass mandatory evidence, rights, historical accuracy, spend, final lock/publication or file-safety gates. Stage authority may authorize sequential dependent tasks and one bounded revision without additional MAIN releases; agents stop at stage boundary or executive escalation. No agent-launch capability inferred; local executing roles verify sync and permissions. This current policy supersedes conflicting DIR-D013 serial routing wording; preserve historical records and earlier evidence. MAIN checkpoint summaries remain concise with task/owner/status/next recipient/blockers.
+
+
 The creator requested preserving the original architecture (executive producer → HIS AI Film Director → six specialist functions → production toolset → QA/editorial review → finished documentary). This is the long-term logical architecture, not a claim that separate agents, providers or end-to-end automation exist.
 
 ```mermaid
@@ -7,7 +12,7 @@ flowchart TD
   EP[Executive Producer / creator] -->|Notion decisions and feedback| M[MAIN Director Architect]
   M --> D[HIS AI Film Director]
   M --> QH[QA Head]
-  D -->|Non-content plans and decisions| M
+  D -->|Executive decisions or stage-end package| M
   D --> S[Story Director]
   D --> C[Cinematographer]
   D --> A[Art Director]
@@ -21,9 +26,9 @@ flowchart TD
   P --> T
   E --> T
   T --> Q[Independent QA Supervisor]
-  Q -->|Independent evidence and verdict| QH
-  QH -->|ADJUST or SWITCH METHOD| D
-  QH -->|Cleared candidate and limitations| M
+  Q -->|Scoped PASS or ADJUST / STOP| D
+  Q -->|Material QA escalation / tooling| QH
+  QH -->|Escalation or stage-level review| M
   M -->|Applicable human gates| EP
   EP -->|separate publication authorization| F[Finished documentary]
   G[(GitHub: architecture, plans, evidence, lessons)] -.-> D
@@ -44,7 +49,7 @@ Google Flow, Runway, other approved image/video generators, Blender/Python/GPlat
 ## Control and learning
 GitHub main is shared memory. Notion is current operational/review layer. Session protocol prevents repeated or conflicting work. Quality findings loop to the director, not automatically to generation. Persist observed lessons, decisions, accepted output evidence and cost metrics; distinguish hypotheses and unmeasured values. No training or autonomous persistence between sessions is claimed.
 
-## Creator-approved reporting and clearance hierarchy (2026-11-27)
+## Historical DIR-D013 reporting policy (superseded operationally by DIR-D019)
 
 Executive Producer → MAIN Director Architect; Film Director and QA Head report to MAIN. Independent QA Supervisor reports to QA Head. Film Director routes **all produced content** (images, footage, audio, edits and other production candidates) first to Independent QA Supervisor, who independently inspects and returns evidence/verdict to QA Head. QA Head owns QA disposition and clearance; rejected or incomplete content returns to Film Director with bounded corrections. Only QA-cleared content and QA Head's explicit scope/limitations reach MAIN for integration or milestone disposition. Non-content plans, architecture, resource questions and routine discussions go directly Film Director → MAIN via shared handoff, without unnecessary QA routing. No self-certification, bypass of applicable gates, or implication of final creator/publication approval. This operational hierarchy supersedes conflicting routing descriptions in earlier records, without invalidating historical evidence or changing the six specialist functions, rights, human approvals or strategy. Every MAIN checkpoint includes a concise user-facing handoff summary: task ID, owner, deliverables, status (assigned vs executing vs cleared), next recipient and blockers. Persist the same summary in STATE/HANDOFF/Notion. Use GitHub/Notion for MAIN remote review; creator explicitly declined Work-agent use for this continuation. Never infer local Windows synchronization; local executing roles verify it before work.
 
