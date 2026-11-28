@@ -25,3 +25,6 @@ Creator approved DIR-D015: three increments (DIR-04A smoke, V13 internal critiqu
 
 ## V0.5 — 2026-11-27 critique findings accepted
 V0.5.1/2 scoped accepted, retain DIR-04A/V13 frozen. DIR-D016 assigns EIC working preproduction, corrected script/claim/provenance/audio plan; creator topic and budget decisions pending. No render/paid call/production authorization; V0.5.3 still pending.
+
+## 2026-11-27 DIR-D019
+Creator-approved streamlined routing: direct FD/Supervisor iterations under bounded stage mandate; QA Head escalation/tooling, MAIN executive/stage-end. Internal narration waiver and v0/v1/optional v2 video stage released; no new spend or final lock.
