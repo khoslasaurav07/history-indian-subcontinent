@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE · Bengal storyboard to Film Director (2026-11-28)
+
+Cinematographer inspected the selected six-panel silver-disk illustration against the 62-word Story Director draft at `7dbc508`. The [Film Director handoff](pilots/DIR-05/DIR-05C-SILVER-DISK-CAMERA-HANDOFF-v1.md) pairs the original illustration with exact cues, provisional timings, per-shot methods, historical sources and camera continuity. Ready for Film Director review. The existing recovery decision is Needs Review. Executive Producer owns stage release. The measured narration and picture lock are pending.
+
 ## DIR-05C-REF — research handoff to MAIN (2026-11-28)
 
 DIR-D020 production STOP/HOLD. The cinematic research specialist submitted [six-reference research, data, Blender recipes, map specification, experiments and a 25-second EIC storyboard](pilots/DIR-05/DIR-05C-REF-v1/README.md). Six original timelines and timed captions inspected via sampling, 37 direct seek samples and 24 chapter images. Six vidIQ AV analyses completed using 150 creator-authorized renewable credits. The browser streams stalled; the 37 service-reported shot/scene windows are attributed, with conflicting details flagged. No production renders, paid generation, installations or local workstation validation. Next owner: MAIN for research review. Direct audio/frame-exact audit and RTX timing unverified; any recovery production remains subject to DIR-D020.
