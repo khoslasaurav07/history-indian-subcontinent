@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## DIR-05C-SLICE v3 · MAIN stage disposition · 2026-11-29
+
+MAIN retained v3 for internal review after Independent QA issued **ADJUST** on the clerk continuity at 21.125 s. **Next recipient · Executive Producer.** Play the existing 23-second cut once on a phone at normal speed with sound. Check the departure, gear, payment clink, footsteps, narration pace, and whether both dates and the painting credit can be read. MAIN will consider further edit authority after playback. The one repair is spent. Picture lock and publication remain on hold. [Playback file location](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v3.md).
+
 ## DIR-05C-SLICE v3 · Film Director handoff to MAIN · 2026-11-29
 
 Independent QA issued **ADJUST** on the verified v3. At 21.125 s the clerk cuts from seated at screen right to standing at screen left. The former collision, payroll mattes and static locator passed inspection. Gear at 22.208 s, clink and footsteps, spoken pace and phone reading of the dates and painting credit still need a continuous sound-on pass. The one approved repair is spent. **MAIN owns stage disposition.** Film Director recommends retaining v3 for internal playback before deciding whether a further local edit merits release. Picture lock and publication remain held. Incremental cash and credits were zero. [Independent findings](pilots/DIR-05/qa-v3-2026-11-29-v1/review.md) · [Evidence](pilots/DIR-05/qa-v3-2026-11-29-v1/evidence.json).

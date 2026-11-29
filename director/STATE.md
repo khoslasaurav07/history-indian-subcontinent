@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE v3 · MAIN stage disposition · 2026-11-29
+
+MAIN retains v3 as the internal playback copy. Independent QA issued **ADJUST** at 21.125 s, where the clerk jumps from seated at screen right to standing at screen left. The single approved repair is spent. The Executive Producer receives the existing cut for uninterrupted sound-on phone playback before MAIN considers any further edit. Picture lock and publication remain on hold. [Independent QA findings](pilots/DIR-05/qa-v3-2026-11-29-v1/review.md).
+
 ## DIR-05C-SLICE v3 · Film Director handoff to MAIN · 2026-11-29
 
 Independent QA issued **ADJUST** on the verified v3. At 21.125 s the clerk cuts from seated at screen right to standing at screen left. The former collision, payroll mattes and static locator passed inspection. Gear at 22.208 s, clink and footsteps, spoken pace and phone reading of the dates and painting credit still need a continuous sound-on pass. The one approved repair is spent. **MAIN owns stage disposition.** Film Director recommends retaining v3 for internal playback before deciding whether a further local edit merits release. Picture lock and publication remain held. Incremental cash and credits were zero. [Independent findings](pilots/DIR-05/qa-v3-2026-11-29-v1/review.md) · [Evidence](pilots/DIR-05/qa-v3-2026-11-29-v1/evidence.json).
