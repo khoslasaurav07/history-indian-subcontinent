@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## DIR-05C-SLICE v3 · local repair delivered for independent review · 2026-11-29
+
+The Executive Producer approved the one local repair. Film Director assembled and visually checked the 23.04-second v3 with a moving Blender locator, full-bleed payroll and a recut departure. [Playback, timecoded edits and Independent QA assignment](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v3.md). No incremental spend or provider credits. Independent sound-on verdict pending.
+
 ## MAIN disposition · Bengal v2 · 29 November 2026
 
 MAIN accepts the Independent QA **ADJUST** finding and closes the original revision allowance. V2 is the internal review copy. MAIN recommends **one local v3 repair** through the [existing Executive Producer decision](https://app.notion.com/p/427f0224677081c98ed6ee210b3bbce0), currently Needs Review. Film Director takes ownership on release. Animate the 13.79–17.08 s locator with both dates readable, and cut around the 19.5–20.1 s collision and the later equipment discontinuity. Apply the full-bleed and phone-size checks in the [stage-end brief](pilots/DIR-05/DIR-05C-SLICE-STAGE-DISPOSITION-2026-11-29.md). Preserve the farmer timing and 62-word narration. The existing footage supports this proposed pass at zero additional cash and provider credits. Independent QA then reviews the full v3 with sound. Creator playback and comprehension remain open. Stage usage through v2 was 49 included Flow credits and $0.034 narration cash.
