@@ -1,0 +1,705 @@
+{
+  "task_id": "DIR-05C-SLICE",
+  "reviewed_on": "2026-11-29",
+  "reviewer_role": "Independent QA Supervisor",
+  "candidate_version": 2,
+  "verdict": "ADJUST",
+  "verdict_scope": "Internal recovery validation",
+  "stage_status": "Stage-end disposition required",
+  "picture_lock": "BLOCKED",
+  "agent_full_mp4_multimodal_av_inspection": true,
+  "creator_human_24fps_playback_and_listening": false,
+  "viewer_comprehension": "UNKNOWN",
+  "public_release": "BLOCKED",
+  "ide_tokens": null,
+  "creator_active_minutes": null,
+  "evidence_coverage": {
+    "full_multimodal_av": "Verified in prior independent inspection supplied in the continuation. Reused on same file hash.",
+    "this_continuation": "Read-only 79-frame P5 pixel check; TTS ledger fields and targeted QA prose check; Git and Notion reconciliation.",
+    "film_director_sound_on_listening": "UNVERIFIED",
+    "normal_speed_phone_date_and_attribution_comprehension": "UNKNOWN",
+    "p6_contact_cue_audibility_in_context": "UNVERIFIED",
+    "baseline_release_hold": "DIR-D020"
+  },
+  "git": {
+    "requested_previous_anchor": "e50e141",
+    "latest_fetched_base": "185a43c8dc99bc02d035e3c4e4aea2874a8c2fdc",
+    "newer_commits": [
+      "fb4fd51",
+      "185a43c"
+    ],
+    "additional_assignment": null,
+    "change": "Creator keeps the farmer beat. Director confirms P6 crossing and proposes an edit conditional on new authority."
+  },
+  "notion": {
+    "task_id": "424f022467708179adf6c68accdeb1a0",
+    "task_status": "In progress",
+    "review_id": "426f022467708173812cd69b098dcf6c",
+    "review_status": "Approved",
+    "human_comments": "",
+    "discussions_returned": 0,
+    "review_row_read_only": true
+  },
+  "video": {
+    "path": "production/generated/validation/pilot_dir05c_slice_20261129/DIR05C_Bengal_silver_disk_review_v2.mp4",
+    "sha256": "aab22e840ffa6ab79d4537417391445eaf903ebdfe2790888ffa9f7f249f21cf",
+    "bytes": 9960328,
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "frames": 553,
+    "duration_s": 23.041667,
+    "video_codec": "H.264",
+    "audio_codec": "AAC LC",
+    "audio_channels": 2,
+    "audio_sample_rate_hz": 48000,
+    "decode_errors": 0,
+    "full_frame_median_normalized_mae": 0.021524,
+    "p4_low_change_run": {
+      "threshold": 0.001,
+      "frames": 3,
+      "duration_s": 0.125
+    },
+    "p6_tail_mae": {
+      "stored_audit_label": "f490..552",
+      "minimum": 0.034237,
+      "mean": 0.05784,
+      "interpretation": "High changes in P6 are fast movement in the single take. A cut-like MAE crossing alone does not identify an edit."
+    }
+  },
+  "audio": {
+    "mp4": {
+      "integrated_lufs": -15.9,
+      "lra_lu": 1.7,
+      "true_peak_dbtp": -4.1,
+      "silencedetect": {
+        "noise_db": -40,
+        "min_duration_s": 0.25,
+        "events": 0
+      }
+    },
+    "mix_wav": {
+      "sha256": "a1eed8fb8b260f7b5909112718e9365242b8df64b1d022538db273dfdb720f93",
+      "integrated_lufs": -13.9,
+      "lra_lu": 1.7,
+      "true_peak_dbtp": -2.1,
+      "bits_per_sample": 16,
+      "channels": 2,
+      "sample_rate_hz": 48000,
+      "channel_peak_int16": [
+        24998,
+        24975
+      ],
+      "clip_samples_ge_32767_per_channel": [
+        0,
+        0
+      ]
+    },
+    "narration": {
+      "words": 62,
+      "verbatim_verified_by_sound_on_agent_review": true,
+      "clear_pronunciations": [
+        "Bengal",
+        "Mughal"
+      ],
+      "spoken_duration_s": 21.556,
+      "spoken_wpm": 172.6,
+      "cut_wpm": 161.4,
+      "spoken_target_wpm": [
+        145,
+        165
+      ],
+      "hard_floor_wpm": 125
+    },
+    "periodicity": {
+      "sample_rate_hz": 8000,
+      "threshold": 0.85,
+      "lag_search_s": [
+        1,
+        8
+      ],
+      "v2_mp4": {
+        "status": "NO_CANDIDATE",
+        "best_correlation": 0.04845894164683984,
+        "lag_s": 4.864125,
+        "duration_s": 23.04175,
+        "exit_code": 0,
+        "elapsed_s": 0.304
+      },
+      "v1_slice_wav": {
+        "status": "NO_CANDIDATE",
+        "best_correlation": 0.03606854102171241,
+        "lag_s": 7.371,
+        "duration_s": 23.006,
+        "exit_code": 0,
+        "elapsed_s": 0.278,
+        "byte_and_json_identical_to_original": true
+      },
+      "limitation": "Mixed-program mono waveform check can miss local repetition, particularly under narration."
+    }
+  },
+  "p5_pixel_audit": {
+    "start_frame": 331,
+    "end_frame_inclusive": 409,
+    "frame_count": 79,
+    "adjacent_transitions": 78,
+    "duration_s": 3.291666667,
+    "all_transition_normalized_mae_below": 0.001,
+    "method": "Decode RGB24, take each pixel’s maximum absolute channel delta, and count above 0/2/8/16. Mask rectangles are each overlay PNG’s nonzero alpha bounds with four pixels of padding. Each row compares to the immediately prior frame. Label columns count differences >8 inside each named mask.",
+    "interpretation": "The builder draws coastline, river and dates once on base.png and paints place names onto separate transparent overlays. The decoded RGB changes above 16 levels occur exclusively inside the respective label boxes. Isolated exterior changes peaked at 4 pixels above 8 levels in a transition (15 across four early transitions, max delta 11), consistent with encode variation. The fades would break a literal pixel freeze, with a longest visually unchanged run of 38 frames (1.5833 s) at the >16 threshold if all fades counted as motion. L013 and the recovery RCA require continuous camera, subject or graphic progression. Three short opacity fades over unchanged geography and dates do not meet that requirement here.",
+    "groups": [
+      {
+        "label": "Bengal",
+        "to_frame_span": [
+          338,
+          345
+        ],
+        "first_change_s": 14.083333333333334,
+        "last_change_s": 14.375,
+        "max_rgb_delta": 37,
+        "peak_pixels_gt8": 2002,
+        "peak_pixels_gt8_percent": 0.2172309027777778,
+        "peak_pixels_gt8_frame": 339
+      },
+      {
+        "label": "Bihar",
+        "to_frame_span": [
+          352,
+          359
+        ],
+        "first_change_s": 14.666666666666666,
+        "last_change_s": 14.958333333333334,
+        "max_rgb_delta": 40,
+        "peak_pixels_gt8": 1634,
+        "peak_pixels_gt8_percent": 0.17730034722222224,
+        "peak_pixels_gt8_frame": 357
+      },
+      {
+        "label": "Orissa",
+        "to_frame_span": [
+          365,
+          372
+        ],
+        "first_change_s": 15.208333333333334,
+        "last_change_s": 15.5,
+        "max_rgb_delta": 37,
+        "peak_pixels_gt8": 1645,
+        "peak_pixels_gt8_percent": 0.1784939236111111,
+        "peak_pixels_gt8_frame": 370
+      }
+    ],
+    "exactly_identical_transitions": 25,
+    "transitions_gt16": 24,
+    "exterior_transitions_gt8": 4,
+    "exterior_max_changed_pixels_gt8": 4,
+    "exterior_total_changed_pixel_transitions_gt8": 15,
+    "exterior_max_changed_pixels_gt2": 35,
+    "longest_unchanged_if_fades_count_as_motion": {
+      "frames": [
+        372,
+        409
+      ],
+      "frames_count": 38,
+      "duration_s": 1.5833333333333333
+    },
+    "mask_rectangles_xyxy_exclusive": {
+      "Bengal": [
+        801,
+        298,
+        949,
+        348
+      ],
+      "Bihar": [
+        263,
+        185,
+        387,
+        227
+      ],
+      "Orissa": [
+        455,
+        566,
+        593,
+        608
+      ]
+    },
+    "outside_max_delta": 11,
+    "outside_pixels": 903196,
+    "columns": [
+      "to_frame",
+      "max_rgb_delta",
+      "pixels_gt0",
+      "pixels_gt2",
+      "pixels_gt8",
+      "pixels_gt16",
+      "outside_max_rgb_delta",
+      "outside_gt0",
+      "outside_gt2",
+      "outside_gt8",
+      "outside_gt16",
+      "Bengal",
+      "Bihar",
+      "Orissa"
+    ],
+    "rows": [
+      [332,11,331,35,4,0,11,327,34,4,0,0,0,0],
+      [333,11,123,21,4,0,11,116,20,4,0,0,0,0],
+      [334,11,128,22,4,0,11,122,21,4,0,0,0,0],
+      [335,11,317,35,3,0,11,307,35,3,0,0,0,0],
+      [336,2,130,0,0,0,2,128,0,0,0,0,0,0],
+      [337,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [338,28,3655,2488,1959,1626,2,16,0,0,0,1959,0,0],
+      [339,28,3550,2572,2002,1664,2,8,0,0,0,2002,0,0],
+      [340,27,3924,2557,1930,1601,4,70,4,0,0,1930,0,0],
+      [341,28,3139,2303,1980,1629,2,12,0,0,0,1980,0,0],
+      [342,27,3277,2301,1961,1621,2,15,0,0,0,1961,0,0],
+      [343,29,4084,2569,1993,1688,2,222,0,0,0,1993,0,0],
+      [344,36,4150,2614,1946,1614,4,255,4,0,0,1946,0,0],
+      [345,37,3690,2528,1965,1623,6,79,4,0,0,1965,0,0],
+      [346,2,314,0,0,0,2,162,0,0,0,0,0,0],
+      [347,2,39,0,0,0,2,4,0,0,0,0,0,0],
+      [348,3,37,1,0,0,0,0,0,0,0,0,0,0],
+      [349,3,963,4,0,0,2,337,0,0,0,0,0,0],
+      [350,3,673,1,0,0,3,192,1,0,0,0,0,0],
+      [351,2,16,0,0,0,0,0,0,0,0,0,0,0],
+      [352,28,2972,1962,1617,1471,2,32,0,0,0,0,1617,0],
+      [353,28,3108,1898,1631,1461,2,9,0,0,0,0,1631,0],
+      [354,28,3151,2001,1608,1416,2,38,0,0,0,0,1608,0],
+      [355,29,2578,1833,1631,1472,0,0,0,0,0,0,1631,0],
+      [356,28,2369,1806,1621,1453,0,0,0,0,0,0,1621,0],
+      [357,29,3373,2008,1634,1503,2,166,0,0,0,0,1634,0],
+      [358,37,3354,2078,1619,1431,7,27,2,0,0,0,1619,0],
+      [359,40,3124,1988,1627,1456,7,61,1,0,0,0,1627,0],
+      [360,7,934,6,0,0,2,180,0,0,0,0,0,0],
+      [361,4,89,6,0,0,1,4,0,0,0,0,0,0],
+      [362,5,61,2,0,0,0,0,0,0,0,0,0,0],
+      [363,5,693,13,0,0,3,264,8,0,0,0,0,0],
+      [364,3,79,1,0,0,0,0,0,0,0,0,0,0],
+      [365,28,4464,2120,1617,1400,2,173,0,0,0,0,0,1617],
+      [366,29,3578,1995,1645,1434,2,129,0,0,0,0,0,1645],
+      [367,27,3937,2118,1610,1398,2,66,0,0,0,0,0,1610],
+      [368,28,2747,1878,1629,1432,0,0,0,0,0,0,0,1629],
+      [369,28,2585,1873,1610,1400,0,0,0,0,0,0,0,1610],
+      [370,28,4042,2106,1645,1455,2,154,0,0,0,0,0,1645],
+      [371,34,3955,2129,1606,1395,2,224,0,0,0,0,0,1606],
+      [372,37,3413,2089,1626,1403,2,2,0,0,0,0,0,1626],
+      [373,4,536,19,0,0,0,0,0,0,0,0,0,0],
+      [374,1,16,0,0,0,0,0,0,0,0,0,0,0],
+      [375,1,1,0,0,0,0,0,0,0,0,0,0,0],
+      [376,2,1022,0,0,0,2,128,0,0,0,0,0,0],
+      [377,2,285,0,0,0,0,0,0,0,0,0,0,0],
+      [378,1,1,0,0,0,0,0,0,0,0,0,0,0],
+      [379,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [380,2,282,0,0,0,0,0,0,0,0,0,0,0],
+      [381,2,8,0,0,0,0,0,0,0,0,0,0,0],
+      [382,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [383,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [384,2,276,0,0,0,0,0,0,0,0,0,0,0],
+      [385,2,1152,0,0,0,2,128,0,0,0,0,0,0],
+      [386,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [387,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [388,2,128,0,0,0,2,128,0,0,0,0,0,0],
+      [389,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [390,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [391,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [392,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [393,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [394,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [395,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [396,2,2560,0,0,0,0,0,0,0,0,0,0,0],
+      [397,2,256,0,0,0,0,0,0,0,0,0,0,0],
+      [398,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [399,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [400,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [401,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [402,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [403,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [404,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [405,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [406,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [407,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [408,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      [409,0,0,0,0,0,0,0,0,0,0,0,0,0]
+    ]
+  },
+  "shot_table": [
+    {
+      "panel": "P1",
+      "start_frame": 0,
+      "end_frame_exclusive": 78,
+      "timecode": "0:00–0:03.25",
+      "observation": "Recognizable Company sepoy, clerk and uniformed comrades at the pay table. Creator’s framing change is visible. The Film Director measured narrow black mattes."
+    },
+    {
+      "panel": "P2",
+      "start_frame": 78,
+      "end_frame_exclusive": 175,
+      "timecode": "0:03.25–0:07.29",
+      "observation": "Farmer pays coins to a clerk. The ledger and fields establish the context. Preserve this beat at its current pace per creator follow-up."
+    },
+    {
+      "panel": "P3",
+      "start_frame": 175,
+      "end_frame_exclusive": 246,
+      "timecode": "0:07.29–0:10.25",
+      "observation": "Riverbank march supplies subject movement and reed parallax. It illustrates Company military presence."
+    },
+    {
+      "panel": "P4",
+      "start_frame": 246,
+      "end_frame_exclusive": 331,
+      "timecode": "0:10.25–0:13.79",
+      "observation": "Hinged mount reveals EIC-A07. The small later-painting attribution is legible in the 360 px color and grayscale still. Normal-speed phone comprehension is unknown."
+    },
+    {
+      "panel": "P5",
+      "start_frame": 331,
+      "end_frame_exclusive": 410,
+      "timecode": "0:13.79–0:17.08",
+      "observation": "EIC-A04 locator clearly separates the 1765 grant and the 1776 reference. Bengal, Bihar and Orissa fade in over fixed geography. The river crosses the Bengal label. The static geography fails L013."
+    },
+    {
+      "panel": "P6",
+      "start_frame": 410,
+      "end_frame_exclusive": 553,
+      "timecode": "0:17.08–0:23.04",
+      "observation": "The same sepoy tucks the pay and rejoins the file in one take. The director confirmed a table/clerk crossing at 0:19.5–0:20.1. A different sepoy’s musket disappears near 0:21.4–0:22.4. The director measured narrow black mattes."
+    }
+  ],
+  "l013_scorecard": [
+    {
+      "criterion": "Continuous camera, subject or graphic motion and no static hold over 2.5 s",
+      "status": "FAIL",
+      "evidence": "P5’s static geography holds for 3.2917 s. Its short staggered text fades are real transitions and serve reading, but do not provide continuous graphic motion."
+    },
+    {
+      "criterion": "Connected narration and hard floor of 125 WPM",
+      "status": "PASS",
+      "evidence": "All 62 approved words were audible verbatim in the earlier full-file sound-on inspection. Bengal and Mughal were clear."
+    },
+    {
+      "criterion": "Explanatory spoken pace target of 145–165 WPM",
+      "status": "OUTSIDE TARGET",
+      "evidence": "172.6 spoken WPM across 21.556 s versus 161.4 WPM across the whole edit."
+    },
+    {
+      "criterion": "Underscore, motivated Foley and audible bed",
+      "status": "PASS (internal)",
+      "evidence": "Connected read with original synthesized underscore and Foley. Integrated −15.9 LUFS, range 1.7 LU and true peak −4.1 dBTP. The exact perception of the partially obscured 0:17.84 clink is open for creator playback."
+    },
+    {
+      "criterion": "Verbatim VO sidebars, permanent legal footer and FFmpeg text-slide layouts",
+      "status": "PASS",
+      "evidence": "The six-beat cut uses mixed footage, a physical archival mount and a drawn locator. P1/P6 black mattes are separate framing defects."
+    },
+    {
+      "criterion": "Full MP4 multimodal review",
+      "status": "PASS (Independent QA evidence)",
+      "evidence": "Earlier agent inspection covered the complete MP4 with sound. This continuation reused that evidence and decoded only P5 for the unresolved measurement. The Film Director reviewed the picture and aligned cue markers. Direct director listening was unverified. Creator normal-speed listening and viewer comprehension remain open."
+    },
+    {
+      "criterion": "Temporal and spatial continuity",
+      "status": "ADJUST",
+      "evidence": "P6’s same-take identity survives. The director-confirmed crossing and the independently documented tail musket loss remain visible."
+    },
+    {
+      "criterion": "Historical framing and provenance",
+      "status": "PASS (internal scope)",
+      "evidence": "EIC-A07 is a later painting. EIC-A04 is a later locator without drawn jurisdiction or modern borders. The payments illustrate C09–C13 and C15 and do not trace an individual coin. Creator editorial review and rights clearance still govern release."
+    }
+  ],
+  "findings": [
+    {
+      "id": "QA-SLICE-01",
+      "classification": "Minor",
+      "timecode": "0:13.79–0:17.08",
+      "evidence": "The river crosses the B and e of Bengal in the 360 px color and grayscale frame f395."
+    },
+    {
+      "id": "QA-SLICE-02",
+      "classification": "Minor",
+      "timecode": "~0:21.4–0:22.4",
+      "evidence": "The rightmost sepoy’s slung musket dissolves between f514 and f538. Bodies, uniforms and gait stay coherent through this tail defect."
+    },
+    {
+      "id": "QA-SLICE-03",
+      "classification": "Internal review scope",
+      "timecode": "P1–P3 and P6",
+      "evidence": "Flow sources 76096e25, a6083156 and 73a71f0e are 640×360 scaled to 1280×720. Acceptable resolution for internal review only."
+    },
+    {
+      "id": "QA-SLICE-04",
+      "classification": "PASS (still legibility and motion)",
+      "timecode": "0:10.25–0:13.79",
+      "evidence": "“Later painting, c. 1818 (Benjamin West)” is legible in 360 px color and grayscale at f310, despite the small type noted by the Film Director. P4’s maximum low-change run at MAE <0.001 is three frames (0.125 s)."
+    },
+    {
+      "id": "QA-SLICE-05",
+      "classification": "Brief deviation and release hold",
+      "timecode": "P5 and overall",
+      "evidence": "Creator-directed simplification removed the brief’s ledger turn and its Foley. Spoken pace of 172.6 WPM is above the 145–165 WPM target. The overall cut rate of 161.4 WPM includes pauses. Flow rights and credits are pending public-release clearance."
+    },
+    {
+      "id": "QA-SLICE-06",
+      "classification": "ADJUST (L013)",
+      "timecode": "0:13.79–0:17.08",
+      "evidence": "The geography and both date lines hold for 79 frames (3.2917 s). The only meaningful pixel changes are three localized text fades. They deliver reading cues without the sustained graphic progression required by the recovery gate."
+    }
+  ],
+  "director_followup": {
+    "git": "185a43c",
+    "p6_crossing_s": [
+      19.5,
+      20.1
+    ],
+    "p6_crossing_source": "Director frame-by-frame 24 fps review following creator feedback",
+    "farmer_beat": "Preserve current pace",
+    "proposed_cut": "From before 19.25 s to clean same-take footage from about 20.25 s, bridged by footsteps. Proposal requires new authority and QA."
+  },
+  "hashes": [
+    {
+      "label": "Candidate MP4",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/DIR05C_Bengal_silver_disk_review_v2.mp4",
+      "bytes": 9960328,
+      "sha256": "aab22e840ffa6ab79d4537417391445eaf903ebdfe2790888ffa9f7f249f21cf",
+      "verification": "Match"
+    },
+    {
+      "label": "Prototype B v13",
+      "path": "production/generated/validation/prototypeB_director_v13_20261126/PrototypeB_director_sequence_v13_review.mp4",
+      "bytes": 8238203,
+      "sha256": "38aa0dc80c71b7551fbdfd71c71a5c6c85c38bb09150a0d458bee03acc511728",
+      "verification": "Baseline match"
+    },
+    {
+      "label": "DIR-03A",
+      "path": "production/generated/validation/pilot_dir03a_20261126/DIR03A_schematic_cutaway_v1.mp4",
+      "bytes": 646083,
+      "sha256": "34a7ea1b3686a71e040afaadf7cd381fe69cd75a9b07b16acfb2684c8989d4da",
+      "verification": "Baseline match"
+    },
+    {
+      "label": "DIR-04A",
+      "path": "production/generated/validation/pilot_dir04a_20261127/assembly_v2/DIR04A_multishot_schematic_v2.mp4",
+      "bytes": 1538443,
+      "sha256": "328196f8612478fb7f7521bf15ad4feda268fb0b29413f3a69fc6518b40e2d68",
+      "verification": "Baseline match"
+    },
+    {
+      "label": "DIR-05C v0 negative control",
+      "path": "production/generated/validation/pilot_dir05c_v0_animatic_20261127/v2/DIR05C_v0_animatic_24fps.mp4",
+      "bytes": 5660413,
+      "sha256": "f3b5d0de83491246ed77c39b644cda59c08df3166fabdf3298614368f6956b0d",
+      "verification": "Matches v0 report"
+    },
+    {
+      "label": "DIR-05C WAV v3",
+      "path": "production/generated/validation/pilot_dir05c_voice_exec_20261127/master_v3/DIR05C_en_narration_leveled_v3.wav",
+      "bytes": 8453070,
+      "sha256": "6c8d3c7f2551631f893b12a52624789bcd30dd0ccd4a7cfd3cce38e86543ee64",
+      "verification": "Baseline match"
+    },
+    {
+      "label": "Slice v1",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/DIR05C_Bengal_silver_disk_review_v1.mp4",
+      "bytes": 12850747,
+      "sha256": "492d3ba82488229baffce1fa8ff4ff78e3615b4dba1135727e33612e5dbcf5c3",
+      "verification": "Baseline match"
+    },
+    {
+      "label": "Flow 76096e25",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/flow_v2/Sepoy_receiving_pay_in_Bengal_76096e25.mp4",
+      "bytes": 2646313,
+      "sha256": "13b74cc26e9833c73ba2ea6fcd8f9d42805e559d6174372f7ebd824e9a25ee47",
+      "verification": "Source match"
+    },
+    {
+      "label": "Flow a6083156",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/flow_v1/Farmer_paying_clerk_with_coins_a6083156.mp4",
+      "bytes": 1750205,
+      "sha256": "a9de9ad66a48e320d3a4c15097e1405735e0db656c202f887db6b8b7e24e6763",
+      "verification": "Inventory"
+    },
+    {
+      "label": "Flow 73a71f0e",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/flow_v1/Sepoys_walking_along_riverbank_73a71f0e.mp4",
+      "bytes": 2040243,
+      "sha256": "357da7f028fb6d73938cab4f3a965dc44e66ea490e62c329c3629b94f3dd6c12",
+      "verification": "Inventory"
+    },
+    {
+      "label": "P4 mount",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/blender_p4/P4_hinged_mount_85f_24fps.mp4",
+      "bytes": 1100244,
+      "sha256": "dfd41ab3dd6cdc407334df9f9300f29d643885f418a3619c88d106f0d56ad463",
+      "verification": "Inventory"
+    },
+    {
+      "label": "P5 locator v4",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/locator_v4/diwani_locator_v4.mp4",
+      "bytes": 47176,
+      "sha256": "e3444ae4df32b660042614589f262cefa61cfb97be15e493a5d15858382a92a0",
+      "verification": "Inventory"
+    },
+    {
+      "label": "V2 mix WAV",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/Bengal_sound_mix_v2.wav",
+      "bytes": 4424044,
+      "sha256": "a1eed8fb8b260f7b5909112718e9365242b8df64b1d022538db273dfdb720f93",
+      "verification": "Inventory and direct hash"
+    },
+    {
+      "label": "V2 underscore",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/Bengal_underscore_v2.wav",
+      "bytes": 4424044,
+      "sha256": "ade62cc3bae8500c968c9118954d56b331e226d28742b03775ee3fad637170ae",
+      "verification": "Inventory"
+    },
+    {
+      "label": "V2 Foley",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/Bengal_foley_v2.wav",
+      "bytes": 4424044,
+      "sha256": "6550a33b8a0b22fd78ad140d0a120167c79c35e56f976129eb5ae8e7bab94df7",
+      "verification": "Inventory"
+    },
+    {
+      "label": "Slice narration master (raw)",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/voice/DIR05C_slice_en_narration_raw_v1.wav",
+      "bytes": 2208654,
+      "sha256": "009354a74d1a995b6eef03d145d9370605bc28507dad53c23fb3beb8a761e001",
+      "verification": "Inventory"
+    },
+    {
+      "label": "Slice narration master (leveled)",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/voice/DIR05C_slice_en_narration_leveled_v1.wav",
+      "bytes": 2208654,
+      "sha256": "0daff462655a9a6a56520cf5bb979b3b9635e9ee948b6d829f14b79cbb1e3880",
+      "verification": "Inventory"
+    },
+    {
+      "label": "TTS usage ledger",
+      "path": "production/generated/validation/pilot_dir05c_slice_20261129/voice/voice_usage_ledger.jsonl",
+      "bytes": 7694,
+      "sha256": "81a129ddf9ad6bdd74d77806485c4ec19343aa4c3e07fda228ea50209351b517",
+      "verification": "Inventory"
+    }
+  ],
+  "prior_qa_evidence": {
+    "directory": "production/generated/validation/pilot_dir05c_slice_independent_qa_20261129/",
+    "independent_audit_exit_code": 0,
+    "independent_audit_elapsed_s": 22.576,
+    "files": [
+      {
+        "name": "indep_slice_v2_qa.py",
+        "sha256": "f077d89f16ac65c0eb7bbf6dc55661568cbb46983a155dbf8d96360e6e367b34"
+      },
+      {
+        "name": "indep_slice_v2_qa.json",
+        "sha256": "37b8452191cee1a9d0db9a91d247149cca3211441398ec20bb8c7919dc30c62f"
+      },
+      {
+        "name": "indep_qa_audio_periodicity_v2_mp4.json",
+        "sha256": "2fdbca00d2ce9ded18d1560741220d2db91ade99f47fa6feb46f77e6cd97ecf5"
+      },
+      {
+        "name": "indep_qa_audio_periodicity_slice_v1.json",
+        "sha256": "4b5b4d7562ecb843d992575d5c957dd32f8b42d6c249a0403675ac50b2c05677"
+      },
+      {
+        "name": "phone_p4_f310_color_gray.png",
+        "sha256": "e2753926e15184684f272983c0c2377c6242b4b9423eeff4b1fec0d87fce8f95"
+      },
+      {
+        "name": "phone_p5_f395_color_gray.png",
+        "sha256": "0db6fa1645fa1c3c4ac5bbe4f3a39db55882e123bc09e5ec0b326ae77bd0fb81"
+      },
+      {
+        "name": "p6_tail_f490_552_strip.png",
+        "sha256": "087f5a6facd2a9462dea8d1d3fd6f1554360235248dd5f0b1ba0658f4e8d14f6"
+      }
+    ]
+  },
+  "tts_ledger": {
+    "cost_field": "actual_estimated_cost_usd",
+    "script_field": "spoken_text_verbatim",
+    "word_count_field": "word_count",
+    "distinct_scripts": 1,
+    "words_per_take": 62,
+    "model_id": "gemini-2.5-pro-preview-tts",
+    "finish_reason": "FinishReason.STOP",
+    "rows": [
+      {
+        "slot": 1,
+        "tag": "brisk155",
+        "bytes": 1039290,
+        "raw_sha256": "5931640f82826b545b7457945c7e8caf599a87c73dbe6c8b00a4f81de33ba69e",
+        "actual_estimated_cost_usd": 0.010966,
+        "actual_prompt_tokens": 146,
+        "actual_candidates_tokens": 541
+      },
+      {
+        "slot": 2,
+        "tag": "target155",
+        "bytes": 1106490,
+        "raw_sha256": "1c0af1ee2f0924960c2f07d12a642cb5bd862b3780515c79d929f58acc08ef79",
+        "actual_estimated_cost_usd": 0.011673,
+        "actual_prompt_tokens": 153,
+        "actual_candidates_tokens": 576
+      },
+      {
+        "slot": 3,
+        "tag": "clear152",
+        "bytes": 1054650,
+        "raw_sha256": "e8396cd06cefbabb24c277fb15fa589127fd33ce52b027e1b886874d963da61d",
+        "actual_estimated_cost_usd": 0.011124,
+        "actual_prompt_tokens": 144,
+        "actual_candidates_tokens": 549
+      }
+    ],
+    "actual_estimated_cost_usd_sum": 0.033763,
+    "reported_stage_cash_usd": 0.034,
+    "diagnostic_correction": "Wrong field names in the earlier audit left the cost and text null. Ledger verified directly without modifying the earlier outputs."
+  },
+  "targeted_security_check": {
+    "file": "DIR-05C-VOICE-INDEPENDENT-QA-2026-11-27.md",
+    "literal_hits": 1,
+    "key_like_matches": 0,
+    "result": "Single hit is QA prose documenting a zero-leak check."
+  },
+  "resources": {
+    "qa_incremental_cash_usd": 0,
+    "new_provider_generation_api_calls": 0,
+    "new_flow_calls": 0,
+    "new_tts_calls": 0,
+    "new_blender_renders": 0,
+    "production_media_or_qa_library_edits": 0,
+    "stage_flow_credits_cumulative": 49,
+    "stage_flow_credits_remaining": 1001,
+    "stage_tts_cash_usd_reported": 0.034,
+    "stage_revision_allowance": 1,
+    "stage_revisions_used": 1
+  },
+  "handoff": {
+    "task": "DIR-05C-SLICE",
+    "owner": "Independent QA Supervisor",
+    "status": "AUDIT COMPLETE — ADJUST; production clearance withheld",
+    "deliverables": [
+      "Timecoded independent report",
+      "Machine-readable evidence",
+      "STATE and HANDOFF checkpoints",
+      "Notion operational update"
+    ],
+    "recipients": [
+      "MAIN Director Architect — stage disposition and any new authority",
+      "Executive Producer — continuous 24 fps sound-on playback and editorial decision"
+    ],
+    "qa_head": "Standby for a genuine QA tooling defect or disputed/material QA escalation",
+    "blockers": [
+      "P5 L013 static hold",
+      "P6 table/clerk continuity",
+      "One allowed revision used",
+      "Creator playback and comprehension checks pending",
+      "Public-release rights and lock pending"
+    ],
+    "governance": "DIR-D019 governs stage-end routing and supersedes DIR-D013 serial routing. DIR-D020 still holds the earlier full-length production and QA stages."
+  }
+}

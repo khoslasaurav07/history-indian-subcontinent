@@ -1,5 +1,11 @@
 # Director handoff — latest checkpoint
 
+## DIR-05C-SLICE v2 · independent sound-on QA complete · 2026-11-29
+
+**ADJUST · Independent QA Supervisor.** At 0:13.79–0:17.08, P5’s 3.2917-second static geography stays fixed through three label fades and fails L013. The latest Film Director handoff confirms the P6 table/clerk crossing at 0:19.5–0:20.1 and keeps the farmer beat at its current pace. The independent inspection verified all 62 approved words. Creator sound-on playback is pending and viewer comprehension is unknown. [Timecoded QA report](pilots/DIR-05/DIR-05C-SLICE-INDEPENDENT-QA-v2-2026-11-29.md) · [Evidence JSON](pilots/DIR-05/DIR-05C-SLICE-INDEPENDENT-QA-v2-2026-11-29.json).
+
+**DIR-D019 stage end.** MAIN owns disposition and any new edit authority. Executive Producer receives the existing v2 MP4 for continuous 24 fps sound-on playback. The single bounded revision is used. Picture lock and publication are blocked. QA Head is on standby. QA added $0.00 and no new media. [Operational task](https://app.notion.com/p/424f022467708179adf6c68accdeb1a0) · [Stage approval](https://app.notion.com/p/426f022467708173812cd69b098dcf6c).
+
 ## DIR-05C-SLICE · creator-directed revision ready for independent QA · 2026-11-29
 
 The Film Director recommends ADJUST before picture lock. [Timecoded director review](pilots/DIR-05/DIR-05C-SLICE-V2-DIRECTOR-REVIEW-2026-11-29.md) flags narrow black matte bands in both payroll beats and small archival attribution. Independent sound-on review continues on the same cut.
