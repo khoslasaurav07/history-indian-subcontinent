@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE · internal motion cut ready for independent sound-on review · 2026-11-29
+
+Film Director assembled the 553-frame Bengal slice. Stage Approved. Source board present locally. Three Flow takes used 39 included credits and the recorded stage cash spend is $0.034. [Playable file location, cut decisions, source resolutions and review request](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v1.md). Independent QA Supervisor is the next owner. Sound-on verdict pending.
+
 ## Film Director — DIR-05C-SLICE Pre-Release Review & Production Plan Complete (`$0` Spend; Gated on Creator Approval) (2026-11-29)
 
 - **Scope & Live Gate Check (`DIR-D020`, `L013`, synced `main` @ `91e96c7`, `$0.00` spent):** Reviewed [DIR-05C-ROOT-CAUSE-AND-RECOVERY-2026-11-27.md](pilots/DIR-05/DIR-05C-ROOT-CAUSE-AND-RECOVERY-2026-11-27.md), Story Director 62-word draft ([DIR-05C-SILVER-DISK-EXAMPLE.md](pilots/DIR-05/DIR-05C-SILVER-DISK-EXAMPLE.md), `7dbc508`), Cinematographer camera handoff ([DIR-05C-SILVER-DISK-CAMERA-HANDOFF-v1.md](pilots/DIR-05/DIR-05C-SILVER-DISK-CAMERA-HANDOFF-v1.md), `ddfe8e6`), and `DIR-05C-REF-v1` recipes (`88de948`). Confirmed live Notion [DIR-05C-SLICE](https://app.notion.com/p/426f022467708173812cd69b098dcf6c) remains **`Needs Review`** (empty `Human Comments`, `0` returned discussions) → `0` renders, `0` API calls, `0` Flow generations, `0` edits to frozen `v0` (`f3b5d0de...`) or WAV `v3` (`6c8d3c7f...`). Full plan: [DIR-05C-SLICE-DIRECTOR-REVIEW-AND-PLAN-v1.md](pilots/DIR-05/DIR-05C-SLICE-DIRECTOR-REVIEW-AND-PLAN-v1.md).

@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## DIR-05C-SLICE · internal motion cut ready for independent sound-on review · 2026-11-29
+
+Film Director assembled the 553-frame Bengal slice. Stage Approved. Source board present locally. Three Flow takes used 39 included credits and the recorded stage cash spend is $0.034. [Playable file location, cut decisions, source resolutions and review request](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v1.md). Independent QA Supervisor is the next owner. Sound-on verdict pending.
+
 ## Film Director — DIR-05C-SLICE Pre-Release Review & Production Plan Complete (`$0` Spend; Awaiting Approval) (2026-11-29)
 
 - **Review & Readiness (`DIR-D020`, `L013`, synced `main` @ `91e96c7`, `$0.00` spent):** Accepted Story Director 62-word draft (`7dbc508`, `C09–C13`/`C15`) verbatim (`~25.5–27s` cut @ `150–160 WPM`) paired with Cinematographer handoff (`ddfe8e6`) and `DIR-05C-REF-v1` recipes → [DIR-05C-SLICE-DIRECTOR-REVIEW-AND-PLAN-v1.md](pilots/DIR-05/DIR-05C-SLICE-DIRECTOR-REVIEW-AND-PLAN-v1.md). Key production locks: unified Flow clip split for P1/P6 palm continuity, `1.2–1.5s` L-cut entry for P5 locator readability, P4 (`EIC-A07` hinged mount) & P5 (`EIC-A04` `clean-map.md` locator + 3D turning leaf) in `$0` local Blender `5.2`, connected 62w Gemini Pro TTS read (`<= $2`, `>= 125 WPM`) before picture lock, and CC0 underscore + 6 Foley cues (`<= $25` total cap). Preserved frozen `v0` (`f3b5d0de...`), WAV `v3` (`6c8d3c7f...`), and `DIR-05C-SLICE` (`Needs Review`, empty `Human Comments`) untouched.
