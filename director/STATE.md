@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE · repairs closed by creator · 2026-11-29
+
+The Executive Producer ended Bengal repairs at v4. Retain the export as internal evidence. The closing face crop is the major defect, the first footstep was reported early, and the creator accepts the coin slide. Full playback clearance remains open. MAIN closed the edit loop. [Four-cut RCA and next-sequence recommendation](pilots/DIR-05/DIR-05C-SLICE-FOUR-CUT-RCA.md).
+
 ## DIR-05C-SLICE v4 · review-efficiency pilot · 2026-11-29
 
 FFmpeg checked the existing v4 CFR export in 0.31 s. Film Director opened one changed-shot sheet with nine tiles and reviewed it in 5.415 s. Independent QA verified the export and could access no continuous synchronized audiovisual input. **Sound-on and phone playback remain blocked.** MAIN owns stage disposition and needs a sound-capable independent reviewer. The v3 archive has ten QA contact sheets. Neither version exposes comparable review-time or token records. [Pilot measurements and handoff](pilots/DIR-05/DIR-05C-SLICE-REVIEW-EFFICIENCY-v4.md).

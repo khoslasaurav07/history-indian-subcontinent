@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## DIR-05C-SLICE · repairs closed by creator · 2026-11-29
+
+The Executive Producer ended Bengal repairs at v4. Retain the export as internal evidence. The closing face crop is the major defect, the first footstep was reported early, and the creator accepts the coin slide. Full playback clearance remains open. MAIN closed the edit loop. [Four-cut RCA and next-sequence recommendation](pilots/DIR-05/DIR-05C-SLICE-FOUR-CUT-RCA.md).
+
 ## DIR-05C-SLICE v4 · review-efficiency pilot · 2026-11-29
 
 **Owner · MAIN.** The pilot reused the delivered CFR export. The FFmpeg preflight and one-sheet Film Director review are complete. **Next recipient · sound-capable Independent QA Supervisor.** One continuous normal-speed sound-on pass and one-pass phone reading are pending because the current QA session cannot perceive synchronized playback. Return a scoped verdict and playback telemetry to MAIN. [Exact candidate, contact sheet and measurements](pilots/DIR-05/DIR-05C-SLICE-REVIEW-EFFICIENCY-v4.md).
