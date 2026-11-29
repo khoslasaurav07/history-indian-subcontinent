@@ -1,0 +1,191 @@
+{
+  "task_id": "DIR-05C-SLICE",
+  "version": 3,
+  "reviewed_on": "2026-11-29",
+  "role": "Independent QA Supervisor",
+  "verdict": "ADJUST",
+  "verdict_scope": "Visible 21.125 s clerk continuity",
+  "full_av_clearance": "BLOCKED",
+  "main_sha": "1d988a6a40c4ac75816608d0c613047a3652d8ff",
+  "video": {
+    "sha256": "26cbac605fd82cb70b19704eb0f61e7cd21d1ba1cf23acf2c69edcbaa9407df9",
+    "bytes": 9342230,
+    "frames": 553,
+    "fps": 24,
+    "duration_s": 23.041666666666668,
+    "width": 1280,
+    "height": 720,
+    "codec": "H.264",
+    "audio_codec": "AAC LC",
+    "audio_rate_hz": 48000,
+    "audio_channels": 2,
+    "decode_errors": 0
+  },
+  "audio": {
+    "integrated_lufs": -15.9,
+    "lra_lu": 1.7,
+    "true_peak_dbtp": -4.1,
+    "silence_events_at_minus40_dbfs_min_025s": 0,
+    "narration_sha256": "0daff462655a9a6a56520cf5bb979b3b9635e9ee948b6d829f14b79cbb1e3880",
+    "spoken_wpm_prior_measurement": 172.6
+  },
+  "coverage": {
+    "visual_samples_4fps": 93,
+    "departure_samples_12fps": 66,
+    "localized_frame_sequence_count": 30,
+    "localized_frame_intervals_inclusive": [
+      [
+        468,
+        483
+      ],
+      [
+        503,
+        509
+      ],
+      [
+        530,
+        536
+      ]
+    ],
+    "phone_proxy_stills": 8,
+    "normal_speed_synchronized_av_playback": false,
+    "auditory_perception": false,
+    "actual_phone_playback": false,
+    "creator_playback": null,
+    "viewer_comprehension": null
+  },
+  "cuts_s": [
+    3.25,
+    7.291666666666667,
+    10.25,
+    13.791666666666666,
+    17.541666666666668,
+    21.125,
+    22.208333333333332
+  ],
+  "findings": {
+    "clerk_jump_s": 21.125,
+    "equipment_cut_s": 22.208333333333332,
+    "footstep_lead_s": 0.535,
+    "cue_audibility": null
+  },
+  "metrics": {
+    "frame_counts": [
+      553,
+      553
+    ],
+    "map_roi": [
+      100,
+      26,
+      305,
+      156
+    ],
+    "map_89_pairs_mae": {
+      "min": 0.00037655887871095907,
+      "max": 0.0011236434536291064,
+      "median": 0.0008543575028510465,
+      "zero_count": 0
+    },
+    "v2_map_78_pairs_roi_mae_median": 0,
+    "v2_v3_preserved_f78_to330_mean_luma_abs_difference_levels": 0.3056193730786122,
+    "v2_v3_preserved_f78_to330_max_frame_mean_absolute_luma_difference_levels": 0.4820833333333333,
+    "black_threshold_24_min_payroll_row_means_outer_3_rows": {
+      "top": 99.36875,
+      "bottom": 89.1875
+    },
+    "frame_cut_mae_levels": {
+      "78": 52.49671875,
+      "331": 131.1888888888889,
+      "421": 121.26866319444444,
+      "507": 62.78590277777778,
+      "533": 42.672864583333336
+    },
+    "pcm_samples_decoded": 1106944,
+    "pcm_samples_premix": 1106000,
+    "clip_samples": 0,
+    "decoded_vs_premix_gain_adjusted_correlation": 0.9999599943824252,
+    "premix_vs_narration_plus_foley_and_bed": {
+      "gain": 0.9999704249190047,
+      "rms_residual_dbfs": -99.1
+    },
+    "cues": [
+      {
+        "time_s": 18.55,
+        "foley_rms_dbfs": -38.79,
+        "mix_rms_dbfs": -14.88,
+        "voice_rms_dbfs": -12.92,
+        "foley_peak_t_s": 18.552688
+      },
+      {
+        "time_s": 19.36,
+        "foley_rms_dbfs": -53.29,
+        "mix_rms_dbfs": -31.78,
+        "voice_rms_dbfs": -34.3,
+        "foley_peak_t_s": 19.437979
+      },
+      {
+        "time_s": 20.59,
+        "foley_rms_dbfs": -35.86,
+        "mix_rms_dbfs": -16.91,
+        "voice_rms_dbfs": -15.07,
+        "foley_peak_t_s": 20.606396
+      },
+      {
+        "time_s": 20.95,
+        "foley_rms_dbfs": -36.59,
+        "mix_rms_dbfs": -20.46,
+        "voice_rms_dbfs": -18.75,
+        "foley_peak_t_s": 20.960375
+      },
+      {
+        "time_s": 21.33,
+        "foley_rms_dbfs": -37.52,
+        "mix_rms_dbfs": -26.85,
+        "voice_rms_dbfs": -25.72,
+        "foley_peak_t_s": 21.342271
+      },
+      {
+        "time_s": 21.76,
+        "foley_rms_dbfs": -38.57,
+        "mix_rms_dbfs": -28.35,
+        "voice_rms_dbfs": -27.78,
+        "foley_peak_t_s": 21.771333
+      },
+      {
+        "time_s": 22.19,
+        "foley_rms_dbfs": -39.34,
+        "mix_rms_dbfs": -34.87,
+        "voice_rms_dbfs": -240,
+        "foley_peak_t_s": 22.201708
+      },
+      {
+        "time_s": 22.57,
+        "foley_rms_dbfs": -40.56,
+        "mix_rms_dbfs": -39.26,
+        "voice_rms_dbfs": -240,
+        "foley_peak_t_s": 22.576958
+      },
+      {
+        "time_s": 22.91,
+        "foley_rms_dbfs": -42.32,
+        "mix_rms_dbfs": -43.85,
+        "voice_rms_dbfs": -240,
+        "foley_peak_t_s": 22.91775
+      }
+    ]
+  },
+  "notion": {
+    "operational_task": "424f022467708179adf6c68accdeb1a0",
+    "release": "427f0224677081c98ed6ee210b3bbce0",
+    "release_status": "Approved",
+    "human_comments": "",
+    "discussions_returned": 0,
+    "discussion_completeness": null
+  },
+  "added_cash_usd": 0,
+  "added_provider_calls": 0,
+  "added_provider_credits": 0,
+  "new_production_renders": 0,
+  "recorded_stage_flow_credits": 49,
+  "recorded_stage_narration_cash_usd": 0.034
+}
