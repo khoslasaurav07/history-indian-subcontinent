@@ -4,6 +4,8 @@
 
 The Film Director recommends ADJUST before picture lock. [Timecoded director review](pilots/DIR-05/DIR-05C-SLICE-V2-DIRECTOR-REVIEW-2026-11-29.md) flags narrow black matte bands in both payroll beats and small archival attribution. Independent sound-on review continues on the same cut.
 
+Creator follow-up keeps the farmer beat. The Film Director confirmed the table/clerk crossing artifact at 0:19.5–0:20.1 and specified a cut around the invalid frames in the same review. V2 remains with Independent QA.
+
 V2 makes the sepoy and clerk legible in one shot, follows the paid sepoy back into the file and reduces the locator to steady river/coast geography and three sequential labels. [Playback and review handoff](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v2.md). 49 cumulative Flow credits, $0.034 stage cash. The bounded revision is used. Independent sound-on verdict pending.
 
 ## DIR-05C-SLICE · internal motion cut ready for independent sound-on review · 2026-11-29
