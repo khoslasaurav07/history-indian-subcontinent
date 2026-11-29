@@ -1,0 +1,15 @@
+# Bengal silver disk · stage disposition for v2
+
+**DIR-05C-SLICE · 29 November 2026.** Independent QA completed its sound-on review and returned **ADJUST**. MAIN owns stage disposition. The approved stage used its one revision. Recommend releasing one local v3 pass with a **$0 incremental cash and zero provider-credit cap**, followed by an independent full sound-on check. [Stage approval](https://app.notion.com/p/426f022467708173812cd69b098dcf6c) · [Independent QA](DIR-05C-SLICE-INDEPENDENT-QA-v2-2026-11-29.md) · [Director review and creator correction](DIR-05C-SLICE-V2-DIRECTOR-REVIEW-2026-11-29.md).
+
+V2 is the 23.04-second workstation playback candidate at `D:\history-indian-subcontinent\production\generated\validation\pilot_dir05c_slice_20261129\DIR05C_Bengal_silver_disk_review_v2.mp4`. Its SHA-256 matches the QA report. QA confirmed the 62 approved words, including “Bengal” and “Mughal,” and an audible underscore and Foley bed. Creator sound-on playback and one-pass comprehension remain open. Stage usage is 49 included Flow credits and $0.034 in recorded narration cash.
+
+| Fix if released | Method and check |
+| --- | --- |
+| P5 · 0:13.79–0:17.08, QA-SLICE-01 and QA-SLICE-06 | Reuse the simplified EIC-A04 locator in Blender. Use an orthographic camera push centered on the river and delta across the full shot. Begin the move at entry and keep the geography registered with the sequential labels. Move Bengal clear of the river. Keep the two date lines distinct and stable in screen space. Validate actual geography motion and read the completed map once through at 360 px with sound. |
+| P6 · 0:19.5–0:20.1 crossing, QA-SLICE-02 tail continuity | Cut from the paid sepoy pocketing the coin before 0:19.25 to a visibly different gate-side framing of the same file after 0:20.25. Use original take 76096e25. Tighten or end the later view around the equipment discontinuity at 0:21.4–0:22.4. If the tight framing breaks recognition, test an alternate framing of clean existing march footage. Confirm that the viewer can follow the same sepoy from pay to departure and that neither the crossing nor the equipment change is visible. Retime footsteps and the payment cue to picture. |
+| P1/P6 full bleed and P4 attribution | Remove the embedded black bars in both payroll excerpts. Keep the farmer beat at the creator-approved pace. If the painting tag fails one normal-speed phone pass, enlarge it while retaining the attribution to the later painting. |
+
+Use the approved narration, source assets and scope of the internal slice. This pass uses Blender and the existing footage. The Flow reference workflow is available for later, separately authorized development if the existing shots cannot support continuity. Any remaining defect after this pass returns to MAIN with timecodes. Picture lock and publication are outside this decision.
+
+**Next owner · MAIN, then Executive Producer through the Human Review Queue.** After release, Film Director produces the versioned v3 candidate and routes it to Independent QA Supervisor. This stage-end package makes no media changes and records no new spend.
