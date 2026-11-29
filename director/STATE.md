@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## MAIN handoff · Bengal Blender benchmark pending discussion · 2026-11-29
+
+Creator closed Bengal repairs at v4. The incoming MAIN Director and coworker will discuss the [three-round Film Director and independent QA proposal](pilots/DIR-05/DIR-05C-BLENDER-LOOP-PROPOSAL.md). Status is planning only. The benchmark has no production release.
+
 ## DIR-05C-SLICE · repairs closed by creator · 2026-11-29
 
 The Executive Producer ended Bengal repairs at v4. Retain the export as internal evidence. The closing face crop is the major defect, the first footstep was reported early, and the creator accepts the coin slide. Full playback clearance remains open. MAIN closed the edit loop. [Four-cut RCA and next-sequence recommendation](pilots/DIR-05/DIR-05C-SLICE-FOUR-CUT-RCA.md).
