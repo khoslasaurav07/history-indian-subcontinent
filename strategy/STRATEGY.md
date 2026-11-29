@@ -231,6 +231,12 @@ Allowed early automation:
 
 Build infrastructure only when a stable workflow has created a measurable bottleneck.
 
+### Google Flow — creator runs generation, Codex prepares and reviews
+
+When a shot is cleared to use Google Flow, Codex gives the creator a paste-ready prompt for that shot or authorized batch, with exact reference files, model/mode and settings, the applicable credit and attempt limits, and the full local save path for each take. The creator selects the references, checks the displayed cost, runs Flow, and saves the original MP4. Codex picks up the local file for review and editorial work. This is the default Flow handoff and keeps routine browser operation out of the Codex session.
+
+Keep original downloads and any requested snapshots in separate folders under `production/generated/flow/<work-item>/<shot-id>/`. Codex should request frames only when they help answer a specific review question and use the original clip for required full-motion and sound review. Log creator time, agent effort, takes, credits and rework to evaluate the workflow. See the [Flow handoff and PowerShell guide](../docs/GOOGLE-FLOW-HANDOFF.md) for the prompt format, file paths and extraction command.
+
 ## 9. Visual system
 
 ### Reuse-first production — Prototype B and future work

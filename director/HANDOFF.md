@@ -1,5 +1,7 @@
 # Director handoff — latest checkpoint
 
+**Flow workflow · 2026-11-29:** Use the [creator handoff guide](../docs/GOOGLE-FLOW-HANDOFF.md) when the next authorized shot calls for Flow. Codex prepares the prompt and named save path, the creator runs Flow, and Codex resumes from the original local MP4. Extract review frames when useful.
+
 ## DIR-05C-SLICE v2 · independent sound-on QA complete · 2026-11-29
 
 **ADJUST · Independent QA Supervisor.** At 0:13.79–0:17.08, P5’s 3.2917-second static geography stays fixed through three label fades and fails L013. The latest Film Director handoff confirms the P6 table/clerk crossing at 0:19.5–0:20.1 and keeps the farmer beat at its current pace. The independent inspection verified all 62 approved words. Creator sound-on playback is pending and viewer comprehension is unknown. [Timecoded QA report](pilots/DIR-05/DIR-05C-SLICE-INDEPENDENT-QA-v2-2026-11-29.md) · [Evidence JSON](pilots/DIR-05/DIR-05C-SLICE-INDEPENDENT-QA-v2-2026-11-29.json).

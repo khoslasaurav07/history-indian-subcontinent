@@ -12,6 +12,8 @@ Current approved project-wide refinement, explicitly directed by the creator. Su
 4. Strengthen full-clip temporal/historical QA, AI provenance (model/tool, inputs, prompts where available, rights), output labeling, and measurement of rejected generations, human supervision and per-accepted-second cost.
 5. Retain reuse-first assets, RTX 5060 8 GB workstation, existing budget/cadence, sensitive/editorial/purchase/publication gates, risk-based batched review, all previous outputs and approved historical claims. No new scene construction is authorized merely by changing the strategy.
 
+**2026-11-29 operational refinement:** The creator runs Google Flow from paste-ready Codex prompts and saves the original clips for Codex review. The [handoff guide](../docs/GOOGLE-FLOW-HANDOFF.md) defines the local folders and optional frame extraction.
+
 ## v2.4 — 2026-11-07
 
 Current approved strategy. Implements the creator's approved project-wide change.

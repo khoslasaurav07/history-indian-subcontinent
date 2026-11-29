@@ -149,3 +149,13 @@ Use this file for consequential decisions that future revisions or AI reviewers 
 **Prototype implication:** S02 can be implemented as generated video, 2.5D animation, a Blender + generated composite, or another winning method after selecting the target. S04 can retain existing genuine 3D explanatory movement, potentially composited into AI-generated backgrounds. Neither shot locks the channel-wide medium. The existing S02-VT-01 decision, source IDs and approvals remain valid and are not automatically approved by this strategy change.
 
 **Revisit when:** Comparable shot tests establish whether AI-native motion, mixed compositing or Blender-built footage meets visual/historical quality at a better *measured total cost per accepted second*. Do not require new strategy permission for ordinary shot-method choice.
+
+---
+
+## 2026-11-29 — Creator-operated Google Flow generation
+
+**Status:** Creator-directed operational refinement under v2.5.
+
+**Decision:** Codex prepares paste-ready Google Flow prompts with reference files, settings, limits and exact save paths. The creator runs generation and hands back the original downloaded clips. Codex reviews the local media, requesting sampled frames only as needed for diagnosis. Use the [Flow handoff guide](../docs/GOOGLE-FLOW-HANDOFF.md).
+
+**Rationale:** Reduce Codex browser observations and repeated status checks while keeping Flow in the shot production workflow. Track creator time and agent effort alongside credits, attempts and rework to measure the tradeoff. Existing shot approvals, budgets, provenance, full-clip inspection and independent QA apply.
