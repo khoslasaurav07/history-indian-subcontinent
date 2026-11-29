@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## DIR-05C-SLICE v3 · creator listening feedback for MAIN
+
+The Executive Producer heard the footsteps enter early at 20.590 s and found both coin clinks unnatural. Opening payroll needs a low-pitched coin slide across the tabletop. Remove the payment clink at 18.550 s when the coin passes between hands. Director recommends spotting the first footstep to visible foot contact. MAIN receives these listening findings for edit disposition alongside the clerk jump at 21.125 s. Gear continuity, narration pace and one-pass phone reading remain open. V3 remains the internal playback copy.
+
 ## DIR-05C-SLICE v3 · MAIN stage disposition · 2026-11-29
 
 MAIN retained v3 for internal review after Independent QA issued **ADJUST** on the clerk continuity at 21.125 s. **Next recipient · Executive Producer.** Play the existing 23-second cut once on a phone at normal speed with sound. Check the departure, gear, payment clink, footsteps, narration pace, and whether both dates and the painting credit can be read. MAIN will consider further edit authority after playback. The one repair is spent. Picture lock and publication remain on hold. [Playback file location](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v3.md).
