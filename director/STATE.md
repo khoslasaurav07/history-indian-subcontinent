@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE v4 · review-efficiency pilot · 2026-11-29
+
+FFmpeg checked the existing v4 CFR export in 0.31 s. Film Director opened one changed-shot sheet with nine tiles and reviewed it in 5.415 s. Independent QA verified the export and could access no continuous synchronized audiovisual input. **Sound-on and phone playback remain blocked.** MAIN owns stage disposition and needs a sound-capable independent reviewer. The v3 archive has ten QA contact sheets. Neither version exposes comparable review-time or token records. [Pilot measurements and handoff](pilots/DIR-05/DIR-05C-SLICE-REVIEW-EFFICIENCY-v4.md).
+
 ## DIR-05C-SLICE v4 · independent findings returned to MAIN
 
 Film Director delivered the 553-frame v4 CFR export. Independent QA verified the new cut, phone-width stills and Foley cue windows, and issued **STOP on full sound-on clearance** because synchronized listening was unavailable. MAIN receives the stage package. Next review requires sound-capable playback and a one-pass phone reading. One v4 pass used, $0 and zero provider credits. [Exact export, timecodes and verdict](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v4.md).

@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## DIR-05C-SLICE v4 · review-efficiency pilot · 2026-11-29
+
+**Owner · MAIN.** The pilot reused the delivered CFR export. The FFmpeg preflight and one-sheet Film Director review are complete. **Next recipient · sound-capable Independent QA Supervisor.** One continuous normal-speed sound-on pass and one-pass phone reading are pending because the current QA session cannot perceive synchronized playback. Return a scoped verdict and playback telemetry to MAIN. [Exact candidate, contact sheet and measurements](pilots/DIR-05/DIR-05C-SLICE-REVIEW-EFFICIENCY-v4.md).
+
 ## DIR-05C-SLICE v4 · independent findings returned to MAIN
 
 Film Director delivered the 553-frame v4 CFR export. Independent QA verified the new cut, phone-width stills and Foley cue windows, and issued **STOP on full sound-on clearance** because synchronized listening was unavailable. MAIN receives the stage package. Next review requires sound-capable playback and a one-pass phone reading. One v4 pass used, $0 and zero provider credits. [Exact export, timecodes and verdict](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v4.md).
