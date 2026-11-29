@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## MAIN review · Indus and Bengal production methods · 2026-11-29
+
+MAIN completed the [failure and production-method review](pilots/DIR-05/MAIN-PRODUCTION-METHOD-REVIEW-2026-11-29.md). DIR-05C-BLENDER-LOOP remains planning only. Recommend one editable pay-to-departure test and one optional static splat comparison, portable shot packages, and measured cloud rendering only when justified. Executive Producer receives the [first-film runtime proposal](https://app.notion.com/p/427f022467708194bb9df794b5330e81). Benchmark release, cleared foreground assets and sound-capable independent review remain open.
+
 ## MAIN handoff · Bengal Blender benchmark pending discussion · 2026-11-29
 
 Creator closed Bengal repairs at v4. The incoming MAIN Director and coworker will discuss the [three-round Film Director and independent QA proposal](pilots/DIR-05/DIR-05C-BLENDER-LOOP-PROPOSAL.md). Status is planning only. The benchmark has no production release.
