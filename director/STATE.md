@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE · creator-directed revision ready for independent QA · 2026-11-29
+
+V2 makes the sepoy and clerk legible in one shot, follows the paid sepoy back into the file and reduces the locator to steady river/coast geography and three sequential labels. [Playback and review handoff](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v2.md). 49 cumulative Flow credits, $0.034 stage cash. The bounded revision is used. Independent sound-on verdict pending.
+
 ## DIR-05C-SLICE · internal motion cut ready for independent sound-on review · 2026-11-29
 
 Film Director assembled the 553-frame Bengal slice. Stage Approved. Source board present locally. Three Flow takes used 39 included credits and the recorded stage cash spend is $0.034. [Playable file location, cut decisions, source resolutions and review request](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v1.md). Independent QA Supervisor is the next owner. Sound-on verdict pending.
