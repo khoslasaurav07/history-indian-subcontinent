@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE v4 · independent findings returned to MAIN
+
+Film Director delivered the 553-frame v4 CFR export. Independent QA verified the new cut, phone-width stills and Foley cue windows, and issued **STOP on full sound-on clearance** because synchronized listening was unavailable. MAIN receives the stage package. Next review requires sound-capable playback and a one-pass phone reading. One v4 pass used, $0 and zero provider credits. [Exact export, timecodes and verdict](pilots/DIR-05/DIR-05C-SLICE-REVIEW-HANDOFF-v4.md).
+
 ## DIR-05C-SLICE · MAIN recommends one local v4 · 2026-11-29
 
 MAIN recommends one local v4 using approved material at zero additional cash and provider credits. Use a low tabletop coin slide in the opening, remove the handoff clink at 18.550 s, match the first footsteps to visible foot contact, and recut the clerk jump at 21.125 s. The creator could not read the painting credit on playback. The device is unknown. Hold a legible, screen-fixed caption identifying the later painting by Benjamin West, c. 1818. The Executive Producer can release this pass or end edits with v3 as the internal copy. Film Director awaits that decision, then routes any v4 to Independent QA. Picture lock and publication remain held. [Executive Producer decision · Needs Review](https://app.notion.com/p/427f022467708172998dc3dee728837c).
