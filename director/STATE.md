@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## DIR-05C-SLICE · MAIN recommends one local v4 · 2026-11-29
+
+MAIN recommends one local v4 using approved material at zero additional cash and provider credits. Use a low tabletop coin slide in the opening, remove the handoff clink at 18.550 s, match the first footsteps to visible foot contact, and recut the clerk jump at 21.125 s. The creator could not read the painting credit on playback. The device is unknown. Hold a legible, screen-fixed caption identifying the later painting by Benjamin West, c. 1818. The Executive Producer can release this pass or end edits with v3 as the internal copy. Film Director awaits that decision, then routes any v4 to Independent QA. Picture lock and publication remain held. [Executive Producer decision · Needs Review](https://app.notion.com/p/427f022467708172998dc3dee728837c).
+
 ## DIR-05C-SLICE v3 · creator listening feedback for MAIN
 
 The Executive Producer heard the footsteps enter early at 20.590 s and found both coin clinks unnatural. Opening payroll needs a low-pitched coin slide across the tabletop. Remove the payment clink at 18.550 s when the coin passes between hands. Director recommends spotting the first footstep to visible foot contact. MAIN receives these listening findings for edit disposition alongside the clerk jump at 21.125 s. Gear continuity, narration pace and one-pass phone reading remain open. V3 remains the internal playback copy.
