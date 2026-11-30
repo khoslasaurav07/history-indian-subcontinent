@@ -2,6 +2,8 @@
 
 ## Bengal · whole-cut visual FAIL, production held · 2026-11-29
 
+MAIN completed the blind Gemini 8 fps review under standing video QA authorization and inspected Blender Studio's Rain v4 rig. Gemini independently localized the table problem, missed broader acting and setting issues, and did not change the creative rejection or Film Director hold. [Results and feasibility judgment](pilots/DIR-05/DIR-05C-BENGAL-PERFORMANCE-REVIEW-2026-11-29.md#gemini-8-fps-review-and-ready-made-rig-comparison).
+
 The Executive Producer rejected River V2 at 2/10 overall and 0/10 for detail. MAIN recorded the failed payment, character acting and riverbank detail, commissioned one read-only research agent, and updated the Film Director and independent QA guidance. The previous clearance covered two march repairs. The Film Director is on hold pending creator direction. This cut stays out of the phone-review queue. Live Notion sync is unavailable. [Disposition, evidence and research](pilots/DIR-05/DIR-05C-BENGAL-PERFORMANCE-REVIEW-2026-11-29.md).
 
 ## Bengal · river march and canopy corrected · 2026-11-29
