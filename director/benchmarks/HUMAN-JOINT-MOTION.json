@@ -1,0 +1,95 @@
+{
+  "title": "Visible human joint motion in animation QA",
+  "version": 1,
+  "scope": "Major visible movement chains in staged human actions. The joint groups are a screening index; detailed joint anatomy is in the linked sources.",
+  "source_edition": {
+    "title": "OpenStax, Anatomy and Physiology 2e, §§9.5–9.6",
+    "revision": "8e5dcaad8026bb179d4e1c82a7a11475580d5cef",
+    "url": "https://github.com/openstax/osbooks-anatomy-physiology/tree/8e5dcaad8026bb179d4e1c82a7a11475580d5cef",
+    "license": "CC BY 4.0 in the archived collection",
+    "offline": "../../research/sources/human-joint-motion-v1/joint-movements.html",
+    "coordinate_conventions": "https://doi.org/10.1016/j.jbiomech.2004.05.042"
+  },
+  "joint_groups": [
+    [
+      "head_neck",
+      "Flexion, extension, lateral flexion and rotation across the cervical spine",
+      "Check that gaze and head turns respect the body orientation."
+    ],
+    [
+      "spine_pelvis",
+      "Spinal bending and rotation distributed across segments; pelvis tilts and turns relative to the legs",
+      "Watch the weight shift during reach and walking."
+    ],
+    [
+      "shoulder_girdle",
+      "Scapular elevation, depression, protraction, retraction and rotation",
+      "Observe the collar and sleeve as the arm reaches."
+    ],
+    [
+      "shoulder",
+      "Flexion/extension, abduction/adduction and internal/external rotation",
+      "Trace upper-arm direction and elbow orientation before attributing an odd palm to the wrist."
+    ],
+    [
+      "elbow",
+      "Flexion and extension",
+      "Track the elbow, wrist and shoulder through the whole reach and return."
+    ],
+    [
+      "radioulnar_joints",
+      "Forearm pronation and supination at proximal and distal radioulnar joints",
+      "Track thumb side and palm normal. Turning the palm upward should have corresponding forearm rotation."
+    ],
+    [
+      "wrist",
+      "Flexion/extension and radial/ulnar deviation",
+      "Compare back of hand to forearm from two views. Check cuff opening and knuckle line for a sharp fold or flip."
+    ],
+    [
+      "fingers",
+      "MCP flexion/extension and spread; PIP/DIP predominantly flexion/extension",
+      "Inspect each visible finger pad through touch, pressure, release and rest; watch for all digits frozen in one curl."
+    ],
+    [
+      "thumb",
+      "Opposition/reposition and other movements at the base; MCP/IP flexion/extension",
+      "Check pad orientation for the chosen grip and clearance from palm, desk and coin."
+    ],
+    [
+      "hip",
+      "Flexion/extension, abduction/adduction and internal/external rotation",
+      "Follow hip and pelvis over the supporting foot."
+    ],
+    [
+      "knee",
+      "Predominantly flexion/extension with some rotation when flexed",
+      "Check knee tracking during planted stance and direction changes."
+    ],
+    [
+      "ankle_hindfoot",
+      "Talocrural dorsiflexion/plantarflexion; inversion/eversion primarily below the ankle",
+      "Check heel strike, roll and clearance relative to the ground."
+    ],
+    [
+      "forefoot_toes",
+      "Toe flexion/extension, including extension at toe-off",
+      "Inspect ground contact through push-off and swing."
+    ]
+  ],
+  "review_method": [
+    "Watch the complete action at native timing when available; record actual coverage. Scan every visible actor, both hands, including idle extras.",
+    "Use every native frame of a suspect interval and its lead-in and release. Compare final camera with a side or oblique view of the same evaluated pose when diagnosing foreshortening or clipping.",
+    "For rig measurements calibrate each side against its rest pose and local axes. Separate forearm axial twist, wrist bend and deviation. Record the camera-visible skin, cloth and prop contact. A single unsigned angle does not describe palm orientation.",
+    "Use filmed, rights-cleared task-matched movement for timing and typical resting poses. A joint can stay within anatomical range and still look implausible. Anatomical ranges vary across people, tasks and combined poses; numeric thresholds need calibration.",
+    "Record asset version/hash, shot, frame range, actor, side, action phase, audience-visible symptom, source of finding, alternative explanation, evidence and disposition. Mark obscured hands unobservable. A recurring impossible-looking pose in a focal action or conspicuous extras blocks creative clearance."
+  ],
+  "regression_case": {
+    "id": "BENGAL-PAYROLL-WRIST-01",
+    "candidate": "Bengal_Production_V3_720p24.mp4",
+    "sha256": "64ad055a2dbcecf05f556602a74725baa3ed617594d201c9f8a0c6c91bd48851",
+    "source": "Creator flagged foreground and background hands; Independent QA subsequently confirmed across 164 payroll frames.",
+    "samples": "One-based native frames. Receiver f422–449 and f475–501; nearest and far-right extra rests in both payroll appearances. Also inspect opening f1 clerk sleeve continuity.",
+    "pass_evidence": "Receiver turns palm with a legible elbow-to-knuckle chain, accepts then retracts without folding against cuff. Each visible extra rests or moves plausibly for posture. Clerk's hand reads as connected to the arm. Verify in delivery camera through the action and record residual occlusions."
+  }
+}
