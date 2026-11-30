@@ -1,0 +1,679 @@
+{
+  "$schema": "HUMAN-MOVEMENTS-v1.schema.json",
+  "version": 1,
+  "path_base": "Paths are relative to this manifest. BVHs and the audition are workstation assets. Use inventory.json for each BVH checksum, duration, conversion and setup rows.",
+  "resources": {
+    "inventory": "inventory.json",
+    "audition": "Audition-human-motion.html",
+    "paired_glb": "human/Paired-handoff-24fps.glb",
+    "credits": "human/SOURCE-LICENSE.md",
+    "finger_limit": "human/CGSPEED-READMEFIRST.txt",
+    "anatomy": "../../../director/benchmarks/HUMAN-JOINT-MOTION.json",
+    "illustrations": "../../../research/sources/human-joint-motion-v1/joint-movements.html",
+    "known_failures": "../../../director/LESSONS-LEARNED.md",
+    "payment_study": "../../../research/room-desk-view-synthesis-20261130-v1/human-eye-study-v1/HUMAN-EYE-STUDY.md",
+    "hand_tracking": "../../../research/room-desk-view-synthesis-20261130-v1/human-eye-study-v1/HAND-TRACKING-AND-COIN-REFERENCE-v2.md"
+  },
+  "takes": {
+    "09_12": "human/09_12__navigate-walk-forward-backward-sideways__120fps.bvh",
+    "104_36": "human/104_36__slowwalk8__120fps.bvh",
+    "114_09": "human/114_09__walking-up-and-down-stairs__120fps.bvh",
+    "115_06": "human/115_06_lift_box_bent_knees.bvh",
+    "13_01": "human/13_01__sit-on-high-stool-stand-up__120fps.bvh",
+    "13_10": "human/13_10__jump-up-to-grab-reach-for-tiptoe__120fps.bvh",
+    "143_10": "human/143_10_walk_pick_up_toolbox.bvh",
+    "14_31": "human/14_31__sit-on-stepstool-stand-up__120fps.bvh",
+    "19_12": "human/19_12__friends-meet-hang-out-a-sits-b-joins-a-2-subjects-subject-b__120fps.bvh",
+    "22_01": "human/22_01__b-sits-a-pulls-up-b-2-subjects-subject-a__120fps.bvh",
+    "22_13": "human/22_13_A_passes_soda.bvh",
+    "23_13": "human/23_13_B_receives_soda.bvh",
+    "36_28": "human/36_28__walk-on-uneven-terrain__120fps.bvh",
+    "69_69": "human/69_69_pick_up_carry_back.bvh",
+    "76_08": "human/76_08__careful-stepping-over-things__120fps.bvh",
+    "82_08": "human/82_08__stand-still-casual-walk-forward__120fps.bvh"
+  },
+  "public_sources": {
+    "chair_rise": {
+      "title": "Schenkman et al. — phased chair rise in nine adults",
+      "url": "https://academic.oup.com/ptj/article-abstract/70/10/638/2728597"
+    },
+    "bed_transitions": {
+      "title": "Dawar and Kehtarnavaz — human sit/stand/lie transitions recorded separately with depth and waist IMU",
+      "url": "https://personal.utdallas.edu/~kehtar/UTD-Dataset-ContinuousTransitionMovements.htm"
+    },
+    "sit_lie": {
+      "title": "Ishihama and Kizu — observed forearm support in sitting to side-lying",
+      "url": "https://www.jstage.jst.go.jp/article/jkpt/15/0/15_3/_article/-char/en"
+    },
+    "bed_rise": {
+      "title": "Alexander et al. — variation in trunk elevation and hip pivot when rising to the bed edge",
+      "url": "https://deepblue.lib.umich.edu/bitstream/2027.42/111246/1/j.1532-5415.1995.tb05804.x.pdf"
+    },
+    "coin_pickup": {
+      "title": "Odhner et al. — four human coin-pickup photographs in the top row of Figure 2",
+      "url": "https://www.eng.yale.edu/grablab/pubs/Odhner_TASE2013.pdf#page=2"
+    },
+    "precision_lift": {
+      "title": "WAY-EEG-GAL — real thumb/index grasp, measured force, object position and lift-off",
+      "url": "https://doi.org/10.6084/m9.figshare.c.988376"
+    },
+    "handover": {
+      "title": "Mason and MacKenzie — coordinated load transfer between people",
+      "url": "https://www.sfu.ca/hmsl/Publications/Page1/Mason_EBR_2003.pdf"
+    }
+  },
+  "movements": [
+    {
+      "id": "M01",
+      "label": "Stand at rest",
+      "start": "Standing on both feet after settling",
+      "end": "Still standing, or clearly ready to move",
+      "variants": [
+        "Attentive",
+        "Waiting",
+        "Carrying weight on one side"
+      ],
+      "beats": [
+        "Establish stance and weight-bearing side.",
+        "Allow small breathing and balance adjustments during the wait.",
+        "Orient to the task before releasing a foot or arm."
+      ],
+      "support": "Soles stay in place while knees and pelvis accommodate balance.",
+      "acting": "Let attention lead the next purposeful move. Choose how still this person would be; a symmetrical idle loop can distract.",
+      "retarget": {
+        "preserve": "Foot separation, asymmetric stance and the observed length of the quiet beat.",
+        "author": "Eye target, breath strength, cloth weight and spacing from furniture. For the Bengal cast, relaxed unused palms face their own hips."
+      },
+      "review": {
+        "positive": "A person could step from this stance; spare fingers look relaxed.",
+        "failure": "Feet skate during stillness; shoulders tick on an obvious loop; idle palms splay away from the hips.",
+        "views_geometry": "Delivery wide plus front/side of hands; inspect sole positions in floor coordinates and palm orientation in body coordinates.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "82_08"
+        ],
+        "public_refs": [],
+        "coverage": "local_take",
+        "limits": "Use the quiet opening segment. Clip continues into walking. No recorded pressure, eye or fine finger data."
+      },
+      "next": [
+        "M02",
+        "M04",
+        "M05",
+        "M11"
+      ]
+    },
+    {
+      "id": "M02",
+      "label": "Walk on level ground",
+      "start": "Standing ready to step or already walking",
+      "end": "Continuing gait or settled arrival",
+      "variants": [
+        "Casual forward",
+        "Slow advance",
+        "Backward or sideways travel"
+      ],
+      "beats": [
+        "Shift onto one foot and release the other.",
+        "Contact with the advancing foot accepts weight while the trailing foot leaves.",
+        "Alternate stance and swing as the pelvis travels.",
+        "At a stop shorten or redirect the final steps and settle over the base."
+      ],
+      "support": "Track each supporting heel/forefoot and floor contact independently. Backward/sideways walking can use a different first contact.",
+      "acting": "Set pace for destination, visibility and intent; head, shoulders and arm swing respond to direction and load.",
+      "retarget": {
+        "preserve": "Step timing, stance changes, cadence and characteristic asymmetry of the chosen direction.",
+        "author": "Travel scale, footwear, ground height, destination and final steps near the chair."
+      },
+      "review": {
+        "positive": "At native speed every step advances the body; stopping at a chair looks deliberate.",
+        "failure": "Foot slides under load, floats on touchdown or loops through a direction change with no placement.",
+        "views_geometry": "Wide at native speed with both feet in frame, side for clearance and top view/world sole tracks for sliding.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "82_08",
+          "104_36",
+          "09_12"
+        ],
+        "public_refs": [],
+        "coverage": "local_take",
+        "limits": "Take names designate broad actions. Select a directed segment, preserve its clock and inspect it in the actual cast."
+      },
+      "next": [
+        "M01",
+        "M03",
+        "M04",
+        "M05",
+        "M14"
+      ]
+    },
+    {
+      "id": "M03",
+      "label": "Negotiate steps, uneven ground or an obstacle",
+      "start": "Standing or walking at a change in surface",
+      "end": "Stable on the new tread or beyond the obstacle",
+      "variants": [
+        "Ascend",
+        "Descend",
+        "Step over",
+        "Uneven ground"
+      ],
+      "beats": [
+        "Read the next foothold and place the lead foot.",
+        "Shift support onto the landing while the rear leg clears the obstacle.",
+        "Advance the pelvis, then place the following foot to continue or settle."
+      ],
+      "support": "Separate each tread or ground patch; toe clearance matters on swing, sole contact on landing.",
+      "acting": "A careful walker may look down and reduce speed before the difficult step.",
+      "retarget": {
+        "preserve": "Observed side, ascent/descent timing, knee lift, weight shift and balance response.",
+        "author": "Actual tread rise/run, obstacle width, garments, carried load and handrail interaction if used."
+      },
+      "review": {
+        "positive": "Supporting foot fits its surface and the trailing toe clears the edge.",
+        "failure": "Toe passes through a riser; ankle floats over depression; pelvis rises before any new support.",
+        "views_geometry": "Profile wide plus oblique on tread edge; test shoe meshes against shot geometry during each transition.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "114_09",
+          "36_28",
+          "76_08"
+        ],
+        "public_refs": [],
+        "coverage": "local_take",
+        "limits": "Source environments and cast shoe geometry are absent from the skeleton."
+      },
+      "next": [
+        "M02",
+        "M01"
+      ]
+    },
+    {
+      "id": "M04",
+      "label": "Turn or change heading",
+      "start": "Standing or moving with a known heading",
+      "end": "Facing a new heading, balanced or continuing to walk",
+      "variants": [
+        "Step turn",
+        "Planned pivot",
+        "Direction change before sitting"
+      ],
+      "beats": [
+        "Orient attention toward the destination.",
+        "Unload and reposition a foot or initiate a deliberate planted-foot pivot.",
+        "Turn trunk and pelvis into the new base, then finish the other foot."
+      ],
+      "support": "A contact patch can pivot at heel or forefoot; its center should support rotation. Choose a step if the required twist is awkward.",
+      "acting": "Head can lead a search; a person watching a carried object may follow with the eyes instead.",
+      "retarget": {
+        "preserve": "Timing of comparable changes in travel and relationship of pelvis to steps.",
+        "author": "Actual turning radius, glance, obstacles, furniture and the loaded foot in this shot."
+      },
+      "review": {
+        "positive": "Turn reads through the feet and torso before the next action begins.",
+        "failure": "Root swivels while both soles are glued flat, or shoes slide sideways with no weight transfer.",
+        "views_geometry": "Delivery wide and overhead; compare root heading, pelvis and each contact patch in world coordinates.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "09_12",
+          "143_10"
+        ],
+        "public_refs": [],
+        "coverage": "adjacent_only",
+        "limits": "Navigation and toolbox approach provide candidate changes of direction. A dedicated standing pivot and its exact segment have not been verified."
+      },
+      "next": [
+        "M01",
+        "M02",
+        "M05"
+      ]
+    },
+    {
+      "id": "M05",
+      "label": "Sit down from standing",
+      "start": "Standing with a seat aligned behind or beside the pelvis",
+      "end": "Seated, weight settled on the seat",
+      "variants": [
+        "High stool",
+        "Low stepstool",
+        "Arms free or using a verified support"
+      ],
+      "beats": [
+        "Approach and line up the feet with the seat.",
+        "Send hips back and bend hips/knees, keeping balance through the feet.",
+        "Control descent until the pelvis meets the seat.",
+        "Transfer support to the seat, then settle torso, feet and hands."
+      ],
+      "support": "The feet support descent until the seat accepts load. An armrest or hand brace only helps if the hand meets it.",
+      "acting": "A confident sitter may feel for the seat, glance, or sit without looking. Choose one action that fits the actor.",
+      "retarget": {
+        "preserve": "The chosen descent’s timing, trunk/leg sequencing and settling.",
+        "author": "Seat height/depth, foot placement, cloth-seat clearance, contact and any hand support."
+      },
+      "review": {
+        "positive": "Weight visibly changes at seat contact; the lower stool demands a visibly different descent.",
+        "failure": "Pelvis stops above seat or travels through it; torso pops upright before weight settles; hands push air.",
+        "views_geometry": "Native-speed whole body plus side view through the seat plane; inspect pelvis/seat, soles and any brace.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "13_01",
+          "14_31"
+        ],
+        "public_refs": [
+          "bed_transitions"
+        ],
+        "coverage": "local_take",
+        "limits": "Browser root-height signal identifies a first descent roughly 3–5 s (high stool) or 1–3 s (low stool). These are search windows, not measured seat-contact frames."
+      },
+      "next": [
+        "M06",
+        "M07",
+        "M11"
+      ]
+    },
+    {
+      "id": "M06",
+      "label": "Stand up from sitting",
+      "start": "Seated with pelvis supported; feet within reach of floor",
+      "end": "Standing with the seat unloaded",
+      "variants": [
+        "High seat or low seat",
+        "Hands free",
+        "Hand-assisted rise"
+      ],
+      "beats": [
+        "Place feet, lean or shift trunk to prepare.",
+        "Load the feet and any actual hand brace before seat-off.",
+        "Extend through hips and knees as the body rises.",
+        "Stabilize upright before a separate step, or continue directly into a planned walking step."
+      ],
+      "support": "Trace seat unloading, sole contact and any arm assistance. A high stool may require a different route to the floor.",
+      "acting": "Character motivation sets whether the rise is brisk or measured; angular targets come from the selected performance.",
+      "retarget": {
+        "preserve": "Forward-moving preparation, seat-off timing and stabilization from the actual rising segment.",
+        "author": "Seat/floor fit, support hand, shoe traction, cast proportions and travel into walk."
+      },
+      "review": {
+        "positive": "The body rises once its weight can shift to the feet or another support.",
+        "failure": "Standing starts as a vertical elevator ride; toes float; torso jumps upright in one frame.",
+        "views_geometry": "Side view at seat-off plus delivery wide showing feet and head; observe pelvis rise relative to the seat.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "13_01",
+          "14_31"
+        ],
+        "public_refs": [
+          "chair_rise"
+        ],
+        "coverage": "local_take",
+        "limits": "Both files include a separately performed rise. Browser root height rises near 7–9 s or 18–19 s on high stool, 7–8 s or 15–16 s on low stool. Evaluate the selected rise rather than reversing descent."
+      },
+      "next": [
+        "M01",
+        "M02",
+        "M04"
+      ]
+    },
+    {
+      "id": "M07",
+      "label": "Lie down from a seated bed edge",
+      "start": "Seated sideways on a bed/platform edge, legs initially hanging",
+      "end": "Lying side-on, or rolled onto the back with head and legs supported",
+      "variants": [
+        "Forearm-supported side lowering",
+        "Side-lying finish",
+        "Continue roll to supine"
+      ],
+      "beats": [
+        "Place the nearer hand or forearm against the bed where it can bear load.",
+        "Shift the pelvis and lower the trunk laterally as the legs come onto the bed.",
+        "Settle hip, shoulder and head in sequence appropriate to the surface.",
+        "If ending supine, roll the supported torso and pelvis and settle the limbs."
+      ],
+      "support": "Support moves from sitting bones and feet through hand/forearm and lateral hip to a broader trunk/leg area. Couple rising legs and lowering trunk to the selected performance.",
+      "acting": "Choose bed side, available arm, fatigue and intention. Head/pillow contact should read gently in an ordinary bedtime scene.",
+      "retarget": {
+        "preserve": "When a cleared matching take exists, retain the lead side, overlap of leg swing and trunk lowering, and pauses.",
+        "author": "Bed height, edge, hand placement, mattress compression, pillow/head and lower-limb clearance."
+      },
+      "review": {
+        "positive": "Descent remains supported before broad contact; legs end on the bed and the head settles.",
+        "failure": "Torso rotates as a rigid board; shoulder or head drops through the mattress; bedsheet hides missing support.",
+        "views_geometry": "Side/foot-end oblique with edge, elbow and both legs visible; verify sequential skin/clothing-support distances and pillow clearance.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [],
+        "public_refs": [
+          "sit_lie",
+          "bed_transitions"
+        ],
+        "coverage": "no_local_take",
+        "limits": "No local lying-down take among the 16 files. An observed supported strategy and a separately labelled dataset inform this blocking example. Source frames, timing, reuse rights and cast execution remain unreviewed."
+      },
+      "next": [
+        "M09"
+      ]
+    },
+    {
+      "id": "M08",
+      "label": "Lie down starting from standing",
+      "start": "Standing beside a bed, clear of its edge",
+      "end": "Lying supported on the bed",
+      "variants": [
+        "Standing to bed by sitting first",
+        "Side-lying or supine finish"
+      ],
+      "beats": [
+        "Approach and turn into an achievable seat position.",
+        "Sit until the bed supports the pelvis.",
+        "Continue with the chosen seated-to-lying action.",
+        "Settle legs, head and clothing after the transfer."
+      ],
+      "support": "The authored route passes through supported sitting. Record any alternative direct route independently before use.",
+      "acting": "A tired person may flow through the brief seat beat; staging must still show how the support transfers.",
+      "retarget": {
+        "preserve": "Use the matched seated descent segment for its own phase. Obtain a performance for the bed phase or mark it authored.",
+        "author": "Join approach, bed-height seat contact and lowering with consistent working side, velocity and foot location."
+      },
+      "review": {
+        "positive": "The audience can follow the same body continuously from standing onto the bed.",
+        "failure": "A crossfade or root jump swaps feet, omits seat support or drops the torso.",
+        "views_geometry": "Use the complete native-speed shot; inspect invariant bed edge, planted sole, hip and forearm through the join.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "13_01",
+          "14_31"
+        ],
+        "public_refs": [
+          "bed_transitions",
+          "sit_lie"
+        ],
+        "coverage": "adjacent_only",
+        "limits": "Local stools cover the sit component. There is no single local stand-to-lie take. External authors label stand-to-lie and falls separately; do not substitute a fall."
+      },
+      "next": [
+        "M09"
+      ]
+    },
+    {
+      "id": "M09",
+      "label": "Rise from lying to seated bed edge",
+      "start": "Lying supine or on one side on a bed, destination edge specified",
+      "end": "Sitting on the edge, trunk balanced and legs down",
+      "variants": [
+        "Roll and push from side",
+        "Pivot through a hip",
+        "Different uses of arms or legs"
+      ],
+      "beats": [
+        "Orient and roll toward the chosen edge if starting supine.",
+        "Move legs toward or off the edge as hip pivots.",
+        "Push on hand/forearm while trunk rises and legs lower as appropriate.",
+        "Arrive over seated support, steady and place the feet if the bed height permits."
+      ],
+      "support": "Look for a plausible hip and upper-limb support path, then seated balance. The feet may meet the floor late or hang on a high surface.",
+      "acting": "Choose a demonstrated strategy for this performer; age, chosen speed, surface and intent can alter the sequence.",
+      "retarget": {
+        "preserve": "Use the coordination and support strategy of a real rising take when one is available.",
+        "author": "Actual mattress, leg exit path, clothing and continuity into seated pose or the next stand."
+      },
+      "review": {
+        "positive": "Trunk elevation has a visible base; head and gaze settle at the end.",
+        "failure": "Torso levitates with legs fixed; planted elbow slides; reversed descent gives a weightless get-up.",
+        "views_geometry": "Foot-end oblique or side-wide to expose hip, elbow and legs; track mattress and floor contacts.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [],
+        "public_refs": [
+          "bed_rise",
+          "bed_transitions"
+        ],
+        "coverage": "no_local_take",
+        "limits": "The bed-rise study observed different strategies in two groups. A local captured rising performance is missing. Reversed lowering has no accepted status."
+      },
+      "next": [
+        "M06",
+        "M10"
+      ]
+    },
+    {
+      "id": "M10",
+      "label": "Stand after rising from bed",
+      "start": "Lying with a reachable bed edge",
+      "end": "Upright beside the bed, ready to walk",
+      "variants": [
+        "Supported rise via sitting",
+        "Pause at edge",
+        "Continuous rise"
+      ],
+      "beats": [
+        "Rise to seated edge with the chosen bed-rise strategy.",
+        "Place feet and move body mass toward the support base.",
+        "Leave the edge, extend and settle or take a motivated step."
+      ],
+      "support": "Record the bed-to-foot support transition as a distinct event even in a continuous take.",
+      "acting": "Choose deliberate pacing after waking or a purposeful faster rise. Avoid identical pauses for every actor.",
+      "retarget": {
+        "preserve": "Only the seated-to-stand component can draw on the existing stool rise.",
+        "author": "The unrecorded bed rise, foot-plant continuity through the join, actual bed height and styling."
+      },
+      "review": {
+        "positive": "At seat-off the feet can accept weight without relocating in midair.",
+        "failure": "Playback lifts the flat torso straight to vertical; feet cut to standing positions between phases.",
+        "views_geometry": "Wide including head, bed edge and soles; profile through the seated junction and stand.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "13_01",
+          "14_31"
+        ],
+        "public_refs": [
+          "bed_rise",
+          "bed_transitions",
+          "chair_rise"
+        ],
+        "coverage": "adjacent_only",
+        "limits": "No local one-take lie-to-stand or bed-rise clip. A composed route is explicitly authored."
+      },
+      "next": [
+        "M01",
+        "M02"
+      ]
+    },
+    {
+      "id": "M11",
+      "label": "Reach toward a target",
+      "start": "Supported standing or sitting with target identified",
+      "end": "Working hand within a task-appropriate grasp or touch distance",
+      "variants": [
+        "Tabletop reach",
+        "High reach",
+        "One hand acting while the other braces"
+      ],
+      "beats": [
+        "Orient toward the target and locate it.",
+        "Shift or step where the task requires extra reach.",
+        "Move the upper arm, elbow and hand along a coherent path; shape the hand to suit the object.",
+        "Decelerate into contact or a deliberate hover."
+      ],
+      "support": "Feet or seat support the body; an optional brace must meet a surface before taking weight.",
+      "acting": "Direct eyes/head to the business of the shot; use shoulder-girdle motion for reach without wrenching the wrist.",
+      "retarget": {
+        "preserve": "Source approach timing, elbow lead, trunk response and relative timing of the partner when applicable.",
+        "author": "Shot scale, target location, cast shoulder and palm axes, eye target and finger preshape."
+      },
+      "review": {
+        "positive": "Viewer can anticipate the intended target before contact.",
+        "failure": "Arm hits full extension and jumps, sliding soles compensate, hand opens after it has already passed the object.",
+        "views_geometry": "Whole-body three-quarter and shoulder-to-hand profile; measure target-relative approach, planted supports and reach clamp.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "13_10",
+          "143_10",
+          "22_13"
+        ],
+        "public_refs": [],
+        "coverage": "adjacent_only",
+        "limits": "Overhead reach/jump, toolbox approach and drink offer are task-specific. None documents a calm right-handed tabletop coin reach on this cast."
+      },
+      "next": [
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "id": "M12",
+      "label": "Transfer an object between two people",
+      "start": "Giver controls the object or directs its supported slide; receiver ready",
+      "end": "Receiver controls the object, giver released and recovering",
+      "variants": [
+        "Direct hand-to-hand",
+        "Table-supported slide followed by pickup",
+        "Bengal right-to-right"
+      ],
+      "beats": [
+        "Giver presents or slides the object and receiver orients to it.",
+        "Receiver approaches the accessible gripping region.",
+        "For direct transfer maintain control during the overlap; for a slide leave the disk supported on the desk between actors.",
+        "Receiver secures the object, giver withdraws, both settle."
+      ],
+      "support": "Record who or what supports the object at each instant. Direct transfers can share load; desk-mediated ones may have a hands-free interval.",
+      "acting": "Use the receiver’s response to the offered position; let both actors have distinct actions and eyelines. For Bengal both working hands are anatomical right and inactive left palms face their own hips at rest.",
+      "retarget": {
+        "preserve": "The synchronized pair’s relative arm, pelvis, approach and recovery timing in common space.",
+        "author": "Adapt the source giver’s left reach to the requested right, reblock stance, fit individual pads and author the object, gaze and materials."
+      },
+      "review": {
+        "positive": "Delivery view identifies giver, receiver, object and final owner; both unused hands read as relaxed.",
+        "failure": "Ownership jumps, giver reaches left in a right-hand brief, idle palms expose outward, or the disk floats between supports.",
+        "views_geometry": "Native-speed wide for the exchange; oblique for both working palms; inspect support, contact and relative transform before and after release.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "22_13",
+          "23_13"
+        ],
+        "public_refs": [
+          "handover"
+        ],
+        "coverage": "adjacent_only",
+        "limits": "These are the two parts of the SAME timed drink pass. Nearest wrist pair is giver-left/receiver-right. No drink model, fine anatomical fingers or verified right/right coin transfer is supplied."
+      },
+      "next": [
+        "M01",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "id": "M13",
+      "label": "Pinch and lift a small flat object",
+      "start": "Coin or thin object at rest on a named support",
+      "end": "Object retained between actual pads after leaving support",
+      "variants": [
+        "On-surface pivot into pinch",
+        "Pinch at a projecting supported edge",
+        "Place back under control"
+      ],
+      "beats": [
+        "Reach and preshape, leaving free fingers clear.",
+        "At a flat surface establish a driver and pivot; at a lip align pads with exposed opposed faces.",
+        "Close thumb and opposing finger on the actual object while support remains.",
+        "Lift with the established grip and settle with the object visibly retained."
+      ],
+      "support": "Track underside-to-support, opposing pad surfaces, nail clearance and pad-to-object slip across lift-off. A surface gap or finger crossing cannot carry a prop.",
+      "acting": "Act for a small object; a precise gesture can stay compact, with quiet spare digits and directed gaze.",
+      "retarget": {
+        "preserve": "Local capture can inform gross approach only. For fine action refer to the published human coin photographs or a cleared task-matched take.",
+        "author": "Exact pad orientation, finger flexion, source of tilt, board geometry and ownership. For Bengal the working hand is right."
+      },
+      "review": {
+        "positive": "The disk is identifiable before, through and after lift; acquisition visibly precedes unsupported travel.",
+        "failure": "Coin rises while pads remain clear; arm and wrist line is straight but palm rolls implausibly; nails or digits penetrate wood.",
+        "views_geometry": "Delivery size at native timing, unobstructed side/oblique; test actual pad surfaces on opposite faces, overlap, board support and relative motion throughout lift.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [],
+        "public_refs": [
+          "coin_pickup",
+          "precision_lift"
+        ],
+        "coverage": "no_local_take",
+        "limits": "No measured local finger or coin-pickup capture. Published photographs use a real tabletop pivot; the board-edge variant is authored. Cumulative L016 negative at V3 f46–48 remains useful."
+      },
+      "next": [
+        "M12",
+        "M14",
+        "M01"
+      ]
+    },
+    {
+      "id": "M14",
+      "label": "Lift, carry and set down a load",
+      "start": "Load supported at an accessible point; actor approaches or stands ready",
+      "end": "Load retained at destination, or resting on a new support before release",
+      "variants": [
+        "Bent-knee box lift",
+        "One-handed handle carry",
+        "Carry back",
+        "Controlled placement"
+      ],
+      "beats": [
+        "Approach the load and organize the feet and reachable handles.",
+        "Reach and establish a grasp while the support carries the load.",
+        "Take its weight and rise as appropriate, keeping the grip coupled.",
+        "Walk or turn with the load and maintain balance.",
+        "For set-down, meet the supporting surface before opening the hands and withdrawing."
+      ],
+      "support": "Record both feet, the hand/load relationship, initial surface and eventual destination. Choose one or two hands for the actual prop.",
+      "acting": "Show the chosen load through the actor’s pacing, sway and braking. Weight and contents need a story or source basis.",
+      "retarget": {
+        "preserve": "Placement of steps, coordination of knees/hips with reach and the recorded carry timing.",
+        "author": "Attach exact handle/pads, fit load size and plausible weight response, classify any authored set-down and garment clearance."
+      },
+      "review": {
+        "positive": "Load moves as if coupled to the grip, and the body accommodates carrying it.",
+        "failure": "Rigid load floats beside hand; pelvis rises first while the load clips through the floor; release precedes support.",
+        "views_geometry": "Wide and profile for stance; close view of handle and any set-down; inspect relative transforms and floor/object clearances.",
+        "status": "candidate_review_open"
+      },
+      "source": {
+        "takes": [
+          "115_06",
+          "69_69",
+          "143_10"
+        ],
+        "public_refs": [],
+        "coverage": "local_take",
+        "limits": "Takes are labelled box lift, pick-up/carry back and walk/pick up toolbox. No mass, grip-force signal or verified final placement phase is supplied."
+      },
+      "next": [
+        "M02",
+        "M04",
+        "M01"
+      ]
+    }
+  ]
+}

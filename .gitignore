@@ -7,3 +7,13 @@ production/generated/
 # Python caches
 __pycache__/
 *.py[cod]
+
+# Keep the canonical human movement guides under version control.
+!production/generated/
+production/generated/*
+!production/generated/movement_library_v1/
+production/generated/movement_library_v1/*
+!production/generated/movement_library_v1/README.md
+!production/generated/movement_library_v1/HUMAN-MOVEMENTS-v1.json
+!production/generated/movement_library_v1/HUMAN-MOVEMENTS-v1.schema.json
+!production/generated/movement_library_v1/HUMAN-MOVEMENT-FIELD-GUIDE-v1.md

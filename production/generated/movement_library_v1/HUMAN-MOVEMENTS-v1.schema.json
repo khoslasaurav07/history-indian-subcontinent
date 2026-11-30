@@ -1,0 +1,237 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Human movement library v1",
+  "type": "object",
+  "required": [
+    "$schema",
+    "version",
+    "path_base",
+    "resources",
+    "takes",
+    "public_sources",
+    "movements"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "HUMAN-MOVEMENTS-v1.schema.json"
+    },
+    "version": {
+      "const": 1
+    },
+    "path_base": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resources": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "takes": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[0-9]+_[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^human/.+\\.bvh$"
+      }
+    },
+    "public_sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "title",
+          "url"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "movements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "start",
+          "end",
+          "variants",
+          "beats",
+          "support",
+          "acting",
+          "retarget",
+          "review",
+          "source",
+          "next"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^M[0-9]{2,}$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "string",
+            "minLength": 1
+          },
+          "end": {
+            "type": "string",
+            "minLength": 1
+          },
+          "variants": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "beats": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "support": {
+            "type": "string",
+            "minLength": 1
+          },
+          "acting": {
+            "type": "string",
+            "minLength": 1
+          },
+          "retarget": {
+            "type": "object",
+            "required": [
+              "preserve",
+              "author"
+            ],
+            "properties": {
+              "preserve": {
+                "type": "string",
+                "minLength": 1
+              },
+              "author": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "review": {
+            "type": "object",
+            "required": [
+              "positive",
+              "failure",
+              "views_geometry",
+              "status"
+            ],
+            "properties": {
+              "positive": {
+                "type": "string",
+                "minLength": 1
+              },
+              "failure": {
+                "type": "string",
+                "minLength": 1
+              },
+              "views_geometry": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "enum": [
+                  "candidate_review_open"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "source": {
+            "type": "object",
+            "allOf": [
+              {
+                "if": { "properties": { "coverage": { "const": "no_local_take" } } },
+                "then": { "properties": { "takes": { "maxItems": 0 } } },
+                "else": { "properties": { "takes": { "minItems": 1 } } }
+              }
+            ],
+            "required": [
+              "takes",
+              "public_refs",
+              "coverage",
+              "limits"
+            ],
+            "properties": {
+              "takes": {
+                "type": "array",
+                "minItems": 0,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[0-9]+_[0-9]+$"
+                },
+                "uniqueItems": true
+              },
+              "public_refs": {
+                "type": "array",
+                "minItems": 0,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "coverage": {
+                "enum": [
+                  "local_take",
+                  "adjacent_only",
+                  "no_local_take"
+                ]
+              },
+              "limits": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "next": {
+            "type": "array",
+            "minItems": 0,
+            "items": {
+              "type": "string",
+              "pattern": "^M[0-9]{2,}$"
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false
+}
