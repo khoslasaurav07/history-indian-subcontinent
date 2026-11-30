@@ -1,9 +1,9 @@
 # History of Indian Subcontinent — Project Strategy
 
-**Current approved version:** 2.5
+**Current approved version:** 2.6
 
 **Prepared:** 31 October 2026  
-**Updated / approved strategic change:** 7 November 2026
+**Updated / approved strategic change:** 29 November 2026
 
 **Status:** Lean, creator-first production plan. Public launch order remains intentionally unlocked after completed Milestone 0 audience research, pending production validation and final development review. No concept-level cancellation threshold is locked without creator approval.
 
@@ -23,7 +23,7 @@ The governing strategy is:
 6. Automate only repeated, measured bottlenecks.
 7. Treat audience positioning, packaging, and distribution as part of production from the start.
 8. Do not force public upload order to follow historical chronology.
-9. Produce documentaries as **shot-driven mixed media**: AI-composed stills and videos, Blender-composed visuals, 2.5D layers and composites may each be primary or supporting, whichever gives the strongest historically defensible result per unit of time and cost.
+9. Use Gaussian-splat backgrounds for staged documentary scenes. Build a reusable library of foreground movement and intercut written-credit archival images, footage, maps and explanatory visuals where they serve the story.
 
 ## 2. Channel scope and format
 
@@ -249,11 +249,17 @@ Maintain a versioned asset ledger alongside prototype/episode work, with at leas
 
 Judge reuse by total acquisition, validation, cleanup, adaptation, rendering, and review cost. Measure actual human hours, agent/tool cost, rework, and cash spending; expected savings are a hypothesis, not a guaranteed percentage. Existing cash caps remain unchanged.
 
-### Shot-driven AI + Blender mixed-media production — approved v2.5
+### Staged scenes and the movement library — approved v2.6
 
-**Project-wide policy:** The finished documentary may combine AI-composed images, AI-generated motion/video, Blender-composed 3D scenes, 2.5D imagery with depth/parallax, motion graphics, maps, licensed archival/museum materials and editorial compositing. Each method is a **first-class production option**, not merely a fallback or an effect layer. AI-generated clips can constitute the main moving picture for a shot when they meet the same quality, rights, historical and budget bar as Blender shots. Blender can similarly lead entire shots, especially for spatially exact explanatory movement, data, maps, infrastructure, camera-consistent geometry and compositing passes. A **hybrid shot** can use an AI-generated environment as a background plate, Blender geometry/characters/lighting/objects as controlled foreground or explanatory layers, and compositing/FFmpeg/editorial tools for integration. The mix can change by episode and by shot; **do not impose a channel-wide AI-vs-Blender quota**.
+Use a Gaussian-splat background for every staged reconstruction across the channel. Plan approximately 10–60 seconds in a setting according to what the narration explains or what changes on screen. Keep people, animals, vehicles and moving props separately controllable. Prioritize a reusable library of historically suitable movement. Track setup and reuse time to learn which actions take longest.
 
-**Choose the method shot by shot, after choosing the visual target.** Consider:
+For a 15-minute planning example, three background appearances per minute gives 45 appearances. Treat this as a high-side scenario. Revisit the same set when the story returns there. Use real historical stills and film with verified reuse rights and written credit. Maps, documents and explanatory sequences keep their own evidence-led treatment. [Production research and worked examples](../docs/SPLAT-SETS-AND-MOVEMENT-LIBRARY.md)
+
+### Mixed-media tools within the scene policy
+
+The editor can combine splat reconstructions, AI-generated motion, Blender animation, layered imagery, graphics, maps, licensed archival material and original narration. In a staged scene, the splat provides the setting and the production team chooses the foreground and compositing method for the action. For maps, data and spatial explanations, Blender or motion graphics can carry the whole shot. Cleared historic images and footage can appear directly in the edit.
+
+**Choose the treatment after selecting the visual target.** For staged scenes the background follows v2.6. The options below apply to layers, source inserts and explanatory footage. Consider:
 - **AI image-to-video / text-to-video:** Atmosphere, human-scale environments, broad motion or illustrative action that would be disproportionately expensive to model. Generate cheap keyframes first; use motion generation only after framing is selected. Inspect temporal artifacts, morphing, imagined details and camera consistency; regenerate, edit, or replace on failure.
 - **2.5D / layered stills:** Controlled parallax, projections, restrained push/truck, historic photographs/paintings and economical establishing shots. Beware cutout halos, flat-card artifacts, depth drift and disocclusion.
 - **Blender / procedural 3D:** Reveals of real spatial relations, mechanism-like explanatory cutaways, changing viewpoints, maps, geology, accurately constrained objects and reusable geometry. The viewer must gain understanding from actual 3D, not just pay the cost of it.
@@ -299,7 +305,7 @@ AI must not invent plate geometry, historical borders, map labels, or dates.
 
 ### Class B — historical environments
 
-Select AI-generated video, 2.5D, Blender-built environments, cleared source imagery or composites **after** choosing the target; no technique has a forced default for every historical environment. Within the chosen composition:
+For staged historical environments, identify the splat set and its supported camera positions after choosing the target. Within the chosen composition:
 
 - verify asset availability before assuming suitable South Asian packs exist;
 - adapt validated reusable assets into modular low-detail reconstruction; custom-build only missing or unsuitable elements;
@@ -309,7 +315,7 @@ Select AI-generated video, 2.5D, Blender-built environments, cleared source imag
 - matte/illustrative backgrounds where useful;
 - selective hero assets rather than complete photoreal cities.
 
-If suitable packs do not exist, explore licensed imagery, illustrated reconstruction, matte painting and layered projection before custom geometry. Street and establishing shots do not inherently require a complete Blender city.
+When a suitable set is unavailable, evaluate licensed multiview imagery or a source-grounded generated splat. Use only the historically supported views. A directly presented archival image can carry a passage when the source itself best explains the claim.
 
 ### Class C — humans and action
 

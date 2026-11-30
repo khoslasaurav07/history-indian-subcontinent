@@ -2,6 +2,10 @@
 
 This file records material strategy revisions. Smaller wording and implementation edits should normally remain visible through Git commit history without creating a new strategy version.
 
+## v2.6 — 2026-11-29
+
+Adopted Gaussian-splat backgrounds for staged scenes across episodes, roughly 10–60 seconds per scene, and credited archival stills and footage within the edit. Prioritized reusable human, animal and object motion. Added planning examples that distinguish appearances from distinct sets. [Decision and evidence](DECISIONS.md#2026-11-29--splat-backgrounds-for-staged-scenes-and-a-reusable-movement-library)
+
 ## v2.5 — 2026-11-07
 
 Current approved project-wide refinement, explicitly directed by the creator. Supersedes v2.4's *2.5D-default / limited AI-motion role* without reversing its target-first, evidence, autonomy or batched-review principles.

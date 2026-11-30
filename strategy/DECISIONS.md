@@ -159,3 +159,9 @@ Use this file for consequential decisions that future revisions or AI reviewers 
 **Decision:** Codex prepares paste-ready Google Flow prompts with reference files, settings, limits and exact save paths. The creator runs generation and hands back the original downloaded clips. Codex reviews the local media, requesting sampled frames only as needed for diagnosis. Use the [Flow handoff guide](../docs/GOOGLE-FLOW-HANDOFF.md).
 
 **Rationale:** Reduce Codex browser observations and repeated status checks while keeping Flow in the shot production workflow. Track creator time and agent effort alongside credits, attempts and rework to measure the tradeoff. Existing shot approvals, budgets, provenance, full-clip inspection and independent QA apply.
+
+## 2026-11-29 — Splat backgrounds for staged scenes and a reusable movement library
+
+**Approved by the Executive Producer for v2.6.** Across episodes, use Gaussian-splat backgrounds whenever staging a scene. Plan holds of roughly 10–60 seconds and intercut real historical stills or footage with verified rights and written credit. Prioritize reusable movements for humans, animals, vehicles and objects. Three appearances per minute across 15 minutes gives a high-side example of 45 appearances. Account separately for unique sets.
+
+The creator identified movement as the expected largest investment. Bengal V3 established native splat staging at one angle. V4 preserved more background detail with a fixed Flow plate. The V6 whole-cut review exposed hand contact and performance problems. The v2.6 scene rule takes precedence over v2.5’s open choice of background method for staged reconstructions. Revisit implementation with measured first-use and reuse costs, supported camera paths and independent viewing. Production releases remain stage-specific. [Evidence and options](../docs/SPLAT-SETS-AND-MOVEMENT-LIBRARY.md)

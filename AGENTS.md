@@ -47,7 +47,7 @@ Any AI assistant working on this repository should orient itself from the reposi
 
 ## Current strategic constraints
 
-- Reuse-first production and agent-first execution under strategy v2.5. Search and validate existing licensed/open-source assets, adapt/kitbash, then custom-build only for gaps; maintain the asset ledger.
+- Reuse-first production and agent-first execution under strategy v2.6. Apply the staged-scene rule below. Search and validate existing licensed/open-source assets, adapt/kitbash, then custom-build only for gaps; maintain the asset ledger.
 - Human-directed, lightweight workflow; maximize existing agents/computer-use for repetitive execution, but do not build heavy orchestration, custom backend, large n8n, or multi-agent infrastructure before the workflow is proven.
 - Public upload order does not need to follow historical chronology.
 - `Before India Existed` is the geological technical prototype / possible later prologue, not committed public Episode 1.
@@ -67,7 +67,9 @@ Any AI assistant working on this repository should orient itself from the reposi
 - Treat disputed borders, religiously/politically sensitive material, and living-memory events with additional review.
 - Re-check current YouTube policy and feature availability when publication decisions depend on them.
 
-## Approved v2.5 mixed-media workflow and v2.4 target-first autonomy
+## Approved v2.6 staged scenes, mixed-media workflow and target-first autonomy
+
+- **Staged reconstructions across all episodes use Gaussian-splat backgrounds.** Plan roughly 10–60 seconds in a setting. Reuse sets and prioritize a library of human, animal, vehicle and object motion. Real historical stills and footage may carry whole passages with verified rights and written credit. Count appearances and unique sets separately. This rule governs the background wherever earlier v2.5 method-choice guidance overlaps. [Strategy](strategy/STRATEGY.md#9-visual-system)
 
 - **Project-wide mixed media:** AI-composed full-motion video, generated stills/image-to-video, Blender 3D/animation, 2.5D depth/parallax, cleared real media and editorial compositing are all first-class. AI-generated footage can be the main shot; Blender can be the main shot; use AI-generated environments plus Blender objects, maps, cutaways and compositing in the same shot. No fixed AI/Blender ratio or blanket 2.5D requirement. Choose only after defining the visual target and composition.
 - Blender remains preferred where *actual* spatial control, repeatable engineering, geography/data, multi-angle perspective or aha movement matters; generated video can carry atmospheric environments or stylized action if full-motion historical/visual QA passes. Do not build an entire Blender city by default for street shots; do not force AI motion into shots that need precise physical or factual control.
