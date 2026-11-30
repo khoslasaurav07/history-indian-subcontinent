@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## Bengal · fixed-camera room V4 delivered · 2026-11-29
+
+The Executive Producer approved the actual Flow clean plate as the payment-room background for this fixed camera. V3's authored splats omitted the shutter panels and tied page edges. MAIN inspected the [V4 still](../production/generated/validation/dir05c_bengal_payment_room_splat_20261129_flow_staging_v4/bengal_payment_room_v4_2752x1536.png). The shutter, recessed records and doorway vessel read at delivery resolution. The foreground desk and props remain editable, with wide plank seams, blank ledger and bright coins still visible. The scene has one validated angle, without actors. The earlier splat stays available for separate development. [Artist's verification and source](../production/generated/validation/dir05c_bengal_payment_room_splat_20261129_flow_staging_v4/ROOM-HANDOFF.md). The [V6 film handoff](pilots/DIR-05/DIR-05C-CAST-PAYROLL-V6-HANDOFF-2026-11-29.md) is a separate stage. The room has not been integrated into that film.
+
 ## Bengal · payment and march performance pass released · 2026-11-29
 
 The Executive Producer resumed the Film Director for the farmer’s slide, the payroll handover, distinct marching soldiers and a more convincing riverbank. Independent QA owns the whole-cut Flow comparison and Gemini at 4 fps. The previous River V2 remains rejected. MAIN verified that Blender 5.3.0 is installed alongside 5.2.3. [Current assignment](assignments/DIR-05C-BENGAL-PERFORMANCE.md).
