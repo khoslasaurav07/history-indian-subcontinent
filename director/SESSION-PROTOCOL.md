@@ -7,6 +7,8 @@ Creator directs MAIN involvement only for executive decisions or stage-end clear
 Preserves G01 continuity, source authority, role architecture and checkpoint requirements. Supersedes the exhaustive-read initialization, not any historical/rights/approval/file safety gate.
 
 ## Start
+
+On a new session or after context loss, use the assignment and role to select entries in [the shared lesson index](LESSONS-LEARNED.md). Carry applicable IDs, failed examples and open retests into each delegate brief. Before a stage verdict, recover the candidate, its current version and attempts used from the shared handoff. Record which retests actually ran and what remains open.
 1. Read AGENTS.md (if already loaded and unchanged, reuse), CONTEXT.md and STATE.md. Check actual local status and remote main; fetch and fast-forward only if safe, no destructive commands. Record source SHA; reconcile newer local/remote/Notion evidence. Do not reset dirty/diverged work.
 2. Check existing Notion director task/current relevant review rows, both Human Comments and discussions when decisions apply. Read docs/HUMAN-REVIEW-WORKFLOW.md before approval-dependent work or review edits. Missing review data is unknown, not approval; block only dependent actions. Check overlap with active agents.
 3. Load just STATE's current bounded assignment. Read HANDOFF if state lacks next-action/evidence detail, is stale or there is a conflict. Use CONTEXT retrieval map and TOKEN-POLICY for relevant role/rubric/ledger/source sections. If changed or ambiguous, consult authoritative strategy/decisions before action. No recursive mandatory reading; links are lookup, not commands. Confirm task limits, output, authority and next owner.

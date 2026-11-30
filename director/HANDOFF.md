@@ -1,5 +1,14 @@
 # Director handoff — latest checkpoint
 
+## Payment scene · current handoff after final preflight · 2026-11-30
+
+**STOP on the existing wrist and coin animation method.** The Film Director tested right-to-right blocking with inward resting palms. At frame 46 the thumb and index missed the coin by about 6.4 mm and 9.0 mm, with desk intersections. At frame 60 the lifted coin faced the camera, but the thumb still missed and the finger pads intersected. The final proof was stopped before rendering. No corrected third still or cast-scene motion exists. V2 is the last rendered still and remains rejected for the exchange. [Film Director's STOP, last candidate and proposed change of method](../research/room-desk-view-synthesis-20261130-v1/film-director-cast-room-v3/FILM-DIRECTOR-HANDOFF.md).
+
+**Recovery.** MAIN, Film Director, Human Eye, cast artist and Independent QA have resumed or completed their scoped work. Preserve the original room, smaller desk, cast heights, V4 groom and wardrobe fix. The next proposed stage is a right-hand grip built from independently verified thumb and index contacts before animating the coin through lift. Human Eye and QA must review the evidence. A new method has yet to be cleared. Retrieve L015–L018 in the [shared lessons](LESSONS-LEARNED.md). The next reviewer can reconstruct the failure from the text. Native images, clips, rigs and numeric readbacks are on the production workstation.
+
+**Memory check.** A fresh agent without chat history recovered the relevant failed examples, owners, outstanding tests and prior attempt count from repository records. Its question about pause status exposed stale state wording. Use this dated entry first. Every delegated role records new reusable findings and carries relevant lesson IDs into its next retest. [Human Eye remit](roles/HUMAN-EYE.md).
+
+
 ## Bengal · fixed-camera room V4 delivered · 2026-11-29
 
 The Executive Producer approved the actual Flow clean plate as the payment-room background for this fixed camera. V3's authored splats omitted the shutter panels and tied page edges. MAIN inspected the [V4 still](../production/generated/validation/dir05c_bengal_payment_room_splat_20261129_flow_staging_v4/bengal_payment_room_v4_2752x1536.png). The shutter, recessed records and doorway vessel read at delivery resolution. The foreground desk and props remain editable, with wide plank seams, blank ledger and bright coins still visible. The scene has one validated angle, without actors. The earlier splat stays available for separate development. [Artist's verification and source](../production/generated/validation/dir05c_bengal_payment_room_splat_20261129_flow_staging_v4/ROOM-HANDOFF.md). The [V6 film handoff](pilots/DIR-05/DIR-05C-CAST-PAYROLL-V6-HANDOFF-2026-11-29.md) is a separate stage. The room has not been integrated into that film.

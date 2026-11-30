@@ -100,6 +100,10 @@ Any AI assistant working on this repository should orient itself from the reposi
 
 ## Working style for AI assistants
 
+- At assignment, restart or context recovery, every role retrieves the lessons matching its work from [the shared lesson index](director/LESSONS-LEARNED.md) and the active handoff. MAIN gives delegates the relevant lesson IDs and outstanding retests. Read the linked evidence only as needed.
+- The agent that discovers a failure, producer correction or reusable finding records the exact artifact and observation, the change to make next time, the owner and the retest in its workstream handoff. MAIN adds new reusable lessons to the index or updates the existing entry. At a pause or context handoff, leave the current candidate, attempts used and open retests recoverable on disk.
+- On the next applicable candidate, the owner records the lesson ID, exact candidate and result. Independent QA verifies the retest for produced content. Keep an unresolved or unviewed result open. A prior pass belongs to its original asset and scope.
+
 - Read before writing.
 - Reuse existing files and structures where practical.
 - Prefer small, reviewable changes.
