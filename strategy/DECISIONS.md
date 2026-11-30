@@ -1,5 +1,9 @@
 # Project Decision Log
 
+## 2026-11-30 — Handedness and standing hand posture for staged characters
+
+The Executive Producer directs that all staged characters are right-handed. The giver passes the object with the anatomical right hand and the receiver takes it with the anatomical right hand. At relaxed standing rest both palms face inward toward their own thighs or hips. The Film Director stages these poses and Independent QA verifies them in the picture, including forearm roll and wrist alignment through pickup and return. This is a casting and performance convention. Historical claims about a real person's handedness require their own evidence.
+
 Use this file for consequential decisions that future revisions or AI reviewers should not silently reverse without understanding the original rationale.
 
 ## 2026-10-31 — GitHub is the canonical strategy source
