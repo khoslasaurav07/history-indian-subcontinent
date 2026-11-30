@@ -1,0 +1,40 @@
+# Bengal Blender benchmark · round 3 handoff · November 29, 2026
+
+The three-round benchmark delivered all six beats as a separate editable Blender sequence. Final R3 is 23.041667 seconds, 553 frames at 24 fps, 1280 × 720, with stereo sound. Film Director handed it to Independent QA at 18:51:44 CST. Independent QA returned a scoped visual PASS on environment depth and preservation of R2's fixes, with a style limitation. The rendering work ends here. Independent synchronized sound-on and one-pass phone reading remain open, as do final wardrobe review, picture lock and publication.
+
+## Review files
+
+Local folder `production/generated/validation/dir05c_blender_recreation_20261129_r3/`:
+
+| File | SHA-256 |
+| --- | --- |
+| `Bengal_Blender_R3_720p24.mp4` | `28763cde222da945fe3d164f66367262d541e2d6af2c474d74ec32af2659abd4` |
+| `Bengal_Blender_R3.blend` | `192d2592e21a89e5e4b8450ab72828016fcfd85e53dc766db0fa4c939539d001` |
+| `matched_r2_left_r3_right.png` | `a9069754fc1b3236d2cdb76f210514edc7c80866ea4e07dd3ea2073afe22de3f` |
+| `deepen_environment_r3.py` | `5c4247e9628eaae774ff799bc89dd98eec2238abf65ba2ebfa9cb6329e8eb6ac` |
+| `complete_r3.py` | `a0d2ab7a92d2b1e62dbb5e6dcc8b1aa4abb766b4b1db40d2d61146c1cebf877d` |
+
+The evidence file `render_assembly_evidence.json` records every reused frame hash. `render_r3.log` records the local render. The comparison stills are 1-based Blender frames 48, 145, 204, 454 and 532. The frozen R2 playback is in the sibling `dir05c_blender_recreation_20261129_r2` folder with SHA-256 `d554a73a15ae4802a917fd217462935ef758af802cec951e6920401867d93d29`. Independent QA's R2 evidence is in that folder at `independent_qa_v1/review.md`. [R1 handoff and original inputs](DIR-05C-BLENDER-LOOP-R1-HANDOFF-2026-11-29.md) · [Original stage proposal](DIR-05C-BLENDER-LOOP-PROPOSAL.md)
+
+## Result and limitations
+
+R2 corrected the ledge intersection during pay receipt, attached the disk to the receiving palm, showed the waist tuck, kept disclosure above scene geometry, and restored the full voice level. Independent QA confirmed the two picture fixes plus −15.9 LUFS integrated and −4.1 dBTP.
+
+R3 retained the paid gesture, cuts, headroom and disclosures. The two table settings added wall and floor textures, timber and work vessels, receding crop rows and a treeline. Light is motivated by the opening. The river added near reeds, a textured path and irregular wet edge, rippled water and far-bank silhouettes. Independent QA found deeper separation without losing the disk, pouch or departing lead. The tree line still has repetitive angular foliage and some trunks lack a convincing visible land contact, most apparent in the mid-film river march and some interior backgrounds. The painted forms still read as stylized construction. Faces, cloth, shoulders and gait use the simplified puppet geometry and animation built for R1. This is an editable visual study with evidence of controlled revisions. Photorealistic look, believable deformable anatomy and period wardrobe remain unverified.
+
+Original geometry and shading supply all reconstructed picture. The added 2K Clay Plaster and Sand 01 images are generic CC0 Poly Haven materials from the existing licensed project library. They do not establish any Bengal site detail. The original approved EIC-A07 painting and EIC-A04-derived locator remain separate. All eight images and four WAV files were packed on native reopen, and no linked libraries were present. Both scenes retain frames 1–553 and all seven camera markers. The 175 archival/map PNGs were byte-identical to R2 before encoding. The R2 AAC packets were copied with hash `a505e3fba7d1fee6f1b3e460970dc3bc8a9dbb15839adf3eeee857e7a7818c51`. Independent decoded PCM equality confirmed. All 553 output frames decoded with zero errors. [Texture rights A003/A004](../../../episodes/prototypes/prototype-b-indus/ASSET-LEDGER.md) · [Archive asset ledger](../../../episodes/east-india-company/EIC-ASSET-LEDGER-v1.md)
+
+R3 elapsed from 18:46:54 CST start to 18:51:44 delivery, about 4 minutes 50 seconds. One five-frame look check preceded the one full candidate. Rendering 378 revised frames took 86.5 seconds. Encoding took 3.73 seconds and full-file machine decoding took 0.275 seconds. Agent hands-on time, creator labor and peak VRAM are unknown. Round 3 added $0, zero provider calls and zero provider credits.
+
+## Method switch for a future release
+
+The light and surface changes made R3 less flat. The stylized look comes primarily from construction that uses rigid primitives for body parts, repeated facial details, uniform cloth and an authored walk cycle with limited joint articulation. A photographic surface alone leaves these features visible. Improving this sequence to a mature cinematic standard now depends on a deformable cast and on camera-facing sets whose texture, silhouette and lighting agree.
+
+The local [MPFB neutral rig source](../../../production/generated/validation/dir05c_blender_recreation_20261129_r1/cast_sources_v1/PROVENANCE.md) is native Blender, CC0 and pinned to SHA-256 `220a909d0180f771b6ba0c6b558fd9e060cd5d16a648379ce5bc382d4f7a7d0b`. It has 53 bones, 30 weighted finger bones, faces −Y, rests at floor Z=0 and has a 1.6659 m reference height. Dressed lead, clerk and farmer assets are a separate in-progress library. The neutral rig has no fitted historical wardrobe, skin texture, standalone hair or period appearance clearance.
+
+The current hand and leg animations key separate objects. Direct action assignment to the new deformable rig would fail. Preserve the R2/R3 cameras, exact beat timing, prop transforms and evaluated movement trajectories. Calibrate a native IK target and elbow pole from the current wrist and elbow tracks after fitting the seated clerk to the 1.055 m tabletop, and drive finger closure using the rig's own bone axes. Put the coin onto an authored palm contact point on Blender frame 447 and carry it with that contact through the waist tuck, with a real cloth fold occluding the coin by f493. Inspect pinching, intersections and hand deformation around f445–453 and f484–498. Reuse pelvis/ankle contact targets to drive leg IK, then check planted foot slip at f519, 531, 543 and 552 against the retained Foley. Keep the lead's face, head dressing and silhouette consistent in the departure cut. Keep the performances and practical reuse measurable by storing the fitted rig, two-camera motion, wrist/pole calibration and contact constraints in the episode package.
+
+For camera-facing sets, use approved 2K Poly Haven color, roughness and normal maps through predictable world-scale UVs. Add native edge relief and occluders only where the camera sees them. Seek an eligible scanned tree or reed cluster and ground each root at the verified bank surface. A separately licensed distant photographic or scanned layer may serve as unlit atmosphere if it fits camera perspective and light, while the foreground paths and contacts remain geometry. Assets must be locally available or verified for commercial reuse and historically neutral before use. Period visual analogues guide plain fabric, geography and prop restraint. Individual costume and named-unit detail remain editorial questions. [Contemporaneous visual analogue](https://www.metmuseum.org/art/collection/search/825636)
+
+Before a full render, use one five-frame sheet to check opening identity, farmer/ledger, river depth, exact pay contact and closing identity. Two frames at handover/tuck can share a detail inset. Advance only if the dressed adult lead reads consistently, the hand and disk meet visibly, the cloth fits seated and standing poses, and the river foliage is grounded at the actual camera angle. Stop the method at that sheet if the cast, contact or grounded-set asset remains unresolved. The project has measured render throughput and verified a rig, but has no measured clothed retarget or contact labor from which to give a reliable production-time estimate. The first calibration is the measurement point.
+

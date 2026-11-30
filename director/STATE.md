@@ -1,5 +1,19 @@
 # Director state — current checkpoint
 
+## Bengal · river march and canopy corrected · 2026-11-29
+
+The Film Director corrected the marching arm poses and rebuilt the riverbank in both camera angles. Independent QA cleared the complete 23.04-second River V2 workprint for internal review. Of 553 frames, 117 were rendered again and 436 match the prior native frames exactly. The decoded audio matches. The wide canopy repeats, and some fingers still splay. The Executive Producer receives the cut for look review and will nominate the sound-on phone reviewer. Live Notion access was unavailable at this checkpoint. [River V2 workprint](../production/generated/validation/dir05c_blender_castset_20261129_river_v1/Bengal_River_Refined_V2_Animation_Workprint_720p24.mp4).
+
+[River V2 evidence and reproduction details](pilots/DIR-05/DIR-05C-BLENDER-RIVER-HANDOFF-2026-11-29.md).
+
+## Bengal · adult cast integrated, full render held · 2026-11-29
+
+MAIN resumed the full sequence. R3 passed scoped technical and visual-depth QA with the original stand-ins and remains the latest complete playback. Following creator feedback, the Film Director integrated four dressed adult MPFB roles and sourced canopy into a separate editable scene. Independent QA stopped at the matched-camera proof: the native march fails at frames 204 and 532 and the look is still too schematic. No full adult-cast video was rendered. Next recipient is MAIN at this method boundary. A native adult walk, fitted shoulders, grounded environmental lighting and verified payment contact are required for a stronger candidate. One-pass sound-on phone viewing and creator look approval remain open. [R3 handoff](pilots/DIR-05/DIR-05C-BLENDER-LOOP-R3-HANDOFF-2026-11-29.md) · [Cast/set assignment](assignments/DIR-05C-BLENDER-CASTSET.md).
+
+## Full Bengal Blender sequence · DIR-05C-BLENDER-FULL · 2026-11-29
+
+Creator released all six scenes of the v4 reference as a separate editable Blender rebuild. Film Director and independent QA are assigned in local Codex on GPT-6.2 Sol at high reasoning. First complete 553-frame render started at 17:56 Central. Period-grounded poseable stand-ins are provisional. Independent QA covers verified evidence and the creator will nominate a sound-on first-view reviewer after delivery. [Full assignment](assignments/DIR-05C-BLENDER-FULL.md) · [Parallel cloud prompt](../chat-starters/11-bengal-cloud-render-setup.md).
+
 ## MAIN review · Indus and Bengal production methods · 2026-11-29
 
 MAIN completed the [failure and production-method review](pilots/DIR-05/MAIN-PRODUCTION-METHOD-REVIEW-2026-11-29.md). DIR-05C-BLENDER-LOOP remains planning only. Recommend one editable pay-to-departure test and one optional static splat comparison, portable shot packages, and measured cloud rendering only when justified. Executive Producer receives the [first-film runtime proposal](https://app.notion.com/p/427f022467708194bb9df794b5330e81). Benchmark release, cleared foreground assets and sound-capable independent review remain open.
