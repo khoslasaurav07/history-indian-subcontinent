@@ -1,5 +1,14 @@
 # Director state — current checkpoint
 
+## MAIN transfer · riverbank walk, camera movement and continuity · 2026-11-30
+
+**First action.** Check the original chat [Coordinate director team workflow](codex://threads/01a22b35-fe42-70c2-9569-1300312c2fe3) read-only and reconcile local outputs before launching workers. At transfer, the original Film Director owned the fixed-view full-body walk and expression study; a separate camera artist owned the larger lateral/push-in test. They were instructed to finish their existing assignments and save handoffs. Read whichever results have arrived. If a job is still active, follow that owner. The new MAIN owns the next decision. Coin payment remains paused. Independent QA waits for a completed Film Director deliverable.
+
+**Saved and inspected.** The [environment handoff](../research/river-path-sharp-20261130-v1/ENVIRONMENT-HANDOFF.md) records the single-image SHARP set, 1,179,648 Gaussians, original view, and +0.025 lateral diagnostic. MAIN cleared the original view for the march. The producer authorized read-only use of existing SHARP/CUDA under D:\TOOLS for this riverbank run only; all new caches and outputs belong in the repository. The [walk blocking](../research/river-path-sharp-20261130-v1/WALK-BLOCKING.md) and [Human Eye V6 baseline](../research/human-eye-bengal-march-20261130-v1/HUMAN-EYE-MARCH.md) give the next actor and expression tests. The new motion and larger camera moves require their own verdicts. Look for camera-envelope-20261130-v1/CAMERA-ENVELOPE-HANDOFF.md under the river-path study. Native assets remain on the workstation.
+
+**Persistent learning.** Apply [L019 and L020](LESSONS-LEARNED.md), M02 in the [movement field guide](../production/generated/movement_library_v1/HUMAN-MOVEMENT-FIELD-GUIDE-v1.md), and relevant earlier regressions. Human Eye reviews finished human movement. QA owns its scene verdict. Continuity Check independently tests restart recovery and verifies scoped canonical records. [Paste-ready MAIN prompt](../chat-starters/12-main-riverbank-march-resume.md).
+
+
 ## Payment scene · current handoff after final preflight · 2026-11-30
 
 **STOP on the existing wrist and coin animation method.** The Film Director tested right-to-right blocking with inward resting palms. At frame 46 the thumb and index missed the coin by about 6.4 mm and 9.0 mm, with desk intersections. At frame 60 the lifted coin faced the camera, but the thumb still missed and the finger pads intersected. The final proof was stopped before rendering. No corrected third still or cast-scene motion exists. V2 is the last rendered still and remains rejected for the exchange. [Film Director's STOP, last candidate and proposed change of method](../research/room-desk-view-synthesis-20261130-v1/film-director-cast-room-v3/FILM-DIRECTOR-HANDOFF.md).
