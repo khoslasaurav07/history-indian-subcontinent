@@ -1,0 +1,9 @@
+# Bengal · Payment and march performance revision
+
+The Executive Producer released one production pass on the complete six-beat Bengal cut after the River V2 creative rejection. Film Director owns the editable Blender picture. Independent QA owns comparison of the whole cut to the actual Flow references and one Gemini review at 4 fps. The source and baseline are identified in the [River V2 performance review](../pilots/DIR-05/DIR-05C-BENGAL-PERFORMANCE-REVIEW-2026-11-29.md). Flow is reference only.
+
+Direct both payments in the final camera. Track the farmer’s finger and the coin across the table, and both actors through support, release and withdrawal at payroll. Use the Rain rig findings to drive independent fingers, eyes, lids and brows. Maintain recognizability of the paid soldier across the march, visibly vary the other men and make water, ground and vegetation respond to a consistent landscape and light. Preserve native timing, narration, historical scope and earlier versions.
+
+Deliver a complete versioned workprint and its editable source. QA leads with the whole-cut verdict and documents normal-speed viewing coverage, native-frame contact checks, direct Flow comparisons, and Gemini’s sampled observations with actual usage. Missing viewing coverage stays open. The creator still owns historical, editorial and final approval. No paid animator, location capture or method migration has been commissioned.
+
+If the central performance fails again, MAIN recommends a change of method to reference filmed at a matching desk, fitted hand animation and human walk actions for the recurring cast. A licensed static riverbank/courtyard splat is a separate option where parallax justifies it and the available views cover the actual camera path. Water and actors stay editable. Blender 5.3.0 was verified locally in addition to 5.2.3 LTS. [Blender native rendering support](https://developer.blender.org/docs/release_notes/5.3/rendering/)

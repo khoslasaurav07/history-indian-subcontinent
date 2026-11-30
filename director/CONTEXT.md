@@ -19,6 +19,8 @@ Build a repeatable cinematic, evidence-led documentary workflow for History of I
 - Checkpoint STATE/HANDOFF and Notion at meaningful milestones/session end, changed knowledge only. Preserve decisions and lessons in their files; no duplicate full reports. Verify sync and disclose failures. No token budget overrides safety/approval/QA.
 
 ## Retrieval map (open only for task need)
+Local Blender availability verified on 2026-11-29: the standard Windows Blender 5.3 executable reports 5.3.0. Native splats can be evaluated with this installation. The earlier Bengal cast and River V2 were built and inspected with 5.2.3 LTS. Record the executable version used for each deliverable.
+
 MAIN gives a feasibility judgment before committing creator time to a visual target. State which comparable results the team has actually delivered, the missing capability, and the implication for quality or schedule. Routine Gemini video QA has standing Executive Producer approval; use the [current QA protocol](QA-EXECUTION.md) when sampled review will help.
 
 | Trigger | Source |

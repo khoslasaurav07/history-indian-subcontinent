@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## Bengal · payment and march performance pass released · 2026-11-29
+
+The Executive Producer resumed the Film Director for the farmer’s slide, the payroll handover, distinct marching soldiers and a more convincing riverbank. Independent QA owns the whole-cut Flow comparison and Gemini at 4 fps. The previous River V2 remains rejected. MAIN verified that Blender 5.3.0 is installed alongside 5.2.3. [Current assignment](assignments/DIR-05C-BENGAL-PERFORMANCE.md).
+
 ## Bengal · whole-cut visual FAIL, production held · 2026-11-29
 
 MAIN completed the blind Gemini 8 fps review under standing video QA authorization and inspected Blender Studio's Rain v4 rig. Gemini independently localized the table problem, missed broader acting and setting issues, and did not change the creative rejection or Film Director hold. [Results and feasibility judgment](pilots/DIR-05/DIR-05C-BENGAL-PERFORMANCE-REVIEW-2026-11-29.md#gemini-8-fps-review-and-ready-made-rig-comparison).
