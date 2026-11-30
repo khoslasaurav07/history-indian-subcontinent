@@ -1,0 +1,7 @@
+# Local movement library · first collection
+
+MAIN assembled this library for the Film Director’s local Blender workflow. [Open the library guide on the production workstation](../production/generated/movement_library_v1/README.md) or [audition the human takes offline](../production/generated/movement_library_v1/Audition-human-motion.html). The source media and previews reside under the authorized D: project’s generated folder.
+
+Sixteen motion-capture takes from the [CMU Graphics Lab](https://mocap.cs.cmu.edu/) include walking, sitting, lifting, carrying and both performers from a single handoff. A synchronized Blender-importable preview of 22_13 and 23_13 plays for 7.65 seconds. The six animal rigs, two vehicles and three props include walk and idle cycles, an editable cart roll and stop, a coin slide and a hinged ledger. The library guide records credits, source revisions, use limits, technical coverage and the separate preview checksum.
+
+The next human evaluation is the paired handoff on the actual cast. Map one source skeleton to each relevant target rig, then test both hands, sightlines and the prop end position in the delivery camera. The source clips and calisthenic proxies have technical verification only. Independent viewing, period suitability and creative acceptance remain open. No new episode render was commissioned.
