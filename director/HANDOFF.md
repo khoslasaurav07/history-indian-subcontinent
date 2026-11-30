@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## Producer review and one-attempt riverbank plan · 2026-11-30
+
+The Executive Producer reports apparent foot sliding and rigid arms/trunks, flat skin and garments, and overly crisp edges and mismatched contrast on the baked riverbank. MAIN and a Film Director analysis agent traced the current gait and composite from source without a new visual review. The [prioritized test and adoption plan](../research/river-path-sharp-20261130-v1/RIVERBANK-REALISM-PLAN.md) specifies a no-render alpha comparison first, M02 retargeting with planted-foot checks, moving garment fit, a path receiver and matched light, then cast-only grading. Plan delivered; no build, download, spend or new pass verdict this session. Proposed next stage is one grouped preflight and one conditional fixed-camera clip. A failure selects the relevant external asset/tool trial. Prior walk ADJUST and plate-only camera PASS stand. Coin remains paused. Notion MCP access was restored after the previous Git checkpoint; the Director task and DIR-05C review properties/discussions were verified. No new successor approval was inferred.
+
 ## Riverbank stage review · 2026-11-30
 
 **Current disposition.** MAIN closed the fixed-camera walk and plate-only camera test. The Film Director delivered [walk-study-v1.mp4](../research/river-path-sharp-20261130-v1/walk-study-v1.mp4), from `walk-v2.blend`. Human Eye and Independent QA returned ADJUST on acting and moving cloth. Preserve the foot-contact baseline. The camera artist delivered [camera-envelope-sweep.mp4](../research/river-path-sharp-20261130-v1/camera-envelope-20261130-v1/camera-envelope-sweep.mp4). QA accepts the empty set at full-frame X ±0.10, central 84% crop X ±0.25 and full-frame push Z +0.50 in uncalibrated model units. Moving cast is untested. Coin remains paused.

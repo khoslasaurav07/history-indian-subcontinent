@@ -30,6 +30,10 @@ The saved Blender scene hash is `0a6e29845181f68568b128f7759e635223c03a69c1d0e31
 
 No provider spend, new software, production changes, or publication. The next recipient is MAIN for candidate disposition and assignment to independent playback review. Stop at this delivery gate.
 
+## Producer’s delivery-size findings · 30 November 2026
+
+On walk-study-v1.mp4 the producer saw apparent sliding and rigid upper bodies, flat garment/skin shading and unusually crisp, contrasty actor edges. No individual time was supplied for these whole-shot findings. Lead f23–42, f32/60/87, follower f25/57/81–83 and the f37/f60 matte comparison are nominated retest windows from prior QA. Film Director owns gait and gaze, cast artist owns moving fit and surfaces, lighting artist and compositor own grounding, contrast and softness. [One-attempt test plan and external options](RIVERBANK-REALISM-PLAN.md)
+
 ## Independent Human Eye review · 30 November 2026
 
 **Stage disposition.** Independent QA returned ADJUST. MAIN retains the exact walk as the contact baseline. Film Director owns the capture-led motion and gaze retest; cast artist owns the moving hem and sleeve. This release’s staging correction and motion render were used. See the [frame-specific QA verdict](independent-qa-20261130-v1/INDEPENDENT-QA.md) and [MAIN stage record](main-review-20261130-v1/MAIN-REVIEW.md).
