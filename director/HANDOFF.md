@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## Bengal · whole-cut visual FAIL, production held · 2026-11-29
+
+The Executive Producer rejected River V2 at 2/10 overall and 0/10 for detail. MAIN recorded the failed payment, character acting and riverbank detail, commissioned one read-only research agent, and updated the Film Director and independent QA guidance. The previous clearance covered two march repairs. The Film Director is on hold pending creator direction. This cut stays out of the phone-review queue. Live Notion sync is unavailable. [Disposition, evidence and research](pilots/DIR-05/DIR-05C-BENGAL-PERFORMANCE-REVIEW-2026-11-29.md).
+
 ## Bengal · river march and canopy corrected · 2026-11-29
 
 The Film Director corrected the marching arm poses and rebuilt the riverbank in both camera angles. Independent QA cleared the complete 23.04-second River V2 workprint for internal review. Of 553 frames, 117 were rendered again and 436 match the prior native frames exactly. The decoded audio matches. The wide canopy repeats, and some fingers still splay. The Executive Producer receives the cut for look review and will nominate the sound-on phone reviewer. Live Notion access was unavailable at this checkpoint. [River V2 workprint](../production/generated/validation/dir05c_blender_castset_20261129_river_v1/Bengal_River_Refined_V2_Animation_Workprint_720p24.mp4).

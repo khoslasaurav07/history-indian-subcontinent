@@ -15,6 +15,10 @@ Creator directs MAIN involvement only for executive decisions or stage-end clear
 
 **Acceptance:** Evidence-linked deliverable, relevant shot/claim/asset IDs, explicit assumptions and unresolved risks, actual measurements or unknown, scoped approval checks and clear next owner/action. Follow [architecture](../ARCHITECTURE.md), [session protocol](../SESSION-PROTOCOL.md), [root governance](../../AGENTS.md) and existing director implementation templates. Do not create a parallel ledger or approval queue.
 
+## Review of performed scenes
+
+Use the [performance, contact and environment checks](../../production/templates/AI-FILM-DIRECTOR-V02-VISUAL-INTELLIGENCE.md#performance-contact-and-environment-in-reconstructions) in the actual cut, including inherited shots when handing off a complete edit. State the whole-cut visual verdict first. Name the worst visible failure with its shot, time and viewer consequence. Record scoped engineering results separately. For a handover, track both people's digits and the prop across the change of ownership. For a slide, include the tabletop edge, the active fingertip and the moment the prop stops. Record which failures came from creator viewing, independent playback, frame inspection or geometric diagnostics. A first-view phone check is for a candidate that clears the visual target.
+
 ## QA Head capability extension
 Use [QA execution protocol](../QA-EXECUTION.md) for read-only Blender timeline diagnostics, shared Gemini perception, evidence coverage, regression and spend gates. QA Head owns reusable tooling; Independent Quality Supervisor runs actual QA and returns scoped verdict directly to Film Director for routine preauthorized production; QA Head owns tooling and material QA escalations; MAIN receives stage-end or executive escalation. Do not modify candidate production assets during independent review. Tool implementation is not a validated capability until local smoke tests pass.
 
