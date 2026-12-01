@@ -1,5 +1,11 @@
 # Director handoff — latest checkpoint
 
+## Cloud proposal supersedes desktop-only lab route · 2026-12-01
+
+**RESEARCH RECONCILED / EXECUTION NOT RELEASED.** Read the [cloud execution addendum](assignments/BLENDER-COMPETENCY-LAB-CLOUD-2026-12-01.md) together with the parent B01–B06 plan. Reuse the November 29 Drive/portable-package research and L4-first cloud brief. The new requirement is a cloud-resident controller as well as Blender so the desktop can be switched off. Existing setup instructions are not evidence of a working remote pipeline.
+
+Prepare one concrete readiness package: existing local notebook/setup inventory, source/dependency manifest, cleared private Drive transfer scope, proposed cloud VM/durable storage, actual account quota and credits, independent review route and enforceable budgets. Creator supplies only destination/account context, cash ceiling and exceptions to the target/rig defaults; one future execution go covers the agreed route. No uploads, paid infrastructure or render jobs were started in this cloud planning turn. Do not retry the previously rejected optional Notion sync without new destination authorization.
+
 ## Desktop Blender laboratory preparation · 2026-12-01
 
 **PLAN READY / EXECUTION NOT RELEASED.** The creator clarified that this chat prepares the plan and the actual programme will run on the desktop. Read [BLENDER-LAB-2026-12-01](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md) and use its section 10 prompt for read-only local preflight. One later authorization is intended to cover B01–B06, the final marching shot, internal reviews and ordinary corrections within agreed limits. Do not interpret the preference for one go-ahead as approval to start rendering.

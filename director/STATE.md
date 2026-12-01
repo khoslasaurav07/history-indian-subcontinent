@@ -1,5 +1,11 @@
 # Director state — current checkpoint
 
+## Blender laboratory cloud route researched · 2026-12-01
+
+The creator now proposes Google Cloud execution with a Google Drive transfer so the desktop can be off, and directed MAIN to reuse prior Git research. MAIN reconciled the November 29 [production-method review](pilots/DIR-05/MAIN-PRODUCTION-METHOD-REVIEW-2026-11-29.md) and [cloud setup brief](../chat-starters/11-bengal-cloud-render-setup.md). Existing work specifies private versioned packages, L4-first GPU selection, actual device checks and recovery tests. No committed finished notebook or live cloud benchmark was found on current main; check the workstation for uncommitted setup work before rebuilding.
+
+The [cloud addendum](assignments/BLENDER-COMPETENCY-LAB-CLOUD-2026-12-01.md) proposes a standard L4 Compute Engine VM running both controller and Blender, persistent working storage, private Drive handoffs and explicit runtime/cash controls. **Planning only; no provisioning, transfer or production release.** Next owner: setup MAIN for one bounded inventory/readiness report covering prior local work, actual project size, account/Drive destination, quota, asset handling, review and metering. A single later go must name the cloud working scope and budgets. History v2.7 remains active.
+
 ## Blender competency laboratory plan ready · 2026-12-01
 
 The creator requested a ready plan and upfront requirements, confirmed actual execution will run on the desktop, and selected a single future go-ahead rather than module-by-module approvals. **Preparation only: no production execution release.** The [desktop laboratory plan](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md) covers B01–B06 and a separate 6–8-second two-person march, an early human-motion/independent-QA gate, proposed 6-hour/1M-token first-stage and 60-hour/8M-token overall ceilings, and a paste-ready read-only preflight prompt. Caps depend on verified accounting; cash authority is not yet set.

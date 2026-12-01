@@ -1,5 +1,9 @@
 # Blender competency laboratory and marching shot — desktop execution plan
 
+## Cloud execution proposal · later direction on 2026-12-01
+
+The creator subsequently asked to use Google Cloud so the desktop can be off, proposed Google Drive transfer, and requested reuse of existing Git research. Read the [cloud execution addendum](BLENDER-COMPETENCY-LAB-CLOUD-2026-12-01.md) for the reconciled November 29 research, proposed cloud-resident agent and Blender worker, transfer manifest, costs and readiness requirements. This is the latest proposed execution route; the desktop-only instructions below are retained as the original plan. No VM, upload, spending or production execution is released by this planning update.
+
 **Plan ID:** BLENDER-LAB-2026-12-01
 **Status:** PLAN READY — preparation only; desktop preflight and a future single execution go-ahead remain.
 **Owner:** MAIN Director. Production: Film Director / Blender technical function. Independent review: Quality Supervisor with Human Eye coverage; QA Head only for material tooling or review failures.
