@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## History visual baseline approved · 2026-11-30
+
+The Executive Producer retired animated 3D action scenes from history production. Strategy v2.7 adopts 2D image storytelling with animated maps and diagrams. Selective 2D human movement and stationary 3D backgrounds are available. The final march and coin trial below is archived production evidence. There is no outstanding history action-scene build. MAIN owns any follow-on planning within a separate release. The Executive Producer separately expressed intent to make Excel workflow, creator-map and business-casefile videos. Grouping, brand, pilot and public launch are open. [Approved strategy](../strategy/STRATEGY.md#9-visual-system) · [Producer discussion](https://app.notion.com/p/429f02246770814ab892eca804531882?d=429f0224677080e1beb8001c12e82010)
+
 ## Last integrated march and coin trial · 2026-11-30
 
 Film Director delivered the Executive Producer’s one authorized production attempt, `riverbank-and-payment-v1.mp4`, 173 frames at 24 fps and 7.208 s. The authorized Gemini readout covered the exact payment excerpt. Nodeaxis source, march imagery and the master stay local. The Executive Producer waived additional QA and Human Eye for this trial. Both production feasibility and channel-choice analyses are complete. MAIN recommends removing foreground animated 3D humans from the episode production path. The Executive Producer owns local creative acceptance and any method or channel change. One attempt used, zero remain.

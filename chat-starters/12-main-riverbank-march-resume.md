@@ -1,5 +1,7 @@
 # New MAIN · riverbank march
 
+**This starter is archival.** Resume from [STATE](../director/STATE.md), [HANDOFF](../director/HANDOFF.md) and the [v2.7 history visual policy](../strategy/STRATEGY.md#9-visual-system). The Executive Producer closed the animated 3D action path in favor of 2D image storytelling, animated maps and diagrams. 2D human movement and stationary 3D backgrounds remain available. The old march and payment assignments below are complete.
+
 The latest separate release covers one final march and coin payment MP4, parallel production feasibility and a channel-choice review. Resume from the first entry of [STATE](../director/STATE.md) and [HANDOFF](../director/HANDOFF.md). The frame 60 notes and earlier directions below describe previous stages.
 
 **Start with the latest [STATE](../director/STATE.md) and [HANDOFF](../director/HANDOFF.md).** The frame 60 two-actor appearance stage has delivered its two authorized stills. The current checkpoint governs the recorded producer rejection and the completed diagnosis and next changed-method proposal. Everything below is archival. The old worker assignments are complete and this resume requires neither reconciling them nor opening the originating chat.

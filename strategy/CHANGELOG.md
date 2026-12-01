@@ -2,6 +2,10 @@
 
 This file records material strategy revisions. Smaller wording and implementation edits should normally remain visible through Git commit history without creating a new strategy version.
 
+## v2.7 — 2026-11-30
+
+Retired animated 3D action scenes from history production. Adopted 2D image storytelling with animated maps and diagrams as the baseline, with optional 2D human movement and stationary 3D backgrounds. Preserved the earlier experiments as evidence. [Executive Producer decision](DECISIONS.md#2026-11-30--2d-image-storytelling-for-the-history-channel)
+
 ## v2.6 — 2026-11-29
 
 Adopted Gaussian-splat backgrounds for staged scenes across episodes, roughly 10–60 seconds per scene, and credited archival stills and footage within the edit. Prioritized reusable human, animal and object motion. Added planning examples that distinguish appearances from distinct sets. [Decision and evidence](DECISIONS.md#2026-11-29--splat-backgrounds-for-staged-scenes-and-a-reusable-movement-library)

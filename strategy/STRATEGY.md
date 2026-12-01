@@ -1,9 +1,9 @@
 # History of Indian Subcontinent — Project Strategy
 
-**Current approved version:** 2.6
+**Current approved version:** 2.7
 
 **Prepared:** 31 October 2026  
-**Updated / approved strategic change:** 29 November 2026
+**Updated / approved strategic change:** 30 November 2026
 
 **Status:** Lean, creator-first production plan. Public launch order remains intentionally unlocked after completed Milestone 0 audience research, pending production validation and final development review. No concept-level cancellation threshold is locked without creator approval.
 
@@ -23,7 +23,7 @@ The governing strategy is:
 6. Automate only repeated, measured bottlenecks.
 7. Treat audience positioning, packaging, and distribution as part of production from the start.
 8. Do not force public upload order to follow historical chronology.
-9. Use Gaussian-splat backgrounds for staged documentary scenes. Build a reusable library of foreground movement and intercut written-credit archival images, footage, maps and explanatory visuals where they serve the story.
+9. Build the history channel around 2D image storytelling, animated maps and diagrams. Use 2D human movement and stationary 3D backgrounds selectively. Retire animated 3D action scenes from history production.
 
 ## 2. Channel scope and format
 
@@ -39,7 +39,7 @@ The channel must not imply a single uninterrupted political or cultural identity
 - Hindi adaptation/audio as a second-language track when feature access and workflow make it practical.
 - Initial documentary target: roughly 15–20 minutes, flexible by story.
 - 1080p, 24 fps initially.
-- Cinematic, modern animated-documentary style.
+- Cinematic 2D image storytelling with animated maps and diagrams as the visual baseline.
 - AI narration may be used, subject to pronunciation and editorial review.
 - Music, ambience, sound design, and final mix are part of the finished product.
 
@@ -200,7 +200,7 @@ Operational consequences:
 - Prefer Eevee for many shots and selective Cycles/OptiX for hero shots where value justifies cost.
 - Render scene-by-scene rather than relying on huge monolithic scenes.
 - Do not assume large local generative-video models are practical.
-- Use cloud AI-generated video **as a first-class shot-production option**, including as a primary picture source where suitable; also use Blender, 2.5D and mixed composites. Select per shot rather than imposing a global AI/3D percentage or requiring AI only as an accent. Stay within approved cash, licensing, quality and editorial limits.
+- Select tools per shot within the history visual policy in section 9. Cloud AI can supply images and eligible motion, and Blender can supply stationary environments and build explanatory visuals. Stay within approved cash, licensing, quality and editorial limits.
 
 ## 8. Production architecture — agent-first execution, lightweight workflow
 
@@ -249,21 +249,21 @@ Maintain a versioned asset ledger alongside prototype/episode work, with at leas
 
 Judge reuse by total acquisition, validation, cleanup, adaptation, rendering, and review cost. Measure actual human hours, agent/tool cost, rework, and cash spending; expected savings are a hypothesis, not a guaranteed percentage. Existing cash caps remain unchanged.
 
-### Staged scenes and the movement library — approved v2.6
+### Approved history visual baseline — v2.7
 
-Use a Gaussian-splat background for every staged reconstruction across the channel. Plan approximately 10–60 seconds in a setting according to what the narration explains or what changes on screen. Keep people, animals, vehicles and moving props separately controllable. Prioritize a reusable library of historically suitable movement. Track setup and reuse time to learn which actions take longest.
+Use 2D image storytelling with animated maps and diagrams as the history channel’s baseline. An entire passage can use 2D treatments. Use 2D people and human movement where the story needs them. Stationary 3D environments are available as supporting backgrounds. Exclude animated 3D action scenes and 3D human performance from history production. Preserve prior experiments as internal evidence and editable archives.
 
-For a 15-minute planning example, three background appearances per minute gives 45 appearances. Treat this as a high-side scenario. Revisit the same set when the story returns there. Use real historical stills and film with verified reuse rights and written credit. Maps, documents and explanatory sequences keep their own evidence-led treatment. [Production research and worked examples](../docs/SPLAT-SETS-AND-MOVEMENT-LIBRARY.md)
+Apply the prior Gaussian-splat rule to staged 3D reconstruction backgrounds where used. Plan roughly 10–60 seconds in a setting and count appearances and unique sets separately. Use real historical stills and film with verified reuse rights and written credit. Maps, documents and explanatory sequences keep their own evidence-led treatment. [Decision](DECISIONS.md#2026-11-30--2d-image-storytelling-for-the-history-channel) · [Background research and worked examples](../docs/SPLAT-SETS-AND-MOVEMENT-LIBRARY.md)
 
 ### Mixed-media tools within the scene policy
 
-The editor can combine splat reconstructions, AI-generated motion, Blender animation, layered imagery, graphics, maps, licensed archival material and original narration. In a staged scene, the splat provides the setting and the production team chooses the foreground and compositing method for the action. For maps, data and spatial explanations, Blender or motion graphics can carry the whole shot. Cleared historic images and footage can appear directly in the edit.
+The editor can combine layered imagery, graphics, maps, licensed archival material and original narration with optional stationary environments. Blender and other 3D tools can prepare backgrounds and spatial illustrations for the 2D treatment. Cleared historical images and footage can appear directly in the edit.
 
-**Choose the treatment after selecting the visual target.** For staged scenes the background follows v2.6. The options below apply to layers, source inserts and explanatory footage. Consider:
-- **AI image-to-video / text-to-video:** Atmosphere, human-scale environments, broad motion or illustrative action that would be disproportionately expensive to model. Generate cheap keyframes first; use motion generation only after framing is selected. Inspect temporal artifacts, morphing, imagined details and camera consistency; regenerate, edit, or replace on failure.
+**Choose the treatment after selecting the visual target.** Apply the v2.7 scope to every new history treatment. Consider:
+- **AI images and eligible image-to-video:** Illustrative imagery, 2D action and atmospheric layers. Start with cheap keyframes and inspect generated motion for temporal artifacts, invented details and camera consistency.
 - **2.5D / layered stills:** Controlled parallax, projections, restrained push/truck, historic photographs/paintings and economical establishing shots. Beware cutout halos, flat-card artifacts, depth drift and disocclusion.
-- **Blender / procedural 3D:** Reveals of real spatial relations, mechanism-like explanatory cutaways, changing viewpoints, maps, geology, accurately constrained objects and reusable geometry. The viewer must gain understanding from actual 3D, not just pay the cost of it.
-- **AI + Blender compositing:** AI atmosphere/background with Blender foreground, object replacement, matched shadows/perspective or a 3D explanatory overlay; use when the composite is stronger and cheaper than either standalone method.
+- **Blender / procedural 3D:** Stationary environments, spatial illustrations and reference views for maps, geology and explanatory graphics.
+- **AI + Blender compositing:** Combine 2D imagery with a stationary 3D environment, using matched perspective and shadows where needed.
 - **Original/cleared source imagery and motion graphics:** Often the strongest choice for actual evidence, maps and artifact closeups. Generative illustrations do not replace authentic excavated or museum imagery when the factual object matters.
 
 The expected final product is **one visually coherent edited documentary**, not visibly disconnected media styles. At shot transitions, check look, palette, light direction, period ambiguity, camera movement, scale, color grade, frame rate, resolution, audio and viewer comprehension. Prefer consistency and storytelling over proving a particular software capability.
@@ -278,7 +278,7 @@ The expected final product is **one visually coherent edited documentary**, not 
 
 1. **VISUAL TARGETS:** Gather credible source-grounded references separately from cinematic art references. Prepare 2–3 distinct visual concepts/compositions using cheap images, contact sheets or storyboards. State the quality bar, focal story beat, historical uncertainty and rights/provenance notes. No procedural geometry build before the target image is approved.
 2. **PICK COMPOSITION:** Compare single frames or cheap animatics side by side. Assess story focal point, depth, lighting, camera path, archaeological accuracy and effort. Recommend one winner in a single concise visual-direction review batch, with preview, alternatives, rationale and room for human comments. Obtain the creator's target/composition choice before scene construction; this is one meaningful visual gate, not approval for every experiment or ledger row.
-3. **BUILD SCENE / SHOT:** Choose an AI-generated clip, 2.5D treatment, Blender scene, source-media edit or their composite based on the selected target and shot-specific tradeoffs. Reuse validated assets; build or generate only necessary gaps. Batch cheap previews, inspect actual **encoded motion** and combined edit against the target, and progress to polish only when picture and movement work. Render completion or geometry checks never establish visual acceptance.
+3. **BUILD SCENE / SHOT:** Choose 2D images, motion graphics, maps, diagrams, archived media or an eligible composite based on the selected target. Reuse validated assets; build or generate only necessary gaps. Batch cheap previews, inspect actual **encoded motion** and combined edit against the target, and progress to polish only when picture and movement work. Render completion or geometry checks never establish visual acceptance.
 
 ### Efficient iteration and review
 
@@ -292,20 +292,20 @@ Batch important human choices infrequently through [Human Review Workflow](../do
 
 S02 v4–v7 shows that repeated procedural patching underperformed the intended visual quality despite technical passes; see the [v5 comparison](../episodes/prototypes/prototype-b-indus/CP025-VISUAL-BLOCKOUT-V5-2026-11-01.md), [v6 report](../episodes/prototypes/prototype-b-indus/CP025-V6-REPORT-2026-11-07.md) and [v7 report](../episodes/prototypes/prototype-b-indus/CP025-V7-REPORT-2026-11-07.md). This supports a workflow/method change, not an unsupported conclusion about model capability. S02 street is a strong 2.5D candidate: prepare targets and alternatives, not another default v8 geometry patch.
 
-S04 drainage reveal demonstrates value-added true 3D: retain its useful cutaway and covered opening, with the documented sump-edge seam still unresolved. It does not validate hydraulic performance, historical cover movement, unbriefed comprehension or final pacing. Freeze/reuse good work and preserve prior outputs. Existing claim/shot/specification approvals and holds remain unchanged; strategy approval is not final visual acceptance.
+The S04 drainage reveal is internal evidence about spatial explanation. Preserve the previous cutaway, opening and unresolved sump-edge seam. Use the underlying geometry as reference for an eligible 2D explanatory treatment if released. Hydraulic performance, historical cover movement, unbriefed comprehension and final pacing remain unverified.
 
 ### Class A — maps, geology, explanatory graphics
 
 Preferred tools:
 - GPlates/pyGPlates for geological reconstruction;
-- Blender for globes/maps/3D visualizations;
-- motion graphics and simple diagrams where clearer than full 3D.
+- Blender for static views and spatial reference frames;
+- animated 2D maps, motion graphics and diagrams for history delivery.
 
 AI must not invent plate geometry, historical borders, map labels, or dates.
 
 ### Class B — historical environments
 
-For staged historical environments, identify the splat set and its supported camera positions after choosing the target. Within the chosen composition:
+If a stationary 3D historical background earns a place in the shot, identify the splat set and verify the intended view after choosing the target. Within the chosen composition:
 
 - verify asset availability before assuming suitable South Asian packs exist;
 - adapt validated reusable assets into modular low-detail reconstruction; custom-build only missing or unsuitable elements;
@@ -319,17 +319,7 @@ When a suitable set is unavailable, evaluate licensed multiview imagery or a sou
 
 ### Class C — humans and action
 
-Avoid defaulting to complex character animation in early episodes.
-
-Use, where appropriate:
-
-- silhouettes;
-- distant crowds;
-- partial/obscured figures;
-- paintings/miniatures/illustrations with careful camera motion;
-- licensed archival imagery;
-- AI-generated video shots or sequences (not limited to inserts) when historically constrained and temporally inspected;
-- occasional hero sequences only where the story justifies them.
+Use 2D silhouettes, crowds or partial figures when a human cue helps the viewer follow the story. Where appropriate, animate layers from paintings, miniatures and illustrations or use licensed archival imagery. Generated motion for these treatments requires historical and full-clip review. Animated 3D action is outside the history production scope.
 
 ## 10. Prototype plan
 
@@ -363,7 +353,7 @@ Must test a meaningful combination of:
 - narration;
 - music/sound;
 - English and Hindi timing considerations;
-- **at least one evaluated AI-generated image/video production method and one evaluated Blender or Blender-composited method**, comparing quality, editing workload, historical validation, effort and cash cost. This is a workflow-method test, not a mandate that every final shot use both;
+- **at least one evaluated AI imagery method and one evaluated Blender-assisted method within v2.7**, such as source-grounded imagery compared with a stationary background or diagram reference. Compare quality, editorial workload, historical validation, effort and cash cost;
 - editorial/research workflow.
 
 Working cash cap: about $100–150.

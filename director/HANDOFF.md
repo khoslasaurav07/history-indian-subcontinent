@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## Current restart · history visual strategy v2.7 · 2026-11-30
+
+Start with the Executive Producer’s approved 2D image storytelling baseline for history, including animated maps and diagrams. Two-dimensional human movement and stationary 3D backgrounds are optional. Animated 3D action scenes are retired. Keep all prior march and payment evidence. MAIN owns any separately released follow-on. A new shot or pilot requires its own release. The Executive Producer separately intends to make Excel, creator-map and business-casefile videos. Grouping, brand, pilot and launch are open. [Executive Producer decision](../strategy/DECISIONS.md#2026-11-30--2d-image-storytelling-for-the-history-channel)
+
 ## Final integrated MP4 and channel review · 2026-11-30
 
 Film Director delivered `riverbank-and-payment-v1.mp4` and both editable shot scenes to the workstation. The single integrated attempt is used. MAIN inspected decoded frames, confirmed the payer's floating sash and completed one payment-only Gemini readout. MAIN recommends moving foreground animated 3D humans off the production path. The Executive Producer receives the exact local cut and completed feasibility and channel-choice analyses and owns the creative and strategy decisions. The earlier frame 60 checkpoints preserve their original scope below.

@@ -1,5 +1,7 @@
 # DIR-05C · Final integrated march and coin trial
 
+**Successor decision · 2026-11-30.** The Executive Producer retired animated 3D action scenes for the history channel and approved 2D image storytelling with maps and animated diagrams. Selective 2D human movement and stationary 3D backgrounds remain available. The review discussion resolved the method decision; keep this cut as internal evidence. [Approved strategy](../../../strategy/STRATEGY.md#9-visual-system) · [Producer decision](https://app.notion.com/p/429f02246770814ab892eca804531882?d=429f0224677080e1beb8001c12e82010)
+
 ## Executive Producer release · 2026-11-30
 
 The Executive Producer separately authorized **one integrated production attempt** ending in an actual MP4 of the march and coin payment. Film Director owns the changed arm method, both action beats and the rendered cut. This release applies to the final trial. The earlier 18-pose STOP and frame 60 producer rejections remain in their original records. [Earlier stage and exact rejected artifacts](../f60-photo-study-20261130-v1/STAGE-CHECKPOINT.md)
