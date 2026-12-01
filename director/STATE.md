@@ -1,5 +1,11 @@
 # Director state — current checkpoint
 
+## Blender competency laboratory plan ready · 2026-12-01
+
+The creator requested a ready plan and upfront requirements, confirmed actual execution will run on the desktop, and selected a single future go-ahead rather than module-by-module approvals. **Preparation only: no production execution release.** The [desktop laboratory plan](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md) covers B01–B06 and a separate 6–8-second two-person march, an early human-motion/independent-QA gate, proposed 6-hour/1M-token first-stage and 60-hour/8M-token overall ceilings, and a paste-ready read-only preflight prompt. Caps depend on verified accounting; cash authority is not yet set.
+
+Next owner: desktop MAIN for bounded read-only readiness checks, native asset discovery, target/rig recommendation, review coverage and enforceable budget controls. Creator supplies only target/cast exceptions and spending preferences, then one execution go after readiness. No lab scenes or renders exist from this planning work. Separate R&D; history v2.7 remains the production baseline. Preserve all exhausted historical attempts.
+
 ## History visual baseline approved · 2026-11-30
 
 The Executive Producer retired animated 3D action scenes from history production. Strategy v2.7 adopts 2D image storytelling with animated maps and diagrams. Selective 2D human movement and stationary 3D backgrounds are available. The final march and coin trial below is archived production evidence. There is no outstanding history action-scene build. MAIN owns any follow-on planning within a separate release. The Executive Producer separately expressed intent to make Excel workflow, creator-map and business-casefile videos. Grouping, brand, pilot and public launch are open. [Approved strategy](../strategy/STRATEGY.md#9-visual-system) · [Producer discussion](https://app.notion.com/p/429f02246770814ab892eca804531882?d=429f0224677080e1beb8001c12e82010)

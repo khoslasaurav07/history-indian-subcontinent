@@ -1,5 +1,11 @@
 # Director handoff — latest checkpoint
 
+## Desktop Blender laboratory preparation · 2026-12-01
+
+**PLAN READY / EXECUTION NOT RELEASED.** The creator clarified that this chat prepares the plan and the actual programme will run on the desktop. Read [BLENDER-LAB-2026-12-01](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md) and use its section 10 prompt for read-only local preflight. One later authorization is intended to cover B01–B06, the final marching shot, internal reviews and ordinary corrections within agreed limits. Do not interpret the preference for one go-ahead as approval to start rendering.
+
+Desktop MAIN owns file discovery and verifies the existing Windows environment, compatible rig/motion, asset rights, visual target, independent temporal review, usage telemetry and actual costs. Return one consolidated readiness result; ask the creator only for otherwise missing target/cast exceptions and the cash envelope. No new assets, renders, paid calls or installations were performed by this preparation. Continue the approved 2D history production strategy independently.
+
 ## Current restart · history visual strategy v2.7 · 2026-11-30
 
 Start with the Executive Producer’s approved 2D image storytelling baseline for history, including animated maps and diagrams. Two-dimensional human movement and stationary 3D backgrounds are optional. Animated 3D action scenes are retired. Keep all prior march and payment evidence. MAIN owns any separately released follow-on. A new shot or pilot requires its own release. The Executive Producer separately intends to make Excel, creator-map and business-casefile videos. Grouping, brand, pilot and launch are open. [Executive Producer decision](../strategy/DECISIONS.md#2026-11-30--2d-image-storytelling-for-the-history-channel)

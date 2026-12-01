@@ -1,0 +1,129 @@
+# Blender competency laboratory and marching shot — desktop execution plan
+
+**Plan ID:** BLENDER-LAB-2026-12-01
+**Status:** PLAN READY — preparation only; desktop preflight and a future single execution go-ahead remain.
+**Owner:** MAIN Director. Production: Film Director / Blender technical function. Independent review: Quality Supervisor with Human Eye coverage; QA Head only for material tooling or review failures.
+
+## 1. Creator direction and scope
+
+The creator wants one go-ahead, minimal involvement, a reusable B01–B06 Blender laboratory, and then a good human marching shot. The latest instructions are: “Just prepare the plan ready and tell me what all i need to provide you first” and “We will run the actual peogram on my desktop we cannot run from here since you wont have access”. These instructions authorize preparation, not execution. The earlier “My priority is one go ahead” selects the approval model; do not record it as production approval.
+
+Run the actual programme on the existing Windows workstation in `D:\history-indian-subcontinent`. This cloud conversation prepares the handoff; it does not need access to the desktop. The desktop agent must verify local state and capabilities itself.
+
+This is a separate capability R&D proposal. History production continues under strategy v2.7: 2D image storytelling, maps and diagrams, with selective 2D movement and stationary 3D backgrounds. The previously exhausted march/payment attempts remain closed. This plan does not authorize publication or historical reconstruction claims.
+
+## 2. What the creator needs to provide
+
+| Item | Proposed default | Creator input needed |
+| --- | --- | --- |
+| Desktop execution | Use the existing local agent workflow and project root above. | Run the desktop preflight prompt in section 10. No remote desktop connection to this chat is required. |
+| Character continuity | MAIN may select a proven rig with compatible authored/captured motion, generic existing wardrobe, and verified rights. | Say only if the exact previous cast, wardrobe, or scene must be retained. Keeping the original cast changes feasibility and may invalidate the estimate. |
+| Visual quality target | Reuse the project's existing references; desktop MAIN selects one relevant 5–10-second motion excerpt and a concrete still/composition target before launch. | Supply a link/file and timecode only if there is a specific different benchmark. The reference should show the quality expected in the final march. |
+| Cash and paid services | Existing licensed assets and authorized services are inspected first. New purchases and additional provider spend are not assumed. | State a one-time maximum cash amount, including assets and paid review/generation, and any excluded providers; alternatively specify included subscriptions only. The desktop readiness report must identify whether this is sufficient. |
+| Single final go | One release covers the agreed scope, target, asset/method choice, budgets, internal gates, and ordinary revisions. | Give this once after the desktop readiness report. No separate B01–B06 approvals. |
+
+The creator does not need to upload the repository, collect Blender version logs, identify bone names, locate every texture, extract frames, write scripts, debug rigs, or choose between intermediate renders. The desktop agent owns those tasks. Do not ask for passwords or API keys in chat; use the desktop's existing authorized connection/configuration. If the relevant files are already in the project, discover them there. Ask only for a missing file's location if discovery fails.
+
+## 3. Final deliverable specification
+
+Proposed final shot: two clearly visible humans marching for 6–8 seconds, 1920×1080, 24 fps, medium-wide composition, with full bodies and both arm chains inspectable over the performance. Use a simple fixed camera and environment appropriate to the approved visual target. Do not hide defects by cropping limbs, reducing visibility, or replacing the delivered scene with a diagnostic proxy.
+
+Acceptance requires credible arm–leg coordination, weight transfer, support changes, torso response, and intentional relationship/timing between performers. No obvious backward elbow/forearm deformation, discontinuous rotation, distracting sliding, skin/clothing breaks, or disconnected shadows. Review the exact exported MP4 throughout its duration, supported by evaluated mesh and motion diagnostics. Agree appearance quality from the selected reference before the single go; successful numerical checks alone are insufficient.
+
+Provide the MP4, editable `.blend` scene(s), required permitted dependencies or a documented retrieval manifest, reproduction command(s), independent review report, resource/attempt ledger, and a concise record of validated reuse boundaries and remaining limitations. A failed programme ends with the preserved candidates and a factual stop report, not a claimed success.
+
+## 4. Desktop preflight — before asking for the single go
+
+Timebox the desktop readiness assessment to 30 active minutes and report unresolved items instead of expanding it. Inspect existing state without changing production files. Do not initiate additional paid external generation/review jobs, purchase assets, render a new production candidate, install software, change configuration, or rebuild the lab during this step. Ordinary assistant usage for this requested preflight is preparation overhead and should be reported when metered.
+
+1. Read AGENTS, CONTEXT, latest STATE, and this plan using G02. Check local Git/remote state and overlapping work; preserve dirty files and all existing outputs. Verify live Notion task/relevant decisions and both comment surfaces.
+2. Locate the rejected master, native march scene, rigs, actions, textures, and prior diagnostics inside the authorized root. Record what actually exists and hashes/versions as appropriate. Treat the producer's final backward-elbow report as an observation; the exact frame and transform cause remain unverified.
+3. Check the installed Blender executable/version, applicable add-ons, Python/FFmpeg tools, GPU visibility and available resources. The known workstation specification is a planning constraint, not a fresh successful benchmark. Do not infer cloud and Windows compatibility.
+4. Identify an existing proven rig and compatible motion; compare retaining the old cast against switching. Verify exact asset terms for production, local processing, and the proposed AI review inputs. A project NoAI handling restriction does not establish that every NoAI license bans inference; inspect the actual terms.
+5. Select the proposed final visual target and one composition. Use existing references wherever adequate. Separate native-quality motion from cinematography that merely hides limbs. The creator receives one recommended target in the readiness report.
+6. Verify independent review capabilities: what images/video/sampling the chosen tools actually receive, timestamps and coverage available, whether the exact final export can be inspected, and whether known failures and clean controls can be tested. An agent role name does not prove continuous video perception.
+7. Verify usage telemetry across builder, reviewer, and any provider calls. Establish what input, cached input, output/reasoning, time and cash counters are exposed. No token-category double counting; unknown is null. Determine whether each new operation can be bounded before launch. A retrospective usage total alone cannot enforce an exact ceiling.
+8. Return one concise READY or NOT READY report with the chosen rig/motion, reference, review route, proposed costs, supported caps, and any one-time setup action genuinely required from the creator. No staged approval requests.
+
+If exact token metering is unavailable, state that before the single go and propose a clearly labeled alternative based on supported platform limits, active time and attempt/call counts. Do not silently turn an eight-million-token hard ceiling into an estimate. Never ask the creator to invent the telemetry solution.
+
+## 5. Execution sequence after the single go
+
+Move the relevant portion of B04 to the front so the failed human-motion and review capability is tested before broad laboratory work.
+
+| Order | Module / work | Evidence required | Provisional active execution time |
+| --- | --- | --- | --- |
+| First | Setup + early B04 motion/QA gate | Reproducible visible gait and a reviewer that identifies seeded faults while accepting clean controls | Counted in setup and B04 below; stage cap 6 hours |
+| — | Execution setup | Verified environment, paths, review access, cumulative budget accounting | 2–4 hours |
+| Next | B01 lighting/materials | Controlled scene with credible scale, material response, lighting and shadows | 2–3 hours |
+| Next | B02 mechanical motion | One mechanism with correct timing, contact and clear motion | 2–4 hours |
+| Next | B03 environment | Small coherent set with credible scale and camera composition | 3–5 hours |
+| Next | B04 remaining human-motion tests | Proven rig, full motion cycle, both sides, evaluated body/clothing, and a controlled variation | 4–8 hours total including early B04 |
+| Next | B05 compositing | Moving subject with coherent edges, light, grounding and shadows | 3–5 hours |
+| Next | B06 integration | 15–30-second demonstration using validated components, plus one variation that tests reuse | 4–8 hours |
+| Last | Final marching shot | Separate 6–8-second two-person MP4 matching the approved target and passing independent review | 6–12 hours |
+
+Each module leaves a saved scene, a viewable output, reproduction instructions and scoped acceptance evidence. Completing these exercises creates reusable assets and procedures; it does not retrain the model or establish general competency on arbitrary new rigs.
+
+## 6. First execution gate and stop conditions
+
+Proposed first-stage limits: six active execution hours or one million cumulative model tokens, whichever comes first, if an enforceable meter exists. Stage usage counts toward the overall ceiling. Execution setup and the early B04 work share this allowance; do not add an unmetered warm-up.
+
+The first gate must show:
+
+- At least two complete gait cycles on a proven compatible rig, with front, side and three-quarter diagnostic views exposing both arms and feet.
+- The evaluated mesh and clothing behave acceptably through the relevant phases; joint-center stability or neutral wrist-relative measurements do not establish this.
+- A small blinded set of clean and deliberately damaged motion examples is judged independently. Freeze the answer key before review, keep it out of the reviewer's brief, and include an unannounced variation. Seed the elbow/forearm failure class rather than testing only easy missing-file errors.
+- The reviewer finds every seeded critical elbow/rotation failure in the small gate set and does not reject its clean controls for invented critical faults. This is a bounded gate, not a statistical accuracy claim. Record true/false findings, localized timestamps and review coverage.
+- The candidate reopens and reproduces the stated export.
+- The rights, review-coverage and budget-accounting prerequisites remain satisfied.
+
+Stop if the gate fails, a prerequisite is missing, a cap is reached, or independent acceptance cannot be evidenced. A documented ordinary repair is permitted inside the same limits. Do not reset counters by renaming a version or method. Later stages stop for an unresolved critical defect, exhausted allowance, unavailable required review, or a material change beyond the original release.
+
+## 7. Resource proposal and accounting
+
+Planning estimate: laboratory 20–40 active hours and 2–5 million total tokens; final march 6–12 active hours and 1–3 million tokens. Overall allowance with bounded rework: 30–60 active hours and 3–8 million total tokens. At six productive execution hours per day, approximately 5–10 working days. These are low-confidence planning estimates, not measured model throughput or guaranteed success/delivery dates.
+
+The proposed overall maximum is 60 active execution hours and eight million cumulative tokens, with the supported enforcement mechanism agreed at the single go. Cumulative usage includes every in-scope agent and external model call where tokens apply. Report provider categories separately. Count parallel worker effort for budget purposes; also report elapsed wall time separately. Log rendering time and passive waits separately so concurrency does not disguise cost or extend an effort cap.
+
+Reserve sufficient remaining budget before starting an operation; use supported per-call and process limits. Do not start work that can exceed the remaining hard allowance. Preserve checkpoints if a service limit interrupts execution. Workstation availability, render queues, service quotas and account limits can extend elapsed time; this plan does not promise unattended continuous service.
+
+Maximum three cheap attempts per method or a stricter stage allowance. No unlimited method switching. MAIN owns routine decisions within the release; independent QA may reject or stop a candidate. QA Head is an escalation function, not another mandatory serial signoff.
+
+Cash limit is deliberately unfilled pending the creator's budget and the desktop asset/service assessment. Eight million tokens does not authorize eight million tokens of new paid API billing, asset purchases, subscriptions, or extra credits. Specify the approved account/provider and dollar ceiling in the final release.
+
+## 8. Minimal creator involvement
+
+Before launch: provide only exceptions to the proposed cast/target and the cash envelope; start the desktop preflight. After a concrete readiness report: one execution go covering the selected plan and all ordinary intermediate decisions. During execution: internal Film Director–QA loop; concise progress updates with no approval request for each render or module. At completion: one final accept/reject review of the delivered work, planned at about 10–15 minutes.
+
+Execution authority does not waive file safety, unknown rights, purchases beyond the agreed authority, final historical/editorial decisions, or publication. If an exceptional blocker cannot be resolved within the release, checkpoint and stop with one precise requirement. Do not make the creator diagnose rigs or act as the routine defect detector.
+
+## 9. Existing evidence and current preparation status
+
+- [Earlier full-arm appearance failure and geometric diagnosis](../../research/river-path-sharp-20261130-v1/f60-photo-study-20261130-v1/INDEPENDENT-QA-F60-TWO-ACTORS-v2.md): wrist measurements passed while the producer rejected both right-arm appearances.
+- [Final integrated trial](../../research/river-path-sharp-20261130-v1/final-march-coin-20261130-v1/STAGE-CHECKPOINT.md): master `riverbank-and-payment-v1.mp4`, SHA-256 `cbbdd527b24c25cfea8bb82472fa5c0e51ca435b741689b52df067d798ac7c87`, native files on the workstation, authoring time unmeasured, one attempt exhausted. The additional final backward-elbow report came from the creator in this conversation and has not been remeasured.
+- Apply shared lessons L015–L020, the [token policy](../TOKEN-POLICY.md), and the [human review workflow](../../docs/HUMAN-REVIEW-WORKFLOW.md). Preserve their historical scopes.
+- This preparation checked canonical GitHub and the live Director task/current final decision. No lab scene, production render, asset purchase, or new media generation was performed. Desktop readiness, actual native files, account usage telemetry and all lab results remain unverified. Preparation token consumption is unknown; it is not recorded as zero.
+
+## 10. Paste-ready desktop preflight prompt
+
+```text
+Initialize as MAIN for BLENDER-LAB-2026-12-01 in D:\history-indian-subcontinent.
+Read AGENTS.md, director/CONTEXT.md, latest director/STATE.md, and
+director/assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md from current canonical main.
+Reconcile local changes and concurrent work without discarding anything.
+
+This invocation is PREPARATION ONLY. The creator wants one later go-ahead
+covering the entire laboratory and final march; do not ask for module approvals.
+Run the bounded read-only desktop preflight in section 4. Locate existing
+assets and failures yourself, verify Blender/tools/review access and usage
+accounting, select a recommended compatible rig/motion and visual target,
+and identify any cash requirement. Do not render, purchase, install, or start
+additional billable external generation/review jobs under this prompt.
+
+Return one concise readiness report: READY or NOT READY, chosen target and
+assets, review evidence available, supported time/token/cash controls, and
+only the genuinely missing creator input. Preserve all old outputs and
+the approved 2D history production strategy. No successful lab result is
+implied by this plan.
+```
