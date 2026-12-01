@@ -1,5 +1,9 @@
 # Durable filmmaking lessons — evidence-indexed
 
+## Capability evidence and transfer · 2026-12-01
+
+Keep this as the existing lesson index. Use [CAPABILITY-EVIDENCE.md](CAPABILITY-EVIDENCE.md) to link each applicable lesson to a working example, exact versions, reproduction, independent retest and the highest learning level actually demonstrated. Preserve original IDs and historical verdicts. A recovered instruction is not proof that a fresh executor can apply it successfully; record recovery and unfamiliar-task execution have separate tests. The [studio brief](../strategy/BUSINESS-EXPANSION.md) explains how these reusable packages support the broader business options.
+
 ## Find lessons for the current assignment
 
 All roles use this index at assignment, restart and context recovery. Each new finding belongs first in the existing workstream record. Promote reusable findings here once, with a failed example, a test, the responsible roles and the last known result. In the next candidate handoff, cite the applicable ID, candidate version, actual result and remaining gap. If a source is local to the production workstation, the rule and its status should still be understandable from this index.

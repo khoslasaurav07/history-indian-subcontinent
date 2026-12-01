@@ -1,5 +1,11 @@
 # Master roadmap — director v0.1 to v1.0
 
+## Broader business and learning continuity · 2026-12-01
+
+The creator reaffirmed the [media, digital-product and software exploration roadmap](../strategy/BUSINESS-EXPANSION.md), proposed Technical Director/Product Research functions and four evidence levels. Their preparation is now linked from startup context and the lab plan. Preserve the current versioned roadmap below; no milestone is completed by writing a charter.
+
+Use the [capability evidence register](CAPABILITY-EVIDENCE.md) to link executable examples, independent review and bounded transfer. The existing fresh-context recovery evidence proves records recovery. V0.6 still needs measurable production benefit on a new task, and V0.7 still needs its quality/cost/supervision comparison. B06's fresh-executor variation can contribute evidence within its declared scope; it does not automatically validate either whole milestone.
+
 Status vocabulary: planned, implemented (artifact exists), in validation, validated (acceptance evidence recorded), blocked. No percentages without measured denominator. V0.1–V0.5 and V1.0 reflect the original direction; V0.6–V0.9 are now retained as proposed, conditional capability increments under creator's request to preserve the full roadmap. They do not authorize a heavy system or compel unnecessary work. Do not silently remove stages; revise with evidence and creator approval for material architecture/scope changes.
 
 | Version | Capability / status | Deliverables and dependencies | Acceptance criteria / evidence |

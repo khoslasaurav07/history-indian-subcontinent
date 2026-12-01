@@ -1,5 +1,17 @@
 # Project Decision Log
 
+## 2026-12-01 — Preserve studio business options, proposed roles and evidence of learning
+
+**Status:** Creator-reaffirmed planning direction and continuity requirement. Role charters and learning acceptance are prepared; business launches and laboratory execution are not released by this record.
+
+**Direction:** Preserve exploration of media, digital products/reusable assets and specialized software beyond the history channel. Retain the proposed Technical Director separate from creative direction and a Product/Market Research function. Make knowledge, diagnosis, execution and transferable competency explicit in the laboratory handoff, with executable packages and independent tests.
+
+**Trigger:** The creator supplied screenshots of the earlier proposals and asked whether the business, new agents and persistent learning had been forgotten. Audit found existing lesson/restart mechanisms and V0.6/V0.7 proposals, but no unified business brief or distinct new-role charters. The [business expansion brief](BUSINESS-EXPANSION.md), [role index](../director/roles/README.md) and [capability evidence](../director/CAPABILITY-EVIDENCE.md) now preserve them.
+
+**Scope and authority:** History strategy v2.7 remains unchanged. The Blender lab is separate R&D and remains preparation only, with its complete matching-scene requirement, proposed caps and single future release. Specialist functions need not be permanent agents. No outreach, customer commitments, product launch, purchase, heavy framework, model training or new capability validation occurred.
+
+**Revisit:** Select and validate a bounded product opportunity using actual capability, rights, buyer and delivery-cost evidence. Assign technical functions in the lab readiness report. Change capability/milestone status only when the relevant independent evidence exists.
+
 ## 2026-11-30 — Handedness and standing hand posture for staged characters
 
 The Executive Producer directs that all staged characters are right-handed. The giver passes the object with the anatomical right hand and the receiver takes it with the anatomical right hand. At relaxed standing rest both palms face inward toward their own thighs or hips. The Film Director stages these poses and Independent QA verifies them in the picture, including forearm roll and wrist alignment through pickup and return. This is a casting and performance convention. Historical claims about a real person's handedness require their own evidence.

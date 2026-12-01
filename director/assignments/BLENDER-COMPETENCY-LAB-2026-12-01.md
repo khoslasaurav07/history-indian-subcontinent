@@ -1,5 +1,15 @@
 # Blender competency laboratory and marching shot — desktop execution plan
 
+## Purpose within the studio and persistent learning · 2026-12-01
+
+The creator reaffirmed that the [broader business roadmap](../../strategy/BUSINESS-EXPANSION.md), proposed new functions and persistent learning must survive this laboratory's focus on the march. The lab must leave reusable technical assets and evidence for future media, digital-product and software options; a successful march alone does not validate a product or a business.
+
+Separate creative direction from implementation using the prepared [Technical Director charter](../roles/TECHNICAL-DIRECTOR.md) alongside the existing Film Director and independent QA. The [Product/Market Research charter](../roles/PRODUCT-AND-MARKET-RESEARCH.md) is preserved for separately assigned business work. These are functions invoked when useful, not mandatory permanent agents or extra serial approval gates.
+
+For each module, link its native scene/scripts, reproduction recipe, versions/dependencies, known-good and known-bad examples, rights, independent verdict, resource evidence and reuse limits from the [capability evidence register](../CAPABILITY-EVIDENCE.md). Preserve existing lesson IDs. Classify only the level actually evidenced: knowledge, diagnosis, execution or transferable competency.
+
+B06's existing reuse variation must include a fresh executor using the saved package without the originating conversation. Define a meaningful unfamiliar task within the supported scope and existing caps. Record production transfer separately from memory recovery, and measure benefit against a suitable baseline or leave it unmeasured. A new rig or materially changed dependency is outside a pass unless specifically tested. This does not claim that all B01–B06 capabilities already have Level 4 evidence.
+
 ## Creator amendment — complete scene and matching visual style · 2026-12-01
 
 For Mixamo or any other non-Superhive character choice, including the current Nodeaxis cast, the final deliverable must include the entire scene with an animated environment that matches the humans' visual treatment. The creator specifically rejected the look of cartoonish humans against a realistic background. The Superhive realistic combo may reuse the existing realistic setting if the combined result meets the selected target.
@@ -59,7 +69,7 @@ The creator subsequently asked to use Google Cloud so the desktop can be off, pr
 
 **Plan ID:** BLENDER-LAB-2026-12-01
 **Status:** PLAN READY — preparation only; desktop preflight and a future single execution go-ahead remain.
-**Owner:** MAIN Director. Production: Film Director / Blender technical function. Independent review: Quality Supervisor with Human Eye coverage; QA Head only for material tooling or review failures.
+**Owner:** MAIN Director. Planned production after release: Film Director owns the creative result and integrated appearance; the Technical Director function owns Blender engineering, technical specialist passes and reusable evidence packages. Charters are prepared; preflight records actual assignees and runtime capability. Independent review: Quality Supervisor with Human Eye coverage; QA Head only for material tooling or review failures.
 
 ## 1. Creator direction and scope
 
@@ -100,7 +110,7 @@ Timebox the desktop readiness assessment to 30 active minutes and report unresol
 5. Select the proposed final visual target and one composition. Use existing references wherever adequate. Specify how the character, environment, materials, lighting and intended background motion share one style; apply the creator amendment above. Identify reusable environment assets and whole-scene effort. Separate native-quality motion from cinematography that merely hides limbs. The creator receives one recommended target in the readiness report.
 6. Verify independent review capabilities: what images/video/sampling the chosen tools actually receive, timestamps and coverage available, whether the exact final export can be inspected, and whether known failures and clean controls can be tested. An agent role name does not prove continuous video perception.
 7. Verify usage telemetry across builder, reviewer, and any provider calls. Establish what input, cached input, output/reasoning, time and cash counters are exposed. No token-category double counting; unknown is null. Determine whether each new operation can be bounded before launch. A retrospective usage total alone cannot enforce an exact ceiling.
-8. Return one concise READY or NOT READY report with the chosen rig/motion, reference, review route, proposed costs, supported caps, and any one-time setup action genuinely required from the creator. No staged approval requests.
+8. Return one concise READY or NOT READY report with the chosen rig/motion, reference, review route, creative/technical/reviewer assignments, meaningful B06 transfer test, proposed costs, supported caps, and any one-time setup action genuinely required from the creator. No staged approval requests.
 
 If exact token metering is unavailable, state that before the single go and propose a clearly labeled alternative based on supported platform limits, active time and attempt/call counts. Do not silently turn an eight-million-token hard ceiling into an estimate. Never ask the creator to invent the telemetry solution.
 
@@ -117,10 +127,10 @@ Move the relevant portion of B04 to the front so the failed human-motion and rev
 | Next | B03 environment | Small coherent set with credible scale, camera composition and visual treatment matching the cast; prove relevant environment animation for the selected non-Superhive route | 3–5 hours for the module; shared scene work counted once |
 | Next | B04 remaining human-motion tests | Proven rig, full motion cycle, both sides, evaluated body/clothing, and a controlled variation | 4–8 hours total including early B04 |
 | Next | B05 compositing | Moving subject with coherent edges, light, grounding and shadows | 3–5 hours |
-| Next | B06 integration | 15–30-second demonstration using validated components, plus one variation that tests reuse | 4–8 hours |
+| Next | B06 integration | 15–30-second demonstration using validated components, plus a meaningful unfamiliar reuse variation executed from the saved package by a fresh executor and independently reviewed | 4–8 hours; all transfer work stays within the programme caps |
 | Last | Final marching scene | Separate 6–8-second two-person MP4 with the complete matching environment and required background animation, passing independent review | Use the character-and-scene estimates; shared validated construction counted once |
 
-Each module leaves a saved scene, a viewable output, reproduction instructions and scoped acceptance evidence. Completing these exercises creates reusable assets and procedures; it does not retrain the model or establish general competency on arbitrary new rigs.
+Each module leaves a saved scene, a viewable output, reproduction instructions and scoped acceptance evidence, indexed by the capability register with its actual learning level and unresolved limits. The final handoff identifies which outputs are reusable internally and which, if any, have verified rights for external packaging; product demand remains a separate research question. Completing these exercises creates reusable assets and procedures; it does not retrain the model or establish general competency on arbitrary new rigs.
 
 ## 6. First execution gate and stop conditions
 
@@ -174,6 +184,10 @@ Read AGENTS.md, director/CONTEXT.md, latest director/STATE.md, and
 director/assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md from current canonical main.
 Also read research/blender-lab-reuse-20261201/REUSE-RESEARCH.md and
 research/blender-lab-reuse-20261201/CHARACTER-AND-SCENE-OPTIONS.md.
+Read the relevant business/role/learning sections in strategy/BUSINESS-EXPANSION.md
+and director/CAPABILITY-EVIDENCE.md; use the Technical Director charter for
+implementation ownership. Preserve knowledge/diagnosis/execution/transfer
+boundaries and include a fresh-executor reuse test in B06 within existing caps.
 Consult linked primary sources for selected candidates or unresolved claims.
 Use existing local resources and the source candidates before proposing custom builds.
 Reconcile local changes and concurrent work without discarding anything.

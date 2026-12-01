@@ -17,3 +17,10 @@ One agent performs the director and six specialist functions initially; quality 
 - [Production Manager](PRODUCTION-MANAGER.md)
 - [Film Editor](FILM-EDITOR.md)
 - [Quality Supervisor](QUALITY-SUPERVISOR.md)
+
+## Prepared extensions — studio and laboratory planning · 2026-12-01
+
+- [Technical Director](TECHNICAL-DIRECTOR.md): proposed separation of Blender engineering and reusable technical delivery from the Film Director's creative ownership. Includes Blender engineering, rigging/animation, lighting/materials and compositing as on-demand functions.
+- [Product and Market Research](PRODUCT-AND-MARKET-RESEARCH.md): proposed buyer/problem research, product prioritization, pricing evidence, distribution and packaging/usability assessment.
+
+The charters are prepared; actual assignments and execution authority remain with the relevant release. They do not install agents, change history v2.7 or add mandatory serial approvals. Independent QA retains its verdict. Read the [business roadmap](../../strategy/BUSINESS-EXPANSION.md) and [capability evidence](../CAPABILITY-EVIDENCE.md) for scope and learning requirements.
