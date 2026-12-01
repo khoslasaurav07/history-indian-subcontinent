@@ -1,5 +1,13 @@
 # Director handoff — latest checkpoint
 
+## Current lab handoff — desktop plus optional Google assistance · 2026-12-01
+
+**PLAN UPDATED / EXECUTION NOT RELEASED.** The creator accepts leaving the desktop on and wants the existing Google AI Pro/AI Studio benefits used where helpful. Read the current direction at the top of [BLENDER-LAB-2026-12-01](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md). It supersedes the earlier cloud-first entry below. Preserve the [cloud addendum](assignments/BLENDER-COMPETENCY-LAB-CLOUD-2026-12-01.md) as fallback research.
+
+Next owner: desktop MAIN for the existing 30-minute read-only readiness check. Reuse the local Gemini video-review adapter and standing routine-review authorization; verify actual account/credit/billing state without exposing secrets or starting new paid jobs. AI Studio web allowances and external API usage are different; the plan records the current primary-source distinction. Do not make creator-operated uploads a routine production dependency.
+
+The single execution release still waits for one consolidated readiness report and the cash envelope. Internal QA must demonstrate the early B04 clean/seeded-failure gate, record actual temporal coverage and preserve L016/L018/L019 lessons. All model usage and setup remain inside the existing cumulative limits. No separate VM, full Drive migration, new billing setup, media upload or lab execution was performed. Existing Notion destination authorization limits remain; do not retry the previously rejected write without new authorization.
+
 ## Cloud proposal supersedes desktop-only lab route · 2026-12-01
 
 **RESEARCH RECONCILED / EXECUTION NOT RELEASED.** Read the [cloud execution addendum](assignments/BLENDER-COMPETENCY-LAB-CLOUD-2026-12-01.md) together with the parent B01–B06 plan. Reuse the November 29 Drive/portable-package research and L4-first cloud brief. The new requirement is a cloud-resident controller as well as Blender so the desktop can be switched off. Existing setup instructions are not evidence of a working remote pipeline.

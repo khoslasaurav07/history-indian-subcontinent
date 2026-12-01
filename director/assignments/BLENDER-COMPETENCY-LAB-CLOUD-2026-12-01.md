@@ -1,5 +1,11 @@
 # Blender laboratory — Google Cloud execution addendum
 
+## Superseded default — desktop retained · latest clarification on 2026-12-01
+
+The creator clarified that Google AI Pro/AI Studio assistance motivated the Google proposal and that keeping the desktop on is acceptable. Follow the current direction at the top of the [parent lab plan](BLENDER-COMPETENCY-LAB-2026-12-01.md): local controller and Blender, optional Google model assistance, optional Colab batches, and no default separate VM rental or full Drive migration.
+
+The cloud architecture and cost research below are preserved as fallback research. Their desktop-off premise and cloud-first recommendation are historical, not the active execution route. No cloud resource, upload or production run has been released. The single future go-ahead and existing lab gates remain.
+
 **Plan ID:** BLENDER-LAB-CLOUD-2026-12-01
 **Status:** RESEARCH RECONCILED / PROPOSED CLOUD ROUTE — no cloud resource created, no media transferred, no production release.
 **Parent:** [B01–B06 laboratory and marching-shot plan](BLENDER-COMPETENCY-LAB-2026-12-01.md). Its quality gates, bounded attempts and one-go operating model remain applicable.

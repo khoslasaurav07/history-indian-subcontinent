@@ -1,5 +1,11 @@
 # Director state — current checkpoint
 
+## Blender laboratory returns to desktop with Google assistance · 2026-12-01
+
+The creator clarified that Google AI Pro/AI Studio benefits motivated the Google proposal and that the desktop may stay on. The [lab plan's current direction](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md) now keeps the controller, Blender and working files on the Windows workstation. AI Studio is optional assistance; reuse the existing Gemini API review path for automation within applicable budgets and asset constraints. Colab is optional for justified batches. The separate-VM/cloud-transfer proposal below is preserved fallback research.
+
+**PREPARATION ONLY.** Desktop MAIN next runs the same bounded read-only readiness check, including existing Gemini configuration, actual benefits/billing and independent reviewer calibration readiness. No repeated manual AI Studio upload task is intended. The first execution gate must prove detection of seeded arm/rotation failures and acceptance of clean controls. The B01–B06/final-march scope, proposed cumulative limits and one future go remain. No VM, transfer, render or live Gemini media-review call started; history v2.7 remains active.
+
 ## Blender laboratory cloud route researched · 2026-12-01
 
 The creator now proposes Google Cloud execution with a Google Drive transfer so the desktop can be off, and directed MAIN to reuse prior Git research. MAIN reconciled the November 29 [production-method review](pilots/DIR-05/MAIN-PRODUCTION-METHOD-REVIEW-2026-11-29.md) and [cloud setup brief](../chat-starters/11-bengal-cloud-render-setup.md). Existing work specifies private versioned packages, L4-first GPU selection, actual device checks and recovery tests. No committed finished notebook or live cloud benchmark was found on current main; check the workstation for uncommitted setup work before rebuilding.

@@ -1,5 +1,42 @@
 # Blender competency laboratory and marching shot — desktop execution plan
 
+## Current direction — desktop execution with Google assistance · 2026-12-01
+
+The creator clarified: “The only reason i wanted to google is ai pro also gives acess to google ai studio which may help us. I have no issue keeping desktop turned on”.
+
+**Desktop execution is the current recommendation.** Run the controller, Blender, FFmpeg, working scenes and checkpoints in the existing Windows project. Use Google services where they add demonstrated value. This supersedes the earlier desktop-independent cloud proposal below; retain that research as an optional fallback. Preparation remains the only release. The B01–B06 scope, early B04 gate, final marching shot, cumulative limits and single future go-ahead still apply.
+
+### Allocation of work
+
+| Component | Planned role |
+| --- | --- |
+| Existing desktop and local agents | Own the complete lab loop, Blender authoring/rendering, file discovery, native diagnostics, independent review coordination and checkpoints. Respect the existing RTX 5060 8 GB constraint. |
+| Google AI Studio web interface | Optional model experiments, focused Blender-code second opinions and review-method trials using the existing subscription. It must not become a recurring manual upload task for the creator. |
+| Gemini API | Reuse the existing local video-review integration for bounded automatic second opinions when it passes the lab's reviewer calibration. |
+| Colab | Optional selected render or memory-intensive batch if measurement justifies the transfer/setup cost. The 200 compute units are not a reason to migrate the whole workflow. |
+| Google Drive | Optional versioned handoff/review copies. A whole-project upload is not required for this plan. |
+| Separate Compute Engine VM | No default role or planned rental. Reconsider only for a concrete later requirement. |
+
+### AI Studio benefit and automation boundary
+
+Google's current [AI plan documentation](https://aistudio.google.com/docs/google-ai-plans) confirms higher AI Pro daily allowances in AI Studio. Those allowances apply to its web interface. External desktop API calls use separate API quotas/billing; claimed monthly Cloud developer credits can fund eligible calls. AI Pro includes $10/month in these credits. A new Prepay setup can require a $5 deposit and positive paid balance. Verify existing account/configuration before proposing any setup or additional spend.
+
+The read-only desktop preflight should inspect existing Gemini configuration and the existing review script before creating another integration. Do not print credentials or require them in chat. List available subscription/credit usage separately from proposed extra cash. No new billing setup, deposit, Gemini API request or media upload is performed by this planning update.
+
+### Reviewer proof before reliance
+
+Reuse [QA-EXECUTION.md](../QA-EXECUTION.md) and `production/scripts/director/qa_gemini_video.py`. Routine Gemini video QA already has standing creator authorization within applicable spending and asset-input constraints; do not request permission for each routine call in the future authorized lab. The existing protocol records a completed 8 fps request path, with per-frame sampling timestamps still unverified.
+
+Google's [video documentation](https://aistudio.google.com/docs/video-understanding) describes default 1 fps static sampling and warns that fast action can lose detail. A positive model response therefore cannot establish complete motion coverage. Keep native-frame/evaluated-scene checks, intended-speed review where actually available, localized findings and explicit coverage gaps.
+
+At the early B04 gate, test clean controls and seeded arm-phase, backward elbow/forearm and rotation defects. Judge both complete arm chains and the posed mesh, alongside foot contact and weight transfer. The reviewer receives the exact permitted candidate and blind tests; it must localize failures before its findings can support a scoped pass. A different model or hosting location is not itself a QA improvement.
+
+### One-go preparation
+
+Use the section 10 desktop preflight prompt with this current direction. Inspect the existing review route, account entitlement and budget controls during the same bounded preflight. The creator supplies only otherwise missing cast/target exceptions, a cash envelope and any genuinely required one-time account interaction. Do not ask for a VM project, GPU quota or full Drive migration as prerequisites.
+
+Keep the existing time/token proposal provisional. All added model reviews, setup and retries count inside the same programme limits; Google assistance does not increase the allowance or justify a faster delivery promise. Preserve existing rights handling, old exhausted attempts and history strategy v2.7.
+
 ## Cloud execution proposal · later direction on 2026-12-01
 
 The creator subsequently asked to use Google Cloud so the desktop can be off, proposed Google Drive transfer, and requested reuse of existing Git research. Read the [cloud execution addendum](BLENDER-COMPETENCY-LAB-CLOUD-2026-12-01.md) for the reconciled November 29 research, proposed cloud-resident agent and Blender worker, transfer manifest, costs and readiness requirements. This is the latest proposed execution route; the desktop-only instructions below are retained as the original plan. No VM, upload, spending or production execution is released by this planning update.
