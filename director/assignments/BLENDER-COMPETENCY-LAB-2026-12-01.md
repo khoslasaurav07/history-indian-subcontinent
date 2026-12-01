@@ -1,5 +1,15 @@
 # Blender competency laboratory and marching shot — desktop execution plan
 
+## Creator amendment — complete scene and matching visual style · 2026-12-01
+
+For Mixamo or any other non-Superhive character choice, including the current Nodeaxis cast, the final deliverable must include the entire scene with an animated environment that matches the humans' visual treatment. The creator specifically rejected the look of cartoonish humans against a realistic background. The Superhive realistic combo may reuse the existing realistic setting if the combined result meets the selected target.
+
+Read [character, motion and complete-scene options](../../research/blender-lab-reuse-20261201/CHARACTER-AND-SCENE-OPTIONS.md) for source evidence, revised estimates, environmental scope and acceptance. Select style from the actual assets rather than vendor names. Use permitted reusable assets and one bounded set; building the whole scene does not require every object to be modeled from scratch.
+
+Keep the early B04 motion/reviewer gate cheap. After it passes, require an internal integrated look frame and short environment-motion preview before final rendering. A plain diagnostic floor, static replacement backdrop or camera movement alone is not the final non-Superhive deliverable. Reuse the selected environment across B03 and relevant integration work while preserving separate acceptance evidence and counting shared work once.
+
+This is an approved planning amendment. Preparation remains the only release; the proposed six-hour/one-million-token first gate and 60-hour/eight-million-token overall ceilings are unchanged. The readiness report must reconcile the expanded scene with those caps. No asset purchase or production execution is authorized here.
+
 ## Required reuse research for the executing agent · 2026-12-01
 
 Read [B01–B06 reuse research and primary sources](../../research/blender-lab-reuse-20261201/REUSE-RESEARCH.md) before selecting assets or proposing custom lab construction. It maps every module to existing candidates, records paid/free and licensing distinctions, and specifies the remaining local proof. Source documentation has been checked; this research did not download or locally test the candidates.
@@ -73,9 +83,9 @@ The creator does not need to upload the repository, collect Blender version logs
 
 ## 3. Final deliverable specification
 
-Proposed final shot: two clearly visible humans marching for 6–8 seconds, 1920×1080, 24 fps, medium-wide composition, with full bodies and both arm chains inspectable over the performance. Use a simple fixed camera and environment appropriate to the approved visual target. Do not hide defects by cropping limbs, reducing visibility, or replacing the delivered scene with a diagnostic proxy.
+Proposed final shot: two clearly visible humans marching for 6–8 seconds, 1920×1080, 24 fps, medium-wide composition, with full bodies and both arm chains inspectable over the performance. Use a simple fixed camera and a complete environment appropriate to the approved visual target. For non-Superhive characters, build/adapt and animate the environment in a style matching the cast; for the Superhive realistic combo, a suitable existing realistic setting may be reused. Include the scene-wide scale, materials, lighting, grounding and background-motion checks in the acceptance package. Do not hide defects by cropping limbs, reducing visibility, or replacing the delivered scene with a diagnostic proxy.
 
-Acceptance requires credible arm–leg coordination, weight transfer, support changes, torso response, and intentional relationship/timing between performers. No obvious backward elbow/forearm deformation, discontinuous rotation, distracting sliding, skin/clothing breaks, or disconnected shadows. Review the exact exported MP4 throughout its duration, supported by evaluated mesh and motion diagnostics. Agree appearance quality from the selected reference before the single go; successful numerical checks alone are insufficient.
+Acceptance requires a coherent character/environment visual treatment as well as credible arm–leg coordination, weight transfer, support changes, torso response, and intentional relationship/timing between performers. Required environmental animation must remain stable, motivated and subordinate to readable human motion; camera motion alone does not satisfy it. No obvious backward elbow/forearm deformation, discontinuous rotation, distracting sliding, skin/clothing breaks, or disconnected shadows. Review the exact exported MP4 throughout its duration, supported by evaluated mesh and motion diagnostics. Agree appearance quality from the selected reference before the single go; successful numerical checks alone are insufficient.
 
 Provide the MP4, editable `.blend` scene(s), required permitted dependencies or a documented retrieval manifest, reproduction command(s), independent review report, resource/attempt ledger, and a concise record of validated reuse boundaries and remaining limitations. A failed programme ends with the preserved candidates and a factual stop report, not a claimed success.
 
@@ -87,7 +97,7 @@ Timebox the desktop readiness assessment to 30 active minutes and report unresol
 2. Locate the rejected master, native march scene, rigs, actions, textures, and prior diagnostics inside the authorized root. Record what actually exists and hashes/versions as appropriate. Treat the producer's final backward-elbow report as an observation; the exact frame and transform cause remain unverified.
 3. Check the installed Blender executable/version, applicable add-ons, Python/FFmpeg tools, GPU visibility and available resources. The known workstation specification is a planning constraint, not a fresh successful benchmark. Do not infer cloud and Windows compatibility.
 4. Identify an existing proven rig and compatible motion; compare retaining the old cast against switching. Verify exact asset terms for production, local processing, and the proposed AI review inputs. A project NoAI handling restriction does not establish that every NoAI license bans inference; inspect the actual terms.
-5. Select the proposed final visual target and one composition. Use existing references wherever adequate. Separate native-quality motion from cinematography that merely hides limbs. The creator receives one recommended target in the readiness report.
+5. Select the proposed final visual target and one composition. Use existing references wherever adequate. Specify how the character, environment, materials, lighting and intended background motion share one style; apply the creator amendment above. Identify reusable environment assets and whole-scene effort. Separate native-quality motion from cinematography that merely hides limbs. The creator receives one recommended target in the readiness report.
 6. Verify independent review capabilities: what images/video/sampling the chosen tools actually receive, timestamps and coverage available, whether the exact final export can be inspected, and whether known failures and clean controls can be tested. An agent role name does not prove continuous video perception.
 7. Verify usage telemetry across builder, reviewer, and any provider calls. Establish what input, cached input, output/reasoning, time and cash counters are exposed. No token-category double counting; unknown is null. Determine whether each new operation can be bounded before launch. A retrospective usage total alone cannot enforce an exact ceiling.
 8. Return one concise READY or NOT READY report with the chosen rig/motion, reference, review route, proposed costs, supported caps, and any one-time setup action genuinely required from the creator. No staged approval requests.
@@ -104,11 +114,11 @@ Move the relevant portion of B04 to the front so the failed human-motion and rev
 | — | Execution setup | Verified environment, paths, review access, cumulative budget accounting | 2–4 hours |
 | Next | B01 lighting/materials | Controlled scene with credible scale, material response, lighting and shadows | 2–3 hours |
 | Next | B02 mechanical motion | One mechanism with correct timing, contact and clear motion | 2–4 hours |
-| Next | B03 environment | Small coherent set with credible scale and camera composition | 3–5 hours |
+| Next | B03 environment | Small coherent set with credible scale, camera composition and visual treatment matching the cast; prove relevant environment animation for the selected non-Superhive route | 3–5 hours for the module; shared scene work counted once |
 | Next | B04 remaining human-motion tests | Proven rig, full motion cycle, both sides, evaluated body/clothing, and a controlled variation | 4–8 hours total including early B04 |
 | Next | B05 compositing | Moving subject with coherent edges, light, grounding and shadows | 3–5 hours |
 | Next | B06 integration | 15–30-second demonstration using validated components, plus one variation that tests reuse | 4–8 hours |
-| Last | Final marching shot | Separate 6–8-second two-person MP4 matching the approved target and passing independent review | 6–12 hours |
+| Last | Final marching scene | Separate 6–8-second two-person MP4 with the complete matching environment and required background animation, passing independent review | Use the character-and-scene estimates; shared validated construction counted once |
 
 Each module leaves a saved scene, a viewable output, reproduction instructions and scoped acceptance evidence. Completing these exercises creates reusable assets and procedures; it does not retrain the model or establish general competency on arbitrary new rigs.
 
@@ -129,7 +139,11 @@ Stop if the gate fails, a prerequisite is missing, a cap is reached, or independ
 
 ## 7. Resource proposal and accounting
 
-Planning estimate: laboratory 20–40 active hours and 2–5 million total tokens; final march 6–12 active hours and 1–3 million tokens. Overall allowance with bounded rework: 30–60 active hours and 3–8 million total tokens. At six productive execution hours per day, approximately 5–10 working days. These are low-confidence planning estimates, not measured model throughput or guaranteed success/delivery dates.
+Original simple-scene planning estimate, retained as historical context: laboratory 20–40 active hours and 2–5 million total tokens; final march 6–12 active hours and 1–3 million tokens; overall 30–60 active hours and 3–8 million tokens, previously expressed as approximately 5–10 working days at six productive hours per day. The complete-scene amendment supersedes the simple final-shot assumption for non-Superhive routes. Those original totals and dates are not a new delivery promise for the expanded scope.
+
+Current standalone scene estimates are Mixamo 12–24 active hours / 0.6–1.6 million tokens; current modified Nodeaxis cast 22–46 hours / 1.3–3.6 million; Superhive 10–22 hours / 0.6–1.8 million only when a suitable existing realistic set is reused. Extra realistic-environment animation/adaptation can increase that last route to roughly 14–32 hours / 0.9–2.5 million. See the linked character-and-scene note for assumptions and uncertainty. These totals include the initial motion proof and scene QA, exclude the rest of the laboratory, and are not measured throughput or guaranteed success.
+
+The desktop readiness report must reconcile the chosen path with B01–B06, reuse shared construction without double counting, and determine whether it fits the unchanged overall ceilings. Do not silently increase caps or promise the old calendar estimate after expanding the scene.
 
 The proposed overall maximum is 60 active execution hours and eight million cumulative tokens, with the supported enforcement mechanism agreed at the single go. Cumulative usage includes every in-scope agent and external model call where tokens apply. Report provider categories separately. Count parallel worker effort for budget purposes; also report elapsed wall time separately. Log rendering time and passive waits separately so concurrency does not disguise cost or extend an effort cap.
 
@@ -158,7 +172,8 @@ Execution authority does not waive file safety, unknown rights, purchases beyond
 Initialize as MAIN for BLENDER-LAB-2026-12-01 in D:\history-indian-subcontinent.
 Read AGENTS.md, director/CONTEXT.md, latest director/STATE.md, and
 director/assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md from current canonical main.
-Also read research/blender-lab-reuse-20261201/REUSE-RESEARCH.md.
+Also read research/blender-lab-reuse-20261201/REUSE-RESEARCH.md and
+research/blender-lab-reuse-20261201/CHARACTER-AND-SCENE-OPTIONS.md.
 Consult linked primary sources for selected candidates or unresolved claims.
 Use existing local resources and the source candidates before proposing custom builds.
 Reconcile local changes and concurrent work without discarding anything.
@@ -168,7 +183,10 @@ covering the entire laboratory and final march; do not ask for module approvals.
 Run the bounded read-only desktop preflight in section 4. Locate existing
 assets and failures yourself, verify Blender/tools/review access and usage
 accounting, select a recommended compatible rig/motion and visual target,
-and identify any cash requirement. Do not render, purchase, install, or start
+and identify any cash requirement. For non-Superhive characters, plan the
+complete matching scene with animated background. The Superhive realistic
+combo may reuse a suitable realistic setting. Include whole-scene effort,
+shared-work accounting and an internal integrated visual check in readiness. Do not render, purchase, install, or start
 additional billable external generation/review jobs under this prompt.
 
 Return one concise readiness report: READY or NOT READY, chosen target and
