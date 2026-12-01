@@ -1,5 +1,11 @@
 # Director handoff — latest checkpoint
 
+## Final integrated MP4 and channel review · 2026-11-30
+
+Film Director delivered `riverbank-and-payment-v1.mp4` and both editable shot scenes to the workstation. The single integrated attempt is used. MAIN inspected decoded frames, confirmed the payer's floating sash and completed one payment-only Gemini readout. MAIN recommends moving foreground animated 3D humans off the production path. The Executive Producer receives the exact local cut and completed feasibility and channel-choice analyses and owns the creative and strategy decisions. The earlier frame 60 checkpoints preserve their original scope below.
+
+Recover the scope, evidence and next decision from the [stage checkpoint](../research/river-path-sharp-20261130-v1/final-march-coin-20261130-v1/STAGE-CHECKPOINT.md).
+
 ## Riverbank frame 60 appearance checkpoint · 2026-11-30
 
 The Executive Producer stopped the 18-pose candidate after rating the wardrobe 2/10 and finding the figure cartoonish. The producer rejected the bent lead hand in v1 and called out the V6 comparison follower. Film Director delivered the one bounded v2 correction at f60 (2.500 s) in the locked 1032 × 576 view. The exact workstation-local still is `riverbank-f60-two-actors-v2.png`, SHA-256 `469ea146aaabe07337af2e05f181ee4204d55360cf1e47502e86ba6b9bb789d8`. Both lead hands were corrected and the follower has an independently fitted face and clothes derived from the same source. Human Eye completed deterministic preflight. Independent QA passed still integrity, camera lock and tested hand geometry and issued ADJUST for follower wardrobe contact risk pending local screening.

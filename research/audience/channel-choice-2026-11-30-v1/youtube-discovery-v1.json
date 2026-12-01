@@ -1,0 +1,2184 @@
+{
+  "retrieved_utc": "2026-12-01T02:40:20.900769+00:00",
+  "parameters": {
+    "maxResults": 10,
+    "relevanceLanguage": "en",
+    "regionCode": "US",
+    "videoDuration": "medium"
+  },
+  "ranks": [
+    {
+      "group": "history",
+      "query": "East India Company history Bengal",
+      "order": "relevance",
+      "ids": [
+        "irAJcGwMb2I",
+        "OQgLvy4lA9I",
+        "0TvH67Af3fk",
+        "_IThWX_oy90",
+        "iFbJHfx3FBU",
+        "BKxqkh-NEs8",
+        "L2ksXSrSNhw",
+        "onq76tSgzic",
+        "e5nlfAf-QAc",
+        "KB0cAH7FMrQ"
+      ]
+    },
+    {
+      "group": "history",
+      "query": "East India Company history Bengal",
+      "order": "viewCount",
+      "ids": [
+        "ji1fQRWJqlc",
+        "QN41DJLQmPk",
+        "4-f21r6KvJQ",
+        "lSM4HLd6jrk",
+        "DrcCTgwbsjc",
+        "gIzQxNZfGM4",
+        "DzDwz18ng7w",
+        "dgAXQgrnV1s",
+        "r2-sWgJowCg",
+        "usHPqnjNbGY"
+      ]
+    },
+    {
+      "group": "history",
+      "query": "East India Company history Bengal",
+      "order": "date",
+      "ids": [
+        "tvgl27r2TcM",
+        "sr39vNc-jmE",
+        "nt-U4utSEwI",
+        "8n3q5Phuiqs",
+        "tSr6OZb6fLQ",
+        "HmI_lGtN0Mc",
+        "3tVlkKFve04",
+        "32Rx6HJUoT0",
+        "IHeiZkDf3rY",
+        "Yh3f7YGQ46s"
+      ]
+    },
+    {
+      "group": "history",
+      "query": "Indus Valley city drainage archaeology",
+      "order": "relevance",
+      "ids": [
+        "ajE9ipCHkMU",
+        "VaNMVqnxEU8",
+        "ZlBH6rH0-hk",
+        "9FgW79bh_Kc",
+        "8WwOR-xz9ns",
+        "uI_i6Hwu7dU",
+        "60QI2lZX-mc",
+        "DU_BXsjS9OY",
+        "MccddT6yfU8",
+        "MAmAXGZujMM"
+      ]
+    },
+    {
+      "group": "history",
+      "query": "Indus Valley city drainage archaeology",
+      "order": "viewCount",
+      "ids": [
+        "Lr7GMr1NzV0",
+        "E3uuNPBcun0",
+        "JZz_YZyEuok",
+        "KhDY4KJuvc0",
+        "rlONwxT9Nlc",
+        "HqwQHkp6dYc",
+        "KZ3q7wSApJ8",
+        "owONT1lqo9M",
+        "WhIRD-GYGvc",
+        "Es_VAOsNrUQ"
+      ]
+    },
+    {
+      "group": "history",
+      "query": "Indus Valley city drainage archaeology",
+      "order": "date",
+      "ids": [
+        "X921l1I7Q_E",
+        "wltr4eFdgwE",
+        "3IZ1mXwCYQA",
+        "7xscKbzKYm8",
+        "oFyxjdyqW9A",
+        "bHcUXYpkMqM",
+        "ajE9ipCHkMU",
+        "1IJn9fr3Umc",
+        "ctWtGHjXy8A",
+        "Q5AfAjCXP2E"
+      ]
+    },
+    {
+      "group": "sheets",
+      "query": "Excel accounts receivable aging invoice tracker",
+      "order": "relevance",
+      "ids": [
+        "OTYL-mZz_V8",
+        "oXLD1CaG30E",
+        "1gdbmqHVM3A",
+        "8tPAfKhUjzk",
+        "xpuge1ZFOoQ",
+        "PpYHrIGSpUg",
+        "sU6ORu4j-eI",
+        "ruhvUFDIqJI",
+        "Zizy3-GnUOU",
+        "Al1GAnaMJb4"
+      ]
+    },
+    {
+      "group": "sheets",
+      "query": "Excel accounts receivable aging invoice tracker",
+      "order": "viewCount",
+      "ids": [
+        "PpYHrIGSpUg",
+        "oXLD1CaG30E",
+        "FvrNRKy5UAQ",
+        "IJ9EMjNOTDo",
+        "8tPAfKhUjzk",
+        "LZUtpK34xFY",
+        "SzmgqIpkLGY",
+        "m-a08mx6nZo",
+        "Bl6eTnejdlU",
+        "kwO7MjwfrTw"
+      ]
+    },
+    {
+      "group": "sheets",
+      "query": "Excel accounts receivable aging invoice tracker",
+      "order": "date",
+      "ids": [
+        "iy-2oNYMTx4",
+        "ePPftylCHF8",
+        "-pOVGB9-ihY",
+        "tm__QpibjUI",
+        "4p6cx-IohUI",
+        "3ZHJ6G_JmQg",
+        "UcIeK4pUAL0",
+        "39OyFYVg45Y",
+        "4UocTAH6RN8",
+        "YuN2s-8sSMQ"
+      ]
+    },
+    {
+      "group": "sheets",
+      "query": "Excel inventory reorder point small business",
+      "order": "relevance",
+      "ids": [
+        "9ylk6G-Qux0",
+        "2fR1y7RWkuM",
+        "K7dpbdaQC1o",
+        "kf618cC2ky0",
+        "eOY9so6fQaA",
+        "Q7kIoLbJLEs",
+        "O5cz-LNcWDE",
+        "k9PGpM-dMO4",
+        "Y68-2_WbHow",
+        "30AnfAsugV0"
+      ]
+    },
+    {
+      "group": "sheets",
+      "query": "Excel inventory reorder point small business",
+      "order": "viewCount",
+      "ids": [
+        "9ylk6G-Qux0",
+        "qAlZsb40cME",
+        "CzgGSaKeVc0",
+        "rnbC7PXQAr8",
+        "bD-6JfihCjQ",
+        "A3GxkloruLE",
+        "XFqC8jEelho",
+        "5-GOQpix_0s",
+        "Mx1s6FbFbbk",
+        "V9GGgDK6fpU"
+      ]
+    },
+    {
+      "group": "sheets",
+      "query": "Excel inventory reorder point small business",
+      "order": "date",
+      "ids": [
+        "Q7kIoLbJLEs",
+        "P5eWiqCZmbY",
+        "BsI4MutRRJg",
+        "v4jSoGEbjNk",
+        "66nIcdquri8",
+        "ih1f_nb2-oE",
+        "-DafsX6FArM",
+        "XfMiBz2qfIE",
+        "2fR1y7RWkuM",
+        "3KhfpZfjP8I"
+      ]
+    },
+    {
+      "group": "mapping",
+      "query": "QGIS animated historical maps tutorial",
+      "order": "relevance",
+      "ids": [
+        "7BF1ElxVMaU",
+        "S-Pguw--l3I",
+        "jA5chRStJSw",
+        "y34htfkMmxc",
+        "RhPn_EwWmNE",
+        "UddhBhCvF0A",
+        "idQvOMWNMGI",
+        "thTQMkRp3mI",
+        "UQmyLdaLxss",
+        "hSZSVQqX80k"
+      ]
+    },
+    {
+      "group": "mapping",
+      "query": "QGIS animated historical maps tutorial",
+      "order": "viewCount",
+      "ids": [
+        "idQvOMWNMGI",
+        "XV62QEk0Cxg",
+        "y34htfkMmxc",
+        "ttr16fp2ar0",
+        "hSZSVQqX80k",
+        "JZbR-UGi-Yw",
+        "jA5chRStJSw",
+        "fPGIjg_9ZMQ",
+        "g174_EzTTCk",
+        "kDiEsMwfB6k"
+      ]
+    },
+    {
+      "group": "mapping",
+      "query": "QGIS animated historical maps tutorial",
+      "order": "date",
+      "ids": [
+        "BQdAIm71dLE",
+        "uV6fpezlHGQ",
+        "67D_wKjCXpU",
+        "ttr16fp2ar0",
+        "JZbR-UGi-Yw",
+        "7BF1ElxVMaU",
+        "g174_EzTTCk",
+        "S-Pguw--l3I",
+        "cIOFdi5YPKk",
+        "fPGIjg_9ZMQ"
+      ]
+    },
+    {
+      "group": "mapping",
+      "query": "DaVinci Resolve animated documentary map tutorial",
+      "order": "relevance",
+      "ids": [
+        "wApx1tAojNE",
+        "JZbR-UGi-Yw",
+        "uN5JlIgnd80",
+        "l8TF_c4tYXc",
+        "hb1JPadm24c",
+        "RhPn_EwWmNE",
+        "_jmqMbE6bPc",
+        "Vb42fYP6FBU",
+        "jA5chRStJSw",
+        "olrOLvH9oc0"
+      ]
+    },
+    {
+      "group": "mapping",
+      "query": "DaVinci Resolve animated documentary map tutorial",
+      "order": "viewCount",
+      "ids": [
+        "blfsxN8NxrE",
+        "O1rMZkk7fBE",
+        "IjMVme1aDWg",
+        "DX0O9S0-ubI",
+        "nZrPVUzYHKE",
+        "XcG7KKlKsYo",
+        "mmxPiKJtsjw",
+        "Dqc_7WrqrHY",
+        "_9YXliQTAkg",
+        "vFjSQCXDEEg"
+      ]
+    },
+    {
+      "group": "mapping",
+      "query": "DaVinci Resolve animated documentary map tutorial",
+      "order": "date",
+      "ids": [
+        "Gg-LIVsa6eE",
+        "1c_oEGLT-m0",
+        "e2Fykz51Nxg",
+        "dgbw49DLyJc",
+        "CTObCC7ydDQ",
+        "xFeiSIqLKRw",
+        "k37duRcCOeg",
+        "TAi2_1VVtqM",
+        "qB9klqD_k90",
+        "hb1JPadm24c"
+      ]
+    }
+  ],
+  "videos": {
+    "irAJcGwMb2I": {
+      "title": "The Entire History of the East India Company",
+      "channel": "This Is History",
+      "channelId": "UCcJyQ5dihoKAKwk2aRi-CQw",
+      "published": "2023-01-25T18:22:12Z",
+      "language": null,
+      "duration": "PT15M36S",
+      "views": 2087953
+    },
+    "OQgLvy4lA9I": {
+      "title": "What If You Invested in the East India Company?",
+      "channel": "SideQuest - Animated History",
+      "channelId": "UCVVuMYbE98poTzS5Ohmz2DA",
+      "published": "2026-11-30T20:46:24Z",
+      "language": "en",
+      "duration": "PT12M30S",
+      "views": 19635
+    },
+    "0TvH67Af3fk": {
+      "title": "মশলা কিনতে এসে একটা দেশ দখল করার উপায় | The Crazy History of East India Company",
+      "channel": "Khalid Farhan",
+      "channelId": "UCb-d2dCbEt_T-d3qf3oMICw",
+      "published": "2025-02-23T13:21:46Z",
+      "language": "bn",
+      "duration": "PT17M39S",
+      "views": 321950
+    },
+    "_IThWX_oy90": {
+      "title": "ইস্ট ইন্ডিয়া কোম্পানি ভারতবর্ষে আসার কাহানি | How East India Company came to India | OCHENA CHOKHE",
+      "channel": "OCHENA CHOKHE",
+      "channelId": "UCalFC9x4bXv5yudffZFw-1g",
+      "published": "2019-11-02T06:06:44Z",
+      "language": "bn",
+      "duration": "PT6M12S",
+      "views": 234061
+    },
+    "iFbJHfx3FBU": {
+      "title": "ইস্ট ইন্ডিয়া কোম্পানির কালো ইতিহাস | How East India Company Colonized an Entire Sub-Continent",
+      "channel": "Business Inspection BD",
+      "channelId": "UC0UqslUS-xo3i5K67MT40cw",
+      "published": "2022-11-03T13:18:00Z",
+      "language": "bn",
+      "duration": "PT18M1S",
+      "views": 67521
+    },
+    "BKxqkh-NEs8": {
+      "title": "The Entire History of the Dutch East India Company | VOC",
+      "channel": "This Is History",
+      "channelId": "UCcJyQ5dihoKAKwk2aRi-CQw",
+      "published": "2023-03-12T17:33:38Z",
+      "language": null,
+      "duration": "PT15M45S",
+      "views": 881876
+    },
+    "L2ksXSrSNhw": {
+      "title": "How Bengal Became the Gateway to British Empire in India: Diwani Rights 1765 | Day 7",
+      "channel": "IAS Origin (Institute for UPSC Exam) By Ecoholics",
+      "channelId": "UC9-MIOM82avBJu6vODsiqqw",
+      "published": "2026-11-10T14:30:28Z",
+      "language": "en-IN",
+      "duration": "PT5M35S",
+      "views": 255
+    },
+    "onq76tSgzic": {
+      "title": "East India Company 1615 - 1773 | Bengal presidency",
+      "channel": "Bookstawa",
+      "channelId": "UC_338PMI9UqDGbuz45SEWEA",
+      "published": "2019-06-15T17:39:00Z",
+      "language": "hi",
+      "duration": "PT5M22S",
+      "views": 289473
+    },
+    "e5nlfAf-QAc": {
+      "title": "How the East India Company Took Bengal",
+      "channel": "TheVeraScope",
+      "channelId": "UCnRqBaeQzZ_e2adVeIvGdlw",
+      "published": "2026-11-29T06:00:10Z",
+      "language": "en",
+      "duration": "PT18M22S",
+      "views": 15
+    },
+    "KB0cAH7FMrQ": {
+      "title": "The ENTIRE History of the British East India Company in 9 Minutes",
+      "channel": "RedSpy",
+      "channelId": "UCaK7UthfMmvuS9zc0H6zNEg",
+      "published": "2026-11-28T13:00:21Z",
+      "language": null,
+      "duration": "PT8M21S",
+      "views": 1
+    },
+    "ji1fQRWJqlc": {
+      "title": "Mystery of Kohinoor | Curse of World's Most Famous Diamond | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "channelId": "UC-CSyyi47VX1lD9zyeABW3w",
+      "published": "2022-07-16T17:18:51Z",
+      "language": "hi",
+      "duration": "PT18M25S",
+      "views": 14317698
+    },
+    "QN41DJLQmPk": {
+      "title": "The History of India: Every Year",
+      "channel": "Ollie Bye",
+      "channelId": "UC6gNjP1W4FXWExT5QpYkmhQ",
+      "published": "2016-05-16T19:27:39Z",
+      "language": null,
+      "duration": "PT12M6S",
+      "views": 9516285
+    },
+    "4-f21r6KvJQ": {
+      "title": "How British Ended the Mughal Empire in India | East India Company | Modern History of India | UPSC",
+      "channel": "StudyIQ IAS",
+      "channelId": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "published": "2021-08-01T11:00:12Z",
+      "language": "zxx",
+      "duration": "PT13M17S",
+      "views": 8451086
+    },
+    "lSM4HLd6jrk": {
+      "title": "Every Indian State’s history explained in 10 Minutes",
+      "channel": "Gaurav Thakur",
+      "channelId": "UCRgMIwmmh1-2k5HeTQ2cdkQ",
+      "published": "2022-01-12T15:25:18Z",
+      "language": "en-IN",
+      "duration": "PT10M",
+      "views": 7199307
+    },
+    "DrcCTgwbsjc": {
+      "title": "Why was India split into two countries? - Haimanti Roy",
+      "channel": "TED-Ed",
+      "channelId": "UCsooa4yRKGN_zEE8iknghZA",
+      "published": "2021-06-21T15:00:52Z",
+      "language": "en",
+      "duration": "PT5M49S",
+      "views": 5205402
+    },
+    "gIzQxNZfGM4": {
+      "title": "How the British Empire impoverished India",
+      "channel": "Odd Compass",
+      "channelId": "UCpZYcHFVksxNCwrUKgJMDyw",
+      "published": "2023-07-27T03:34:14Z",
+      "language": null,
+      "duration": "PT16M2S",
+      "views": 4966090
+    },
+    "DzDwz18ng7w": {
+      "title": "How did Britain Conquer India? | Animated History",
+      "channel": "The Armchair Historian",
+      "channelId": "UCeUJFQ0D9qs6aVNyUt9fkeQ",
+      "published": "2018-08-10T17:58:17Z",
+      "language": "en",
+      "duration": "PT9M19S",
+      "views": 2757755
+    },
+    "dgAXQgrnV1s": {
+      "title": "The Revolt of 1857 | India’s First War of Independence | Indian History | Drishti IAS",
+      "channel": "Drishti IAS",
+      "channelId": "UCzLqOSZPtUKrmSEnlH4LAvw",
+      "published": "2025-08-05T15:30:06Z",
+      "language": "en-GB",
+      "duration": "PT14M31S",
+      "views": 3203601
+    },
+    "r2-sWgJowCg": {
+      "title": "भारत को गुलाम बनाने वाली ये कंपनी आज क्या कर रही है ? | What Is East India Company Doing Now ?",
+      "channel": "The Mystica Land",
+      "channelId": "UC43qCBEfmy-wouPmYlLSpIg",
+      "published": "2024-01-26T04:30:08Z",
+      "language": "en-IN",
+      "duration": "PT13M16S",
+      "views": 2543354
+    },
+    "usHPqnjNbGY": {
+      "title": "২০০ বছর আগে বাংলা কেমন ছিল? | ১৮২৬ সালে কার শাসনে ছিল বাংলা | (Ai Reconstruction) #banglastory",
+      "channel": "Storyline",
+      "channelId": "UCiGOUDGtFdM8XliD21LtIlQ",
+      "published": "2026-02-16T11:01:49Z",
+      "language": null,
+      "duration": "PT10M3S",
+      "views": 2696003
+    },
+    "tvgl27r2TcM": {
+      "title": "The Corporation With an Army Bigger Than Britain's",
+      "channel": "Empire & Ashes",
+      "channelId": "UCNYrkSKIoOUaqcYLWOY4HDw",
+      "published": "2026-12-01T01:08:16Z",
+      "language": "en",
+      "duration": "PT13M44S",
+      "views": 1
+    },
+    "sr39vNc-jmE": {
+      "title": "কীভাবে পতন হয়েছিল বাংলার নবাবদের রাজধানী মুর্শিদাবাদের? | Murshidabad History",
+      "channel": " ইতিহাসের চাবি",
+      "channelId": "UC7riGVOdEJm5qcX2Zu9gmGw",
+      "published": "2026-11-30T23:44:14Z",
+      "language": "bn",
+      "duration": "PT6M41S",
+      "views": 0
+    },
+    "nt-U4utSEwI": {
+      "title": "How the British Empire Actually Made Its Money",
+      "channel": "Authority School",
+      "channelId": "UCp9vGwB-FbmLKGEx2W5e6YQ",
+      "published": "2026-11-30T17:00:28Z",
+      "language": "en",
+      "duration": "PT9M16S",
+      "views": 1
+    },
+    "8n3q5Phuiqs": {
+      "title": "East India Company: How a Business Took Over India",
+      "channel": "History With Galshed",
+      "channelId": "UCT1V42lU4tFpQLWZ3B9qprw",
+      "published": "2026-11-30T16:00:03Z",
+      "language": "en",
+      "duration": "PT16M56S",
+      "views": 0
+    },
+    "tSr6OZb6fLQ": {
+      "title": "ईस्ट इंडिया कंपनी ने व्यापार करते-करते पूरे भारत पर राज कैसे जमा लिया?",
+      "channel": "PRATeek decODES",
+      "channelId": "UCQ_gCsZmDFn-HJD5NfdTuHQ",
+      "published": "2026-11-30T14:30:38Z",
+      "language": "hi",
+      "duration": "PT19M57S",
+      "views": 3
+    },
+    "HmI_lGtN0Mc": {
+      "title": "THE BRITISH INVASION OF INDIA!! How bristi empire invade our India!!! LET'S KNOW!!!",
+      "channel": "ALL OF ONE AI STORY TO HISTORY",
+      "channelId": "UCR7-QC5Uy_9xgv9vsJ4h0ew",
+      "published": "2026-11-30T14:00:15Z",
+      "language": "ta",
+      "duration": "PT4M26S",
+      "views": 1
+    },
+    "3tVlkKFve04": {
+      "title": "सोने की चिड़िया भारत को अंग्रेज ने कैसे लूटा? | $45 Trillion की लूट की अनसुनी कहानी)",
+      "channel": "History Talk",
+      "channelId": "UCrvGdx2VVD9w2aTM0Bxuc-A",
+      "published": "2026-11-30T12:21:36Z",
+      "language": "hi",
+      "duration": "PT9M26S",
+      "views": 79
+    },
+    "32Rx6HJUoT0": {
+      "title": "What If East India Company Lost At Plassey?",
+      "channel": "Echoes of Time",
+      "channelId": "UCzJ-iC1YhOq0x67An16oMMw",
+      "published": "2026-11-30T09:45:11Z",
+      "language": "en-IN",
+      "duration": "PT11M32S",
+      "views": 4
+    },
+    "IHeiZkDf3rY": {
+      "title": "The ENTIRE History of the East India Company in 20 minutes",
+      "channel": "Ledgr",
+      "channelId": "UCSWOJEePqV_9AW3qzvKKVEQ",
+      "published": "2026-11-30T08:00:35Z",
+      "language": "en-US",
+      "duration": "PT19M52S",
+      "views": 1
+    },
+    "Yh3f7YGQ46s": {
+      "title": "ബംഗാൾ പട്ടിണിയിൽ… ഈസ്റ്റ് ഇന്ത്യാ കമ്പനി നികുതി പിരിച്ചുകൊണ്ടിരുന്നു! 😢 | Indian History Part 3",
+      "channel": "Chrono Heist",
+      "channelId": "UCXE3DgMSvXJN-hkl-0y_8YA",
+      "published": "2026-11-30T07:59:30Z",
+      "language": "ml",
+      "duration": "PT4M30S",
+      "views": 7
+    },
+    "ajE9ipCHkMU": {
+      "title": "The City of the Indus Valley With Drains Beneath Its Streets",
+      "channel": "The Unknown World Docs",
+      "channelId": "UCPpnqp518jDTaz9A7dCkL6w",
+      "published": "2026-11-29T18:10:12Z",
+      "language": "en",
+      "duration": "PT8M9S",
+      "views": 15
+    },
+    "VaNMVqnxEU8": {
+      "title": "A 4,000-year-old city had drains. We still can’t read their writing. 🏺 #IndusValley",
+      "channel": "linga",
+      "channelId": "UC4170AFRd1_tqZW7D9GcpDQ",
+      "published": "2026-11-15T06:29:26Z",
+      "language": null,
+      "duration": "PT9M21S",
+      "views": 3
+    },
+    "ZlBH6rH0-hk": {
+      "title": "Ancient Engineering and Urban Planning -  Indus Valley Drainage and Water Supply System",
+      "channel": "IKS Decode",
+      "channelId": "UCXIgsaqdoo3M-8W4mOE3EGA",
+      "published": "2026-04-25T07:45:24Z",
+      "language": null,
+      "duration": "PT6M37S",
+      "views": 92
+    },
+    "9FgW79bh_Kc": {
+      "title": "700 Wells  Perfect Drains  The Mystery of Mohenjo Daro",
+      "channel": "Wondiqa",
+      "channelId": "UCuTEXZxw7snYKdkEh9o0d6g",
+      "published": "2026-10-04T09:51:49Z",
+      "language": "en-IN",
+      "duration": "PT10M41S",
+      "views": 251
+    },
+    "8WwOR-xz9ns": {
+      "title": "The Indus Valley Civilization: Planned Cities from Thousands of Years Ago",
+      "channel": "Thrones of History",
+      "channelId": "UCP51TMtBPdMi-UISEi9ByzQ",
+      "published": "2026-07-31T22:11:11Z",
+      "language": "en",
+      "duration": "PT5M4S",
+      "views": 136
+    },
+    "uI_i6Hwu7dU": {
+      "title": "Mohenjo-daro: The Lost City With Ancient Drains, Wells, and Secrets No One Can Read",
+      "channel": "Behind Mystery Truth",
+      "channelId": "UCu96u8Thu8pAmpEvlve3g5A",
+      "published": "2026-10-16T11:00:32Z",
+      "language": "en-US",
+      "duration": "PT13M55S",
+      "views": 69
+    },
+    "60QI2lZX-mc": {
+      "title": "The 4,500-Year-Old City With Better Drains Than Yours",
+      "channel": "Cities Without Kings",
+      "channelId": "UCMCyq-53iOWcBOJbIr2QLnQ",
+      "published": "2026-10-05T18:30:10Z",
+      "language": "en",
+      "duration": "PT15M12S",
+      "views": 10
+    },
+    "DU_BXsjS9OY": {
+      "title": "How This Ancient Civilization Solved Modern Sewer Systems in 2500 BC",
+      "channel": "The Turning Point",
+      "channelId": "UC7i1yfsu6NHOuUPeetAleXg",
+      "published": "2026-09-08T18:04:23Z",
+      "language": "en-US",
+      "duration": "PT4M31S",
+      "views": 788
+    },
+    "MccddT6yfU8": {
+      "title": "Indus Valley Had INDOOR Plumbing 4,000 Years Before Rome (How?)",
+      "channel": "OBSCURA FILES",
+      "channelId": "UCQzpFNspcDQMhTikBqLJ1IA",
+      "published": "2026-04-12T03:00:25Z",
+      "language": "en",
+      "duration": "PT8M26S",
+      "views": 77
+    },
+    "MAmAXGZujMM": {
+      "title": "This City Had Drainage Before Rome | Harappa & the Advanced Indus Valley Civilization",
+      "channel": "Historic Explorer",
+      "channelId": "UChP3a2SJ2SSMD0XtssvBcKg",
+      "published": "2025-12-28T14:30:31Z",
+      "language": "en-US",
+      "duration": "PT8M33S",
+      "views": 40
+    },
+    "Lr7GMr1NzV0": {
+      "title": "Mystery of Indus Valley Civilization | The Unknown Language | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "channelId": "UC-CSyyi47VX1lD9zyeABW3w",
+      "published": "2022-09-05T17:11:07Z",
+      "language": "hi",
+      "duration": "PT17M40S",
+      "views": 18453693
+    },
+    "E3uuNPBcun0": {
+      "title": "Indus Valley Civilization Part 1 - Ancient India History for UPSC | Harappa Civilization",
+      "channel": "StudyIQ IAS",
+      "channelId": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "published": "2021-06-25T13:30:12Z",
+      "language": "hi",
+      "duration": "PT18M36S",
+      "views": 3622507
+    },
+    "JZz_YZyEuok": {
+      "title": "हड़प्पा सभ्यता इतनी उन्नत थी फिर कैसे खत्म हो गई ? | Complete History Of INDUS VALLEY CIVILIZATION",
+      "channel": "Itihaas Ki Kahani 100",
+      "channelId": "UCWvxRZVNjp84I-WCrWD-KRA",
+      "published": "2026-04-23T16:42:58Z",
+      "language": "hi",
+      "duration": "PT15M6S",
+      "views": 4022513
+    },
+    "KhDY4KJuvc0": {
+      "title": "Indus Valley Civilization Facts - History of Ancient India | Educational Videos by Mocomi",
+      "channel": "MocomiKids",
+      "channelId": "UCFKrbHKFDXN2xeDYKPQ5UiQ",
+      "published": "2012-12-03T06:45:25Z",
+      "language": "hi",
+      "duration": "PT4M4S",
+      "views": 1776009
+    },
+    "rlONwxT9Nlc": {
+      "title": "What Was The Indus Valley/Harappan Civilisation?",
+      "channel": "Cogito",
+      "channelId": "UCKMnl27hDMKvch--noWe5CA",
+      "published": "2020-05-30T13:00:52Z",
+      "language": "en",
+      "duration": "PT17M55S",
+      "views": 1663416
+    },
+    "HqwQHkp6dYc": {
+      "title": "मोहनजोदड़ो की पूरी कहानी | Mohenjo daro History | Indus Valley Civilization | Sindhu Ghati Sabhyata",
+      "channel": "Historic India",
+      "channelId": "UCx_jPVjwsBRkpozyutkS0zA",
+      "published": "2021-07-04T02:34:28Z",
+      "language": null,
+      "duration": "PT9M23S",
+      "views": 1559805
+    },
+    "KZ3q7wSApJ8": {
+      "title": "Mohen Jo Daro || Indus Valley Civilization || Ranbir Tiwary Vlogs",
+      "channel": "Ranbir Tiwary Vlogs",
+      "channelId": "UCRZWJdz94VZlbQ7W6peNdqQ",
+      "published": "2024-04-28T15:25:45Z",
+      "language": "hi",
+      "duration": "PT17M30S",
+      "views": 1689502
+    },
+    "owONT1lqo9M": {
+      "title": "The Most Advanced Ancient society | Indus Valley Civilization",
+      "channel": "Gaurav Thakur",
+      "channelId": "UCRgMIwmmh1-2k5HeTQ2cdkQ",
+      "published": "2021-12-24T14:29:17Z",
+      "language": "en-IN",
+      "duration": "PT13M11S",
+      "views": 1275622
+    },
+    "WhIRD-GYGvc": {
+      "title": "Ai की मदद से देखिए कैसी थी Indus Valley Civilization ! Learn History With Ai #aihistory #harrapa",
+      "channel": "BrainBot",
+      "channelId": "UCbDhDpB3YVr6jrNrWD0uMqQ",
+      "published": "2025-09-25T04:03:33Z",
+      "language": null,
+      "duration": "PT8M32S",
+      "views": 1319610
+    },
+    "Es_VAOsNrUQ": {
+      "title": "Mystery of Indus Valley Civilization explained | Abhi and Niyu",
+      "channel": "Abhi and Niyu",
+      "channelId": "UCsDTy8jvHcwMvSZf_JGi-FA",
+      "published": "2026-10-05T12:36:36Z",
+      "language": "hi",
+      "duration": "PT18M20S",
+      "views": 2432341
+    },
+    "X921l1I7Q_E": {
+      "title": "A Day in the Life of Mohenjo-daro (4,500 Years Ago)",
+      "channel": "A Day in Antiquity",
+      "channelId": "UCoNNHM3ja3KOc1gRdMI9_0A",
+      "published": "2026-11-30T19:00:36Z",
+      "language": "en-US",
+      "duration": "PT15M8S",
+      "views": 4
+    },
+    "wltr4eFdgwE": {
+      "title": "The History of Toilet – 4500 साल पुराना राज़, जो मोहनजोदड़ो की नालियों में छिपा है",
+      "channel": "Past Unfolded",
+      "channelId": "UCYmu_7EcRw5qIrarlV41H7Q",
+      "published": "2026-11-30T13:18:22Z",
+      "language": "hi",
+      "duration": "PT19M7S",
+      "views": 12
+    },
+    "3IZ1mXwCYQA": {
+      "title": "Mohenjo-Daro: The Ancient City That Disappeared | 4,500 Years of Mystery",
+      "channel": "MIMAncientWorld",
+      "channelId": "UC8-ukTlfFwpirzVCRhWn0RQ",
+      "published": "2026-11-30T12:00:14Z",
+      "language": "ur",
+      "duration": "PT4M22S",
+      "views": 4
+    },
+    "7xscKbzKYm8": {
+      "title": "The Indus Civilization: Cities Without Kings",
+      "channel": "The Tell",
+      "channelId": "UC4jrPY05PZJp5VGGSlH5fqQ",
+      "published": "2026-11-30T11:00:21Z",
+      "language": "en",
+      "duration": "PT13M12S",
+      "views": 7
+    },
+    "oFyxjdyqW9A": {
+      "title": "Mohenjo-Daro: The Lost City of the Indus Valley Civilization | Urdu Documentary",
+      "channel": "excavo chronicles",
+      "channelId": "UCB-c-GB5bJprh1gGEwuJh_g",
+      "published": "2026-11-30T04:01:46Z",
+      "language": "ur",
+      "duration": "PT8M57S",
+      "views": 88
+    },
+    "bHcUXYpkMqM": {
+      "title": "How Did the Indus Civilization Build Such Advanced Cities 4,000 Years Ago?",
+      "channel": "AXIOVANT",
+      "channelId": "UCNB-HlqydL06e05p7glRbjQ",
+      "published": "2026-11-29T18:57:43Z",
+      "language": "en",
+      "duration": "PT9M58S",
+      "views": 13
+    },
+    "1IJn9fr3Umc": {
+      "title": "Mohenjo-Daro - Episode 1: The City That Vanished for 4,000 Years | INDUS | Quick Atlas",
+      "channel": "Quick Atlas",
+      "channelId": "UCep8enRzOw1adC0AQxaZGOw",
+      "published": "2026-11-29T17:35:56Z",
+      "language": "en",
+      "duration": "PT6M3S",
+      "views": 7
+    },
+    "ctWtGHjXy8A": {
+      "title": "The City That Vanished 4,500 Years Ago | Mohenjo-daro Mystery | Urdu Documentary",
+      "channel": "Sd hob",
+      "channelId": "UC5tMC4MTEOnY2gdYvIaMlKA",
+      "published": "2026-11-29T17:00:04Z",
+      "language": "hi",
+      "duration": "PT12M45S",
+      "views": 106
+    },
+    "Q5AfAjCXP2E": {
+      "title": "Indus Valley Civilization: The Script Nobody Can Read",
+      "channel": "Everything Explained Well",
+      "channelId": "UC1rGE-4XU5FtD_e8PuGk15g",
+      "published": "2026-11-29T14:00:04Z",
+      "language": "en",
+      "duration": "PT12M49S",
+      "views": 6
+    },
+    "OTYL-mZz_V8": {
+      "title": "Accounts Receivable Accounts Payable Tracking Spreadsheet with Open Invoices and Aging Reports",
+      "channel": "MoneyUsage",
+      "channelId": "UCGJqbx7QTCTf4AUqKC1Q0Pg",
+      "published": "2022-11-18T20:35:00Z",
+      "language": "en-US",
+      "duration": "PT6M50S",
+      "views": 10747
+    },
+    "oXLD1CaG30E": {
+      "title": "Build an Accounts Receivable Aging Report in Excel",
+      "channel": "Danny Rocks",
+      "channelId": "UCKAglFw6lSC4UhadRe0UqOQ",
+      "published": "2009-11-01T16:32:47Z",
+      "language": null,
+      "duration": "PT7M",
+      "views": 310088
+    },
+    "1gdbmqHVM3A": {
+      "title": "Excel Accounts Payable / Accounts Receivable Exercise - Watch Chris Work",
+      "channel": "Chris Menard",
+      "channelId": "UCtj9lJ5KAQtQExgCN_CgtLQ",
+      "published": "2022-05-12T13:00:01Z",
+      "language": "en",
+      "duration": "PT14M39S",
+      "views": 117443
+    },
+    "8tPAfKhUjzk": {
+      "title": "Ageing Analysis in Excel Using IF Formula & PivotTables | Accounts Receivable Report",
+      "channel": "Chester Tugwell",
+      "channelId": "UC79T-BAU24K3xg3BcPXtQ-A",
+      "published": "2021-09-29T13:00:04Z",
+      "language": "en",
+      "duration": "PT9M49S",
+      "views": 123964
+    },
+    "xpuge1ZFOoQ": {
+      "title": "Create an Accounts Receivable Aging Report in Excel",
+      "channel": "HowtoExcel.net",
+      "channelId": "UCAOEYPYoMWA8v39YKB6VnEQ",
+      "published": "2024-05-30T13:01:00Z",
+      "language": "en-US",
+      "duration": "PT14M25S",
+      "views": 16371
+    },
+    "PpYHrIGSpUg": {
+      "title": "How to Prepare Aging Analysis Report in MS Excel | Quick and Easy | Accounting Reports | Tutorial",
+      "channel": "Microsoft Office Tutorials",
+      "channelId": "UCBdJcJkfqdNwea7KY_1EYmg",
+      "published": "2021-01-14T12:00:06Z",
+      "language": "en-US",
+      "duration": "PT7M57S",
+      "views": 330461
+    },
+    "sU6ORu4j-eI": {
+      "title": "Debtors and Creditors Aging Analysis in Excel | MIS Report of Receivable and Payable Accounts",
+      "channel": "Tax Central",
+      "channelId": "UCmSFGhITywboDl2BYVFBctA",
+      "published": "2021-09-13T19:08:04Z",
+      "language": "en-IN",
+      "duration": "PT5M9S",
+      "views": 41399
+    },
+    "ruhvUFDIqJI": {
+      "title": "How to Track Accounts Receivable with Excel - Tutorial and Template",
+      "channel": "AccountingExL",
+      "channelId": "UCpgzZCb5BPpb1Tom5PtD-XA",
+      "published": "2021-12-10T02:51:15Z",
+      "language": "en-US",
+      "duration": "PT9M18S",
+      "views": 11367
+    },
+    "Zizy3-GnUOU": {
+      "title": "How to Make Aging and Overdue Report in Excel",
+      "channel": "Ashok Subedi",
+      "channelId": "UCK7ZsQDrYgeS7rb88ddLcjQ",
+      "published": "2024-03-30T04:35:10Z",
+      "language": "en",
+      "duration": "PT9M56S",
+      "views": 44112
+    },
+    "Al1GAnaMJb4": {
+      "title": "Accounts Receivable Dashboard for Small Business — Invoice Tracking & Customer Management",
+      "channel": "EverReachCraft",
+      "channelId": "UClA6FPOQUZI71KpwjzU1qbQ",
+      "published": "2025-07-16T19:03:42Z",
+      "language": null,
+      "duration": "PT12M17S",
+      "views": 6398
+    },
+    "FvrNRKy5UAQ": {
+      "title": "Accounts receivable excel - Quick Aging Report using Excel",
+      "channel": "Excel to Excel",
+      "channelId": "UCydxp_pGqSBGzrzt11U5JXw",
+      "published": "2016-03-28T19:56:30Z",
+      "language": null,
+      "duration": "PT7M37S",
+      "views": 243794
+    },
+    "IJ9EMjNOTDo": {
+      "title": "Excel Magic Trick 1133: Aging Accounts Receivable Reports: PivotTable & Unique Identifier",
+      "channel": "excelisfun",
+      "channelId": "UCkndrGoNpUDV-uia6a9jwVg",
+      "published": "2014-07-16T22:41:25Z",
+      "language": null,
+      "duration": "PT9M37S",
+      "views": 178128
+    },
+    "LZUtpK34xFY": {
+      "title": "Tracking Multiple Payments & Multiple Invoices in Excel",
+      "channel": "Indzara - Simple and Effective Templates",
+      "channelId": "UCujLg-FkXISKqeDWef2b6ZQ",
+      "published": "2019-01-07T03:30:00Z",
+      "language": "en",
+      "duration": "PT12M55S",
+      "views": 108294
+    },
+    "SzmgqIpkLGY": {
+      "title": "Everything you need to Know About Accounts Receivable",
+      "channel": "Josh Aharonoff (Your CFO Guy)",
+      "channelId": "UCBffqsVHelP0F_GDTuuuWoQ",
+      "published": "2024-07-16T14:30:10Z",
+      "language": "en-US",
+      "duration": "PT11M9S",
+      "views": 112092
+    },
+    "m-a08mx6nZo": {
+      "title": "Make Accounts Receivable Ledger in Excel",
+      "channel": "My E-Lesson",
+      "channelId": "UCtGMoQ5di1i0yswzxVbQujw",
+      "published": "2018-06-26T15:37:38Z",
+      "language": null,
+      "duration": "PT6M27S",
+      "views": 89766
+    },
+    "Bl6eTnejdlU": {
+      "title": "Accounts Payable Template Excel",
+      "channel": "Excel Highway",
+      "channelId": "UCGYj0Fvr8EJfQ55G3qcTGjQ",
+      "published": "2022-03-16T11:01:10Z",
+      "language": "en-US",
+      "duration": "PT12M11S",
+      "views": 70302
+    },
+    "kwO7MjwfrTw": {
+      "title": "Aging Analysis Reports using Excel Pivot Tables - How To",
+      "channel": "Hasaan Fazal",
+      "channelId": "UCGUoHjI0y1kUOxxBzRnxykA",
+      "published": "2020-05-01T11:41:44Z",
+      "language": "en-US",
+      "duration": "PT9M2S",
+      "views": 67419
+    },
+    "iy-2oNYMTx4": {
+      "title": "Who Owes Me Money? This Tracker Answers in 10 Seconds",
+      "channel": "Data for Small  Business",
+      "channelId": "UCisLxDXAkDxMuQiBrpafaYw",
+      "published": "2026-11-28T20:33:34Z",
+      "language": "en",
+      "duration": "PT12M36S",
+      "views": 14
+    },
+    "ePPftylCHF8": {
+      "title": "Fully Automated Aging Report in Excel | Track Overdue Payments Automatically   Office Champ",
+      "channel": "Office Champ",
+      "channelId": "UCo3-hRZxwBibbYBKgxUnlpQ",
+      "published": "2026-11-06T08:21:22Z",
+      "language": "en",
+      "duration": "PT18M31S",
+      "views": 62
+    },
+    "-pOVGB9-ihY": {
+      "title": "Create Automatic Aging Report in Excel | Invoice Tracking & Outstanding Payment Report",
+      "channel": "Sunaina Lakshya Edu",
+      "channelId": "UC1tRg6kDda0Xw36_b-mJC8Q",
+      "published": "2026-11-03T08:33:03Z",
+      "language": "en-IN",
+      "duration": "PT12M53S",
+      "views": 940
+    },
+    "tm__QpibjUI": {
+      "title": "Create an Automatic Aging Report in Excel | Perfect for Accountants",
+      "channel": "PowerEx by Jitendra",
+      "channelId": "UCURmi-Gqs4wEyq5OAqFaDgw",
+      "published": "2026-11-01T11:46:17Z",
+      "language": "hi",
+      "duration": "PT9M54S",
+      "views": 3746
+    },
+    "4p6cx-IohUI": {
+      "title": "Automated Aging Report in Excel | Track All Overdue Payments Automatically!",
+      "channel": "Office Freak",
+      "channelId": "UCEoeqlCm-tZaHl9K9v7eeDg",
+      "published": "2026-10-31T01:56:58Z",
+      "language": "hi",
+      "duration": "PT19M38S",
+      "views": 288
+    },
+    "3ZHJ6G_JmQg": {
+      "title": "Fully Automated Aging Report in Excel | Track Overdue Payments Automatically",
+      "channel": "Office Monk",
+      "channelId": "UCBz4_fNn1dN4IiS3KWleoKQ",
+      "published": "2026-10-30T03:10:42Z",
+      "language": "en-IN",
+      "duration": "PT16M51S",
+      "views": 1213
+    },
+    "UcIeK4pUAL0": {
+      "title": "Denial Tracking & AR Follow-Up Spreadsheet for Medical Billing - Google Sheets & Excel Tutorial",
+      "channel": "PixelsShades",
+      "channelId": "UCfcuTi4FvdzgqZJG61fJwcA",
+      "published": "2026-10-23T01:59:02Z",
+      "language": null,
+      "duration": "PT5M13S",
+      "views": 44
+    },
+    "39OyFYVg45Y": {
+      "title": "Invoice Tracker Spreadsheet Tutorial | Payments, Aging & Printable Invoice (Google Sheets & Excel)",
+      "channel": "NilleDigital",
+      "channelId": "UCShGPAr6XGujc4wJBxwT7FQ",
+      "published": "2026-10-22T06:48:18Z",
+      "language": "en",
+      "duration": "PT10M24S",
+      "views": 17
+    },
+    "4UocTAH6RN8": {
+      "title": "Build an Accounts Receivable Dashboard in Excel | Step-by-Step Tutorial",
+      "channel": "FinanceOps Lab",
+      "channelId": "UCtwWrD6igr5l41m4G9vb5SQ",
+      "published": "2026-10-14T21:02:07Z",
+      "language": null,
+      "duration": "PT10M",
+      "views": 114
+    },
+    "YuN2s-8sSMQ": {
+      "title": "How to Track Unpaid Invoices in Excel (Free Template Included)",
+      "channel": "Ellston",
+      "channelId": "UC4XyElgufV50P1HyeqsAfcg",
+      "published": "2026-10-12T16:03:16Z",
+      "language": "en",
+      "duration": "PT6M1S",
+      "views": 17
+    },
+    "9ylk6G-Qux0": {
+      "title": "Create an Automated Inventory Management System in Excel (FREE Template)",
+      "channel": "MyOnlineTrainingHub",
+      "channelId": "UCiYjpuUaSfkvdZkmtDU7JRw",
+      "published": "2025-10-14T11:45:01Z",
+      "language": "en-GB",
+      "duration": "PT15M49S",
+      "views": 292081
+    },
+    "2fR1y7RWkuM": {
+      "title": "Inventory and Reorder Point Tracker in Excel and Google Sheets | Know When and How Much to Reorder",
+      "channel": "Next Gen Templates",
+      "channelId": "UCu0inrBbrM_64gON-RuHIsw",
+      "published": "2026-11-06T12:30:18Z",
+      "language": "en",
+      "duration": "PT7M36S",
+      "views": 51
+    },
+    "K7dpbdaQC1o": {
+      "title": "Excel Stock Management System with VBA | Complete Inventory App",
+      "channel": "JOAT ACADEMY",
+      "channelId": "UCUaletb4hDGnUnZiHm0NfcQ",
+      "published": "2026-08-23T04:34:44Z",
+      "language": "en-GB",
+      "duration": "PT8M11S",
+      "views": 1476
+    },
+    "kf618cC2ky0": {
+      "title": "Excel Inventory Management System (Auto Reorder Alert!)",
+      "channel": "Easy Click Learning",
+      "channelId": "UCVnxnHs2_F91tBkgtzWDcpw",
+      "published": "2026-02-25T13:34:15Z",
+      "language": "en",
+      "duration": "PT6M19S",
+      "views": 1863
+    },
+    "eOY9so6fQaA": {
+      "title": "How to Use the Inventory & Replenishment Tracker — Excel Tool for Small Business",
+      "channel": "ProSheetCoDesign",
+      "channelId": "UC0E2BpSfc12g5_qtO-zjmIg",
+      "published": "2026-05-23T18:22:26Z",
+      "language": null,
+      "duration": "PT4M38S",
+      "views": 46
+    },
+    "Q7kIoLbJLEs": {
+      "title": "Never Run Out of Stock Again: Simple Inventory Tracker in Excel with Reorder Alerts (Tutorial)",
+      "channel": "CoreNova Solutions",
+      "channelId": "UCQ8HTY8ndWL3PUqIlUNb31g",
+      "published": "2026-11-30T01:06:30Z",
+      "language": "en-US",
+      "duration": "PT5M1S",
+      "views": 5
+    },
+    "O5cz-LNcWDE": {
+      "title": "Inventory Management Spreadsheet for Small Business with Lead Time | Excel Tutorial | Supply Chain",
+      "channel": "Designs by Blue Star - Spreadsheet Tutorials",
+      "channelId": "UCezjY2gBK_8T3unAGYm6rMw",
+      "published": "2024-04-04T16:06:53Z",
+      "language": null,
+      "duration": "PT5M9S",
+      "views": 346
+    },
+    "k9PGpM-dMO4": {
+      "title": "Multi-Location Inventory and Billing System in Excel VBA | Stock Transfers, Billing & Stock by Store",
+      "channel": "Next Gen Templates",
+      "channelId": "UCu0inrBbrM_64gON-RuHIsw",
+      "published": "2026-11-19T05:30:43Z",
+      "language": "en",
+      "duration": "PT8M8S",
+      "views": 46
+    },
+    "Y68-2_WbHow": {
+      "title": "Inventory Manager Tutorial: Stock, Reorder Alerts and Purchase Orders (Google Sheets and Excel)",
+      "channel": "Arymatic",
+      "channelId": "UCt10Obows3CHDvcWBE_AJ0w",
+      "published": "2026-11-13T21:59:41Z",
+      "language": "en",
+      "duration": "PT6M53S",
+      "views": 6
+    },
+    "30AnfAsugV0": {
+      "title": "Small Business Excel Template | Sales, Inventory, Expenses & Profit Tracker",
+      "channel": "Worth Noticing",
+      "channelId": "UCaYsA0GSMK2YHZP22HG3Ecg",
+      "published": "2026-09-15T09:13:03Z",
+      "language": null,
+      "duration": "PT4M14S",
+      "views": 83
+    },
+    "qAlZsb40cME": {
+      "title": "Free Inventory Management in Excel for Manufacturing Businesses - Inventory Spreadsheet",
+      "channel": "Indzara - Simple and Effective Templates",
+      "channelId": "UCujLg-FkXISKqeDWef2b6ZQ",
+      "published": "2016-08-15T21:01:12Z",
+      "language": "en",
+      "duration": "PT9M31S",
+      "views": 156334
+    },
+    "CzgGSaKeVc0": {
+      "title": "Build an Inventory Management Software with AI (Google Sheet)",
+      "channel": "Automation Helpers",
+      "channelId": "UCjSOwkYUtTDjDoPczoTv_Hw",
+      "published": "2025-12-01T15:45:51Z",
+      "language": "en",
+      "duration": "PT11M51S",
+      "views": 131339
+    },
+    "rnbC7PXQAr8": {
+      "title": "Inventory Spreadsheet Template - Excel Product Tracking",
+      "channel": "Rick Grantham",
+      "channelId": "UCt1FnWavJXz7xZcGgfuIb9w",
+      "published": "2013-10-07T20:32:16Z",
+      "language": null,
+      "duration": "PT8M24S",
+      "views": 74662
+    },
+    "bD-6JfihCjQ": {
+      "title": "How to Use Square Inventory",
+      "channel": "FitSmallBusiness",
+      "channelId": "UCDqF8Nmn7YDbZvLc4ANxjQA",
+      "published": "2023-07-28T06:40:38Z",
+      "language": "en",
+      "duration": "PT15M8S",
+      "views": 72378
+    },
+    "A3GxkloruLE": {
+      "title": "PART 1 of 2: Calculating Lead Times that We Need for the Safety Stock / Reorder Point Template",
+      "channel": "Tracey Smith, The Voice for Practical Analytics",
+      "channelId": "UCIbBL69R67uVBKL8sUuB4kA",
+      "published": "2022-04-14T00:58:29Z",
+      "language": "en",
+      "duration": "PT6M47S",
+      "views": 29668
+    },
+    "XFqC8jEelho": {
+      "title": "How to Calculate Inventory Reorder Points and Safety Stock Values",
+      "channel": "Tracey Smith, The Voice for Practical Analytics",
+      "channelId": "UCIbBL69R67uVBKL8sUuB4kA",
+      "published": "2020-11-30T21:11:24Z",
+      "language": "en",
+      "duration": "PT9M41S",
+      "views": 28241
+    },
+    "5-GOQpix_0s": {
+      "title": "How to Pick Your First Few Metrics for Inventory Management: Supply Chain",
+      "channel": "Tracey Smith, The Voice for Practical Analytics",
+      "channelId": "UCIbBL69R67uVBKL8sUuB4kA",
+      "published": "2020-04-04T19:19:34Z",
+      "language": "en",
+      "duration": "PT10M16S",
+      "views": 4075
+    },
+    "Mx1s6FbFbbk": {
+      "title": "How to Increase Your Profit with a Product Analysis - Cost to Serve - SKU Rationalization",
+      "channel": "Tracey Smith, The Voice for Practical Analytics",
+      "channelId": "UCIbBL69R67uVBKL8sUuB4kA",
+      "published": "2019-07-31T11:33:18Z",
+      "language": "en",
+      "duration": "PT9M12S",
+      "views": 2335
+    },
+    "V9GGgDK6fpU": {
+      "title": "What If AI Could Run Your Inventory For You?",
+      "channel": "Merchant Maverick",
+      "channelId": "UCYhW8fghJ-3NG_8qXWxR7LA",
+      "published": "2026-06-18T14:00:26Z",
+      "language": "en",
+      "duration": "PT11M22S",
+      "views": 1594
+    },
+    "P5eWiqCZmbY": {
+      "title": "Inventory and Profit Tracking in Google Sheets (Small Shop Walkthrough)",
+      "channel": "BusinessAccessories",
+      "channelId": "UCIcXWzyAEOCCownby5C8YZA",
+      "published": "2026-11-29T02:32:21Z",
+      "language": "en-US",
+      "duration": "PT4M11S",
+      "views": 1
+    },
+    "BsI4MutRRJg": {
+      "title": "Small Business Stock Control System in Excel | Step-by-Step Tutorial",
+      "channel": "Practical Business Systems",
+      "channelId": "UCADh3Ipz6P4W4K5z0yLjMqA",
+      "published": "2026-11-25T16:42:07Z",
+      "language": null,
+      "duration": "PT4M32S",
+      "views": 12
+    },
+    "v4jSoGEbjNk": {
+      "title": "Inventory Tracker in Google Sheets With Low-Stock Alerts",
+      "channel": "Back Office Sheets",
+      "channelId": "UC75lITHPyXNRiWoWFGxlrUQ",
+      "published": "2026-11-21T20:45:25Z",
+      "language": "en",
+      "duration": "PT5M19S",
+      "views": 1
+    },
+    "66nIcdquri8": {
+      "title": "How to Track Inventory and Price Products in Excel & Google Sheets | Stockroom Spreadsheet Tutorial",
+      "channel": "Afsanyh.Studio",
+      "channelId": "UCM5_x2RAnN6dooCDwo0G80Q",
+      "published": "2026-11-21T12:41:58Z",
+      "language": "en",
+      "duration": "PT7M55S",
+      "views": 8
+    },
+    "ih1f_nb2-oE": {
+      "title": "Small Business Excel Dashboard Template Tutorial | Orders, Inventory & Profit Tracker",
+      "channel": "LazyLab Digital",
+      "channelId": "UCwji9Pzz_IlXu5Va5_4vM2Q",
+      "published": "2026-11-21T11:43:58Z",
+      "language": null,
+      "duration": "PT8M2S",
+      "views": 12
+    },
+    "-DafsX6FArM": {
+      "title": "How to Know What to Reorder (Before You Run Out) | Stohb Inventory Tutorial Ep. 6",
+      "channel": "stohb",
+      "channelId": "UCfLAWpOvtbysxdvKAz0e1fA",
+      "published": "2026-11-15T16:32:33Z",
+      "language": null,
+      "duration": "PT4M28S",
+      "views": 4
+    },
+    "XfMiBz2qfIE": {
+      "title": "Build an Automatic Inventory Management System in Google Sheets",
+      "channel": "SheetsThatWork",
+      "channelId": "UCXnfEJJOncvLzwiolFO3w9A",
+      "published": "2026-11-08T14:00:17Z",
+      "language": "en",
+      "duration": "PT8M59S",
+      "views": 20
+    },
+    "3KhfpZfjP8I": {
+      "title": "Small Business Inventory Tracker — Full Tutorial (Cost Build-Up, Make a Batch, Reorder & Stocktake)",
+      "channel": "Meadowleaf & Metric",
+      "channelId": "UCri3GxLwtVk08fsMBZK2fEQ",
+      "published": "2026-11-04T18:23:35Z",
+      "language": null,
+      "duration": "PT6M27S",
+      "views": 8
+    },
+    "7BF1ElxVMaU": {
+      "title": "Make Animated Historical Maps Tutorial After Effects ⏐ Geolayers Tutorial",
+      "channel": "QuickSkills",
+      "channelId": "UCTJFmLSRssjpIDaef-kuP9Q",
+      "published": "2025-10-10T14:00:12Z",
+      "language": null,
+      "duration": "PT5M26S",
+      "views": 6203
+    },
+    "S-Pguw--l3I": {
+      "title": "GIS Application for Historical Maps - Introduction & Setup for QGIS",
+      "channel": "diplomat_tim",
+      "channelId": "UCJIbsontNtg_5wSf1TGQBNw",
+      "published": "2025-03-02T03:52:38Z",
+      "language": "en",
+      "duration": "PT4M49S",
+      "views": 3833
+    },
+    "jA5chRStJSw": {
+      "title": "Easy Map Animation's In Davinci Resolve: QGIS",
+      "channel": "Will Croshaw",
+      "channelId": "UCamop7yWPV2BPPArb6O1DoA",
+      "published": "2024-01-01T15:17:20Z",
+      "language": null,
+      "duration": "PT11M54S",
+      "views": 54658
+    },
+    "y34htfkMmxc": {
+      "title": "How to Create Historical Maps in After Effects🌎GEOlayers Tutorial",
+      "channel": "Boone Loves Video",
+      "channelId": "UCXyGw2OkrAzLhq1r7hyDZkA",
+      "published": "2022-04-18T08:58:04Z",
+      "language": "en",
+      "duration": "PT7M7S",
+      "views": 162626
+    },
+    "RhPn_EwWmNE": {
+      "title": "QGIS to Davinci Resolve -  Map Animation Workflow",
+      "channel": "MotionEpicFX",
+      "channelId": "UCf70Z35S6Dkwk4Kv2rsScjg",
+      "published": "2023-12-10T14:53:24Z",
+      "language": "en",
+      "duration": "PT11M17S",
+      "views": 35238
+    },
+    "UddhBhCvF0A": {
+      "title": "Georeferencing Historical Maps with QGIS",
+      "channel": "Institute for Transnational & Spatial History",
+      "channelId": "UCbk2O8wL7uUpHUkTIu5RhGQ",
+      "published": "2021-09-28T19:31:34Z",
+      "language": null,
+      "duration": "PT18M2S",
+      "views": 3295
+    },
+    "idQvOMWNMGI": {
+      "title": "QGIS Beginner Part 1: Making Your First Map",
+      "channel": "IT34",
+      "channelId": "UChUheBYFGFDKbpLnntr8YbA",
+      "published": "2022-08-25T11:40:10Z",
+      "language": "en",
+      "duration": "PT6M17S",
+      "views": 588258
+    },
+    "thTQMkRp3mI": {
+      "title": "QGIS BASEMAPS: the ULTIMATE GUIDE",
+      "channel": "Geospatial School",
+      "channelId": "UCOSeGDrlScCNgBcN5C8nTEw",
+      "published": "2024-03-19T06:00:31Z",
+      "language": "en",
+      "duration": "PT11M29S",
+      "views": 136131
+    },
+    "UQmyLdaLxss": {
+      "title": "2 AI Tools To Edit AMAZING Geography Videos in 4 Minutes",
+      "channel": "ScalingwContent",
+      "channelId": "UCSX8DZVtyvQ2Rf_lumekb3g",
+      "published": "2025-08-14T13:00:52Z",
+      "language": null,
+      "duration": "PT5M26S",
+      "views": 74358
+    },
+    "hSZSVQqX80k": {
+      "title": "Creating 3D Maps and Animations using QGIS",
+      "channel": "GeoDelta Labs",
+      "channelId": "UChpH97EqaN9HmdMnQFl7-Kw",
+      "published": "2020-07-01T16:07:42Z",
+      "language": "en-US",
+      "duration": "PT8M8S",
+      "views": 90116
+    },
+    "XV62QEk0Cxg": {
+      "title": "How to Georeference in QGIS (2024)",
+      "channel": "Felt",
+      "channelId": "UCtdtdKL6bYupzOijn5s4XaA",
+      "published": "2024-01-23T15:51:58Z",
+      "language": "en-US",
+      "duration": "PT8M19S",
+      "views": 185021
+    },
+    "ttr16fp2ar0": {
+      "title": "How I Created the Most Advanced Map Animation in CapCut",
+      "channel": "Davinci",
+      "channelId": "UCXInvftYGG-B39hMHvN6mxw",
+      "published": "2025-11-05T09:14:08Z",
+      "language": null,
+      "duration": "PT9M31S",
+      "views": 147902
+    },
+    "JZbR-UGi-Yw": {
+      "title": "Animate Maps in DaVinci Resolve Fusion | Tutorial",
+      "channel": "Kai Engels",
+      "channelId": "UCL6AMcdKy_yw6k4gxC5rXNw",
+      "published": "2025-10-11T10:00:26Z",
+      "language": "en",
+      "duration": "PT4M42S",
+      "views": 81987
+    },
+    "fPGIjg_9ZMQ": {
+      "title": "Master Map Animations in Minutes | DaVinci Resolve Tutorial",
+      "channel": "Edit Craft",
+      "channelId": "UCSjIjwu8oxRo5rIggC52D-w",
+      "published": "2024-10-18T13:54:36Z",
+      "language": "hi",
+      "duration": "PT17M51S",
+      "views": 49794
+    },
+    "g174_EzTTCk": {
+      "title": "Animate Map Invasions in After Effects | Geolayers Plugin Guide | War Map Tutorial",
+      "channel": "QuickSkills",
+      "channelId": "UCTJFmLSRssjpIDaef-kuP9Q",
+      "published": "2025-10-07T15:01:16Z",
+      "language": null,
+      "duration": "PT4M13S",
+      "views": 28998
+    },
+    "kDiEsMwfB6k": {
+      "title": "QGIS ➡️ Adobe After Effects",
+      "channel": "Boone Loves Video",
+      "channelId": "UCXyGw2OkrAzLhq1r7hyDZkA",
+      "published": "2023-11-27T13:07:59Z",
+      "language": "en",
+      "duration": "PT14M32S",
+      "views": 12748
+    },
+    "BQdAIm71dLE": {
+      "title": "City by City Mapping MN History of Settlement and RR QGIS tutorial (real basic)",
+      "channel": "HiddenHighways",
+      "channelId": "UCvD5KCDHEks73H3lZr9grew",
+      "published": "2026-09-03T20:08:55Z",
+      "language": "en",
+      "duration": "PT9M29S",
+      "views": 14
+    },
+    "uV6fpezlHGQ": {
+      "title": "Travel Map Animation in DaVinci Resolve | Map Animation Tutorial | Edit Craft",
+      "channel": "Edit Craft",
+      "channelId": "UCSjIjwu8oxRo5rIggC52D-w",
+      "published": "2026-07-01T04:45:26Z",
+      "language": "hi",
+      "duration": "PT11M25S",
+      "views": 11071
+    },
+    "67D_wKjCXpU": {
+      "title": "Make Maps like VOX in DaVinci Resolve",
+      "channel": "Markus McKay",
+      "channelId": "UCoilkkFd_pjbIYTeYMV25Aw",
+      "published": "2025-12-24T11:14:56Z",
+      "language": "en",
+      "duration": "PT9M24S",
+      "views": 5432
+    },
+    "cIOFdi5YPKk": {
+      "title": "Easily Create Dynamic Animated Maps in QGIS 🌍🎥",
+      "channel": "GISWorld",
+      "channelId": "UCBA9CfYKI28PrZzNvUfNAqQ",
+      "published": "2025-02-17T14:43:44Z",
+      "language": "en-US",
+      "duration": "PT6M5S",
+      "views": 7447
+    },
+    "wApx1tAojNE": {
+      "title": "Animate maps like Vox in Davinci Resolve",
+      "channel": "koalanof",
+      "channelId": "UCHlo5EXDgkGWi4fyego_6uQ",
+      "published": "2022-10-13T22:56:44Z",
+      "language": "en",
+      "duration": "PT12M31S",
+      "views": 121609
+    },
+    "uN5JlIgnd80": {
+      "title": "3D Map Animation in DaVinci Resolve – The Easiest Way! | Edit Craft",
+      "channel": "Edit Craft",
+      "channelId": "UCSjIjwu8oxRo5rIggC52D-w",
+      "published": "2025-05-24T11:16:54Z",
+      "language": "hi",
+      "duration": "PT9M11S",
+      "views": 102995
+    },
+    "l8TF_c4tYXc": {
+      "title": "Documentary Style WORLD MAP Plugin for DaVinci Resolve!",
+      "channel": "Hope DR",
+      "channelId": "UCodYPyGr32acoKdSXDyqiFA",
+      "published": "2026-06-02T11:44:24Z",
+      "language": null,
+      "duration": "PT8M46S",
+      "views": 23785
+    },
+    "hb1JPadm24c": {
+      "title": "How to Make Map Animations in DaVinci Resolve",
+      "channel": "Editor Twiiza",
+      "channelId": "UCXQimv0ftDiVibuVaI9RXRw",
+      "published": "2026-08-20T07:00:00Z",
+      "language": "en-US",
+      "duration": "PT10M53S",
+      "views": 10838
+    },
+    "_jmqMbE6bPc": {
+      "title": "How to Edit Documentary 3D Map Animations in DaVinci Resolve",
+      "channel": "Mustapha Edits",
+      "channelId": "UCoBCq3GbgOMz5M7gNnJTfyg",
+      "published": "2026-03-29T14:51:09Z",
+      "language": "en",
+      "duration": "PT8M32S",
+      "views": 26876
+    },
+    "Vb42fYP6FBU": {
+      "title": "How to Make CLEAN Animated Travel Maps with Davinci Resolve!",
+      "channel": "BR Media Pro",
+      "channelId": "UCqdEvPxIXLZE1uGhE8ZuSMw",
+      "published": "2021-03-23T18:17:11Z",
+      "language": "en",
+      "duration": "PT11M23S",
+      "views": 187445
+    },
+    "olrOLvH9oc0": {
+      "title": "DaVinci Resolve Fusion | 3D Travel Map Effect",
+      "channel": "Rather Get Lost",
+      "channelId": "UC1QymFaA9PZfRf2wwaKNxng",
+      "published": "2022-06-05T14:00:16Z",
+      "language": null,
+      "duration": "PT17M49S",
+      "views": 56908
+    },
+    "blfsxN8NxrE": {
+      "title": "AI Documentary Video Making Tutorial✅ | Free Tools, No Watermark!",
+      "channel": "Sandeep Goswami",
+      "channelId": "UCQrnqh4oYYoTAUnbdMZnHrw",
+      "published": "2025-11-15T14:36:26Z",
+      "language": "hi",
+      "duration": "PT17M49S",
+      "views": 3947688
+    },
+    "O1rMZkk7fBE": {
+      "title": "Create a VOX style Documentary in Canva",
+      "channel": "Lilly's Tech Tips",
+      "channelId": "UCCP5j9VOo0QCLMTTf1ORtRA",
+      "published": "2024-07-31T10:00:32Z",
+      "language": "en",
+      "duration": "PT14M8S",
+      "views": 1284724
+    },
+    "IjMVme1aDWg": {
+      "title": "How I Edit Documentary Video LIKE Johnny Harris in Capcut (Part 1)",
+      "channel": "byl",
+      "channelId": "UCVcba0y3SKM_UaMX4aMzJ7w",
+      "published": "2025-04-02T13:00:26Z",
+      "language": "en-US",
+      "duration": "PT11M25S",
+      "views": 960960
+    },
+    "DX0O9S0-ubI": {
+      "title": "11 FREE DaVinci Resolve Plugins to Edit FASTER!",
+      "channel": "Sightseeing Stan",
+      "channelId": "UCYJGS2zcG4tTYkzvHT6UtcQ",
+      "published": "2025-09-29T14:00:20Z",
+      "language": "en",
+      "duration": "PT15M4S",
+      "views": 842761
+    },
+    "nZrPVUzYHKE": {
+      "title": "How To Edit A Documentary Like Johnny Harris",
+      "channel": "Motion Array Tutorials",
+      "channelId": "UCQyoKfULtJaHqSxB80Efw4w",
+      "published": "2022-01-11T15:30:10Z",
+      "language": "en",
+      "duration": "PT7M48S",
+      "views": 548263
+    },
+    "XcG7KKlKsYo": {
+      "title": "Fastest Travel Map Animation! | DETAILED Tutorial | FCPX | Google Maps + Earth Studio",
+      "channel": "Life of a Scrambler",
+      "channelId": "UCX0tGYqdoob7JOlg_VLydOA",
+      "published": "2023-01-12T14:45:08Z",
+      "language": "en",
+      "duration": "PT7M34S",
+      "views": 482977
+    },
+    "mmxPiKJtsjw": {
+      "title": "Texturing of Complex Surfaces (Track Anything) - Davinci Resolve Tutorial",
+      "channel": "Jamie Fenn",
+      "channelId": "UCm-S7cenOOFKvcTUwD2xrVw",
+      "published": "2025-08-20T12:45:11Z",
+      "language": "en",
+      "duration": "PT6M34S",
+      "views": 573178
+    },
+    "Dqc_7WrqrHY": {
+      "title": "Can’t Believe These DaVinci Resolve Plugins Are FREE!",
+      "channel": "DavinciGuru",
+      "channelId": "UCG-0lpoFD0FjTaYGuldLpAQ",
+      "published": "2024-09-28T14:00:11Z",
+      "language": "hi",
+      "duration": "PT14M9S",
+      "views": 379179
+    },
+    "_9YXliQTAkg": {
+      "title": "How To Create VOX STYLE Animation 100% FREE (NO PAID TOOLS)",
+      "channel": "Mark Ai Guy",
+      "channelId": "UCFM1cy1pkCbdp1hAZMb-HvA",
+      "published": "2026-08-02T04:00:07Z",
+      "language": null,
+      "duration": "PT16M49S",
+      "views": 499440
+    },
+    "vFjSQCXDEEg": {
+      "title": "Map Animation and 3D Tracking  for Land Listing using google map studio + After Effect - Real Estate",
+      "channel": "BENWOODANIMATIONSTUDIO",
+      "channelId": "UCrGOkXIvIuaeUEeo2rto47Q",
+      "published": "2025-06-25T11:14:45Z",
+      "language": null,
+      "duration": "PT7M47S",
+      "views": 353465
+    },
+    "Gg-LIVsa6eE": {
+      "title": "How to Create a 3D World Map Animation in DaVinci Resolve || Easiest Way",
+      "channel": "Stupid Editz ",
+      "channelId": "UClmfr0xIp_y3w4BZ_l278-w",
+      "published": "2026-11-26T14:15:20Z",
+      "language": "hi",
+      "duration": "PT7M43S",
+      "views": 184
+    },
+    "1c_oEGLT-m0": {
+      "title": "Create a Cinematic 3D Documentary Style Animation in DaVinci Resolve Fusion",
+      "channel": "Visual Nova",
+      "channelId": "UCxVpyxVtfILMRmcJqsF-llA",
+      "published": "2026-11-16T11:00:14Z",
+      "language": "en-US",
+      "duration": "PT10M39S",
+      "views": 5565
+    },
+    "e2Fykz51Nxg": {
+      "title": "Claude Edited This Netflix-Level Documentary (Copy Me)",
+      "channel": "Zane Hoyer",
+      "channelId": "UC5g1kvyNO83VDWfb6sOVHeg",
+      "published": "2026-11-03T13:00:18Z",
+      "language": "en-US",
+      "duration": "PT5M43S",
+      "views": 366980
+    },
+    "dgbw49DLyJc": {
+      "title": "Create This Basic Travel Animation in DaVinci Resolve! 🌍.",
+      "channel": "Nishant Visuals",
+      "channelId": "UCX_e2YXH-zlEdCk48oT_S5w",
+      "published": "2026-11-01T05:30:18Z",
+      "language": null,
+      "duration": "PT6M12S",
+      "views": 187
+    },
+    "CTObCC7ydDQ": {
+      "title": "How to Edit Cinematic Documentary Animations in Davinci Resolve",
+      "channel": "iamzsolty",
+      "channelId": "UCmu1ZiI7GL6natU3mO1Fecg",
+      "published": "2026-10-18T08:52:24Z",
+      "language": "en",
+      "duration": "PT16M55S",
+      "views": 2562
+    },
+    "xFeiSIqLKRw": {
+      "title": "How to Edit a Documentary Like VOX in Davinci Resolve",
+      "channel": "Mustapha Edits",
+      "channelId": "UCoBCq3GbgOMz5M7gNnJTfyg",
+      "published": "2026-10-09T14:22:49Z",
+      "language": "en",
+      "duration": "PT5M46S",
+      "views": 18478
+    },
+    "k37duRcCOeg": {
+      "title": "GPS Travel Map Pop Up Animation for DaVinci Resolve | Travel Vlog Editing Pack",
+      "channel": "PRO MASTER",
+      "channelId": "UCWMiKjU3ZadpxX1pQCCuuEw",
+      "published": "2026-09-16T11:30:49Z",
+      "language": "hi",
+      "duration": "PT4M59S",
+      "views": 82
+    },
+    "TAi2_1VVtqM": {
+      "title": "I Mapped the Nepal Flood's Path in 3D (Google Earth Studio + After Effects Tutorial)",
+      "channel": "VFX Nirvana",
+      "channelId": "UCgvcc_U0QiY9zWobkqwEHzQ",
+      "published": "2026-09-11T05:30:07Z",
+      "language": "hi",
+      "duration": "PT10M15S",
+      "views": 108928
+    },
+    "qB9klqD_k90": {
+      "title": "How to Edit Documentary Style Animations in DaVinci Resolve",
+      "channel": "Mustapha Edits",
+      "channelId": "UCoBCq3GbgOMz5M7gNnJTfyg",
+      "published": "2026-09-10T18:38:40Z",
+      "language": "en",
+      "duration": "PT4M13S",
+      "views": 12012
+    }
+  },
+  "channels": {
+    "UCbDhDpB3YVr6jrNrWD0uMqQ": {
+      "subscribers": 254000
+    },
+    "UCb-d2dCbEt_T-d3qf3oMICw": {
+      "subscribers": 1970000
+    },
+    "UCu96u8Thu8pAmpEvlve3g5A": {
+      "subscribers": 152
+    },
+    "UCFKrbHKFDXN2xeDYKPQ5UiQ": {
+      "subscribers": 699000
+    },
+    "UC_338PMI9UqDGbuz45SEWEA": {
+      "subscribers": 907000
+    },
+    "UC43qCBEfmy-wouPmYlLSpIg": {
+      "subscribers": 9570000
+    },
+    "UC0UqslUS-xo3i5K67MT40cw": {
+      "subscribers": 756000
+    },
+    "UC4170AFRd1_tqZW7D9GcpDQ": {
+      "subscribers": 9
+    },
+    "UCVVuMYbE98poTzS5Ohmz2DA": {
+      "subscribers": 676000
+    },
+    "UCsooa4yRKGN_zEE8iknghZA": {
+      "subscribers": 23000000
+    },
+    "UCnRqBaeQzZ_e2adVeIvGdlw": {
+      "subscribers": 51
+    },
+    "UCXE3DgMSvXJN-hkl-0y_8YA": {
+      "subscribers": 574
+    },
+    "UCQzpFNspcDQMhTikBqLJ1IA": {
+      "subscribers": 1000
+    },
+    "UCQ_gCsZmDFn-HJD5NfdTuHQ": {
+      "subscribers": 99
+    },
+    "UCuTEXZxw7snYKdkEh9o0d6g": {
+      "subscribers": 37
+    },
+    "UCYmu_7EcRw5qIrarlV41H7Q": {
+      "subscribers": 348
+    },
+    "UCR7-QC5Uy_9xgv9vsJ4h0ew": {
+      "subscribers": 1
+    },
+    "UCRZWJdz94VZlbQ7W6peNdqQ": {
+      "subscribers": 219000
+    },
+    "UCrC8mOqJQpoB7NuIMKIS6rQ": {
+      "subscribers": 20600000
+    },
+    "UCoNNHM3ja3KOc1gRdMI9_0A": {
+      "subscribers": 5
+    },
+    "UCaK7UthfMmvuS9zc0H6zNEg": {
+      "subscribers": 4
+    },
+    "UCKMnl27hDMKvch--noWe5CA": {
+      "subscribers": 814000
+    },
+    "UCMCyq-53iOWcBOJbIr2QLnQ": {
+      "subscribers": 0
+    },
+    "UCrvGdx2VVD9w2aTM0Bxuc-A": {
+      "subscribers": 14
+    },
+    "UCP51TMtBPdMi-UISEi9ByzQ": {
+      "subscribers": 926
+    },
+    "UCRgMIwmmh1-2k5HeTQ2cdkQ": {
+      "subscribers": 7420000
+    },
+    "UCPpnqp518jDTaz9A7dCkL6w": {
+      "subscribers": 10
+    },
+    "UCzJ-iC1YhOq0x67An16oMMw": {
+      "subscribers": 5
+    },
+    "UCalFC9x4bXv5yudffZFw-1g": {
+      "subscribers": 366000
+    },
+    "UCSWOJEePqV_9AW3qzvKKVEQ": {
+      "subscribers": 0
+    },
+    "UCT1V42lU4tFpQLWZ3B9qprw": {
+      "subscribers": 0
+    },
+    "UCp9vGwB-FbmLKGEx2W5e6YQ": {
+      "subscribers": 3
+    },
+    "UCeUJFQ0D9qs6aVNyUt9fkeQ": {
+      "subscribers": 2540000
+    },
+    "UCzLqOSZPtUKrmSEnlH4LAvw": {
+      "subscribers": 12900000
+    },
+    "UC9-MIOM82avBJu6vODsiqqw": {
+      "subscribers": 13900
+    },
+    "UCNYrkSKIoOUaqcYLWOY4HDw": {
+      "subscribers": 2
+    },
+    "UCsDTy8jvHcwMvSZf_JGi-FA": {
+      "subscribers": 6650000
+    },
+    "UC7i1yfsu6NHOuUPeetAleXg": {
+      "subscribers": 15
+    },
+    "UC4jrPY05PZJp5VGGSlH5fqQ": {
+      "subscribers": 6
+    },
+    "UC6gNjP1W4FXWExT5QpYkmhQ": {
+      "subscribers": 377000
+    },
+    "UCpZYcHFVksxNCwrUKgJMDyw": {
+      "subscribers": 412000
+    },
+    "UCx_jPVjwsBRkpozyutkS0zA": {
+      "subscribers": 212000
+    },
+    "UC8-ukTlfFwpirzVCRhWn0RQ": {
+      "subscribers": 0
+    },
+    "UC7riGVOdEJm5qcX2Zu9gmGw": {
+      "subscribers": 255
+    },
+    "UCXIgsaqdoo3M-8W4mOE3EGA": {
+      "subscribers": 659
+    },
+    "UCcJyQ5dihoKAKwk2aRi-CQw": {
+      "subscribers": 317000
+    },
+    "UC-CSyyi47VX1lD9zyeABW3w": {
+      "subscribers": 33400000
+    },
+    "UChP3a2SJ2SSMD0XtssvBcKg": {
+      "subscribers": 175
+    },
+    "UCWvxRZVNjp84I-WCrWD-KRA": {
+      "subscribers": 29100
+    },
+    "UCiGOUDGtFdM8XliD21LtIlQ": {
+      "subscribers": 12600
+    },
+    "UCtGMoQ5di1i0yswzxVbQujw": {
+      "subscribers": 565000
+    },
+    "UCIbBL69R67uVBKL8sUuB4kA": {
+      "subscribers": 4370
+    },
+    "UClA6FPOQUZI71KpwjzU1qbQ": {
+      "subscribers": 480
+    },
+    "UCAOEYPYoMWA8v39YKB6VnEQ": {
+      "subscribers": 21300
+    },
+    "UCisLxDXAkDxMuQiBrpafaYw": {
+      "subscribers": 9
+    },
+    "UCURmi-Gqs4wEyq5OAqFaDgw": {
+      "subscribers": 143000
+    },
+    "UCKAglFw6lSC4UhadRe0UqOQ": {
+      "subscribers": 59100
+    },
+    "UCIcXWzyAEOCCownby5C8YZA": {
+      "subscribers": 0
+    },
+    "UCiYjpuUaSfkvdZkmtDU7JRw": {
+      "subscribers": 884000
+    },
+    "UCNB-HlqydL06e05p7glRbjQ": {
+      "subscribers": 4
+    },
+    "UCGJqbx7QTCTf4AUqKC1Q0Pg": {
+      "subscribers": 5420
+    },
+    "UCep8enRzOw1adC0AQxaZGOw": {
+      "subscribers": 11
+    },
+    "UCpgzZCb5BPpb1Tom5PtD-XA": {
+      "subscribers": 1780
+    },
+    "UCfcuTi4FvdzgqZJG61fJwcA": {
+      "subscribers": 6
+    },
+    "UCUaletb4hDGnUnZiHm0NfcQ": {
+      "subscribers": 9120
+    },
+    "UCujLg-FkXISKqeDWef2b6ZQ": {
+      "subscribers": 39500
+    },
+    "UCydxp_pGqSBGzrzt11U5JXw": {
+      "subscribers": 63200
+    },
+    "UCADh3Ipz6P4W4K5z0yLjMqA": {
+      "subscribers": 0
+    },
+    "UCDqF8Nmn7YDbZvLc4ANxjQA": {
+      "subscribers": 40200
+    },
+    "UCEoeqlCm-tZaHl9K9v7eeDg": {
+      "subscribers": 10300
+    },
+    "UCo3-hRZxwBibbYBKgxUnlpQ": {
+      "subscribers": 1020
+    },
+    "UCtwWrD6igr5l41m4G9vb5SQ": {
+      "subscribers": 0
+    },
+    "UCkndrGoNpUDV-uia6a9jwVg": {
+      "subscribers": 1360000
+    },
+    "UCM5_x2RAnN6dooCDwo0G80Q": {
+      "subscribers": 27
+    },
+    "UCjSOwkYUtTDjDoPczoTv_Hw": {
+      "subscribers": 39300
+    },
+    "UCGUoHjI0y1kUOxxBzRnxykA": {
+      "subscribers": 9360
+    },
+    "UC1rGE-4XU5FtD_e8PuGk15g": {
+      "subscribers": 4
+    },
+    "UCBz4_fNn1dN4IiS3KWleoKQ": {
+      "subscribers": 20400
+    },
+    "UCtj9lJ5KAQtQExgCN_CgtLQ": {
+      "subscribers": 101000
+    },
+    "UCBffqsVHelP0F_GDTuuuWoQ": {
+      "subscribers": 81500
+    },
+    "UCt10Obows3CHDvcWBE_AJ0w": {
+      "subscribers": 5
+    },
+    "UC5tMC4MTEOnY2gdYvIaMlKA": {
+      "subscribers": 29
+    },
+    "UCQ8HTY8ndWL3PUqIlUNb31g": {
+      "subscribers": 0
+    },
+    "UC0E2BpSfc12g5_qtO-zjmIg": {
+      "subscribers": 0
+    },
+    "UCGYj0Fvr8EJfQ55G3qcTGjQ": {
+      "subscribers": 8880
+    },
+    "UCt1FnWavJXz7xZcGgfuIb9w": {
+      "subscribers": 1150
+    },
+    "UCaYsA0GSMK2YHZP22HG3Ecg": {
+      "subscribers": 0
+    },
+    "UC4XyElgufV50P1HyeqsAfcg": {
+      "subscribers": 1
+    },
+    "UCu0inrBbrM_64gON-RuHIsw": {
+      "subscribers": 3240
+    },
+    "UC1tRg6kDda0Xw36_b-mJC8Q": {
+      "subscribers": 2230
+    },
+    "UCB-c-GB5bJprh1gGEwuJh_g": {
+      "subscribers": 1
+    },
+    "UCShGPAr6XGujc4wJBxwT7FQ": {
+      "subscribers": 10
+    },
+    "UCYhW8fghJ-3NG_8qXWxR7LA": {
+      "subscribers": 45800
+    },
+    "UC75lITHPyXNRiWoWFGxlrUQ": {
+      "subscribers": 0
+    },
+    "UCezjY2gBK_8T3unAGYm6rMw": {
+      "subscribers": 2580
+    },
+    "UCBdJcJkfqdNwea7KY_1EYmg": {
+      "subscribers": 67000
+    },
+    "UCVnxnHs2_F91tBkgtzWDcpw": {
+      "subscribers": 31700
+    },
+    "UC79T-BAU24K3xg3BcPXtQ-A": {
+      "subscribers": 150000
+    },
+    "UCK7ZsQDrYgeS7rb88ddLcjQ": {
+      "subscribers": 22900
+    },
+    "UCmSFGhITywboDl2BYVFBctA": {
+      "subscribers": 1810
+    },
+    "UCvD5KCDHEks73H3lZr9grew": {
+      "subscribers": 568
+    },
+    "UCodYPyGr32acoKdSXDyqiFA": {
+      "subscribers": 13500
+    },
+    "UChpH97EqaN9HmdMnQFl7-Kw": {
+      "subscribers": 184000
+    },
+    "UCSjIjwu8oxRo5rIggC52D-w": {
+      "subscribers": 7090
+    },
+    "UChUheBYFGFDKbpLnntr8YbA": {
+      "subscribers": 6540
+    },
+    "UCfLAWpOvtbysxdvKAz0e1fA": {
+      "subscribers": 6
+    },
+    "UCgvcc_U0QiY9zWobkqwEHzQ": {
+      "subscribers": 11300
+    },
+    "UC1QymFaA9PZfRf2wwaKNxng": {
+      "subscribers": 1690
+    },
+    "UCQrnqh4oYYoTAUnbdMZnHrw": {
+      "subscribers": 142000
+    },
+    "UCSX8DZVtyvQ2Rf_lumekb3g": {
+      "subscribers": 20100
+    },
+    "UCqdEvPxIXLZE1uGhE8ZuSMw": {
+      "subscribers": 160000
+    },
+    "UCOSeGDrlScCNgBcN5C8nTEw": {
+      "subscribers": 32900
+    },
+    "UCJIbsontNtg_5wSf1TGQBNw": {
+      "subscribers": 37
+    },
+    "UC5g1kvyNO83VDWfb6sOVHeg": {
+      "subscribers": 141000
+    },
+    "UCBA9CfYKI28PrZzNvUfNAqQ": {
+      "subscribers": 7190
+    },
+    "UCHlo5EXDgkGWi4fyego_6uQ": {
+      "subscribers": 4930
+    },
+    "UCQyoKfULtJaHqSxB80Efw4w": {
+      "subscribers": 569000
+    },
+    "UCFM1cy1pkCbdp1hAZMb-HvA": {
+      "subscribers": 99300
+    },
+    "UCm-S7cenOOFKvcTUwD2xrVw": {
+      "subscribers": 380000
+    },
+    "UCoBCq3GbgOMz5M7gNnJTfyg": {
+      "subscribers": 5360
+    },
+    "UCWMiKjU3ZadpxX1pQCCuuEw": {
+      "subscribers": 925
+    },
+    "UCri3GxLwtVk08fsMBZK2fEQ": {
+      "subscribers": 0
+    },
+    "UCamop7yWPV2BPPArb6O1DoA": {
+      "subscribers": 1090
+    },
+    "UCtdtdKL6bYupzOijn5s4XaA": {
+      "subscribers": 9690
+    },
+    "UCCP5j9VOo0QCLMTTf1ORtRA": {
+      "subscribers": 88300
+    },
+    "UCXQimv0ftDiVibuVaI9RXRw": {
+      "subscribers": 861
+    },
+    "UCVcba0y3SKM_UaMX4aMzJ7w": {
+      "subscribers": 51500
+    },
+    "UCmu1ZiI7GL6natU3mO1Fecg": {
+      "subscribers": 116
+    },
+    "UCrGOkXIvIuaeUEeo2rto47Q": {
+      "subscribers": 4190
+    },
+    "UCXnfEJJOncvLzwiolFO3w9A": {
+      "subscribers": 0
+    },
+    "UCoilkkFd_pjbIYTeYMV25Aw": {
+      "subscribers": 14400
+    },
+    "UCXInvftYGG-B39hMHvN6mxw": {
+      "subscribers": 83300
+    },
+    "UCXyGw2OkrAzLhq1r7hyDZkA": {
+      "subscribers": 124000
+    },
+    "UCxVpyxVtfILMRmcJqsF-llA": {
+      "subscribers": 5900
+    },
+    "UCL6AMcdKy_yw6k4gxC5rXNw": {
+      "subscribers": 1670
+    },
+    "UCX0tGYqdoob7JOlg_VLydOA": {
+      "subscribers": 10200
+    },
+    "UCbk2O8wL7uUpHUkTIu5RhGQ": {
+      "subscribers": 40
+    },
+    "UCf70Z35S6Dkwk4Kv2rsScjg": {
+      "subscribers": 58300
+    },
+    "UClmfr0xIp_y3w4BZ_l278-w": {
+      "subscribers": 426
+    },
+    "UCwji9Pzz_IlXu5Va5_4vM2Q": {
+      "subscribers": 0
+    },
+    "UCX_e2YXH-zlEdCk48oT_S5w": {
+      "subscribers": 173
+    },
+    "UCTJFmLSRssjpIDaef-kuP9Q": {
+      "subscribers": 1940
+    },
+    "UCG-0lpoFD0FjTaYGuldLpAQ": {
+      "subscribers": 25000
+    },
+    "UCYJGS2zcG4tTYkzvHT6UtcQ": {
+      "subscribers": 205000
+    }
+  }
+}

@@ -1,0 +1,1353 @@
+{
+  "retrieved_utc": "2026-12-01T02:41:31.052672+00:00",
+  "parameters": {
+    "maxResults": 10,
+    "relevanceLanguage": "en",
+    "regionCode": "US",
+    "videoDuration": "medium"
+  },
+  "ranks": [
+    {
+      "group": "business",
+      "query": "Costco membership business model explained",
+      "order": "relevance",
+      "ids": [
+        "yzS3IcmvaD4",
+        "BOHG-TGip3Q",
+        "jSWqQYyQ9ek",
+        "rd63Yx5V6eE",
+        "mhy0s6Xzqqo",
+        "ETEg4tkRR-E",
+        "QCrF68dAvLQ",
+        "KF8yC8iD__U",
+        "QuK97Sq6nhk",
+        "AeeXln5epsM"
+      ]
+    },
+    {
+      "group": "business",
+      "query": "Costco membership business model explained",
+      "order": "viewCount",
+      "ids": [
+        "042pDj9FJ7Y",
+        "ldQAZNXecBY",
+        "BOHG-TGip3Q",
+        "KxELxC8TWKg",
+        "k58Dp3FmYrg",
+        "M_hSCHxialw",
+        "1zuvkOm-zk4",
+        "AwxcZVfJUSA",
+        "lehxtvwitr4",
+        "XKDFWpbUat0"
+      ]
+    },
+    {
+      "group": "business",
+      "query": "Costco membership business model explained",
+      "order": "date",
+      "ids": [
+        "4_SdCu6N3ks",
+        "1AUcOzA6NS4",
+        "mkPzm3tUWps",
+        "QSj9m6oCE0g",
+        "eBKB-wV6TP4",
+        "9XfmvcJzPE8",
+        "WHCWjx2NWg8",
+        "hEwTygzLqHk",
+        "cxoTSjdRj1g",
+        "ETasklxMycs"
+      ]
+    },
+    {
+      "group": "business",
+      "query": "airline frequent flyer miles business model explained",
+      "order": "relevance",
+      "ids": [
+        "7EJj_MGCnJw",
+        "ggUduBmvQ_4",
+        "rc_88glKoAU",
+        "-uKshbrBCas",
+        "O_JhUGR5YDQ",
+        "MlHmvo5hXfU",
+        "hqYe_nB7N6s",
+        "mTTW8RDJUEE",
+        "aef034shPo8",
+        "jqKsLTXYyDQ"
+      ]
+    },
+    {
+      "group": "business",
+      "query": "airline frequent flyer miles business model explained",
+      "order": "viewCount",
+      "ids": [
+        "ggUduBmvQ_4",
+        "Z2dRcHcshYk",
+        "mTTW8RDJUEE",
+        "Y3wKd24iqHw",
+        "oTnkP-pPbCg",
+        "mDkSehPF0M8",
+        "9LXZNU54tJY",
+        "q8de9PMkZ10",
+        "TRzjtyVzi0o",
+        "v6SdzfJifgA"
+      ]
+    },
+    {
+      "group": "business",
+      "query": "airline frequent flyer miles business model explained",
+      "order": "date",
+      "ids": [
+        "u7ch9Arcplw",
+        "FAyMdwbF_aU",
+        "7EJj_MGCnJw",
+        "ggUduBmvQ_4",
+        "hqYe_nB7N6s",
+        "mTTW8RDJUEE",
+        "3ZDU77oYLzU",
+        "QzMCjSSrkxs",
+        "2zKY5qMYYtk",
+        "vf5yWZtlQEs"
+      ]
+    },
+    {
+      "group": "freight",
+      "query": "how container ports work intermodal rail explained",
+      "order": "relevance",
+      "ids": [
+        "2JcHMhtH6_s",
+        "DQM-4yZVe0c",
+        "6Cm0pz8S2sc",
+        "7hSE1PjbOkI",
+        "K5AEqj2YmYw",
+        "mXyEoTFtaYw",
+        "NQBmfOhhhsU",
+        "P9IJN1yIIJ4",
+        "alY4P1yt2VY",
+        "IsJFV21N6cs"
+      ]
+    },
+    {
+      "group": "freight",
+      "query": "how container ports work intermodal rail explained",
+      "order": "viewCount",
+      "ids": [
+        "2JcHMhtH6_s",
+        "YfDFKgGNP6s",
+        "DQM-4yZVe0c",
+        "7hSE1PjbOkI",
+        "K5AEqj2YmYw",
+        "P9IJN1yIIJ4",
+        "kPev1l1UBwg",
+        "wFuO0Dk5Q-M",
+        "pSCJ6T4CY-Q",
+        "WGrJmHwl6Us"
+      ]
+    },
+    {
+      "group": "freight",
+      "query": "how container ports work intermodal rail explained",
+      "order": "date",
+      "ids": [
+        "K5AEqj2YmYw",
+        "mXyEoTFtaYw",
+        "7hSE1PjbOkI",
+        "6Cm0pz8S2sc",
+        "WGrJmHwl6Us",
+        "wFuO0Dk5Q-M",
+        "DQM-4yZVe0c",
+        "pSCJ6T4CY-Q",
+        "YfDFKgGNP6s",
+        "2JcHMhtH6_s"
+      ]
+    },
+    {
+      "group": "freight",
+      "query": "Panama Canal drought shipping routes explained",
+      "order": "relevance",
+      "ids": [
+        "0DsWHTyZx6o",
+        "tuURdH-MK5A",
+        "uu389x1XyQI",
+        "PVdxWWTKPq4",
+        "PMwjSaAPjiA",
+        "yHd2f_auCxY",
+        "S0ZJcwWZtj8",
+        "tc-QLT6P03w",
+        "_8Glsh44HP8",
+        "jZIanCj9LSs"
+      ]
+    },
+    {
+      "group": "freight",
+      "query": "Panama Canal drought shipping routes explained",
+      "order": "viewCount",
+      "ids": [
+        "KgsxapE27NU",
+        "Urbp-yzn_nE",
+        "h2M6lbuhQrE",
+        "z6qFlIvjJa0",
+        "tXGhuX_9CYg",
+        "TgQYPHCitMU",
+        "-_EiqNupfsM",
+        "hKy2Y-_w2d4",
+        "0pp7zmol8_I",
+        "U62BGqE_C98"
+      ]
+    },
+    {
+      "group": "freight",
+      "query": "Panama Canal drought shipping routes explained",
+      "order": "date",
+      "ids": [
+        "PPSsD356wkU",
+        "bl3GEe5aMKo",
+        "xQLYXopHRGs",
+        "CqgU8oeTbZY",
+        "O7oH5Nej4o4",
+        "iLINCXOVm_w",
+        "_8Glsh44HP8",
+        "68hxLBxaR7E",
+        "5WYUo8WCRxY",
+        "U62BGqE_C98"
+      ]
+    }
+  ],
+  "videos": {
+    "yzS3IcmvaD4": {
+      "title": "COSTCO: The Billion-Dollar Business of Memberships",
+      "channel": "THE PROFIT PLOT",
+      "channelId": "UC6u8TGsPawm7YOPbIYhLL3A",
+      "published": "2026-11-14T11:00:36Z",
+      "language": "en-US",
+      "duration": "PT9M11S",
+      "views": 75
+    },
+    "BOHG-TGip3Q": {
+      "title": "Behind Costco's Treasure-Hunt Shopping Strategy | WSJ The Economics Of",
+      "channel": "The Wall Street Journal",
+      "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "published": "2021-03-03T17:00:04Z",
+      "language": "en",
+      "duration": "PT6M9S",
+      "views": 2639173
+    },
+    "jSWqQYyQ9ek": {
+      "title": "Costco’s Membership Business Model Explained How Costco Built a Billion-Dollar Competitive Advantage",
+      "channel": "VariantInvestor",
+      "channelId": "UCMuRLTvG4ZPI4Kk4GcAxdJQ",
+      "published": "2025-12-16T09:30:23Z",
+      "language": null,
+      "duration": "PT7M19S",
+      "views": 384
+    },
+    "rd63Yx5V6eE": {
+      "title": "How Costco Actually Makes Money (It’s Not Just Memberships)",
+      "channel": "Business Casefiles",
+      "channelId": "UCAKI31LPDyL8Za3rpRdSvMQ",
+      "published": "2026-09-19T21:11:20Z",
+      "language": "en-US",
+      "duration": "PT10M7S",
+      "views": 30
+    },
+    "mhy0s6Xzqqo": {
+      "title": "Costco Business Model Explained: How a $0 Profit Business Model Makes Billions: Membership Strategy",
+      "channel": "3-Minute Explanation",
+      "channelId": "UCU6Hk1vN7vrymXacUTZyrqw",
+      "published": "2026-02-08T13:27:14Z",
+      "language": "en",
+      "duration": "PT8M27S",
+      "views": 629
+    },
+    "ETEg4tkRR-E": {
+      "title": "Costco’s Business Model Explained: How Costco Makes Billions",
+      "channel": "Profit Theory",
+      "channelId": "UCmD4ACDto3Kxc81gLsaLkPw",
+      "published": "2026-08-18T14:43:41Z",
+      "language": "en-US",
+      "duration": "PT12M11S",
+      "views": 765
+    },
+    "QCrF68dAvLQ": {
+      "title": "The Business Behind Costco's Membership Model",
+      "channel": "Money Mechanics Finance",
+      "channelId": "UC8EQ15y3cvQLSTeWLfD06uA",
+      "published": "2026-09-25T22:15:38Z",
+      "language": "en-US",
+      "duration": "PT10M42S",
+      "views": 202
+    },
+    "KF8yC8iD__U": {
+      "title": "How Costco Makes BILLIONS From a $60 Membership",
+      "channel": "Ledger & Leverage",
+      "channelId": "UC89GLnTMCkpM_i3Fmd41E6A",
+      "published": "2026-09-22T14:24:25Z",
+      "language": "en",
+      "duration": "PT8M24S",
+      "views": 138
+    },
+    "QuK97Sq6nhk": {
+      "title": "Costco Business Model Deep Dive: FY2025 Financial Analysis & Membership Strategy",
+      "channel": "沉睡的印钞机",
+      "channelId": "UCNrdX0-qRzce1h2i4fD9w8A",
+      "published": "2026-07-04T07:00:02Z",
+      "language": null,
+      "duration": "PT8M18S",
+      "views": 42
+    },
+    "AeeXln5epsM": {
+      "title": "How Does Costco's Business Model Work?",
+      "channel": "Business & Money Explained",
+      "channelId": "UCRIC8tg6kdhB_aKJKaS2Elw",
+      "published": "2026-11-12T15:00:10Z",
+      "language": "en-US",
+      "duration": "PT7M50S",
+      "views": 0
+    },
+    "042pDj9FJ7Y": {
+      "title": "Why Costco Went All in on Kirkland — and How It Paid Off | WSJ Case Study",
+      "channel": "The Wall Street Journal",
+      "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "published": "2025-03-31T14:00:00Z",
+      "language": "en",
+      "duration": "PT9M34S",
+      "views": 5694000
+    },
+    "ldQAZNXecBY": {
+      "title": "How A Single Costco Changes Its Local Economy",
+      "channel": "Micro",
+      "channelId": "UCJVXj8BvHykEklEeKjFwaXQ",
+      "published": "2025-11-15T11:56:27Z",
+      "language": "en",
+      "duration": "PT15M6S",
+      "views": 3175009
+    },
+    "KxELxC8TWKg": {
+      "title": "How Costco Mastered Capitalism Without Being Greedy",
+      "channel": "Established Context",
+      "channelId": "UCzIJ3uWt-5H_dhYPKL1k9Ow",
+      "published": "2024-12-19T01:58:13Z",
+      "language": "en-US",
+      "duration": "PT16M9S",
+      "views": 1591900
+    },
+    "k58Dp3FmYrg": {
+      "title": "Sam's Club vs. Costco",
+      "channel": "Company Man",
+      "channelId": "UCQMyhrt92_8XM0KgZH6VnRg",
+      "published": "2021-10-20T18:00:00Z",
+      "language": "en",
+      "duration": "PT12M1S",
+      "views": 1265448
+    },
+    "M_hSCHxialw": {
+      "title": "Why Equinox Charges $350 a Month and Members Keep Coming Back | WSJ The Economics Of",
+      "channel": "The Wall Street Journal",
+      "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "published": "2026-06-30T16:00:34Z",
+      "language": "en",
+      "duration": "PT6M14S",
+      "views": 784266
+    },
+    "1zuvkOm-zk4": {
+      "title": "EVERYTHING You Should Know Before Getting a COSTCO Membership!",
+      "channel": "The Costco Dude",
+      "channelId": "UCOzHjxJ4hEwBR-x2iauQiPw",
+      "published": "2023-06-25T20:33:16Z",
+      "language": null,
+      "duration": "PT8M35S",
+      "views": 187611
+    },
+    "AwxcZVfJUSA": {
+      "title": "The ENTIRE History of Costco in 19 Minutes",
+      "channel": "Built On You",
+      "channelId": "UC8p5EKG8jlsL2R2bvr2fZ3g",
+      "published": "2026-10-20T13:00:20Z",
+      "language": "en-US",
+      "duration": "PT19M4S",
+      "views": 382480
+    },
+    "lehxtvwitr4": {
+      "title": "How Costco Runs 900+ Warehouses Worldwide - Inside Costco's Massive Supply Chain",
+      "channel": "Mido Explained",
+      "channelId": "UCH0fYAmg-lg8BauZAthSMrg",
+      "published": "2026-10-17T16:25:28Z",
+      "language": "en-US",
+      "duration": "PT16M16S",
+      "views": 100514
+    },
+    "XKDFWpbUat0": {
+      "title": "Don't Get The EXECUTIVE Membership at Costco Until You Watch this!!",
+      "channel": "The Costco Dude",
+      "channelId": "UCOzHjxJ4hEwBR-x2iauQiPw",
+      "published": "2023-12-22T15:15:33Z",
+      "language": "en-US",
+      "duration": "PT18M50S",
+      "views": 41229
+    },
+    "4_SdCu6N3ks": {
+      "title": "How Costco Actually Makes Money (It's Not the Groceries)",
+      "channel": "That's How They Do It",
+      "channelId": "UC8RxCEO-IldS8BUe46s0yqw",
+      "published": "2026-12-01T01:26:38Z",
+      "language": "en",
+      "duration": "PT11M28S",
+      "views": 12
+    },
+    "1AUcOzA6NS4": {
+      "title": "How Costco Earns Half Its Profit From a $65 Card",
+      "channel": "Paper Trail",
+      "channelId": "UCDALI4hCHeIKZ2kB3_dWPlw",
+      "published": "2026-12-01T00:40:29Z",
+      "language": "en-US",
+      "duration": "PT10M38S",
+      "views": 1
+    },
+    "mkPzm3tUWps": {
+      "title": "How Costco Really Makes Money (It's Not the Food)",
+      "channel": "EconScale",
+      "channelId": "UC5lvr-Pn3a_Pp4zL-kOkSYw",
+      "published": "2026-12-01T00:00:08Z",
+      "language": "en",
+      "duration": "PT8M11S",
+      "views": 1
+    },
+    "QSj9m6oCE0g": {
+      "title": "Costco Sold $297 Billion of Stuff Last Year. That's Not How It Makes Its Money.",
+      "channel": "The Headline Number",
+      "channelId": "UCQ27do90lcGPJZJau3ybnFQ",
+      "published": "2026-11-30T22:00:09Z",
+      "language": "en",
+      "duration": "PT10M15S",
+      "views": 0
+    },
+    "eBKB-wV6TP4": {
+      "title": "How Costco Makes Money Selling Cheap",
+      "channel": "Want Factory",
+      "channelId": "UCyRw2SjbqBtgRQxSxEVedSA",
+      "published": "2026-11-30T21:02:31Z",
+      "language": "en",
+      "duration": "PT11M23S",
+      "views": 2
+    },
+    "9XfmvcJzPE8": {
+      "title": "Why Costco’s Business Model Is A Genius Trap",
+      "channel": "Bucksology ",
+      "channelId": "UC0F6q1JvxpQ6AN10MTxn-Ng",
+      "published": "2026-11-30T20:36:49Z",
+      "language": "en",
+      "duration": "PT8M5S",
+      "views": 0
+    },
+    "WHCWjx2NWg8": {
+      "title": "The Money Engine Behind Costco: How a $1.50 Hot Dog Makes Billions",
+      "channel": "The Money Engine",
+      "channelId": "UCSNc7JkNxiET8A0ubP3nEXg",
+      "published": "2026-11-30T20:00:21Z",
+      "language": "en",
+      "duration": "PT9M56S",
+      "views": 1
+    },
+    "hEwTygzLqHk": {
+      "title": "Why Is Costco So Cheap? It Barely Profits on What It Sells",
+      "channel": "Gross And Net",
+      "channelId": "UCR8zdh3WYzFEgkfHInTjXVg",
+      "published": "2026-11-30T20:00:29Z",
+      "language": "en",
+      "duration": "PT8M15S",
+      "views": 0
+    },
+    "cxoTSjdRj1g": {
+      "title": "Why Costco Barely Profits From What It Sells",
+      "channel": "Hidden Ledger",
+      "channelId": "UCzXSM_qS6zFWwAScpKpJLcQ",
+      "published": "2026-11-30T20:00:02Z",
+      "language": "en",
+      "duration": "PT8M13S",
+      "views": 0
+    },
+    "ETasklxMycs": {
+      "title": "How Costco Makes Money on a $1.50 Hot Dog",
+      "channel": "Hidden Margins",
+      "channelId": "UCC3hQ8Q_Gq6z496FbekjGaA",
+      "published": "2026-11-30T20:00:14Z",
+      "language": "en",
+      "duration": "PT6M36S",
+      "views": 0
+    },
+    "7EJj_MGCnJw": {
+      "title": "How Airline Credit Cards Really Make Money (The Business Model Explained)",
+      "channel": "Click Solve",
+      "channelId": "UCrkAhdATUJeWkljiHlPkY0g",
+      "published": "2026-10-27T14:00:35Z",
+      "language": "en-US",
+      "duration": "PT9M9S",
+      "views": 45
+    },
+    "ggUduBmvQ_4": {
+      "title": "How Airlines Quietly Became Banks",
+      "channel": "Wendover Productions",
+      "channelId": "UC9RM-iSvTu1uPJb8X5yp3EQ",
+      "published": "2021-12-14T17:44:36Z",
+      "language": "en",
+      "duration": "PT16M45S",
+      "views": 7367902
+    },
+    "rc_88glKoAU": {
+      "title": "Airline Miles vs. Flying: Which Makes Airlines More Money?",
+      "channel": "The Useful Brief",
+      "channelId": "UCm66GjQBXAlkA3uuNKdzRxA",
+      "published": "2026-10-26T16:38:46Z",
+      "language": "en-US",
+      "duration": "PT8M53S",
+      "views": 223
+    },
+    "-uKshbrBCas": {
+      "title": "How Airlines Make Money From Miles",
+      "channel": "Hidden Margins",
+      "channelId": "UCJjtLxFaJx-TSsG2kSYt-yQ",
+      "published": "2026-09-11T03:11:31Z",
+      "language": "en",
+      "duration": "PT7M26S",
+      "views": 25
+    },
+    "O_JhUGR5YDQ": {
+      "title": "How Airlines Actually Make Their Money ✈️ (The Miles Business Explained)",
+      "channel": "MoneyDecoded",
+      "channelId": "UCqqAcceOM586Y1YPiyEMVsg",
+      "published": "2026-11-16T18:25:25Z",
+      "language": null,
+      "duration": "PT12M2S",
+      "views": 6
+    },
+    "MlHmvo5hXfU": {
+      "title": "How Singapore Airlines Became a Billion Dollar Bank?",
+      "channel": "Beyond Economy",
+      "channelId": "UCm9f3QOllxPvLXtN5qCK3Hg",
+      "published": "2026-06-14T03:16:37Z",
+      "language": "en-US",
+      "duration": "PT11M31S",
+      "views": 1795
+    },
+    "hqYe_nB7N6s": {
+      "title": "How Airlines Make Billions Selling Miles to Credit Cards",
+      "channel": "Boring Billions",
+      "channelId": "UCt09TRo25hbIuefle4QJJsQ",
+      "published": "2026-11-19T20:00:05Z",
+      "language": "en",
+      "duration": "PT8M14S",
+      "views": 16
+    },
+    "mTTW8RDJUEE": {
+      "title": "Why Airlines Can’t Survive Without Loyalty Programs | WSJ Case Study",
+      "channel": "The Wall Street Journal",
+      "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "published": "2024-11-14T15:03:31Z",
+      "language": "en",
+      "duration": "PT9M42S",
+      "views": 1387654
+    },
+    "aef034shPo8": {
+      "title": "✈️ How Airlines Turned Miles Into Billions? #airlines #money",
+      "channel": "American Wealth Route",
+      "channelId": "UClONGtkpB42RoQVk0F3oPhA",
+      "published": "2026-10-06T12:15:15Z",
+      "language": "en-US",
+      "duration": "PT6M14S",
+      "views": 43
+    },
+    "jqKsLTXYyDQ": {
+      "title": "How Airlines Make (or Lose) Millions From Frequent Flyer Miles",
+      "channel": "Planes Inside",
+      "channelId": "UChm62zDm4GNFDwI7YbI6BSQ",
+      "published": "2025-11-14T21:07:53Z",
+      "language": "en",
+      "duration": "PT8M46S",
+      "views": 588
+    },
+    "Z2dRcHcshYk": {
+      "title": "How IndiGo Became the King of Indian Airlines? 😱 Shocking Business Model | Sahil Verma",
+      "channel": "Live Hindi Facts",
+      "channelId": "UCb_2aQH7ZcW8tvlnJvjW8rQ",
+      "published": "2025-06-09T12:32:16Z",
+      "language": "hi",
+      "duration": "PT16M20S",
+      "views": 2002700
+    },
+    "Y3wKd24iqHw": {
+      "title": "How Budget Airlines Like Ryanair Make Money",
+      "channel": "CNBC",
+      "channelId": "UCvJJ_dzjViJCoLf5uKUTwoA",
+      "published": "2023-12-20T17:00:25Z",
+      "language": "en",
+      "duration": "PT15M51S",
+      "views": 1040959
+    },
+    "oTnkP-pPbCg": {
+      "title": "Airlines HATE This Business Class Trick (Save 90%)",
+      "channel": "Jordan Bishop",
+      "channelId": "UCr7ucSh81rL1ArS4BTAJFdw",
+      "published": "2025-04-19T21:00:43Z",
+      "language": "en",
+      "duration": "PT17M25S",
+      "views": 779663
+    },
+    "mDkSehPF0M8": {
+      "title": "United vs. Southwest Airlines’ Flight Planning Strategies, Explained | WSJ Booked",
+      "channel": "The Wall Street Journal",
+      "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "published": "2023-05-03T14:20:02Z",
+      "language": "en",
+      "duration": "PT6M8S",
+      "views": 584829
+    },
+    "9LXZNU54tJY": {
+      "title": "Adam Ruins Everything - How Frequent Flyer Miles Work | truTV",
+      "channel": "truTV",
+      "channelId": "UCb0xfM3HGOsqPYNAocXXNAQ",
+      "published": "2018-12-21T14:59:50Z",
+      "language": "en",
+      "duration": "PT5M26S",
+      "views": 514761
+    },
+    "q8de9PMkZ10": {
+      "title": "Why do airlines overbook flights? | CNBC Explains",
+      "channel": "CNBC International",
+      "channelId": "UCo7a6riBFJ3tkeHjvkXPn1g",
+      "published": "2019-06-20T21:00:04Z",
+      "language": "en",
+      "duration": "PT7M55S",
+      "views": 330448
+    },
+    "TRzjtyVzi0o": {
+      "title": "Singapore Airlines is Secretly a $10 Billion Bank",
+      "channel": "Behind.",
+      "channelId": "UCokeVZg4VaSLVBDiziJsMDA",
+      "published": "2026-04-20T09:04:02Z",
+      "language": "en",
+      "duration": "PT11M20S",
+      "views": 142418
+    },
+    "v6SdzfJifgA": {
+      "title": "American Airlines' Plan To Close A $3 Billion Profit Gap With United & Delta",
+      "channel": "Simple Flying",
+      "channelId": "UCT3wwJBh8fwePiNC63NlzCA",
+      "published": "2026-08-01T09:00:33Z",
+      "language": "en",
+      "duration": "PT4M14S",
+      "views": 17375
+    },
+    "u7ch9Arcplw": {
+      "title": "How Airlines Make More Money From Points Than Planes | Finance Explain",
+      "channel": "Finance Explain",
+      "channelId": "UC_X14pLZhEmGf1ZSEfZd8Lg",
+      "published": "2026-11-30T17:00:01Z",
+      "language": "en-US",
+      "duration": "PT14M24S",
+      "views": 3
+    },
+    "FAyMdwbF_aU": {
+      "title": "How Airlines Actually Make Money (Your Ticket Is The Smallest Part)",
+      "channel": "Raw Reality POV",
+      "channelId": "UCF60FCWpCEci93hArcxO9GQ",
+      "published": "2026-11-30T11:00:32Z",
+      "language": "en-US",
+      "duration": "PT16M18S",
+      "views": 3
+    },
+    "3ZDU77oYLzU": {
+      "title": "How Airlines Really Make Money | Airline Business Model | Miles & Credit Cards Explained",
+      "channel": "Asher Ray",
+      "channelId": "UCTxgI3Em38RwEmGtiPte3Hg",
+      "published": "2026-10-12T08:31:35Z",
+      "language": null,
+      "duration": "PT8M9S",
+      "views": 37
+    },
+    "QzMCjSSrkxs": {
+      "title": "How Do Airlines Make Money The Real Business Model Explained",
+      "channel": "Power & Progress",
+      "channelId": "UC5i4O5F5G1eS3NUCb5ABuUQ",
+      "published": "2026-08-27T15:37:06Z",
+      "language": null,
+      "duration": "PT13M23S",
+      "views": 10
+    },
+    "2zKY5qMYYtk": {
+      "title": "How Airlines Really Make Money From Your Credit Card",
+      "channel": "The Margin Mechanism Official ꪜ",
+      "channelId": "UC3Buvr7HHWWIPl4JEXDjxFg",
+      "published": "2026-11-30T03:00:07Z",
+      "language": "en",
+      "duration": "PT10M2S",
+      "views": 27
+    },
+    "vf5yWZtlQEs": {
+      "title": "How Airlines Really Make Money From Credit Cards",
+      "channel": "Pro Detective",
+      "channelId": "UCxgtcHryxCWHOwg4Zxwi4yg",
+      "published": "2026-11-30T01:05:00Z",
+      "language": "en",
+      "duration": "PT8M26S",
+      "views": 1
+    },
+    "2JcHMhtH6_s": {
+      "title": "How Container Ports Work: Logistics of Intermodal Transport",
+      "channel": "Ticket To Know",
+      "channelId": "UC8fROykPEic_4AHWciHeBlg",
+      "published": "2019-06-02T04:02:37Z",
+      "language": "en",
+      "duration": "PT6M14S",
+      "views": 1091484
+    },
+    "DQM-4yZVe0c": {
+      "title": "Container port animation - how a shipping container port works - logistics training",
+      "channel": "Train Learn Grow",
+      "channelId": "UCthxoNiwYUMFEUBs9pwPDZw",
+      "published": "2021-02-26T10:02:44Z",
+      "language": "en",
+      "duration": "PT4M46S",
+      "views": 168514
+    },
+    "6Cm0pz8S2sc": {
+      "title": "How Container Ports Work  Logistics of Intermodal Transport",
+      "channel": "كلية الموارد البحرية",
+      "channelId": "UCZcDVeXtrjqzxeJmaCd4niw",
+      "published": "2022-07-24T12:00:56Z",
+      "language": null,
+      "duration": "PT6M14S",
+      "views": 54
+    },
+    "7hSE1PjbOkI": {
+      "title": "Intermodal Transportation Simplified: How It Works and Why It Matters",
+      "channel": "Drayage Specialist",
+      "channelId": "UCEGpmdFeoMexcw1wIOpw4fA",
+      "published": "2025-01-20T15:45:00Z",
+      "language": "en-US",
+      "duration": "PT6M",
+      "views": 12849
+    },
+    "K5AEqj2YmYw": {
+      "title": "How Container Ports Work | Container Port Operations | Step-by-Step Port Logistics Process Explained",
+      "channel": "10 Min For Supply Chain",
+      "channelId": "UC2FoqHLrh7XCe5vF2LgpXcA",
+      "published": "2025-11-05T17:09:42Z",
+      "language": "en",
+      "duration": "PT6M12S",
+      "views": 16581
+    },
+    "mXyEoTFtaYw": {
+      "title": "How Modern Container Ports Work: Automation, Efficiency, and Global Trade",
+      "channel": "YL TRUCKS & TRAILERS",
+      "channelId": "UC0ZQWrh_8S0zbeIitKsDJiQ",
+      "published": "2025-04-17T16:31:05Z",
+      "language": "en",
+      "duration": "PT6M31S",
+      "views": 9633
+    },
+    "NQBmfOhhhsU": {
+      "title": "Intermodal Container Securing & Safety",
+      "channel": "Columbus Feeders Safety Channel",
+      "channelId": "UCl94VJSIez6L-GbH3ZivaWA",
+      "published": "2022-10-20T06:03:41Z",
+      "language": "en-US",
+      "duration": "PT4M50S",
+      "views": 4065
+    },
+    "P9IJN1yIIJ4": {
+      "title": "Gate to Gate: What Happens When a Truck Picks Up a Container?",
+      "channel": "pierpass",
+      "channelId": "UC7pp9R15mJmtlFVfRZ3HmeQ",
+      "published": "2014-04-14T06:37:42Z",
+      "language": null,
+      "duration": "PT5M30S",
+      "views": 676676
+    },
+    "alY4P1yt2VY": {
+      "title": "How does the Intermodal (IMDL) work?",
+      "channel": "FreightPlus",
+      "channelId": "UCleEp35PWsHQ-BEdbqW0qzw",
+      "published": "2021-05-26T12:30:00Z",
+      "language": "en-US",
+      "duration": "PT6M39S",
+      "views": 1519
+    },
+    "IsJFV21N6cs": {
+      "title": "Part 1 - Governor visits Port of Quincy Intermodal Terminal",
+      "channel": "quincyintermodal",
+      "channelId": "UCkPjTkfay3_7iH7ZAD0KTVQ",
+      "published": "2010-07-08T00:03:37Z",
+      "language": null,
+      "duration": "PT8M11S",
+      "views": 634
+    },
+    "YfDFKgGNP6s": {
+      "title": "How Does Container Shipping Work? The Global Supply Chain Explained",
+      "channel": "marineinsight",
+      "channelId": "UC__0nIHpSnvXOBVXbF8VGNg",
+      "published": "2020-05-26T11:45:23Z",
+      "language": "en-GB",
+      "duration": "PT8M2S",
+      "views": 909709
+    },
+    "kPev1l1UBwg": {
+      "title": "Union Pacific Intermodal Ramp Operations Tour",
+      "channel": "Union Pacific",
+      "channelId": "UCL9imn-LLY10D_XacqBZGFQ",
+      "published": "2014-11-13T15:25:05Z",
+      "language": null,
+      "duration": "PT6M40S",
+      "views": 331501
+    },
+    "wFuO0Dk5Q-M": {
+      "title": "Everything You Need to Know About Container Drayage – Freight Guru Podcast Ep. 3",
+      "channel": "Freight Guru",
+      "channelId": "UCTG4Z6YgWe8DLLtzMkydwuA",
+      "published": "2021-03-09T14:07:10Z",
+      "language": null,
+      "duration": "PT16M6S",
+      "views": 47376
+    },
+    "pSCJ6T4CY-Q": {
+      "title": "Intermodal Transportation & Multimodal Transportation",
+      "channel": "Kam Zhi Xuan",
+      "channelId": "UCgde-VumFVv20BU6PC8Exyg",
+      "published": "2021-01-05T08:45:31Z",
+      "language": null,
+      "duration": "PT4M41S",
+      "views": 42744
+    },
+    "WGrJmHwl6Us": {
+      "title": "Drayage Explained",
+      "channel": "Next Stop",
+      "channelId": "UCFRlPO53FHwT1hc4adrBpIg",
+      "published": "2021-10-27T13:42:01Z",
+      "language": null,
+      "duration": "PT5M20S",
+      "views": 22494
+    },
+    "0DsWHTyZx6o": {
+      "title": "Fewer Ships. Same Money. The Panama Canal’s Drought Paradox",
+      "channel": "The Overlooked Economy",
+      "channelId": "UCKH5YVxN7kVf158_yDQzyLg",
+      "published": "2026-10-25T13:00:15Z",
+      "language": "en",
+      "duration": "PT6M44S",
+      "views": 2
+    },
+    "tuURdH-MK5A": {
+      "title": "How a Water Shortage Disrupted Global Shipping",
+      "channel": "News Nexus",
+      "channelId": "UCPb982s8Tr-j4C_skkbUo8g",
+      "published": "2026-11-15T23:45:07Z",
+      "language": "en-US",
+      "duration": "PT7M1S",
+      "views": 271
+    },
+    "uu389x1XyQI": {
+      "title": "What Happens When the Panama Canal Runs Out of Water?",
+      "channel": "Shipping Decoded",
+      "channelId": "UCznZe_e1CCPl5oHGgn7H2wA",
+      "published": "2026-10-12T06:33:10Z",
+      "language": "en-US",
+      "duration": "PT6M1S",
+      "views": 95
+    },
+    "PVdxWWTKPq4": {
+      "title": "The Panama Canal: The World's Most Important Waterway Is Running Out of Water",
+      "channel": "Money on the Map",
+      "channelId": "UCuziCTWIkmc4TO_Xuiz7vlQ",
+      "published": "2026-11-29T16:00:37Z",
+      "language": null,
+      "duration": "PT7M11S",
+      "views": 7
+    },
+    "PMwjSaAPjiA": {
+      "title": "Drought Just Cut Off 5% Of Global Shipping — Here's Why",
+      "channel": "SkyAlert",
+      "channelId": "UCXYSSjo8uVEuXv8kkzIFfVw",
+      "published": "2026-08-25T15:41:04Z",
+      "language": null,
+      "duration": "PT6M9S",
+      "views": 341
+    },
+    "yHd2f_auCxY": {
+      "title": "What If a Major Shipping Route Closed for 7 Days? | The Domino Report",
+      "channel": "Domino Planet",
+      "channelId": "UCxGLv5HoYTC549dMlptLWUg",
+      "published": "2026-10-25T01:54:24Z",
+      "language": "en",
+      "duration": "PT7M14S",
+      "views": 27
+    },
+    "S0ZJcwWZtj8": {
+      "title": "The Panama Canal Is Running Out of Water Again — and Panama's $1.6B Plan to Save It",
+      "channel": "Blueprint Frontier",
+      "channelId": "UCdo06VjjtZF76nhZ4ZYM9YQ",
+      "published": "2026-11-28T18:49:56Z",
+      "language": "en",
+      "duration": "PT10M12S",
+      "views": 2
+    },
+    "tc-QLT6P03w": {
+      "title": "Why the Panama Canal Keeps Running Out of Water ?",
+      "channel": "THE GLOBAL WHY STUDIO",
+      "channelId": "UCmPx73_eSHwYvKz2mYHukWA",
+      "published": "2026-11-28T17:30:32Z",
+      "language": "en-US",
+      "duration": "PT10M17S",
+      "views": 9
+    },
+    "_8Glsh44HP8": {
+      "title": "What Happens If a Major Shipping Route Closes?",
+      "channel": "NoContext",
+      "channelId": "UC3e9wPq5JyRWjJ38hgHFFOQ",
+      "published": "2026-11-05T00:42:34Z",
+      "language": "en-US",
+      "duration": "PT7M5S",
+      "views": 118
+    },
+    "jZIanCj9LSs": {
+      "title": "Panama Canal Drought Explained: Running Out of Water",
+      "channel": "Maps, Money & Collapse",
+      "channelId": "UCi4kB4DQYDmv--dwCXQXWUw",
+      "published": "2026-10-29T11:31:15Z",
+      "language": "en",
+      "duration": "PT12M21S",
+      "views": 8
+    },
+    "KgsxapE27NU": {
+      "title": "The World's Shortcut: How the Panama Canal Works",
+      "channel": "Wendover Productions",
+      "channelId": "UC9RM-iSvTu1uPJb8X5yp3EQ",
+      "published": "2019-07-02T14:30:00Z",
+      "language": "en",
+      "duration": "PT11M23S",
+      "views": 4683028
+    },
+    "Urbp-yzn_nE": {
+      "title": "Inside the $270B Plans to Replace the Panama Canal",
+      "channel": "Unthinkable Build",
+      "channelId": "UCrUuRvi8pHNLWJSACRpNVjA",
+      "published": "2025-10-05T13:01:01Z",
+      "language": "en",
+      "duration": "PT11M54S",
+      "views": 535687
+    },
+    "h2M6lbuhQrE": {
+      "title": "Every Global Trade Chokepoint Explained",
+      "channel": "TLDR News Global",
+      "channelId": "UC-uhvujip5deVcEtLxnW8qg",
+      "published": "2024-01-11T10:00:24Z",
+      "language": null,
+      "duration": "PT9M5S",
+      "views": 121206
+    },
+    "z6qFlIvjJa0": {
+      "title": "EXPLAINED: How El Niño Just Changed the Panama Canal Forever",
+      "channel": "Times Now World",
+      "channelId": "UCw8Fc5R0Q5yyS3KrDCPM3xg",
+      "published": "2026-08-21T20:30:36Z",
+      "language": "en-US",
+      "duration": "PT11M8S",
+      "views": 2048
+    },
+    "tXGhuX_9CYg": {
+      "title": "Every Global Trade Chokepoint Explained",
+      "channel": "FaRo",
+      "channelId": "UCb63Mz6055oGTakklqC-qmA",
+      "published": "2025-11-09T15:34:17Z",
+      "language": "en",
+      "duration": "PT8M33S",
+      "views": 1641
+    },
+    "TgQYPHCitMU": {
+      "title": "The Hidden Crisis Threatening to Shut Down the Panama Canal | The State Atlas",
+      "channel": "The State Atlas",
+      "channelId": "UC-WeaS0VHdO8dn6NkZYRsPw",
+      "published": "2025-09-06T19:00:22Z",
+      "language": "en-US",
+      "duration": "PT6M1S",
+      "views": 537
+    },
+    "-_EiqNupfsM": {
+      "title": "The Panama Canal Explained in 14 Minutes",
+      "channel": "JoelSurviving",
+      "channelId": "UC7uNlm2ooNhLFD1G-FZnnpg",
+      "published": "2026-10-09T15:55:28Z",
+      "language": "en-US",
+      "duration": "PT14M10S",
+      "views": 322
+    },
+    "hKy2Y-_w2d4": {
+      "title": "Why a Ship Paid $5.3 Million to Skip the Panama Line",
+      "channel": "CHOKEPOINT",
+      "channelId": "UCK0ACu72c5U7cLHHm6JL3sg",
+      "published": "2026-10-05T18:53:47Z",
+      "language": "en-US",
+      "duration": "PT13M37S",
+      "views": 196
+    },
+    "0pp7zmol8_I": {
+      "title": "The Panama Canal: How a Narrow Strip of Land Moved World Trade",
+      "channel": "The Map Decides",
+      "channelId": "UCm4xEFNySbENAurgtNEzgBQ",
+      "published": "2026-10-20T16:00:39Z",
+      "language": "en-GB",
+      "duration": "PT6M22S",
+      "views": 93
+    },
+    "U62BGqE_C98": {
+      "title": "The Panama Canal Is Running Dry. Who Profits, It's Not Who You Think",
+      "channel": "TerraFormaHQ",
+      "channelId": "UCKclParJokkUIPGzji3JU_g",
+      "published": "2026-10-31T15:00:19Z",
+      "language": "en-US",
+      "duration": "PT9M4S",
+      "views": 371
+    },
+    "PPSsD356wkU": {
+      "title": "Why Ships Climb 85 Feet to Cross the Panama Canal",
+      "channel": "MapWhimzo",
+      "channelId": "UC3bPOGby6rBTQEt4lIq07wg",
+      "published": "2026-11-25T02:25:54Z",
+      "language": "en",
+      "duration": "PT10M18S",
+      "views": 0
+    },
+    "bl3GEe5aMKo": {
+      "title": "The Geography of Global Trade: Chokepoints, Shipping Lanes and Ports Explained",
+      "channel": "TrueFeelings",
+      "channelId": "UCXbtjR_xThnQyubncSyAZzw",
+      "published": "2026-11-22T19:00:16Z",
+      "language": "en-US",
+      "duration": "PT4M53S",
+      "views": 0
+    },
+    "xQLYXopHRGs": {
+      "title": "Panama Canal Crisis | The Water That Controls World Trade",
+      "channel": "Valtora Vault",
+      "channelId": "UCjBIZ-_jvafnZd98g7T5EzQ",
+      "published": "2026-11-22T16:00:10Z",
+      "language": "en-US",
+      "duration": "PT10M2S",
+      "views": 20
+    },
+    "CqgU8oeTbZY": {
+      "title": "Why Is the Panama Canal So Important to the World?",
+      "channel": "Atlas Unknown 101",
+      "channelId": "UCratZPyCZlqP3XMuaqXGfqg",
+      "published": "2026-11-22T15:30:05Z",
+      "language": "en-US",
+      "duration": "PT12M19S",
+      "views": 23
+    },
+    "O7oH5Nej4o4": {
+      "title": "Hormuz, Suez, Panama: 9 Chokepoints That Could Crash the World Economy| The 9 Gates You Don't Know|",
+      "channel": "WorldFlex",
+      "channelId": "UC8-Vi_rH8hYzHQaiTH-dk2w",
+      "published": "2026-11-21T14:01:44Z",
+      "language": "en",
+      "duration": "PT7M28S",
+      "views": 28
+    },
+    "iLINCXOVm_w": {
+      "title": "Why the Panama Canal Is Running Out of Water",
+      "channel": "Terra Explained",
+      "channelId": "UCojtxyj0V1WTq7XERt7swLw",
+      "published": "2026-11-05T20:00:14Z",
+      "language": "en",
+      "duration": "PT9M56S",
+      "views": 17
+    },
+    "68hxLBxaR7E": {
+      "title": "The Panama Canal Runs on Rain",
+      "channel": "The Map Room",
+      "channelId": "UCYQ0AloXHsNpIFxftQfQ7HA",
+      "published": "2026-11-03T15:00:23Z",
+      "language": "en",
+      "duration": "PT5M47S",
+      "views": 4
+    },
+    "5WYUo8WCRxY": {
+      "title": "The 7 Chokepoints That Could Shut Down the World (One Is Already Closed)",
+      "channel": "The Interesting Bit",
+      "channelId": "UCjtwSPKS4Ebi9lKHBlk5P9Q",
+      "published": "2026-11-01T10:31:21Z",
+      "language": null,
+      "duration": "PT6M12S",
+      "views": 34
+    }
+  },
+  "channels": {
+    "UC3Buvr7HHWWIPl4JEXDjxFg": {
+      "subscribers": 19
+    },
+    "UCb0xfM3HGOsqPYNAocXXNAQ": {
+      "subscribers": 4000000
+    },
+    "UCRIC8tg6kdhB_aKJKaS2Elw": {
+      "subscribers": 0
+    },
+    "UCJVXj8BvHykEklEeKjFwaXQ": {
+      "subscribers": 213000
+    },
+    "UCQ27do90lcGPJZJau3ybnFQ": {
+      "subscribers": 1
+    },
+    "UCyRw2SjbqBtgRQxSxEVedSA": {
+      "subscribers": 0
+    },
+    "UChm62zDm4GNFDwI7YbI6BSQ": {
+      "subscribers": 9140
+    },
+    "UCSNc7JkNxiET8A0ubP3nEXg": {
+      "subscribers": 0
+    },
+    "UCmD4ACDto3Kxc81gLsaLkPw": {
+      "subscribers": 21
+    },
+    "UCAKI31LPDyL8Za3rpRdSvMQ": {
+      "subscribers": 0
+    },
+    "UCH0fYAmg-lg8BauZAthSMrg": {
+      "subscribers": 18300
+    },
+    "UCOzHjxJ4hEwBR-x2iauQiPw": {
+      "subscribers": 38300
+    },
+    "UCr7ucSh81rL1ArS4BTAJFdw": {
+      "subscribers": 16900
+    },
+    "UCNrdX0-qRzce1h2i4fD9w8A": {
+      "subscribers": 258
+    },
+    "UCC3hQ8Q_Gq6z496FbekjGaA": {
+      "subscribers": 0
+    },
+    "UCthxoNiwYUMFEUBs9pwPDZw": {
+      "subscribers": 2390
+    },
+    "UC8RxCEO-IldS8BUe46s0yqw": {
+      "subscribers": 6
+    },
+    "UCt09TRo25hbIuefle4QJJsQ": {
+      "subscribers": 0
+    },
+    "UCb_2aQH7ZcW8tvlnJvjW8rQ": {
+      "subscribers": 1030000
+    },
+    "UCm9f3QOllxPvLXtN5qCK3Hg": {
+      "subscribers": 13000
+    },
+    "UC5i4O5F5G1eS3NUCb5ABuUQ": {
+      "subscribers": 0
+    },
+    "UCDALI4hCHeIKZ2kB3_dWPlw": {
+      "subscribers": 0
+    },
+    "UCU6Hk1vN7vrymXacUTZyrqw": {
+      "subscribers": 7900
+    },
+    "UCTxgI3Em38RwEmGtiPte3Hg": {
+      "subscribers": 18
+    },
+    "UCxgtcHryxCWHOwg4Zxwi4yg": {
+      "subscribers": 3
+    },
+    "UCF60FCWpCEci93hArcxO9GQ": {
+      "subscribers": 42
+    },
+    "UC9RM-iSvTu1uPJb8X5yp3EQ": {
+      "subscribers": 4920000
+    },
+    "UClONGtkpB42RoQVk0F3oPhA": {
+      "subscribers": 86
+    },
+    "UC6u8TGsPawm7YOPbIYhLL3A": {
+      "subscribers": 4
+    },
+    "UC8EQ15y3cvQLSTeWLfD06uA": {
+      "subscribers": 2
+    },
+    "UCrkAhdATUJeWkljiHlPkY0g": {
+      "subscribers": 52
+    },
+    "UC8p5EKG8jlsL2R2bvr2fZ3g": {
+      "subscribers": 17300
+    },
+    "UC_X14pLZhEmGf1ZSEfZd8Lg": {
+      "subscribers": 0
+    },
+    "UC8fROykPEic_4AHWciHeBlg": {
+      "subscribers": 100000
+    },
+    "UCMuRLTvG4ZPI4Kk4GcAxdJQ": {
+      "subscribers": 2260
+    },
+    "UCzXSM_qS6zFWwAScpKpJLcQ": {
+      "subscribers": 0
+    },
+    "UCo7a6riBFJ3tkeHjvkXPn1g": {
+      "subscribers": 1450000
+    },
+    "UC89GLnTMCkpM_i3Fmd41E6A": {
+      "subscribers": 10
+    },
+    "UCvJJ_dzjViJCoLf5uKUTwoA": {
+      "subscribers": 4180000
+    },
+    "UCK7tptUDHh-RYDsdxO1-5QQ": {
+      "subscribers": 6740000
+    },
+    "UC5lvr-Pn3a_Pp4zL-kOkSYw": {
+      "subscribers": 0
+    },
+    "UCm66GjQBXAlkA3uuNKdzRxA": {
+      "subscribers": 26
+    },
+    "UCzIJ3uWt-5H_dhYPKL1k9Ow": {
+      "subscribers": 66500
+    },
+    "UCqqAcceOM586Y1YPiyEMVsg": {
+      "subscribers": 7
+    },
+    "UCT3wwJBh8fwePiNC63NlzCA": {
+      "subscribers": 427000
+    },
+    "UCQMyhrt92_8XM0KgZH6VnRg": {
+      "subscribers": 1800000
+    },
+    "UCokeVZg4VaSLVBDiziJsMDA": {
+      "subscribers": 457000
+    },
+    "UC0F6q1JvxpQ6AN10MTxn-Ng": {
+      "subscribers": 0
+    },
+    "UCJjtLxFaJx-TSsG2kSYt-yQ": {
+      "subscribers": 4
+    },
+    "UCR8zdh3WYzFEgkfHInTjXVg": {
+      "subscribers": 2
+    },
+    "UCEGpmdFeoMexcw1wIOpw4fA": {
+      "subscribers": 4640
+    },
+    "UCKH5YVxN7kVf158_yDQzyLg": {
+      "subscribers": 9
+    },
+    "UC3e9wPq5JyRWjJ38hgHFFOQ": {
+      "subscribers": 133
+    },
+    "UCYQ0AloXHsNpIFxftQfQ7HA": {
+      "subscribers": 0
+    },
+    "UCrUuRvi8pHNLWJSACRpNVjA": {
+      "subscribers": 57800
+    },
+    "UCi4kB4DQYDmv--dwCXQXWUw": {
+      "subscribers": 3
+    },
+    "UC8-Vi_rH8hYzHQaiTH-dk2w": {
+      "subscribers": 10
+    },
+    "UC0ZQWrh_8S0zbeIitKsDJiQ": {
+      "subscribers": 4550
+    },
+    "UCleEp35PWsHQ-BEdbqW0qzw": {
+      "subscribers": 3010
+    },
+    "UC-WeaS0VHdO8dn6NkZYRsPw": {
+      "subscribers": 197
+    },
+    "UCPb982s8Tr-j4C_skkbUo8g": {
+      "subscribers": 327
+    },
+    "UCgde-VumFVv20BU6PC8Exyg": {
+      "subscribers": 254
+    },
+    "UC7uNlm2ooNhLFD1G-FZnnpg": {
+      "subscribers": 566
+    },
+    "UCznZe_e1CCPl5oHGgn7H2wA": {
+      "subscribers": 113
+    },
+    "UCb63Mz6055oGTakklqC-qmA": {
+      "subscribers": 193
+    },
+    "UCojtxyj0V1WTq7XERt7swLw": {
+      "subscribers": 8
+    },
+    "UCZcDVeXtrjqzxeJmaCd4niw": {
+      "subscribers": 54
+    },
+    "UCmPx73_eSHwYvKz2mYHukWA": {
+      "subscribers": 8
+    },
+    "UCFRlPO53FHwT1hc4adrBpIg": {
+      "subscribers": 2130
+    },
+    "UCKclParJokkUIPGzji3JU_g": {
+      "subscribers": 880
+    },
+    "UC__0nIHpSnvXOBVXbF8VGNg": {
+      "subscribers": 213000
+    },
+    "UCK0ACu72c5U7cLHHm6JL3sg": {
+      "subscribers": 30
+    },
+    "UCl94VJSIez6L-GbH3ZivaWA": {
+      "subscribers": 19
+    },
+    "UC7pp9R15mJmtlFVfRZ3HmeQ": {
+      "subscribers": 1770
+    },
+    "UCkPjTkfay3_7iH7ZAD0KTVQ": {
+      "subscribers": 1
+    },
+    "UCxGLv5HoYTC549dMlptLWUg": {
+      "subscribers": 1
+    },
+    "UCXbtjR_xThnQyubncSyAZzw": {
+      "subscribers": 3
+    },
+    "UCjBIZ-_jvafnZd98g7T5EzQ": {
+      "subscribers": 6
+    },
+    "UCratZPyCZlqP3XMuaqXGfqg": {
+      "subscribers": 2
+    },
+    "UCTG4Z6YgWe8DLLtzMkydwuA": {
+      "subscribers": 6140
+    },
+    "UCuziCTWIkmc4TO_Xuiz7vlQ": {
+      "subscribers": 2
+    },
+    "UCm4xEFNySbENAurgtNEzgBQ": {
+      "subscribers": 19
+    },
+    "UCdo06VjjtZF76nhZ4ZYM9YQ": {
+      "subscribers": 0
+    },
+    "UCw8Fc5R0Q5yyS3KrDCPM3xg": {
+      "subscribers": 1300000
+    },
+    "UCL9imn-LLY10D_XacqBZGFQ": {
+      "subscribers": 80700
+    },
+    "UCjtwSPKS4Ebi9lKHBlk5P9Q": {
+      "subscribers": 297
+    },
+    "UC3bPOGby6rBTQEt4lIq07wg": {
+      "subscribers": 0
+    },
+    "UCXYSSjo8uVEuXv8kkzIFfVw": {
+      "subscribers": 63
+    },
+    "UC-uhvujip5deVcEtLxnW8qg": {
+      "subscribers": 1200000
+    },
+    "UC2FoqHLrh7XCe5vF2LgpXcA": {
+      "subscribers": 18000
+    }
+  }
+}

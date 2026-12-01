@@ -1,5 +1,11 @@
 # Director state — current checkpoint
 
+## Last integrated march and coin trial · 2026-11-30
+
+Film Director delivered the Executive Producer’s one authorized production attempt, `riverbank-and-payment-v1.mp4`, 173 frames at 24 fps and 7.208 s. The authorized Gemini readout covered the exact payment excerpt. Nodeaxis source, march imagery and the master stay local. The Executive Producer waived additional QA and Human Eye for this trial. Both production feasibility and channel-choice analyses are complete. MAIN recommends removing foreground animated 3D humans from the episode production path. The Executive Producer owns local creative acceptance and any method or channel change. One attempt used, zero remain.
+
+The one-attempt release, rights boundary, research and next owner are recorded in the [stage checkpoint](../research/river-path-sharp-20261130-v1/final-march-coin-20261130-v1/STAGE-CHECKPOINT.md).
+
 ## Riverbank frame 60 appearance checkpoint · 2026-11-30
 
 The Executive Producer stopped the 18-pose candidate after rating the wardrobe 2/10 and finding the figure cartoonish. The producer rejected the bent lead hand in v1 and called out the V6 comparison follower. Film Director delivered the one bounded v2 correction at f60 (2.500 s) in the locked 1032 × 576 view. The exact workstation-local still is `riverbank-f60-two-actors-v2.png`, SHA-256 `469ea146aaabe07337af2e05f181ee4204d55360cf1e47502e86ba6b9bb789d8`. Both lead hands were corrected and the follower has an independently fitted face and clothes derived from the same source. Human Eye completed deterministic preflight. Independent QA passed still integrity, camera lock and tested hand geometry and issued ADJUST for follower wardrobe contact risk pending local screening.
