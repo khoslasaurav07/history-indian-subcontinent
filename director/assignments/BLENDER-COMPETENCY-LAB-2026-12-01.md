@@ -1,5 +1,11 @@
 # Blender competency laboratory and marching shot — desktop execution plan
 
+## Required reuse research for the executing agent · 2026-12-01
+
+Read [B01–B06 reuse research and primary sources](../../research/blender-lab-reuse-20261201/REUSE-RESEARCH.md) before selecting assets or proposing custom lab construction. It maps every module to existing candidates, records paid/free and licensing distinctions, and specifies the remaining local proof. Source documentation has been checked; this research did not download or locally test the candidates.
+
+Prefer reproducing and adapting selected resources, including a matched character-and-motion combination for B04. Keep the independent clean/seeded-failure gate, integration and final-shot requirements. The existing estimate is provisional, not required consumption; this research does not change the cumulative caps or authorize execution. Desktop MAIN owns candidate selection in the bounded readiness report.
+
 ## Current direction — desktop execution with Google assistance · 2026-12-01
 
 The creator clarified: “The only reason i wanted to google is ai pro also gives acess to google ai studio which may help us. I have no issue keeping desktop turned on”.
@@ -152,6 +158,9 @@ Execution authority does not waive file safety, unknown rights, purchases beyond
 Initialize as MAIN for BLENDER-LAB-2026-12-01 in D:\history-indian-subcontinent.
 Read AGENTS.md, director/CONTEXT.md, latest director/STATE.md, and
 director/assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md from current canonical main.
+Also read research/blender-lab-reuse-20261201/REUSE-RESEARCH.md.
+Consult linked primary sources for selected candidates or unresolved claims.
+Use existing local resources and the source candidates before proposing custom builds.
 Reconcile local changes and concurrent work without discarding anything.
 
 This invocation is PREPARATION ONLY. The creator wants one later go-ahead
