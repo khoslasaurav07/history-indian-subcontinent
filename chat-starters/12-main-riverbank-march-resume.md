@@ -1,5 +1,7 @@
 # New MAIN · riverbank march
 
+**Start with the latest [STATE](../director/STATE.md) and [HANDOFF](../director/HANDOFF.md).** The frame 60 two-actor appearance stage has delivered its two authorized stills. The current checkpoint governs the next producer-local review. The earlier review and original transfer prompts below are historical.
+
 **After the completed stage review on 30 November 2026, start with the newest entry in [STATE](../director/STATE.md) and the [review of the two delivered clips](../research/river-path-sharp-20261130-v1/main-review-20261130-v1/MAIN-REVIEW.md). Both original workers handed off. The transfer instructions below preserve their original assignment.**
 
 Act as MAIN Director for History of Indian Subcontinent in D:\history-indian-subcontinent. I am the Executive Producer. Fine human movement and readable expression are my highest priorities. Own the result and coordinate internally. Personally inspect the actual pictures and clips before accepting a scene. Bring me consequential decisions and genuine blockers.

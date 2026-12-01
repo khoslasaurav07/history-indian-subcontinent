@@ -1,0 +1,29 @@
+# Nodeaxis kurta wardrobe · locked f60 appearance test
+
+The creator supplied [the local asset package](../../sources/indian-man-in-kurta) for the 1032 × 576 f60 comparison at 2.500 s. The Film Director owns import, pose and the one rendered still. The wardrobe helper assigns a muted brick-red coat and pale warm lower garment to the Film Director’s polygon groups. It retains source cloth shading and tangent normals, with a UV-local correction over the chest ornament’s atlas patch. Footwear uses the source material. The Director’s geometry mask, which can hide the six separate ornament pieces in the candidate, controls their silhouette. Scene placement and the new pictured result are the Director’s checks. [Frozen f60 baseline](../riverbank-realism-20261130-v1/grouped-preflight/frames/f0060.png) · [Independent baseline finding](../riverbank-realism-20261130-v1/grouped-preflight/INDEPENDENT-QA-F60-v1.md)
+
+## Source and rights
+
+- Nodeaxis Interactive, *Indian Man In Kurta*, Sketchfab asset ID `a7fcb7ce36984b1b860ac7e476033bb1`. The listing identifies the model by name and labels it **Free Standard, NoAI**. The supplied unpacked folder contains one FBX and 14 external images. No receipt, original zip or standalone terms file appeared in that folder. The asset is a textured, skinned avatar. Scan capture, individual likeness rights and specific regional origin are unverified. [Publisher listing](https://sketchfab.com/3d-models/indian-man-in-kurta-a7fcb7ce36984b1b860ac7e476033bb1)
+- Sketchfab distinguishes Standard from Editorial licensing and defines permitted reproduction to include the incorporated asset in an original work. Treat this as a local conventional Blender proof on the acquiring licensee’s workstation. Keep production files, native meshes, material maps and editable source-bearing derivatives in the authorized local environment. An incorporated film render is the contemplated form of use. Exact acquisition terms, applicable releases and project historical/editorial approval remain open for publication. Record Nodeaxis Interactive and the listing in the project credits if adopted, alongside other licensed art. NoAI applies to datasets, model development and generative inputs. Keep the model, textures, derivative renders and samples out of generative image/editing, Flow, Gemini and other AI services. Use local deterministic measurements and human viewing for this candidate. [Sketchfab license](https://sketchfab.com/licenses) · [NoAI terms](https://sketchfab.com/terms) · [Free Standard and NoAI](https://sketchfab.com/blogs/community/restricting-generative-ai-use-of-free-models/)
+
+| Exact local component | SHA-256 |
+| --- | --- |
+| [Source FBX](<../../sources/indian-man-in-kurta/source/indian man in kurta (1).fbx>), 19,808,736 bytes | `9870c72683e0aa2ae011eb2f533d1a03071cc80c9818f3b98ec8538925070d9d` |
+| [Parz Color](../../sources/indian-man-in-kurta/textures/Parz_Color_1K.jpeg), 1024 × 512 | `6b859c364e19760148dd352de8da6b61365b67b33b819397c7ec592cae34bf02` |
+| [Parz Normal](../../sources/indian-man-in-kurta/textures/Parz_Normal_1K.jpeg), 1024 × 512 | `e7c3a777598f2669477a0967cd89726be76010db19a7b736834ff7c251d62a2f` |
+
+## Integration and limits
+
+```python
+from runpy import run_path
+
+apply = run_path(str(wardrobe_directory / "kurta_palette.py"))["apply_kurta_palette"]
+wardrobe = apply(outfit, zones=zones, variant="lead")
+```
+
+The `zones` map has disjoint `coat`, `lower` and `footwear` polygon-index sets from the imported, candidate-local `outfit` object. The helper uses the original active UV map, isolates shared mesh data and retains existing material for footwear and other unassigned surfaces. A second palette is available via `variant="follower"` if the Director applies the helper to a second isolated copy. The base dress atlas’s garment half is `u < .5`. The footwear lies to its right. The chest ornament is centered around UV `(0.176, 0.527)` and samples plain neighboring cloth from offset `(-0.061, -0.13)` for the color correction. The mask blends the scoped normal toward a flat tangent-space normal. Retain the physical garment openings, collar/sleeves and other surface relief. [Palette helper](kurta_palette.py) SHA-256 `ffa199603dce8a5accc017e51e76e6b44a57a3fa9eac3448c4ad90190e96bb3f`.
+
+The binary FBX records a weighted 12,434-vertex, 14,000-triangle `outfit` and a 2,374-vertex `AvatarBody`. The Film Director and Human Eye independently verified that the available body surface is limited to hands/forearms and feet. A short coat or trousers exposing the unavailable body would need a separate dressed rig. Keep the actual full-length outfit for the appearance test. The folded cloth and silhouette are a practical comparison, and the exact period costume remains unresolved. The later Bengal private’s red coat and short trousers ground the inherited interpretation. The 18th-century Met angarkha is a separate construction comparison. [Historical basis](../wardrobe-march-20261130-v1/WARDROBE-HANDOFF.md#historical-basis-and-scope) · [Met angarkha 1976.149.4](https://www.metmuseum.org/art/collection/search/86167)
+
+Blender 5.3.0 loaded the exact original color and normal maps and built both grading materials in a three-zone synthetic mesh test. Material indices were `[1, 2, 0]`. A second object sharing the original mesh kept `[0, 0, 0]`. No native asset import, `.blend` save, render, Git write, deletion or purchase by the wardrobe artist. The visual f60 result, actual mesh fit, any final neckline or footwear changes, and period approval are open. L018 full-cycle fit, L019/M02 performance and L020 moving-camera readiness require separate candidate evidence. [Lesson index](../../../director/LESSONS-LEARNED.md) · [M02 movement field guide](../../../production/generated/movement_library_v1/HUMAN-MOVEMENT-FIELD-GUIDE-v1.md)

@@ -15,6 +15,10 @@ Creator directs MAIN involvement only for executive decisions or stage-end clear
 
 **Acceptance:** Evidence-linked deliverable, relevant shot/claim/asset IDs, explicit assumptions and unresolved risks, actual measurements or unknown, scoped approval checks and clear next owner/action. Follow [architecture](../ARCHITECTURE.md), [session protocol](../SESSION-PROTOCOL.md), [root governance](../../AGENTS.md) and existing director implementation templates. Do not create a parallel ledger or approval queue.
 
+## Deliver QA learning to the Film Director
+
+Deliver each completed report and every later addendum directly to the Film Director, and link it from the existing workstream handoff. Include the exact candidate, successful controls, observed defects with frame/time or document location, source of each observation, review coverage, open uncertainties, corrections and retest owners. Preserve producer observations and later changes of verdict. Tell MAIN which findings are reusable across workstreams so they enter the [shared lesson index](../LESSONS-LEARNED.md). At the next applicable independent review, read [the Director’s disposition of the earlier findings](FILM-DIRECTOR.md#learn-from-every-qa-handoff) and verify the actual successor against the still-open tests.
+
 ## Review of performed scenes
 
 Route each new video to [Human Eye](HUMAN-EYE.md) for movement review. Carry its timecoded findings and viewing coverage into the existing candidate report. Record when a video contains no visible human movement. Resolve any disagreement on a material movement issue before scene clearance.

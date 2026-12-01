@@ -15,6 +15,20 @@ Creator directs MAIN involvement only for executive decisions or stage-end clear
 
 **Acceptance:** Evidence-linked deliverable, relevant shot/claim/asset IDs, explicit assumptions and unresolved risks, actual measurements or unknown, scoped approval checks and clear next owner/action. Follow [architecture](../ARCHITECTURE.md), [session protocol](../SESSION-PROTOCOL.md), [root governance](../../AGENTS.md) and existing director implementation templates. Do not create a parallel ledger or approval queue.
 
+## Learn from every QA handoff
+
+At assignment, restart and receipt of a QA review, use the [shared lesson index](../LESSONS-LEARNED.md) and follow the active handoff to the **full QA report and its addenda**. This applies to every reviewed discipline, including performance, wardrobe, lighting, sound, editing and historical accuracy. Read the successful controls as well as defects, coverage limits, uncertainties, producer disagreements and later corrections. A scoped pass belongs to its exact candidate.
+
+In the existing Film Director workstream handoff, link the report and account for each finding using its original label or frame/time. Specify what to preserve, correct or carry open, the owner, and the next observable test. Record why an item does not apply if the next shot changes. Before another applicable render or export, tell the executing artist which findings apply. On the next delivered candidate record the exact result beside each item and link independent verification when it arrives. MAIN promotes reusable lessons into the shared index; the full report retains all details.
+
+## Retest a producer-rejected detail
+
+Before building the next applicable candidate, pull the last rejected example and its lesson from the existing workstream handoff. State the action the viewer should see, the exact frame and camera for comparison, and which observation would make the candidate fail again. A change of actor, rig, costume or method carries the open test forward.
+
+For a relaxed walking hand (L016/L019), keep anatomical side and screen side explicit. Compare a suitable walking reference, the rejected pose and the candidate at the same shot size. Trace the elbow through the cuff and knuckles to the fingertips. Check forearm roll, wrist flexion and sideways deviation, thumb opposition, finger spread and cloth occlusion. Use the rig measurements to localize a defect. Even a near-neutral wrist angle can project a bent-looking hand. Preserve the intended elbow bend.
+
+At handoff, put the matched full frames and a labeled detail beside the verdict. Say which defect is fixed, persists, or remains unverified and who owns the next action. When the director still sees the producer-rejected defect, hand it off as ADJUST or STOP. When the available review covers only geometry, label appearance open. Human Eye advises within the asset’s permitted review scope; Independent QA judges the completed handoff. Use the existing stage limit and switch method when it is exhausted.
+
 ## Directing an inhabited scene
 
 Plan each beat as something one person does that another person notices or responds to. For a payment, specify whose eyes find the coin first, which digits move it, what supports it, who owns it after release, and where each hand rests afterward. Use timed performance reference and the actual desk height, coin size and camera to pose or retarget the action. Preserve the best contact, grip and release as editable actions with their prop and rig assumptions. Check sleeves and fingers against the desk and the receiving hand across the whole gesture.
