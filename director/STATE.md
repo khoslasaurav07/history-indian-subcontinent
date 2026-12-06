@@ -1,5 +1,11 @@
 # Director state — current checkpoint
 
+## EIC narrated opening | 30-second listening review
+
+[Watch the river opening](../episodes/east-india-company/OPENING-RIVER-NARRATED-30S-v2-2026-12-06.mp4) or [listen to its audio](../episodes/east-india-company/OPENING-RIVER-NARRATED-30S-v2-2026-12-06.m4a). The [new-chat MAIN prompt](../chat-starters/13-main-eic-narrated-opening.md) resumes at this review. The creator requested a relaxed read of the first paragraph of [The merchants on the river v4](../episodes/east-india-company/STORY-AND-PICTURE-v4-2026-12-06.md). MAIN mixed local Piper en_US-ljspeech-high (synthetic US English voice) with the EIC-A01 image and original designed river bed. Working materials and model card are in production/generated/eic-river-voice-20261206-v1. Two takes per sentence; take 02 enters at 1.50, 10.44, 14.77 and 23.08 seconds. Zero cloud voice fees. Independent QA found missing ambience in the v1 pauses, then passed v2 for creator listening after verifying the continuous bed, full decode, 720 frames, 30.00 s, -18.91 LUFS and -1.87 dBTP. V2 video SHA-256 3a8c435b231bfb7a0b770e2bc03dba127b75af144b7ce61e0947d8c2d3d41be9. Direct listening, subjective tone, pronunciation and the L021 first-listen hook test are open. Next recipient is the Executive Producer at [EIC-PP01-04](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d). Film Director owns scoped changes after feedback. Script/voice lock and public release remain open.
+
+**Writing workflow.** For this short MAIN prompt, the local drafting pass took 21.01s and restated a brief already close to the answer; MAIN still supplied the specific filenames. Write short, settled prompts and updates directly. Reserve local writing drafts for meaningful synthesis or batch editing. See [workstation drafting guidance](../production/scripts/director/LOCAL-TEXT-V1.md).
+
 Workflow checkpoint SYNC-PILOT. MAIN published the [handoff measurements](../docs/GIT-NOTION-SYNC-PILOT-2026-12-06.md). The compact reader remains opt-in. Workstation owners can use [verified local drafting and visual workflows](../production/scripts/director/LOCAL-TEXT-V1.md#drafting-a-handoff) within the current assignment.
 
 ## EIC opening revision | 2026-12-06
