@@ -1,5 +1,9 @@
 # Durable filmmaking lessons — evidence-indexed
 
+## L022 | Give the eye a discovery in every scene
+
+The creator found [EIC opening v6](../episodes/east-india-company/OPENING-RIVER-NARRATED-30S-v6-2026-12-06.mp4) visually dull despite five compositions and a successful technical check. Film Director briefs a shot designer alongside the writer. Record what changes for the viewer before choosing artwork, camera movement or software. In the next opening, independently test whether a first-time viewer can describe the relationship between trade and the fort after a muted phone-size pass. For the salt scene, test who pays before and after Qasim's decision. Log the viewer's own words and any moment of drift, then repeat on a revised candidate. These retests are open. [EIC shot and production plan](../episodes/east-india-company/PRODUCTION-PLAN-2026-12-06.md)
+
 ## L021 | A history opening for a general audience
 
 The creator rejected [the Bengal v2 opening board](../episodes/east-india-company/OPENING-TARGETS-v2-2026-12-06.png). Its panels, labels and evidence-led narration felt like an office presentation. Film Director and editor should begin with one inviting picture, a soft sound and a human question or surprise. Introduce a name or date when it helps follow someone's choice. Keep source checks and credits in the production record and preserve material image qualifications. On the next candidate, play it once at phone size with sound. Ask what made the viewer want to hear more, and where they lost the thread. Track that response separately from technical decoding and editorial review.
