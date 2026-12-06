@@ -18,6 +18,9 @@ On a new session or after context loss, use the assignment and role to select en
 Evidence first: actual read/watch/listen/run coverage, source hash/timecode, clear unknowns. Progressive media diagnosis is not final QA; full required motion/audio inspection before acceptance. No unsupported claims, rights violations or unapproved spend. Use deterministic scripts and narrow outputs; reuse verified evidence. Use role passes and independent review selectively. Record material decisions and exact review references; creator approves major changes. Checkpoint meaningful results, not every tool call.
 
 ## Checkpoint / handoff
+
+MAIN may opt into the [three-handoff sync pilot](../docs/GIT-NOTION-SYNC-PILOT-2026-12-06.md) for a measured checkpoint. Use the live Git ref first, check overlapping local work, and read the applicable Notion task and review evidence. Keep the standard protocol as the default until comparable live handoffs meet the time and context thresholds and independent QA agrees on all holds.
+
 1. Save versioned evidence/outputs and reproducibility metadata, test/QA coverage, actual/unknown costs, token telemetry if available, time and attempts. Use one report/link, avoid duplicate prose.
 2. Update changed STATE and HANDOFF fields; add substantive lessons/decisions and adjust roadmap/changelog only when warranted. Retain Git history; do not mark capability validated by instructions.
 3. Check concurrent main changes, review diff, commit/push durable authorized changes; verify intended remote files. No force push, deletion or unauthorized media upload. Update existing Notion task with concise delta and link; only review writes after faithful capture per workflow. If either fails, record exact unsynced surface, SHA/artifact and recovery action.

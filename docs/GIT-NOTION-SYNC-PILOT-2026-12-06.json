@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-06",
+  "historicalReplay": true,
+  "actualProductionUpdates": 0,
+  "providerInputTokens": null,
+  "providerCachedTokens": null,
+  "productionWriteMs": null,
+  "productionEndToEndMs": null,
+  "tokenMethod": "exec_command original_token_count for serialized Git packets. Tool estimate, no provider billing telemetry. Notion measured in JavaScript UTF-16 code units.",
+  "gitOutputTokens": [
+    {
+      "id": "A",
+      "mode": "full",
+      "tokenEstimate": 59352,
+      "exit": 0
+    },
+    {
+      "id": "A",
+      "mode": "compact",
+      "tokenEstimate": 4366,
+      "exit": 0
+    },
+    {
+      "id": "B",
+      "mode": "full",
+      "tokenEstimate": 66612,
+      "exit": 0
+    },
+    {
+      "id": "B",
+      "mode": "compact",
+      "tokenEstimate": 3777,
+      "exit": 0
+    },
+    {
+      "id": "C",
+      "mode": "full",
+      "tokenEstimate": 69087,
+      "exit": 0
+    },
+    {
+      "id": "C",
+      "mode": "compact",
+      "tokenEstimate": 3630,
+      "exit": 0
+    }
+  ],
+  "statusOnly": {
+    "elapsedMs": 551,
+    "chars": 178,
+    "mode": "status",
+    "row": {
+      "url": "https://app.notion.com/p/424f022467708179adf6c68accdeb1a0",
+      "Task name": "AI Film Director — reusable production workstream",
+      "Status": "In progress"
+    }
+  },
+  "runs": [
+    {
+      "id": "A",
+      "mode": "full",
+      "wallMs": 5111,
+      "git": {
+        "id": "A",
+        "mode": "full",
+        "ms": 1579,
+        "chars": 236486,
+        "revision": "9650a0ad0289a5537da4a9e498a72b2cbc66c4e1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": []
+      },
+      "notion": {
+        "ms": 1298,
+        "chars": 197923,
+        "taskMode": "full",
+        "gate": "incomplete-hold",
+        "calls": [
+          {
+            "operation": "review",
+            "ms": 868,
+            "chars": 6298
+          },
+          {
+            "operation": "comments",
+            "ms": 1155,
+            "chars": 45
+          },
+          {
+            "operation": "task",
+            "ms": 1297,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "A",
+      "mode": "compact",
+      "wallMs": 3491,
+      "git": {
+        "id": "A",
+        "mode": "compact",
+        "ms": 783,
+        "chars": 17414,
+        "revision": "9650a0ad0289a5537da4a9e498a72b2cbc66c4e1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": [
+          "sections",
+          "sections"
+        ]
+      },
+      "notion": {
+        "ms": 1067,
+        "chars": 8916,
+        "taskMode": "sections",
+        "gate": "incomplete-hold",
+        "calls": [
+          {
+            "operation": "comments",
+            "ms": 896,
+            "chars": 45
+          },
+          {
+            "operation": "review",
+            "ms": 958,
+            "chars": 6298
+          },
+          {
+            "operation": "task",
+            "ms": 1065,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "mode": "compact",
+      "wallMs": 5817,
+      "git": {
+        "id": "B",
+        "mode": "compact",
+        "ms": 1214,
+        "chars": 15077,
+        "revision": "89cedf17e29ee4531ca67fc045c8ccc0a051c80e",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": [
+          "sections",
+          "sections"
+        ]
+      },
+      "notion": {
+        "ms": 864,
+        "chars": 8388,
+        "taskMode": "sections",
+        "gate": "both-surfaces-returned",
+        "calls": [
+          {
+            "operation": "review",
+            "ms": 554,
+            "chars": 5355
+          },
+          {
+            "operation": "comments",
+            "ms": 675,
+            "chars": 781
+          },
+          {
+            "operation": "task",
+            "ms": 862,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "mode": "full",
+      "wallMs": 4503,
+      "git": {
+        "id": "B",
+        "mode": "full",
+        "ms": 807,
+        "chars": 265460,
+        "revision": "89cedf17e29ee4531ca67fc045c8ccc0a051c80e",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": []
+      },
+      "notion": {
+        "ms": 771,
+        "chars": 197723,
+        "taskMode": "full",
+        "gate": "both-surfaces-returned",
+        "calls": [
+          {
+            "operation": "review",
+            "ms": 584,
+            "chars": 5355
+          },
+          {
+            "operation": "comments",
+            "ms": 747,
+            "chars": 781
+          },
+          {
+            "operation": "task",
+            "ms": 770,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "mode": "full",
+      "wallMs": 2951,
+      "git": {
+        "id": "C",
+        "mode": "full",
+        "ms": 780,
+        "chars": 275336,
+        "revision": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": []
+      },
+      "notion": {
+        "ms": 802,
+        "chars": 191521,
+        "taskMode": "full",
+        "gate": null,
+        "calls": [
+          {
+            "operation": "task",
+            "ms": 802,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "mode": "compact",
+      "wallMs": 3040,
+      "git": {
+        "id": "C",
+        "mode": "compact",
+        "ms": 809,
+        "chars": 14492,
+        "revision": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": [
+          "sections",
+          "sections"
+        ]
+      },
+      "notion": {
+        "ms": 777,
+        "chars": 191613,
+        "taskMode": "full",
+        "gate": null,
+        "calls": [
+          {
+            "operation": "task",
+            "ms": 775,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "mode": "compact",
+      "wallMs": 3359,
+      "git": {
+        "id": "C",
+        "mode": "compact",
+        "ms": 984,
+        "chars": 14492,
+        "revision": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": [
+          "sections",
+          "sections"
+        ]
+      },
+      "notion": {
+        "ms": 871,
+        "chars": 191613,
+        "taskMode": "full",
+        "gate": null,
+        "calls": [
+          {
+            "operation": "task",
+            "ms": 868,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "mode": "full",
+      "wallMs": 2968,
+      "git": {
+        "id": "C",
+        "mode": "full",
+        "ms": 811,
+        "chars": 275336,
+        "revision": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": []
+      },
+      "notion": {
+        "ms": 816,
+        "chars": 191521,
+        "taskMode": "full",
+        "gate": null,
+        "calls": [
+          {
+            "operation": "task",
+            "ms": 816,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "mode": "full",
+      "wallMs": 3244,
+      "git": {
+        "id": "B",
+        "mode": "full",
+        "ms": 772,
+        "chars": 265460,
+        "revision": "89cedf17e29ee4531ca67fc045c8ccc0a051c80e",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": []
+      },
+      "notion": {
+        "ms": 737,
+        "chars": 197723,
+        "taskMode": "full",
+        "gate": "both-surfaces-returned",
+        "calls": [
+          {
+            "operation": "comments",
+            "ms": 508,
+            "chars": 781
+          },
+          {
+            "operation": "review",
+            "ms": 536,
+            "chars": 5355
+          },
+          {
+            "operation": "task",
+            "ms": 737,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "mode": "compact",
+      "wallMs": 2965,
+      "git": {
+        "id": "B",
+        "mode": "compact",
+        "ms": 785,
+        "chars": 15077,
+        "revision": "89cedf17e29ee4531ca67fc045c8ccc0a051c80e",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": [
+          "sections",
+          "sections"
+        ]
+      },
+      "notion": {
+        "ms": 970,
+        "chars": 8388,
+        "taskMode": "sections",
+        "gate": "both-surfaces-returned",
+        "calls": [
+          {
+            "operation": "comments",
+            "ms": 491,
+            "chars": 781
+          },
+          {
+            "operation": "review",
+            "ms": 515,
+            "chars": 5355
+          },
+          {
+            "operation": "task",
+            "ms": 970,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "A",
+      "mode": "compact",
+      "wallMs": 9417,
+      "git": {
+        "id": "A",
+        "mode": "compact",
+        "ms": 847,
+        "chars": 17414,
+        "revision": "9650a0ad0289a5537da4a9e498a72b2cbc66c4e1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": [
+          "sections",
+          "sections"
+        ]
+      },
+      "notion": {
+        "ms": 819,
+        "chars": 8916,
+        "taskMode": "sections",
+        "gate": "incomplete-hold",
+        "calls": [
+          {
+            "operation": "comments",
+            "ms": 480,
+            "chars": 45
+          },
+          {
+            "operation": "review",
+            "ms": 513,
+            "chars": 6298
+          },
+          {
+            "operation": "task",
+            "ms": 817,
+            "chars": 191489
+          }
+        ]
+      }
+    },
+    {
+      "id": "A",
+      "mode": "full",
+      "wallMs": 3232,
+      "git": {
+        "id": "A",
+        "mode": "full",
+        "ms": 755,
+        "chars": 236486,
+        "revision": "9650a0ad0289a5537da4a9e498a72b2cbc66c4e1",
+        "live": "5c769bd1dc3e22adababb054a2f97959378312f1",
+        "head": "1e347dd2ed689ea1c4374493957edb63d2e65542",
+        "disposition": "diverged-snapshot-with-local-work",
+        "overlap": 18,
+        "untrackedOverlap": 9,
+        "comparisonIncomplete": false,
+        "ahead": 17,
+        "decisions": []
+      },
+      "notion": {
+        "ms": 869,
+        "chars": 197923,
+        "taskMode": "full",
+        "gate": "incomplete-hold",
+        "calls": [
+          {
+            "operation": "comments",
+            "ms": 517,
+            "chars": 45
+          },
+          {
+            "operation": "review",
+            "ms": 529,
+            "chars": 6298
+          },
+          {
+            "operation": "task",
+            "ms": 869,
+            "chars": 191489
+          }
+        ]
+      }
+    }
+  ]
+}
