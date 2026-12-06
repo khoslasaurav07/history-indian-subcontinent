@@ -1,5 +1,9 @@
 # Durable filmmaking lessons — evidence-indexed
 
+## L021 | A history opening for a general audience
+
+The creator rejected [the Bengal v2 opening board](../episodes/east-india-company/OPENING-TARGETS-v2-2026-12-06.png). Its panels, labels and evidence-led narration felt like an office presentation. Film Director and editor should begin with one inviting picture, a soft sound and a human question or surprise. Introduce a name or date when it helps follow someone's choice. Keep source checks and credits in the production record and preserve material image qualifications. On the next candidate, play it once at phone size with sound. Ask what made the viewer want to hear more, and where they lost the thread. Track that response separately from technical decoding and editorial review.
+
 ## Capability evidence and transfer · 2026-12-01
 
 Keep this as the existing lesson index. Use [CAPABILITY-EVIDENCE.md](CAPABILITY-EVIDENCE.md) to link each applicable lesson to a working example, exact versions, reproduction, independent retest and the highest learning level actually demonstrated. Preserve original IDs and historical verdicts. A recovered instruction is not proof that a fresh executor can apply it successfully; record recovery and unfamiliar-task execution have separate tests. The [studio brief](../strategy/BUSINESS-EXPANSION.md) explains how these reusable packages support the broader business options.
