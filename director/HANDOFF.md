@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC story and picture development | 2026-12-06
+
+MAIN and Film Director delivered a [15-minute working treatment and opening narration](../episodes/east-india-company/STORY-AND-PICTURE-v2-2026-12-06.md) and [three opening frames](../episodes/east-india-company/OPENING-TARGETS-v2-2026-12-06.png). The Executive Producer authorized story/script and 2D visual development. Recommended opening A uses the later West painting; B starts at Fort William; C follows Mir Qasim's inland duty decision. The team preserved v1, revised the grant wording and timing, and corrected the comparison board's missing labels. Independent QA cleared v2 for creator discussion only. Next recipient: Executive Producer, one consolidated response on [EIC-PP01-04](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d), covering the related -01 to -03 decisions. Next writing owner: Film Director. Measured read, first-view phone/credit retests, full script approval and publication order remain open.
+
 ## CURRENT HANDOFF · 3D-motion work cancelled · 2026-12-06
 
 **STOP/CANCELLED:** No further work on B01–B06 Blender lab, 3D character/prop/environment motion, marching scene, moving 3D geology globe, or lab-specific local/cloud/GPU and independent rig QA preflight. The creator expressly retires these. The older instructions below to perform a desktop preflight, obtain one lab go or transfer the project to cloud are **superseded**. No lab tasks should be launched, handed off or treated as waiting for the creator. Preserve all files, failed evidence and prior lessons without deletions; no expenditure.
