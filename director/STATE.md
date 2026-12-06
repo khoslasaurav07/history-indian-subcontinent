@@ -1,5 +1,12 @@
 # Director state — current checkpoint
 
+## CURRENT · 3D laboratory and animated 3D production cancelled · 2026-12-06
+
+**Executive Producer decision, effective immediately:** Cancel B01–B06 Blender competency lab, 3D marching scene, all related moving-3D creation and both lab cloud/desktop preflights. These planned tasks **must not resume**. No 3D rigging, cloth, motion QA lab or moving-globe prototype. Proposed lab time/token/cash authority is void; there never was an execution release. Preserve historical projects, reports and source assets; no deletion or further remediation.
+
+**What remains:** 2D-first history documentaries and optional other media formats; animated 2D maps, diagrams, layered imagery, AI-supported 2D clips, editing, sound and independent quality review; potential digital products and specialized workflow software; Technical Director redirected to 2D/pipeline engineering; Product/Market Research proposed; V0.6/V0.7 learning and coordination remain pending for non-3D work. **Next owner MAIN:** consolidate a specific non-3D 2D-media work candidate plus a separate product validation shortlist, respecting actual authority, licensing and existing gates. **No new production or spending authorization** follows from this cancellation. See [decision](../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) and [active remainder](../strategy/POST-3D-ROADMAP-2026-12-06.md). All December 1 lab next steps below are archived historical entries, not instructions.
+
+
 ## Blender laboratory returns to desktop with Google assistance · 2026-12-01
 
 The creator clarified that Google AI Pro/AI Studio benefits motivated the Google proposal and that the desktop may stay on. The [lab plan's current direction](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md) now keeps the controller, Blender and working files on the Windows workstation. AI Studio is optional assistance; reuse the existing Gemini API review path for automation within applicable budgets and asset constraints. Colab is optional for justified batches. The separate-VM/cloud-transfer proposal below is preserved fallback research.

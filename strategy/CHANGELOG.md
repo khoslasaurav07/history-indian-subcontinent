@@ -1,5 +1,10 @@
 # Strategy Changelog
 
+## 2026-12-06 — studio-wide cancellation of 3D motion testing (scope directive; history visual baseline remains v2.7)
+
+Executive Producer cancelled the B01–B06 3D Blender lab, marching shot, 3D rigging/animation tests, moving 3D globe and related desktop/cloud/GPU preflight. Preserve old documents and evidence, but remove their execution authority. Existing 2D-first history visual strategy is unchanged. Other media, maps/diagrams, digital products, software opportunities and persistent-learning/agent-coordination goals remain. Redirect proposed Technical Director to 2D visualization/pipeline engineering and test transferable learning on non-3D tasks. Details: [2026-12-06 decision](DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) and [remaining roadmap](POST-3D-ROADMAP-2026-12-06.md).
+
+
 This file records material strategy revisions. Smaller wording and implementation edits should normally remain visible through Git commit history without creating a new strategy version.
 
 ## v2.7 — 2026-11-30

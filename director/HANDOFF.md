@@ -1,5 +1,12 @@
 # Director handoff — latest checkpoint
 
+## CURRENT HANDOFF · 3D-motion work cancelled · 2026-12-06
+
+**STOP/CANCELLED:** No further work on B01–B06 Blender lab, 3D character/prop/environment motion, marching scene, moving 3D geology globe, or lab-specific local/cloud/GPU and independent rig QA preflight. The creator expressly retires these. The older instructions below to perform a desktop preflight, obtain one lab go or transfer the project to cloud are **superseded**. No lab tasks should be launched, handed off or treated as waiting for the creator. Preserve all files, failed evidence and prior lessons without deletions; no expenditure.
+
+**Remaining owner MAIN:** prepare the next non-3D priority from the 2D documentary pipeline and/or a bounded product research opportunity; do not presume execution approval. Film Director/story/cinematography/editing, independent QA, Product/Market Research and redirected Technical Director remain relevant. Four-level persistent-learning rubric and V0.6/V0.7 remain open for tests on actual non-3D deliverables. [Decision](../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) · [remaining roadmap](../strategy/POST-3D-ROADMAP-2026-12-06.md). No new local filesystem or Notion state verified by this Git-only checkpoint.
+
+
 ## Current lab handoff — desktop plus optional Google assistance · 2026-12-01
 
 **PLAN UPDATED / EXECUTION NOT RELEASED.** The creator accepts leaving the desktop on and wants the existing Google AI Pro/AI Studio benefits used where helpful. Read the current direction at the top of [BLENDER-LAB-2026-12-01](assignments/BLENDER-COMPETENCY-LAB-2026-12-01.md). It supersedes the earlier cloud-first entry below. Preserve the [cloud addendum](assignments/BLENDER-COMPETENCY-LAB-CLOUD-2026-12-01.md) as fallback research.

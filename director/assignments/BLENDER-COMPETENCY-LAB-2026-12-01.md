@@ -1,5 +1,10 @@
 # Blender competency laboratory and marching shot — desktop execution plan
 
+## CANCELLED — 2026-12-06 · NOT AN EXECUTABLE ASSIGNMENT
+
+Executive Producer has cancelled the entire 3D-motion competency laboratory, B01–B06 modules, early B04 gait/reviewer test, full animated marching scene and associated 3D environment work. **Do not perform the section 10 preflight, request the previously planned single go-ahead, consume proposed time/tokens or start any experimental renders.** The historical plan below is retained intact only as research/decision provenance. The linked cloud route is also cancelled. Preserve native outputs, references and diagnostics, without deletion. New media work is 2D-first; existing stationary 3D references are optional only for a specific use. [Effective decision](../../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) · [remaining work](../../strategy/POST-3D-ROADMAP-2026-12-06.md).
+
+
 ## Purpose within the studio and persistent learning · 2026-12-01
 
 The creator reaffirmed that the [broader business roadmap](../../strategy/BUSINESS-EXPANSION.md), proposed new functions and persistent learning must survive this laboratory's focus on the march. The lab must leave reusable technical assets and evidence for future media, digital-product and software options; a successful march alone does not validate a product or a business.

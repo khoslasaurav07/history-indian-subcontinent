@@ -1,5 +1,10 @@
 # Master roadmap — director v0.1 to v1.0
 
+## 2026-12-06 scope cancellation — keep the useful director milestones
+
+The creator retired the separate B01–B06 3D Blender laboratory, animated march and moving-3D work; **none of those is a prerequisite for filmmaking, V0.6 persistent learning or V0.7 specialist coordination**. Do not treat the earlier B06 fresh-executor lab test below as active. Preserve V0.6 and V0.7 as proposed, but prove them on **2D media, 2D maps/diagram animation, editing/QA or reusable workflow tasks**. V0.5 visual critique and later documentary integration remain subject to evidence and the current 2D visual baseline. The 3D laboratory caps and readiness reports are archived and irrelevant. See [creator decision](../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) and [next portfolio](../strategy/POST-3D-ROADMAP-2026-12-06.md).
+
+
 ## Broader business and learning continuity · 2026-12-01
 
 The creator reaffirmed the [media, digital-product and software exploration roadmap](../strategy/BUSINESS-EXPANSION.md), proposed Technical Director/Product Research functions and four evidence levels. Their preparation is now linked from startup context and the lab plan. Preserve the current versioned roadmap below; no milestone is completed by writing a charter.

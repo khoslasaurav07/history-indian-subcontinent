@@ -1,5 +1,10 @@
 # Blender laboratory — Google Cloud execution addendum
 
+## CANCELLED — 2026-12-06 · CLOUD PROPOSAL ARCHIVED
+
+The Executive Producer has cancelled the B01–B06 Blender/marching/3D-motion programme. This optional cloud-controller, GPU, Drive and VM proposal has **no active preflight or provisioning authority** and must not be used to restart the lab. Preserve this file as prior research only; no upload, VM, GPU rental or new expenditure. Generic cloud tools remain separately assessable for unrelated proven non-3D needs. [Decision](../../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory).
+
+
 ## Superseded default — desktop retained · latest clarification on 2026-12-01
 
 The creator clarified that Google AI Pro/AI Studio assistance motivated the Google proposal and that keeping the desktop on is acceptable. Follow the current direction at the top of the [parent lab plan](BLENDER-COMPETENCY-LAB-2026-12-01.md): local controller and Blender, optional Google model assistance, optional Colab batches, and no default separate VM rental or full Drive migration.

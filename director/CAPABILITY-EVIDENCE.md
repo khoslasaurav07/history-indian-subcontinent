@@ -1,5 +1,10 @@
 # Capability evidence register
 
+## Effective 2026-12-06 — B01–B06 and 3D-motion tests retired
+
+The Executive Producer cancelled the entire Blender competency laboratory and final moving 3D scene. All LAB-B01–LAB-B06, LAB-QA-MOTION and LAB-FINAL-SCENE rows below are **historical cancelled proposals**, not pending assignments. They must not be advanced or retested. Keep their former status/technical research for provenance only, not as evidence of success. The existing four evidence levels stay valid for different work: source-grounded 2D maps, diagrams, editing, compositing, reusable non-3D production automation and digital products. Future test packages should use fresh executors and independent review on those non-3D tasks. Prior record-recovery scope remains unchanged. [Decision](../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory).
+
+
 Date initialized: 2026-12-01  
 Purpose: index what the team can reproduce and transfer, with evidence and explicit limits.  
 Owner: MAIN maintains the index; the proposed Technical Director maintains technical packages; Independent QA owns scoped acceptance.

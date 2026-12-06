@@ -1,5 +1,10 @@
 # HIS AI Film Director — compact startup context (G02)
 
+## Latest directive — 3D motion work cancelled · 2026-12-06
+
+The creator has **cancelled** all new moving-3D creation and the entire unexecuted B01–B06 Blender laboratory and marching-shot programme, including its desktop/cloud preflight and motion-review gate. Do not treat any 2026-12-01 preparation or older STATE/HANDOFF next-step for that lab as active. Archive and preserve prior evidence, not delete it. The history channel continues 2D-first: AI-supported 2D imagery/clips, animated 2D maps and diagrams, 2.5D treatments, historical sources, narration/edit/sound and independent QA. Stationary 3D references/backgrounds are optional existing aids, **not** a 3D development goal. No moving 3D globe prototype. Keep three business tracks and the proposed Product/Technical roles; the Technical Director now focuses on maps/graphics, compositing/pipeline tooling and reproducible outputs. Persistent learning (V0.6) and role comparison (V0.7) remain planned for **non-3D** tasks; neither is validated. Read [studio remainder](../strategy/POST-3D-ROADMAP-2026-12-06.md) and [decision](../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory). Older references below are historical where they conflict with this latest instruction.
+
+
 ## Broader studio direction and evidence of learning · 2026-12-01
 
 The creator reaffirmed business options beyond the channel: media, digital products/reusable assets and specialized software. Read the [business expansion brief](../strategy/BUSINESS-EXPANSION.md) when this context affects prioritization. It preserves the proposed Technical Director and Product/Market Research functions, candidate products and the distinction between exploration and launch. The [role index](roles/README.md) links the prepared charters; they are not installed agents or independent work releases.

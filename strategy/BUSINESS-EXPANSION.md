@@ -1,5 +1,12 @@
 # Studio business expansion and shared capability roadmap
 
+## Current scope override — 3D motion laboratory cancelled · 2026-12-06
+
+The Executive Producer has retired *all new 3D-motion creation and related testing*, not merely the history channel's animated-3D humans. The B01–B06 competency lab, final two-person march, rig/cloth/gait review and lab-specific desktop/cloud plans are cancelled. All their historical sections below are preserved for provenance only. **Blender animation/motion templates are withdrawn from active digital-product candidates**; the earlier table lists a historical brainstorm, not current work. No 3D-motion product development, moving globe or 3D technical learning programme proceeds without a new explicit scope decision.
+
+Our current useful foundation is history and other potential **2D-first media**, reusable historical-map/diagram/2.5D/Excel/educational templates, creator production toolkits, and narrowly justified workflow software. Existing stationary 3D references/backgrounds can be reused selectively, not developed as a new competency track. The proposed Technical Director's useful future scope becomes 2D visualization, compositing, engineering, reproducibility and small automation. Product/Market Research, independent QA and the four evidence levels persist; transfer is proven on *new non-3D tasks* rather than lab B06. [Active work after cancellation](POST-3D-ROADMAP-2026-12-06.md) · [Decision](DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory).
+
+
 Date: 2026-12-01  
 Owner: MAIN Director  
 Status: exploration and preparation preserved; individual businesses, pilots and proposed roles are not launched by this document.

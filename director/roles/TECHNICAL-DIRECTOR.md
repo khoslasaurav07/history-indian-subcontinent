@@ -1,5 +1,10 @@
 # Technical Director — proposed lab and reusable-engineering role
 
+## Active proposed remit after 3D cancellation · 2026-12-06
+
+The Executive Producer cancelled 3D-motion creation, B01–B06 Blender learning and the marching scene. The original lab/rigging/cloth animation responsibilities below are **historical and not authorized work**. The Technical Director remains a *proposed function*, now useful for reproducible **2D animated historical maps and diagrams, 2.5D layered media, source-grounded data visualization, editing/compositing utilities, pipeline/export reliability, asset provenance and small measured-bottleneck automation**. No moving 3D humans, props, environments or globe tests. Work only on approved non-3D assignments. Creative ownership stays with Film Director; quality acceptance stays independent. No permanent agent is deployed by this update. [Current scope](../../strategy/POST-3D-ROADMAP-2026-12-06.md).
+
+
 Status: charter prepared on 2026-12-01; no permanent agent, production release or demonstrated competency is implied.  
 Reports to: MAIN. Works with: Film Director and independent QA.  
 Initial scope: the separate Blender competency lab and reusable technical outputs.

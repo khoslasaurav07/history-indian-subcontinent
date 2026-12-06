@@ -1,5 +1,20 @@
 # Project Decision Log
 
+## 2026-12-06 — Stop 3D motion creation and retire Blender laboratory
+
+**Status:** Approved direct instruction by Executive Producer; effective immediately.
+
+**Decision:** Cancel the unexecuted B01–B06 3D/Blender competency laboratory, its early B04 motion/reviewer gate, planned 6–8-second marching scene, fresh-executor variation tied to the lab, and both desktop and cloud lab setup/preflight routes. Do not undertake further moving-3D character, object or environment creation, rigging, deformation, clothing, mocap or motion-competency experiments. Their proposed time/token limits and single future go are moot. No new generation, GPU benchmarking, paid service or purchase for these activities.
+
+**Keep:** Original files, failed examples, reports and lessons as historical evidence; no deletions. History production remains 2D-first: verified archival assets, AI-supported 2D imagery/clips, 2D human motion as appropriate, layered 2.5D, animated 2D maps/diagrams, sound, editing and independent QA. Existing stationary 3D backgrounds or explanatory references may be reused *only when warranted by a concrete shot*, without launching another 3D research programme. The prior proposed moving 3D geological globe is retired; GPlates information may drive 2D animations.
+
+**Business/agent implications:** Preserve media channels, digital products and specialized software as opportunity tracks. Remove Blender *motion* templates from active product prioritization. Keep Film/Creative, independent QA, Product and Market Research, and proposed Technical Director, whose technical scope is redirected to 2D maps/diagrams, compositing, reproducible pipelines, delivery and useful automation. V0.6 persistent learning and V0.7 specialist-coordination evaluation remain future goals, applied to 2D or software/spreadsheet work rather than Blender rigging. Old lab plans are archived and superseded, not executable instructions.
+
+**Next decision:** Select one bounded 2D documentary-production candidate and one separately scoped market-research opportunity based on evidence and cost, retaining the existing creator approval, rights, historical and spend gates. No new production release is inferred from this cancellation. See [remaining studio roadmap](POST-3D-ROADMAP-2026-12-06.md).
+
+---
+
+
 ## 2026-12-01 — Preserve studio business options, proposed roles and evidence of learning
 
 **Status:** Creator-reaffirmed planning direction and continuity requirement. Role charters and learning acceptance are prepared; business launches and laboratory execution are not released by this record.
