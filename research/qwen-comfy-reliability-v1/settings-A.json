@@ -1,0 +1,7 @@
+{
+  "positive": "Top-down documentary insert of exactly one round brass coin on dark blue cloth. Coin left of center. The right half is empty blue cloth for a future title. No writing or labels.",
+  "negative": "text, labels, writing, reflections, glare, shadows, complex background",
+  "seed": 1351,
+  "steps": 30,
+  "cfg": 5
+}

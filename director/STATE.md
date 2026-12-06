@@ -1,5 +1,7 @@
 # Director state — current checkpoint
 
+Workflow checkpoint SYNC-PILOT. MAIN published the [handoff measurements](../docs/GIT-NOTION-SYNC-PILOT-2026-12-06.md). The compact reader remains opt-in. Workstation owners can use [verified local drafting and visual workflows](../production/scripts/director/LOCAL-TEXT-V1.md#drafting-a-handoff) within the current assignment.
+
 ## EIC opening revision | 2026-12-06
 
 The Executive Producer rejected the v2 board's lecture-like presentation. Film Director produced [a short, complete spoken story](../episodes/east-india-company/STORY-AND-PICTURE-v4-2026-12-06.md), [a full-screen opening still](../episodes/east-india-company/OPENING-RIVER-v3-2026-12-06.jpg) and a [nine-second opening sound sketch](../episodes/east-india-company/OPENING-RIVER-v4-2026-12-06.mp4). The story starts at the river, follows a dispute over salt and ends with who could pay the Company's soldiers. L021 records the creator correction. V3 sound was too quiet; v4 retains a still image and raises the designed water bed. Independent QA reviewed the new writing, inspected frames and verified decoding and audio levels. First-listen response, scratch narration, final historical/script lock and public release remain open. Next recipient: Executive Producer for tone and opening feedback on [EIC-PP01-04](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d); Film Director owns the next writing pass.

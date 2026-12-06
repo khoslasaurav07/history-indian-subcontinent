@@ -1,0 +1,14 @@
+[
+  [
+    "D",
+    "Write output_files(history) in Python. history is the dictionary for one ComfyUI job, not the outer history keyed by job ID. Return image filenames in first-seen order from history['outputs'][node]['images'] lists, ignoring absent fields, non-dict nodes or image entries, and empty or non-string filenames; remove duplicates even when nonadjacent. Keep case. Empty history returns []."
+  ],
+  [
+    "E",
+    "Write patch_sampler(graph, node_id, seed, steps) in Python. Return a NEW graph with only that KSampler's seed and steps changed. Input graph dictionaries are keyed by strings. Preserve all unrelated nodes and settings and do not mutate input, even nested nodes or lists if the returned graph is edited later. Reject absent node, non-KSampler, bool, non-integer, steps outside 1..100 or seed outside 0..2**64-1 with ValueError. You may import copy. Example: seed=True must raise ValueError."
+  ],
+  [
+    "F",
+    "Write bad_sources(graph) in Python. For each node's inputs map, identify dangling ComfyUI source links. A link here is only a 2-item LIST of a string source node ID and a nonnegative INTEGER output index (bool is excluded). Ignore all other values including tuples, literal strings, negative indices, and malformed lists. If the source ID does not exist in graph, append (destination_node_id, input_name, source_id). Return sorted triples. Missing inputs map means no inputs. Existing node with index 999 is not dangling: only test node existence. No imports."
+  ]
+]
