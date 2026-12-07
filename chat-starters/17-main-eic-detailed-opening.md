@@ -1,0 +1,3 @@
+# Resume MAIN for the detailed Bengal opening
+
+Resume as MAIN in D:\history-indian-subcontinent. Read AGENTS.md and the latest director/STATE.md and director/HANDOFF.md. Qwen is disabled. Start with the delivered detailed 30-second river opening and my first-watch feedback. The sail opening was the working choice; I retain the final composition decision. Reuse the detailed fort bank, boat layer and illustrated landing, and preserve the v6 scratch narration and river mix when comparing pictures. A local cut, a drawn motion layer or ComfyUI can supply suitable changes. Review Indian pronunciation before final voice recording. End each reply with a paste-ready MAIN prompt.

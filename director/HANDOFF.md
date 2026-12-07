@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC-PP01 | Detailed narrated river opening
+
+[Play the thirty-second v2](../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4). MAIN used the recommended sail treatment as the working composition and kept the v6 audio. Film Director built a detailed layered river opening from three [reusable illustrated masters](../episodes/east-india-company/OPENING-RIVER-DETAILED-ART-v1.md). The sail clears the gate around 8–9s. V2 replaces the repeated two-shot at 22.25s with a same-side pan from rope and cargo to an account book. Independent QA passed this candidate for creator review. The figures hold drawn poses, the editor animates the boat and water, and narration carries the future tax claim and loss. All 720 frames decode; guide audio including timing is identical. The known pronunciation issue remains. Next recipient is the Executive Producer for a first watch. [Resume MAIN](../chat-starters/17-main-eic-detailed-opening.md).
+
 ## EIC-PP01 | Salt continuity repair v2
 
 The creator flagged the apparent merchant turn and repeated wave in the over-the-shoulder study. Film Director produced [the 10-second silent repair](../episodes/east-india-company/SALT-COUNTER-THREE-SHOTS-v2.mp4) from the existing two approved-for-readability images, using a same-side insert and local coin animation. No fresh image generation for v2. Independent QA saw one coin land, no doubled coin and one later wave-through pose. The time interval and reason for the later coin remain ambiguous without narration. A successful alternate-angle performance remains open. The [method comparison](../episodes/east-india-company/SALT-COUNTER-CAMERA-TEST-v1.md) covers one ImageGen take, one reference-guided local ComfyUI/Juggernaut XL take and the local repair. Next recipient: Executive Producer for the continuity read. The river opening choice remains separate. [MAIN resume](../chat-starters/16-main-eic-salt-continuity.md).

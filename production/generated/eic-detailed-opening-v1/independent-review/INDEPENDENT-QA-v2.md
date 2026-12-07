@@ -1,0 +1,16 @@
+# Independent QA · East India Company river opening v2
+
+**PASS for Executive Producer picture review as a layered 2D opening.** V2 gives the viewer a cargo boat passing across the fort, the people working at its landing, an unobstructed view of the fort and a close move from cargo rope to the ledger. The final insert fixes v1’s repeat of the two-shot. Historical review, script and pronunciation decisions, audience response and release remain open.
+
+| Encoded interval | What is visible |
+| --- | --- |
+| 0.00–11.71 s | The foreground boat travels screen-left with small sail and waterline movement. The fort wall reads early. The sail initially interrupts the central facade and the gate reads clearly around 8–9 s. The boat and fort separate in depth. The crew hold their illustrated poses. |
+| 11.71–18.04 s | The boat cut leads into a wharf scene with the fort still visible. The rope, bale, pen and ledger carry the trade setting at phone width. The two men hold their gaze and poses for 6.33 seconds while the frame drifts and the river ripples. This is the stiffest passage. |
+| 18.04–22.25 s | The cut isolates the intact fort and gives the narration’s reversal a clear subject. The loss itself is conveyed in words. The wide view stays peaceful. |
+| 22.25–30.00 s | The tighter frame starts on the rope and bale, passes the mooring post and settles on pen and ledger. The movement changes the subject of attention and avoids the earlier two-face composition. The fingers, rope, pen and writing hold one pose. The close-up demonstrates a change in framing. |
+
+From the silent picture samples I read “cargo and recordkeeping under the walls of a fort.” Narration supplies the Company’s identity, future revenue claim and loss of the fort. L022 has a scoped picture retest. The boat reveal and closing detail each give the eye a discovery. Review used ordered decoded frames and technical checks. Real-time viewing, direct listening and unbriefed viewer response remain open.
+
+The verified local 1754 Jan van Ryne print EIC-A01 shows the long waterfront rampart, the raised central classical block and bastions that make the reconstructed fort recognizable. Quays, traffic and work at the table are illustrative. Keep the 1754 reference credit and identify the generated pictures as reconstruction in the production record. Ledger marks read as texture and require no reading to follow the scene. [Verified asset ledger](../../../../episodes/east-india-company/EIC-ASSET-LEDGER-v1.md) · [Original source view](fort-source-v1.png)
+
+The [exact v2 MP4](../../../../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4) SHA-256 is `d338c00bf9b44ec3fe62bc291e9a43d972eec4c78e087fa2d1232d2166171815`. The full file decodes cleanly at 1280 × 720, 24 fps, 720 frames and 30.000 s. The first 534 decoded frame digests and timestamps match v1. AAC packet digests and timestamps and decoded PCM digests and timestamps match the v6 guide. Shared AAC stream SHA-256 is `6728f39c4a8a1b3ee1e226c1b7e4025e42c743081a5292f1113e1b4abc45f91d`. The inspected samples show clean joins and continuous framing. [Phone-width samples at 1.25 s intervals](v2-phone-coverage.png) · [Sail reveal](v2-reveal.png) · [Cut boundaries and final frame](v2-cuts-and-final.png)

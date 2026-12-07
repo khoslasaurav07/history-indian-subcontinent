@@ -1,0 +1,52 @@
+{
+  "movie": "episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4",
+  "sha256": "d338c00bf9b44ec3fe62bc291e9a43d972eec4c78e087fa2d1232d2166171815",
+  "decoded_frames": 720,
+  "decode_errors": 0,
+  "encoded_format": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1280x720, 6850 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 162 kb/s (default)",
+    "Duration: 00:00:30.00, start: 0.000000, bitrate: 7018 kb/s"
+  ],
+  "guide": "episodes/east-india-company/OPENING-RIVER-NARRATED-30S-v6-2026-12-06.mp4",
+  "guide_sha256": "60a085f48252756de039dbe63db08f81b51ab0356a075577b54372834e012edc",
+  "shared_aac_packet_sha256": "6728f39c4a8a1b3ee1e226c1b7e4025e42c743081a5292f1113e1b4abc45f91d",
+  "source_sha256": {
+    "river.png": "1810a59e40fa655e0ad545b62df5d5ce1d8c5cf3119abd2440b65913259aa9da",
+    "sailboat.png": "ada7afb581e83385169c0cc8fd9d2fb51c8606c12e504c0f8c3a44636a2059d3",
+    "landing.png": "d25092db400acbc38e067035cf29856d666eec17d245555d040a7432a5c78ba8"
+  },
+  "picture_cuts_frames": [
+    281,
+    433,
+    534
+  ],
+  "contact_sheet_sample_frames": [
+    0,
+    43,
+    97,
+    144,
+    188,
+    214,
+    248,
+    280,
+    281,
+    320,
+    393,
+    432,
+    433,
+    460,
+    533,
+    534,
+    603,
+    673,
+    719
+  ],
+  "technical_scope": "File decode and packet parity. Independent creative and historical review pending.",
+  "preceding_picture_parity_with_v1": {
+    "frames_verified": 534,
+    "duration_seconds": 22.25,
+    "matching_decoded_frame_and_timestamp_sha256": "da0f74a22077f8a0cb97f45309aa0bb16d3ce9955df1650398a03a24f196b298"
+  },
+  "shared_guide_and_v2_aac_packet_timestamp_sha256": "f3c99ef66895fa6647547ae9dd2ebaaa69208f89e63214ce6e1d59e77a702838"
+}

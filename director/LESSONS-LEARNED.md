@@ -1,5 +1,7 @@
 # Durable filmmaking lessons — evidence-indexed
 
+**L022 / L025 retest.** In the [detailed river remake](../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4), the passing sail reveals the gate around 8–9 seconds. Independent QA could follow trade from cargo to recordkeeping, and singled out the new same-side closing insert for changing what the viewer sees without repeating the performers' poses. The tax claim and fort loss are communicated by the voice. First-view creator feedback is open.
+
 ## L025 | Match the phase of a gesture across cuts
 
 In [the salt angle test](../episodes/east-india-company/SALT-COUNTER-CAMERA-TEST-v1.md), preserving the collector's likeness and the characters' left/right positions still made the merchant appear to turn and the wave repeat. Film Director should block the bodies and hands at the outgoing and incoming frames before generating a new viewpoint. In v2, independent reviewers could track the single coin to the collector's palm while the camera remained on the same side. The last wide holds the wave once. A later visit and the policy change still need a time cue in the full story. Retest a true angle change on a new planned candidate.
