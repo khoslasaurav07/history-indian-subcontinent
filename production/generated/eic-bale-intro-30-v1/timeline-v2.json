@@ -1,0 +1,61 @@
+{
+  "audio": "audio/bale-intro-34-mix-v2.wav",
+  "output": "OPENING-RIVER-BALE-INTRO-v2.mp4",
+  "shots": [
+    {
+      "kind": "river",
+      "file": "river-v1.mp4",
+      "source_frames": 132,
+      "first": 0,
+      "last": 121,
+      "end_frame": 122
+    },
+    {
+      "kind": "fort",
+      "file": "wall-v1.mp4",
+      "source_frames": 144,
+      "first": 0,
+      "last": 58,
+      "end_frame": 181
+    },
+    {
+      "kind": "bale",
+      "file": "cargo-v1.mp4",
+      "source_frames": 54,
+      "end_frame": 227
+    },
+    {
+      "kind": "lift",
+      "file": "art/A-landing-v2.mp4",
+      "source_frames": 108,
+      "end_frame": 313
+    },
+    {
+      "kind": "gate",
+      "file": "art/B-gate-v2.mp4",
+      "source_frames": 108,
+      "end_frame": 384
+    },
+    {
+      "kind": "receipt",
+      "file": "art/C-clerk-v2.mp4",
+      "source_frames": 108,
+      "end_frame": 462
+    },
+    {
+      "kind": "ledger",
+      "end_frame": 534,
+      "pen_on_right": true
+    },
+    {
+      "kind": "portrait",
+      "end_frame": 664
+    },
+    {
+      "kind": "walls",
+      "file": "fort-return-v1.mp4",
+      "source_frames": 152,
+      "end_frame": 816
+    }
+  ]
+}

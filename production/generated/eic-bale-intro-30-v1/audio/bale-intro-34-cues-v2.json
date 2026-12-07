@@ -1,0 +1,218 @@
+{
+  "duration_seconds": 34,
+  "sample_rate_hz": 48000,
+  "samples": 1632000,
+  "channels": 1,
+  "sample_bits": 16,
+  "voice": "Local Piper en_US-ljspeech-high, synthetic English scratch narration. Each full sentence was synthesized as one take. The supplied sentence punctuation was preserved. Slower pacing comes from synthesis and thought breaks.",
+  "voice_model": "production/generated/eic-river-voice-20261206-v1/en_US-ljspeech-high.onnx",
+  "voice_model_sha256": "5d4f08ba6a2a48c44592eed3ce56bf85e9de3dd4e20df90541ae68a8310c029a",
+  "river_source": "episodes/east-india-company/OPENING-RIVER-v4-2026-12-06.mp4",
+  "river_source_sha256": "3cc43be1326b87d42c05c9bef4edf0425b19802d594ae13057a7517c514aba99",
+  "ambience": "Reused locally produced river sketch, filtered and crossfaded into quieter filtered water and deterministic synthesized room tone across the gate and counting room.",
+  "gate_transition_seconds": [
+    14.254,
+    16.51
+  ],
+  "provider_spend_usd": 0,
+  "voice_settings": {
+    "length_scale": 1.43,
+    "noise_scale": 0.5,
+    "noise_w": 0.25,
+    "post_tempo": 1.0
+  },
+  "cue_method": "Sentence placement is sample-derived. Word groups use acoustic alignment; use these onset estimates to spot cuts, then verify tight sync by listening.",
+  "independent_listening": "pending",
+  "lines": [
+    {
+      "line": 1,
+      "text": "From the river at Calcutta, you can see the ships and the walls of a fort.",
+      "start_seconds": 0.68,
+      "end_seconds": 6.854,
+      "action_cues": [
+        {
+          "text": "From the river at Calcutta",
+          "start_seconds": 0.68,
+          "end_seconds": 2.955
+        },
+        {
+          "text": "you can see the",
+          "start_seconds": 2.955,
+          "end_seconds": 4.038
+        },
+        {
+          "text": "ships",
+          "start_seconds": 4.038,
+          "end_seconds": 4.95
+        },
+        {
+          "text": "and the",
+          "start_seconds": 4.95,
+          "end_seconds": 5.361
+        },
+        {
+          "text": "walls of a fort",
+          "start_seconds": 5.361,
+          "end_seconds": 6.854
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "text": "Follow that cloth bale.",
+      "start_seconds": 7.968,
+      "end_seconds": 9.682,
+      "action_cues": [
+        {
+          "text": "Follow that",
+          "start_seconds": 7.968,
+          "end_seconds": 8.669
+        },
+        {
+          "text": "cloth bale",
+          "start_seconds": 8.669,
+          "end_seconds": 9.682
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "text": "A porter lifts it from the boat and carries it through the gate.",
+      "start_seconds": 10.516,
+      "end_seconds": 15.296,
+      "action_cues": [
+        {
+          "text": "A porter",
+          "start_seconds": 10.516,
+          "end_seconds": 11.237
+        },
+        {
+          "text": "lifts it",
+          "start_seconds": 11.237,
+          "end_seconds": 11.859
+        },
+        {
+          "text": "from the boat",
+          "start_seconds": 11.859,
+          "end_seconds": 12.941
+        },
+        {
+          "text": "and",
+          "start_seconds": 12.941,
+          "end_seconds": 13.382
+        },
+        {
+          "text": "carries it",
+          "start_seconds": 13.382,
+          "end_seconds": 14.254
+        },
+        {
+          "text": "through the gate",
+          "start_seconds": 14.254,
+          "end_seconds": 15.296
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "text": "Inside, a clerk records it for the East India Company.",
+      "start_seconds": 16.51,
+      "end_seconds": 21.101,
+      "action_cues": [
+        {
+          "text": "Inside",
+          "start_seconds": 16.51,
+          "end_seconds": 17.713
+        },
+        {
+          "text": "a clerk",
+          "start_seconds": 17.713,
+          "end_seconds": 18.314
+        },
+        {
+          "text": "records it",
+          "start_seconds": 18.314,
+          "end_seconds": 19.126
+        },
+        {
+          "text": "for the",
+          "start_seconds": 19.126,
+          "end_seconds": 19.437
+        },
+        {
+          "text": "East India Company",
+          "start_seconds": 19.437,
+          "end_seconds": 21.101
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "text": "The Mughal emperor had given the Company favorable terms for trade.",
+      "start_seconds": 22.365,
+      "end_seconds": 27.165,
+      "action_cues": [
+        {
+          "text": "The",
+          "start_seconds": 22.365,
+          "end_seconds": 22.405
+        },
+        {
+          "text": "Mughal emperor",
+          "start_seconds": 22.405,
+          "end_seconds": 23.467
+        },
+        {
+          "text": "had given the Company",
+          "start_seconds": 23.467,
+          "end_seconds": 24.78
+        },
+        {
+          "text": "favorable terms for trade",
+          "start_seconds": 24.78,
+          "end_seconds": 27.165
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "text": "But who had given these merchants permission to strengthen the walls?",
+      "start_seconds": 28.639,
+      "end_seconds": 33.36,
+      "action_cues": [
+        {
+          "text": "But who had given these merchants",
+          "start_seconds": 28.639,
+          "end_seconds": 31.025
+        },
+        {
+          "text": "permission",
+          "start_seconds": 31.025,
+          "end_seconds": 31.616
+        },
+        {
+          "text": "to",
+          "start_seconds": 31.616,
+          "end_seconds": 31.746
+        },
+        {
+          "text": "strengthen the walls",
+          "start_seconds": 31.746,
+          "end_seconds": 33.36
+        }
+      ]
+    }
+  ],
+  "files": {
+    "dry": {
+      "name": "bale-intro-34-dry-v2.wav",
+      "sha256": "13cc150d618ec22c21d81f765168e8068e0d939f3a09b7bdce2fdf0fe08dfcb1",
+      "sample_peak_dbfs": -2.85
+    },
+    "mix": {
+      "name": "bale-intro-34-mix-v2.wav",
+      "sha256": "9103a61e41acf19f7e72a95c434d3c6acc2b309966c7ebdf1b15ff2fde00739a",
+      "sample_peak_dbfs": -2.86
+    }
+  }
+}

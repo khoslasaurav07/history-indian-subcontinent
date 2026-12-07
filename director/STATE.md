@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## EIC-PP01 | A narrated opening follows the bale inside Fort William
+
+The [34-second opening](../episodes/east-india-company/OPENING-RIVER-BALE-INTRO-v2.mp4) moves from the river to the porter’s lift, the gate crossing and the clerk receiving the bale. The Company name appears on the writing insert and Farrukhsiyar appears on his spoken cue. Film Director used the v2 painted materials and three new 2D performances. The drawn actors look flatter than the adjacent painted shots. Independent QA passed the exact export for creator picture and technical audio review. Listening for word spacing and judging the cut at playback speed remain open. Next recipient is the Executive Producer through [EIC-PP01-04](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d). [Edit and credits](../episodes/east-india-company/OPENING-RIVER-BALE-INTRO-v1.md) · [QA verdict](../production/generated/eic-bale-intro-30-v1/qa/INDEPENDENT-QA-v2.md).
+
 ## EIC-PP01 | Bale-through-the-gate storyboard, revision 2
 
 Film Director delivered [nine stills paired with narration](../episodes/east-india-company/bale-gate-storyboard-v1/README.md) using the restored v2 artwork. The red-patched bale moves from boat to landing, through the gate and beside the Company clerk. An insert identifies the emperor who granted the trade privilege before the board returns to the same fort wall. Independent QA passed the still sequence for creator discussion. The gate carry and the Company label’s clearance from the porter’s turban require attention before motion. The connector is proposed and the earlier tax and fort-loss preview is deferred in this reading. Next recipient is the Executive Producer for story-flow review at [EIC-PP01-04](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d). [Independent verdict](../episodes/east-india-company/bale-gate-storyboard-v1/INDEPENDENT-QA-REVISION-2-v1.md).
