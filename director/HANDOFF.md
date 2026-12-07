@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC-PP01 | Bale-through-the-gate storyboard, revision 2
+
+Film Director delivered [nine stills paired with narration](../episodes/east-india-company/bale-gate-storyboard-v1/README.md) using the restored v2 artwork. The red-patched bale moves from boat to landing, through the gate and beside the Company clerk. An insert identifies the emperor who granted the trade privilege before the board returns to the same fort wall. Independent QA passed the still sequence for creator discussion. The gate carry and the Company label’s clearance from the porter’s turban require attention before motion. The connector is proposed and the earlier tax and fort-loss preview is deferred in this reading. Next recipient is the Executive Producer for story-flow review at [EIC-PP01-04](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d). [Independent verdict](../episodes/east-india-company/bale-gate-storyboard-v1/INDEPENDENT-QA-REVISION-2-v1.md).
+
 ## EIC-PP01 | Creator rejected the v3 pictures; v2 artwork restored
 
 MAIN restored [v2 pictures with the v3 guide](../episodes/east-india-company/OPENING-RIVER-v2-PICTURES-v3-VOICE.mp4), preserving both earlier exports. Independent QA matched both encoded streams and verified all 720 frames over 32.79 seconds. The old exterior mismatch, ship drift and cropped ending return with those frames. The newer guide is carried forward for comparison; creator acceptance of its rhythm remains open. The [illustrated story study](../episodes/east-india-company/ILLUSTRATED-STORY-REFERENCE-STUDY-v1.md) covers both linked films, comparable videos, documented maker workflows and a proposed Bengal paper edit. Next recipient is the Executive Producer for editorial direction. The proposed reorder has no final script or composition approval.
