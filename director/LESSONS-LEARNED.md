@@ -1,5 +1,7 @@
 # Durable filmmaking lessons — evidence-indexed
 
+**Creator retest of L014 and L022.** In [detailed opening v2](../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4), the creator again flagged cropped heads in the closing shot and a mismatch between the named actors in the narration and the exterior traders on screen. The sailing shot felt long and appeared to drift sideways toward the fort during the zoom. Word spacing in the audio sounded inconsistent. Film Director and independent QA carry these open observations to the next authorized review.
+
 **L022 / L025 retest.** In the [detailed river remake](../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4), the passing sail reveals the gate around 8–9 seconds. Independent QA could follow trade from cargo to recordkeeping, and singled out the new same-side closing insert for changing what the viewer sees without repeating the performers' poses. The tax claim and fort loss are communicated by the voice. First-view creator feedback is open.
 
 ## L025 | Match the phase of a gesture across cuts

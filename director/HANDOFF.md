@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC-PP01 | Creator feedback on detailed opening v2
+
+The Executive Producer reviewed [the 30-second cut](../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4). The artwork looks okay. The narration describes merchants working inside the fort, the East India Company and the Mughal emperor while the pictures keep showing Indian traders outside. The connection is unclear. The voice needs major improvement because spacing between individual words sounds uneven. The ship shot lasts too long; during the zoom the ship appears to drift sideways toward the fort. The final shot cuts off everyone's heads, a framing problem the creator has flagged repeatedly. These are outstanding observations on this exact export. The previous QA pass was for creator review. The creator requested a feedback-only handoff to a new MAIN chat. Await direction.
+
 ## EIC-PP01 | Detailed narrated river opening
 
 [Play the thirty-second v2](../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4). MAIN used the recommended sail treatment as the working composition and kept the v6 audio. Film Director built a detailed layered river opening from three [reusable illustrated masters](../episodes/east-india-company/OPENING-RIVER-DETAILED-ART-v1.md). The sail clears the gate around 8–9s. V2 replaces the repeated two-shot at 22.25s with a same-side pan from rope and cargo to an account book. Independent QA passed this candidate for creator review. The figures hold drawn poses, the editor animates the boat and water, and narration carries the future tax claim and loss. All 720 frames decode; guide audio including timing is identical. The known pronunciation issue remains. Next recipient is the Executive Producer for a first watch. [Resume MAIN](../chat-starters/17-main-eic-detailed-opening.md).
