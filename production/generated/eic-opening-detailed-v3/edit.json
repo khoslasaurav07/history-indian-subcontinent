@@ -1,0 +1,11 @@
+{
+  "interior": "inside-fort-v3.png",
+  "company": "company-engraving-v3.png",
+  "emperor": "emperor-titled-v3.png",
+  "label_company": false,
+  "label_emperor": false,
+  "duration": 32.791666666666664,
+  "cuts": [4.8333, 12.6667, 19.375, 23.375, 28.0],
+  "audio": "production/generated/eic-opening-detailed-v3-audio/eic-detailed-opening-v3-guide-river-v3.wav",
+  "output": "episodes/east-india-company/OPENING-RIVER-DETAILED-v3.mp4"
+}

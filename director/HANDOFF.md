@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC-PP01 | Opening v3 ready for creator playback
+
+MAIN delivered the [32.79-second v3](../episodes/east-india-company/OPENING-RIVER-DETAILED-v3.mp4) with the new 73-word guide, anchored boat, interior merchants, Company engraving and Farrukhsiyar portrait. Independent QA passed the exact export for creator picture review and technical audio checks. The counting-house hands are soft. The fort exterior holds 7.83 seconds. Natural word spacing, pronunciation and first-watch pacing await the Executive Producer’s listening and viewing. [Sources and edit](../episodes/east-india-company/OPENING-RIVER-DETAILED-v3.md) · [Independent verdict](../production/generated/eic-opening-detailed-v3/independent-review/INDEPENDENT-QA-v3-v1.md).
+
 ## EIC-PP01 | Creator feedback on detailed opening v2
 
 The Executive Producer reviewed [the 30-second cut](../episodes/east-india-company/OPENING-RIVER-DETAILED-v2.mp4). The artwork looks okay. The narration describes merchants working inside the fort, the East India Company and the Mughal emperor while the pictures keep showing Indian traders outside. The connection is unclear. The voice needs major improvement because spacing between individual words sounds uneven. The ship shot lasts too long; during the zoom the ship appears to drift sideways toward the fort. The final shot cuts off everyone's heads, a framing problem the creator has flagged repeatedly. These are outstanding observations on this exact export. The previous QA pass was for creator review. The creator requested a feedback-only handoff to a new MAIN chat. Await direction.

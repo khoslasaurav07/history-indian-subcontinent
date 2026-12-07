@@ -1,0 +1,86 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "text": "Beautiful detailed hand-painted 2D historical documentary animation still, watercolor and warm hand-inked edges, like a finely painted classic animation background with human performers, restrained natural anatomy, tactile ink and watercolor texture. Wide eye-level establishing view FROM INSIDE a merchant counting room at Old Fort William, Calcutta, 1750s Bengal. Clearly interior: thick pale plastered masonry, broad heavy timber ceiling with beams across the entire top, foreground posts, inward-facing enclosed fort courtyard with low defensive wall and deep gated passage visible beyond open shutters. Warm amber daylight slants into the shaded room. TWO merchant colleagues working around a broad table: on left an English East India Company factor wearing a simple 1750s deep navy European long coat, modest pale neckcloth and natural period tied-back hair, on right a Bengali clerk wearing plain ivory cotton and an indigo turban, both leaning just a little toward a huge flat open merchant ledger with softly indistinct blank paper, one locally checking folded rust and cream cloth. Both in complete waist-up view, profile or three-quarter faces looking down at the goods. The two heads are entirely protected by generous empty architectural space above and around them. Grounded eyes and expressive real people, business of counting textiles and recording cargo. Low foreground shows wrapped cloth bales and wooden crates. Color palette warm tea brown, sand-colored stone, amber sunlight, teal indigo and faded brick red. Center both characters vertically and leave the top one quarter for quiet interior beams, similarly leave room at bottom for 16:9 crop. 2D original animation keyframe. A single uninterrupted film still, full bleed, no lettering, no writing, no flags, no logos, no coins."
+    }
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "text": "Photograph, 3D, cartoon caricature, fantasy, medieval European castle courtyard, exterior market, jungle, skyscraper, street, outside, battle, British uniform, flag, label, readable writing, titles, modern clerical clothing, necktie, white collar shirt, duplicate faces, cropped head, cropped turban, stretched hands, merged hands, modern glass, parchment with letters, collage, panel, border."
+    }
+  },
+  "4": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 1216,
+      "height": 832,
+      "batch_size": 1
+    }
+  },
+  "5": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "2",
+        0
+      ],
+      "negative": [
+        "3",
+        0
+      ],
+      "latent_image": [
+        "4",
+        0
+      ],
+      "seed": 17540612,
+      "steps": 30,
+      "cfg": 5,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1
+    }
+  },
+  "6": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "5",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "7": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "6",
+        0
+      ],
+      "filename_prefix": "internal-composition"
+    }
+  }
+}

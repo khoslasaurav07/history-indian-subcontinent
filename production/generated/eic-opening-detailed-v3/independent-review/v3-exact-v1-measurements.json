@@ -1,0 +1,59 @@
+{
+  "sha256": "838aa472cfdf8e400e6a369b20e36148ce0f29fbf13a1b34a99972abc4da8b21",
+  "lufs": "-20.7",
+  "true_peak_dbtp": "-3.1",
+  "duration_timecode": "00:00:32.79",
+  "target": "episodes/east-india-company/OPENING-RIVER-DETAILED-v3.mp4",
+  "decoded_frames": 787,
+  "full_picture_and_audio_decode": "success (-xerror)",
+  "stream_descriptions": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1280x720, 1103 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 183 kb/s (default)"
+  ],
+  "cuts": [
+    116,
+    304,
+    465,
+    561,
+    672
+  ],
+  "cut_rgb_mean_abs_delta": [
+    33.486,
+    68.25,
+    99.266,
+    57.279,
+    117.326
+  ],
+  "picture_intervals": [
+    {
+      "start_frame": 0,
+      "duration_frames": 116,
+      "mean_adjacent_frame_delta": 0.2415
+    },
+    {
+      "start_frame": 116,
+      "duration_frames": 188,
+      "mean_adjacent_frame_delta": 0.0724
+    },
+    {
+      "start_frame": 304,
+      "duration_frames": 161,
+      "mean_adjacent_frame_delta": 0.0016
+    },
+    {
+      "start_frame": 465,
+      "duration_frames": 96,
+      "mean_adjacent_frame_delta": 0.0006
+    },
+    {
+      "start_frame": 561,
+      "duration_frames": 111,
+      "mean_adjacent_frame_delta": 0.0007
+    },
+    {
+      "start_frame": 672,
+      "duration_frames": 115,
+      "mean_adjacent_frame_delta": 0.0002
+    }
+  ]
+}

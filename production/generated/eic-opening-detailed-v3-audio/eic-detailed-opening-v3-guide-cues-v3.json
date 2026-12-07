@@ -1,0 +1,189 @@
+{
+  "source_path": "episodes/east-india-company/STORY-AND-PICTURE-v4-2026-12-06.md",
+  "source_sha256": "13db0e2bb1fb7130d0bef6dd0deeb5767b709a0629feb2241fee7d3ee8881e9e",
+  "narration": "From the river at Calcutta, you can see the ships and, just beyond them, the walls of a fort. What does a trading company need a fort for? In a few years the merchants inside will have a claim on taxes from much of Bengal. First, though, they’re going to lose the fort. The merchants worked for the East India Company. They had permission from the Mughal emperor to trade on favorable terms.",
+  "generation": {
+    "model": "production/generated/eic-river-voice-20261206-v1/en_US-ljspeech-high.onnx",
+    "model_sha256": "5d4f08ba6a2a48c44592eed3ce56bf85e9de3dd4e20df90541ae68a8310c029a",
+    "length_scale": 1.32,
+    "noise_scale": 0.5,
+    "noise_w": 0.25,
+    "engine": "local Piper",
+    "synthetic_guide": true,
+    "model_words_changed": false,
+    "input_punctuation_smoothed": true,
+    "lead_seconds": 0.7,
+    "sentence_gap_and_tail_seconds": [
+      0.82,
+      1.12,
+      0.81,
+      0.91,
+      0.67,
+      1.18
+    ],
+    "second_edit": "Shortened three synthesis pauses, extending the subsequent sentence breaks by the same amount. No new synthetic voice samples."
+  },
+  "old_v6_sha256": "60a085f48252756de039dbe63db08f81b51ab0356a075577b54372834e012edc",
+  "previous_dry_sha256": "ab4b325bf5303136fe5ea154f14b06a43ed0d9b5e0266bd15e242452be77d0d1",
+  "river_source": "episodes/east-india-company/OPENING-RIVER-v4-2026-12-06.mp4",
+  "river_source_sha256": "3cc43be1326b87d42c05c9bef4edf0425b19802d594ae13057a7517c514aba99",
+  "duration_seconds": 32.791666666666664,
+  "fps": 24,
+  "frames": 787,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "sample_bits": 16,
+  "wpm_over_preview": 133.6,
+  "words": 73,
+  "cue_method": "v2 acoustic cue estimates adjusted for three measured silence edits. Verify audible boundaries before fine cuts.",
+  "cues": [
+    {
+      "sentence": 1,
+      "text": "From the river at Calcutta",
+      "start_seconds": 0.7,
+      "end_seconds": 2.715,
+      "boundary": "trimmed sentence edge"
+    },
+    {
+      "sentence": 1,
+      "text": "you can see the ships",
+      "start_seconds": 2.715,
+      "end_seconds": 4.084,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 1,
+      "text": "and just beyond them",
+      "start_seconds": 4.084,
+      "end_seconds": 5.347,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 1,
+      "text": "the walls of a fort",
+      "start_seconds": 5.347,
+      "end_seconds": 6.88,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 2,
+      "text": "What does a trading company need a fort for?",
+      "start_seconds": 7.964,
+      "end_seconds": 11.071,
+      "boundary": "trimmed sentence edge"
+    },
+    {
+      "sentence": 3,
+      "text": "In a few years",
+      "start_seconds": 12.191,
+      "end_seconds": 13.654,
+      "boundary": "trimmed sentence edge"
+    },
+    {
+      "sentence": 3,
+      "text": "the merchants inside",
+      "start_seconds": 13.654,
+      "end_seconds": 15.028,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 3,
+      "text": "will have a claim on taxes",
+      "start_seconds": 15.028,
+      "end_seconds": 16.781,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 3,
+      "text": "from much of Bengal",
+      "start_seconds": 16.781,
+      "end_seconds": 18.285,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 4,
+      "text": "First though",
+      "start_seconds": 19.396,
+      "end_seconds": 20.399,
+      "boundary": "trimmed sentence edge"
+    },
+    {
+      "sentence": 4,
+      "text": "they're going to lose the fort",
+      "start_seconds": 20.399,
+      "end_seconds": 22.273,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 5,
+      "text": "The merchants worked for",
+      "start_seconds": 23.393,
+      "end_seconds": 24.676,
+      "boundary": "trimmed sentence edge"
+    },
+    {
+      "sentence": 5,
+      "text": "the East India Company",
+      "start_seconds": 24.676,
+      "end_seconds": 26.419,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 6,
+      "text": "They had permission from",
+      "start_seconds": 27.089,
+      "end_seconds": 28.202,
+      "boundary": "trimmed sentence edge"
+    },
+    {
+      "sentence": 6,
+      "text": "the Mughal emperor",
+      "start_seconds": 28.202,
+      "end_seconds": 29.284,
+      "boundary": "acoustic estimate"
+    },
+    {
+      "sentence": 6,
+      "text": "to trade on favorable terms",
+      "start_seconds": 29.284,
+      "end_seconds": 31.58,
+      "boundary": "acoustic estimate"
+    }
+  ],
+  "files": {
+    "dry": {
+      "filename": "eic-detailed-opening-v3-guide-dry-v3.wav",
+      "sha256": "a47dda2bb9207afc346c59839115692896f6b749394b64b7abd7da081211019e",
+      "sample_peak_dbfs": -3.35
+    },
+    "river": {
+      "filename": "eic-detailed-opening-v3-guide-river-v3.wav",
+      "sha256": "8f2858e036a92ac3b2e68e43071de8a46f04bc481807b96890d70ab763dc4fb3",
+      "sample_peak_dbfs": -3.04
+    }
+  },
+  "provider_spend_usd": 0,
+  "creator_listening": null,
+  "independent_listening": null,
+  "pause_edits": [
+    {
+      "sentence": 1,
+      "original_quiet_start_seconds": 2.4565,
+      "original_quiet_end_seconds": 2.94075,
+      "target_quiet_seconds": 0.22
+    },
+    {
+      "sentence": 3,
+      "original_quiet_start_seconds": 13.422771,
+      "original_quiet_end_seconds": 13.963729,
+      "target_quiet_seconds": 0.24
+    },
+    {
+      "sentence": 4,
+      "original_quiet_start_seconds": 20.177771,
+      "original_quiet_end_seconds": 20.617542,
+      "target_quiet_seconds": 0.23
+    }
+  ],
+  "source_guide_cues_sha256": "9ae47c66cf5f328673be2269cb73bd2cda5c9b2e4a50a6551b140245bceda518"
+}
