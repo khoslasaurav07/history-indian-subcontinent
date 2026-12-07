@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC-PP01 | Creator rejected the v3 pictures; v2 artwork restored
+
+MAIN restored [v2 pictures with the v3 guide](../episodes/east-india-company/OPENING-RIVER-v2-PICTURES-v3-VOICE.mp4), preserving both earlier exports. Independent QA matched both encoded streams and verified all 720 frames over 32.79 seconds. The old exterior mismatch, ship drift and cropped ending return with those frames. The newer guide is carried forward for comparison; creator acceptance of its rhythm remains open. The [illustrated story study](../episodes/east-india-company/ILLUSTRATED-STORY-REFERENCE-STUDY-v1.md) covers both linked films, comparable videos, documented maker workflows and a proposed Bengal paper edit. Next recipient is the Executive Producer for editorial direction. The proposed reorder has no final script or composition approval.
+
 ## EIC-PP01 | Opening v3 ready for creator playback
 
 MAIN delivered the [32.79-second v3](../episodes/east-india-company/OPENING-RIVER-DETAILED-v3.mp4) with the new 73-word guide, anchored boat, interior merchants, Company engraving and Farrukhsiyar portrait. Independent QA passed the exact export for creator picture review and technical audio checks. The counting-house hands are soft. The fort exterior holds 7.83 seconds. Natural word spacing, pronunciation and first-watch pacing await the Executive Producer’s listening and viewing. [Sources and edit](../episodes/east-india-company/OPENING-RIVER-DETAILED-v3.md) · [Independent verdict](../production/generated/eic-opening-detailed-v3/independent-review/INDEPENDENT-QA-v3-v1.md).
