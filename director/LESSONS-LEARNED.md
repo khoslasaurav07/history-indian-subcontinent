@@ -1,5 +1,9 @@
 # Durable filmmaking lessons — evidence-indexed
 
+## L025 | Match the phase of a gesture across cuts
+
+In [the salt angle test](../episodes/east-india-company/SALT-COUNTER-CAMERA-TEST-v1.md), preserving the collector's likeness and the characters' left/right positions still made the merchant appear to turn and the wave repeat. Film Director should block the bodies and hands at the outgoing and incoming frames before generating a new viewpoint. In v2, independent reviewers could track the single coin to the collector's palm while the camera remained on the same side. The last wide holds the wave once. A later visit and the policy change still need a time cue in the full story. Retest a true angle change on a new planned candidate.
+
 **L024 creator retest complete.** The creator identified the payment, wave-through and retained coin in the two caption-free salt stills. The [study record](../episodes/east-india-company/SALT-COUNTER-STILLS-REUSE-v1.md#creator-reading-and-how-to-scale) preserves their wording, production method and proposed cross-angle retest. Continuity across a larger batch remains open.
 
 ## L024 | Reuse a character-and-set frame for a different performance

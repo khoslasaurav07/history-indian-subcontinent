@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC-PP01 | Salt continuity repair v2
+
+The creator flagged the apparent merchant turn and repeated wave in the over-the-shoulder study. Film Director produced [the 10-second silent repair](../episodes/east-india-company/SALT-COUNTER-THREE-SHOTS-v2.mp4) from the existing two approved-for-readability images, using a same-side insert and local coin animation. No fresh image generation for v2. Independent QA saw one coin land, no doubled coin and one later wave-through pose. The time interval and reason for the later coin remain ambiguous without narration. A successful alternate-angle performance remains open. The [method comparison](../episodes/east-india-company/SALT-COUNTER-CAMERA-TEST-v1.md) covers one ImageGen take, one reference-guided local ComfyUI/Juggernaut XL take and the local repair. Next recipient: Executive Producer for the continuity read. The river opening choice remains separate. [MAIN resume](../chat-starters/16-main-eic-salt-continuity.md).
+
 ## EIC-PP01 | Salt stills read as intended
 
 L024 creator retest complete for the two pictures. The creator read payment in the first, followed by the collector waving the merchant through while he keeps the coin. Film Director recorded the exact response and the [repeatable shot process](../episodes/east-india-company/SALT-COUNTER-STILLS-REUSE-v1.md#creator-reading-and-how-to-scale). Reuse frame 1 as the cast and set reference when this method fits. Next proposed test is three connected shots with a change of framing and a cut back, reviewed in order by someone unfamiliar with the brief. Track attempts, work time, spend and continuity repairs. No new scene or style has been selected.

@@ -1,0 +1,79 @@
+{
+  "device": [
+    {
+      "name": "cuda:0 NVIDIA GeForce RTX 5060 : cudaMallocAsync",
+      "type": "cuda",
+      "index": 0,
+      "vram_total": 8546484224,
+      "vram_free": 7372537856,
+      "torch_vram_total": 0,
+      "torch_vram_free": 0
+    }
+  ],
+  "server": {
+    "os": "win32",
+    "ram_total": 34194038784,
+    "ram_free": 18991030272,
+    "comfyui_version": "0.47.0",
+    "required_frontend_version": "1.59.15",
+    "installed_templates_version": "0.11.123",
+    "required_templates_version": "0.11.123",
+    "comfy_package_versions": [
+      {
+        "name": "comfyui-frontend-package",
+        "installed": "1.59.15",
+        "required": "1.59.15"
+      },
+      {
+        "name": "comfyui-workflow-templates",
+        "installed": "0.11.123",
+        "required": "0.11.123"
+      },
+      {
+        "name": "comfyui-embedded-docs",
+        "installed": "0.5.18",
+        "required": "0.5.18"
+      },
+      {
+        "name": "comfy-aimdo",
+        "installed": "0.6.0",
+        "required": "0.6.0"
+      },
+      {
+        "name": "comfy-kitchen",
+        "installed": "0.2.42",
+        "required": "0.2.42"
+      }
+    ],
+    "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "pytorch_version": "2.14.1+cu130",
+    "embedded_python": true,
+    "deploy_environment": "local-portable",
+    "argv": [
+      "D:\\history-indian-subcontinent\\production\\generated\\comfyui-local-v1\\portable-v0.47.0\\ComfyUI_windows_portable\\ComfyUI\\main.py",
+      "--listen",
+      "127.0.0.1",
+      "--port",
+      "54635",
+      "--base-directory",
+      "D:\\history-indian-subcontinent\\production\\generated\\comfyui-local-v1\\scratch\\20261207T024548Z-53244f6f",
+      "--models-directory",
+      "D:\\history-indian-subcontinent\\production\\generated\\comfyui-local-v1\\models",
+      "--output-directory",
+      "D:\\history-indian-subcontinent\\production\\generated\\comfyui-local-v1\\runs\\20261207T024548Z-53244f6f",
+      "--offline",
+      "--disable-auto-launch",
+      "--disable-all-custom-nodes",
+      "--disable-assets",
+      "--database-url",
+      "sqlite:///:memory:",
+      "--input-directory",
+      "D:\\history-indian-subcontinent\\production\\generated\\comfyui-local-v1\\runs\\20261207T024548Z-53244f6f\\input"
+    ]
+  },
+  "startup_seconds": 39.358999999999924,
+  "render_seconds": 21.25,
+  "model": "Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors",
+  "seed": 50602026,
+  "prompt_id": "db85796f-94fd-4d31-bebf-1e1c28dfda46"
+}
