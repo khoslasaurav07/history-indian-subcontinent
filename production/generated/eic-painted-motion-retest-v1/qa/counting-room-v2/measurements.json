@@ -1,0 +1,403 @@
+{
+  "candidate": "production/generated/eic-painted-motion-retest-v1/counting-room-painted-v2.mp4",
+  "sha256": "3398e547c6c3eb58fb5123ab465341b565d810fcd00581470c85650b41d0fbab",
+  "container_duration": "00:00:03.25",
+  "video_stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1280x720, 1408 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+  "audio_streams": [],
+  "duration_at_reported_cfr_seconds": 3.25,
+  "decoded_video_frames": 78,
+  "both_streams_decode_with_ffmpeg_xerror": true,
+  "largest_adjacent_frame_deltas": [
+    {
+      "frame": 52,
+      "mean_absolute_rgb_delta": 1.0778
+    },
+    {
+      "frame": 26,
+      "mean_absolute_rgb_delta": 0.9776
+    },
+    {
+      "frame": 16,
+      "mean_absolute_rgb_delta": 0.3954
+    },
+    {
+      "frame": 21,
+      "mean_absolute_rgb_delta": 0.388
+    },
+    {
+      "frame": 9,
+      "mean_absolute_rgb_delta": 0.3457
+    },
+    {
+      "frame": 30,
+      "mean_absolute_rgb_delta": 0.3179
+    },
+    {
+      "frame": 33,
+      "mean_absolute_rgb_delta": 0.2922
+    },
+    {
+      "frame": 48,
+      "mean_absolute_rgb_delta": 0.2561
+    },
+    {
+      "frame": 57,
+      "mean_absolute_rgb_delta": 0.2471
+    },
+    {
+      "frame": 45,
+      "mean_absolute_rgb_delta": 0.2435
+    },
+    {
+      "frame": 37,
+      "mean_absolute_rgb_delta": 0.2204
+    },
+    {
+      "frame": 41,
+      "mean_absolute_rgb_delta": 0.2049
+    },
+    {
+      "frame": 62,
+      "mean_absolute_rgb_delta": 0.2048
+    },
+    {
+      "frame": 69,
+      "mean_absolute_rgb_delta": 0.1906
+    },
+    {
+      "frame": 24,
+      "mean_absolute_rgb_delta": 0.1847
+    },
+    {
+      "frame": 27,
+      "mean_absolute_rgb_delta": 0.1765
+    },
+    {
+      "frame": 23,
+      "mean_absolute_rgb_delta": 0.1709
+    },
+    {
+      "frame": 36,
+      "mean_absolute_rgb_delta": 0.1708
+    },
+    {
+      "frame": 34,
+      "mean_absolute_rgb_delta": 0.1682
+    },
+    {
+      "frame": 28,
+      "mean_absolute_rgb_delta": 0.1631
+    }
+  ],
+  "deltas_by_frame": [
+    {
+      "frame": 1,
+      "mean_absolute_rgb_delta": 0.029
+    },
+    {
+      "frame": 2,
+      "mean_absolute_rgb_delta": 0.013
+    },
+    {
+      "frame": 3,
+      "mean_absolute_rgb_delta": 0.0109
+    },
+    {
+      "frame": 4,
+      "mean_absolute_rgb_delta": 0.0357
+    },
+    {
+      "frame": 5,
+      "mean_absolute_rgb_delta": 0.0086
+    },
+    {
+      "frame": 6,
+      "mean_absolute_rgb_delta": 0.026
+    },
+    {
+      "frame": 7,
+      "mean_absolute_rgb_delta": 0.0235
+    },
+    {
+      "frame": 8,
+      "mean_absolute_rgb_delta": 0.0534
+    },
+    {
+      "frame": 9,
+      "mean_absolute_rgb_delta": 0.3457
+    },
+    {
+      "frame": 10,
+      "mean_absolute_rgb_delta": 0.0612
+    },
+    {
+      "frame": 11,
+      "mean_absolute_rgb_delta": 0.1094
+    },
+    {
+      "frame": 12,
+      "mean_absolute_rgb_delta": 0.1221
+    },
+    {
+      "frame": 13,
+      "mean_absolute_rgb_delta": 0.1005
+    },
+    {
+      "frame": 14,
+      "mean_absolute_rgb_delta": 0.1354
+    },
+    {
+      "frame": 15,
+      "mean_absolute_rgb_delta": 0.1313
+    },
+    {
+      "frame": 16,
+      "mean_absolute_rgb_delta": 0.3954
+    },
+    {
+      "frame": 17,
+      "mean_absolute_rgb_delta": 0.1617
+    },
+    {
+      "frame": 18,
+      "mean_absolute_rgb_delta": 0.1406
+    },
+    {
+      "frame": 19,
+      "mean_absolute_rgb_delta": 0.159
+    },
+    {
+      "frame": 20,
+      "mean_absolute_rgb_delta": 0.1512
+    },
+    {
+      "frame": 21,
+      "mean_absolute_rgb_delta": 0.388
+    },
+    {
+      "frame": 22,
+      "mean_absolute_rgb_delta": 0.1573
+    },
+    {
+      "frame": 23,
+      "mean_absolute_rgb_delta": 0.1709
+    },
+    {
+      "frame": 24,
+      "mean_absolute_rgb_delta": 0.1847
+    },
+    {
+      "frame": 25,
+      "mean_absolute_rgb_delta": 0.1604
+    },
+    {
+      "frame": 26,
+      "mean_absolute_rgb_delta": 0.9776
+    },
+    {
+      "frame": 27,
+      "mean_absolute_rgb_delta": 0.1765
+    },
+    {
+      "frame": 28,
+      "mean_absolute_rgb_delta": 0.1631
+    },
+    {
+      "frame": 29,
+      "mean_absolute_rgb_delta": 0.1575
+    },
+    {
+      "frame": 30,
+      "mean_absolute_rgb_delta": 0.3179
+    },
+    {
+      "frame": 31,
+      "mean_absolute_rgb_delta": 0.1414
+    },
+    {
+      "frame": 32,
+      "mean_absolute_rgb_delta": 0.1436
+    },
+    {
+      "frame": 33,
+      "mean_absolute_rgb_delta": 0.2922
+    },
+    {
+      "frame": 34,
+      "mean_absolute_rgb_delta": 0.1682
+    },
+    {
+      "frame": 35,
+      "mean_absolute_rgb_delta": 0.1284
+    },
+    {
+      "frame": 36,
+      "mean_absolute_rgb_delta": 0.1708
+    },
+    {
+      "frame": 37,
+      "mean_absolute_rgb_delta": 0.2204
+    },
+    {
+      "frame": 38,
+      "mean_absolute_rgb_delta": 0.0834
+    },
+    {
+      "frame": 39,
+      "mean_absolute_rgb_delta": 0.1289
+    },
+    {
+      "frame": 40,
+      "mean_absolute_rgb_delta": 0.1445
+    },
+    {
+      "frame": 41,
+      "mean_absolute_rgb_delta": 0.2049
+    },
+    {
+      "frame": 42,
+      "mean_absolute_rgb_delta": 0.058
+    },
+    {
+      "frame": 43,
+      "mean_absolute_rgb_delta": 0.0936
+    },
+    {
+      "frame": 44,
+      "mean_absolute_rgb_delta": 0.151
+    },
+    {
+      "frame": 45,
+      "mean_absolute_rgb_delta": 0.2435
+    },
+    {
+      "frame": 46,
+      "mean_absolute_rgb_delta": 0.119
+    },
+    {
+      "frame": 47,
+      "mean_absolute_rgb_delta": 0.1383
+    },
+    {
+      "frame": 48,
+      "mean_absolute_rgb_delta": 0.2561
+    },
+    {
+      "frame": 49,
+      "mean_absolute_rgb_delta": 0.0703
+    },
+    {
+      "frame": 50,
+      "mean_absolute_rgb_delta": 0.0928
+    },
+    {
+      "frame": 51,
+      "mean_absolute_rgb_delta": 0.1275
+    },
+    {
+      "frame": 52,
+      "mean_absolute_rgb_delta": 1.0778
+    },
+    {
+      "frame": 53,
+      "mean_absolute_rgb_delta": 0.1293
+    },
+    {
+      "frame": 54,
+      "mean_absolute_rgb_delta": 0.0944
+    },
+    {
+      "frame": 55,
+      "mean_absolute_rgb_delta": 0.1045
+    },
+    {
+      "frame": 56,
+      "mean_absolute_rgb_delta": 0.1445
+    },
+    {
+      "frame": 57,
+      "mean_absolute_rgb_delta": 0.2471
+    },
+    {
+      "frame": 58,
+      "mean_absolute_rgb_delta": 0.1107
+    },
+    {
+      "frame": 59,
+      "mean_absolute_rgb_delta": 0.1457
+    },
+    {
+      "frame": 60,
+      "mean_absolute_rgb_delta": 0.1247
+    },
+    {
+      "frame": 61,
+      "mean_absolute_rgb_delta": 0.0797
+    },
+    {
+      "frame": 62,
+      "mean_absolute_rgb_delta": 0.2048
+    },
+    {
+      "frame": 63,
+      "mean_absolute_rgb_delta": 0.0957
+    },
+    {
+      "frame": 64,
+      "mean_absolute_rgb_delta": 0.0838
+    },
+    {
+      "frame": 65,
+      "mean_absolute_rgb_delta": 0.0819
+    },
+    {
+      "frame": 66,
+      "mean_absolute_rgb_delta": 0.0656
+    },
+    {
+      "frame": 67,
+      "mean_absolute_rgb_delta": 0.0978
+    },
+    {
+      "frame": 68,
+      "mean_absolute_rgb_delta": 0.0737
+    },
+    {
+      "frame": 69,
+      "mean_absolute_rgb_delta": 0.1906
+    },
+    {
+      "frame": 70,
+      "mean_absolute_rgb_delta": 0.105
+    },
+    {
+      "frame": 71,
+      "mean_absolute_rgb_delta": 0.0091
+    },
+    {
+      "frame": 72,
+      "mean_absolute_rgb_delta": 0.0144
+    },
+    {
+      "frame": 73,
+      "mean_absolute_rgb_delta": 0.0055
+    },
+    {
+      "frame": 74,
+      "mean_absolute_rgb_delta": 0.0166
+    },
+    {
+      "frame": 75,
+      "mean_absolute_rgb_delta": 0.0059
+    },
+    {
+      "frame": 76,
+      "mean_absolute_rgb_delta": 0.004
+    },
+    {
+      "frame": 77,
+      "mean_absolute_rgb_delta": 0.0013
+    }
+  ],
+  "audio_measurements": null
+}

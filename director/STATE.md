@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## EIC-PP01 | Painted opening after creator rejection of the puppet animation
+
+The creator rejected the animation quality of BALE-INTRO-v2. Film Director replaced the drawn performances with a continuous painted rope pull, the documented 1756 Calcutta plan and a painted clerk at his ledger. Two new narration takes follow the rope tightening and the fort as the destination. The crossing and handoff occur between shots. The [34-second cut](../episodes/east-india-company/OPENING-RIVER-PAINTED-v1.mp4) is a review copy. Independent QA reviewed the plan and interior. The creator retains the decision on motion quality and pacing. [Edit and sources](../production/generated/eic-painted-motion-retest-v1/EDIT.md) · [Review queue](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d).
+
 ## EIC-PP01 | A narrated opening follows the bale inside Fort William
 
 The [34-second opening](../episodes/east-india-company/OPENING-RIVER-BALE-INTRO-v2.mp4) moves from the river to the porter’s lift, the gate crossing and the clerk receiving the bale. The Company name appears on the writing insert and Farrukhsiyar appears on his spoken cue. Film Director used the v2 painted materials and three new 2D performances. The drawn actors look flatter than the adjacent painted shots. Independent QA passed the exact export for creator picture and technical audio review. Listening for word spacing and judging the cut at playback speed remain open. Next recipient is the Executive Producer through [EIC-PP01-04](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d). [Edit and credits](../episodes/east-india-company/OPENING-RIVER-BALE-INTRO-v1.md) · [QA verdict](../production/generated/eic-bale-intro-30-v1/qa/INDEPENDENT-QA-v2.md).
