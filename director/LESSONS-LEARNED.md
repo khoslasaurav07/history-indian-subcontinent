@@ -1,5 +1,9 @@
 # Durable filmmaking lessons — evidence-indexed
 
+## L024 | Reuse a character-and-set frame for a different performance
+
+For the [salt-counter test](../episodes/east-india-company/SALT-COUNTER-STILLS-REUSE-v1.md), Film Director used the first full image as input for the second, keeping the cast, setting and eye line while changing gestures. An independent first-look reviewer recognized both people and the change in the exchange, with some ambiguity. Ask the creator to describe the pair without captions. On the next suitable scene, reuse the master image and compare small props and hands as well as the faces. The finding is scoped to these stills.
+
 ## L023 | Invent ordinary details from the brief
 
 The creator identified per-detail sourcing in the Bengal shot plan as an obstacle to completing scenes. Strategy v2.8 lets the artist invent ordinary clothes, settings and activity using broad knowledge of place and period. When a feature changes the historical meaning, check that specific feature. Film Director owns the next visual retest. Use the [first Bengal look study](../episodes/east-india-company/CHANNEL-LOOK-STUDY-v1.png) and the next timed cut to check whether the imagined traders and the actual duty rule are distinguishable.
