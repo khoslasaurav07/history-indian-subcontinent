@@ -1,5 +1,9 @@
 # Director handoff — latest checkpoint
 
+## EIC-PP01 | Salt stills read as intended
+
+L024 creator retest complete for the two pictures. The creator read payment in the first, followed by the collector waving the merchant through while he keeps the coin. Film Director recorded the exact response and the [repeatable shot process](../episodes/east-india-company/SALT-COUNTER-STILLS-REUSE-v1.md#creator-reading-and-how-to-scale). Reuse frame 1 as the cast and set reference when this method fits. Next proposed test is three connected shots with a change of framing and a cut back, reviewed in order by someone unfamiliar with the brief. Track attempts, work time, spend and continuity repairs. No new scene or style has been selected.
+
 ## EIC-PP01 | Caption-free salt stills
 
 Film Director delivered two caption-free images of the same merchant and collector. [Frame 1](../episodes/east-india-company/SALT-COUNTER-STILL-01-v1.png) and [Frame 2](../episodes/east-india-company/SALT-COUNTER-STILL-02-v1.png) are an optional art test. Independent first-look review and the exact prompts, reusable design and continuity limits are in the [study record](../episodes/east-india-company/SALT-COUNTER-STILLS-REUSE-v1.md). Frame 1 is the visual input for Frame 2. Two ImageGen calls. Qwen disabled. L024 retest awaits the Executive Producer's own reading. Ask what changed before revealing the brief. No next shot or channel style selection is implied. The opening composition choice is separate.

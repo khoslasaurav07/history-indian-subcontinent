@@ -1,5 +1,7 @@
 # Durable filmmaking lessons — evidence-indexed
 
+**L024 creator retest complete.** The creator identified the payment, wave-through and retained coin in the two caption-free salt stills. The [study record](../episodes/east-india-company/SALT-COUNTER-STILLS-REUSE-v1.md#creator-reading-and-how-to-scale) preserves their wording, production method and proposed cross-angle retest. Continuity across a larger batch remains open.
+
 ## L024 | Reuse a character-and-set frame for a different performance
 
 For the [salt-counter test](../episodes/east-india-company/SALT-COUNTER-STILLS-REUSE-v1.md), Film Director used the first full image as input for the second, keeping the cast, setting and eye line while changing gestures. An independent first-look reviewer recognized both people and the change in the exchange, with some ambiguity. Ask the creator to describe the pair without captions. On the next suitable scene, reuse the master image and compare small props and hands as well as the faces. The finding is scoped to these stills.

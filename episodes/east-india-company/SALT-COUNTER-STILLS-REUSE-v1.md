@@ -10,6 +10,18 @@ Keep the wavy-haired, moustached merchant in a cream tunic and red shoulder clot
 
 **First-look evidence.** An independent AI reviewer saw only the two pictures in order. They read an offered coin followed by the merchant keeping it, plausibly a friendly wave-through. They could also read the second gesture as directions. Neither still alone identifies the reason for a general policy change. The coin remains close to the fingers in the first shot and the bowl shifts right in the second. The creator's unaided reading is the outstanding test. Collect it before explaining the scene. Reuse the character and setting reference when useful. Future shots retain their own composition and style choices.
 
+## Creator reading and how to scale
+
+The creator reported, “I read it as the merchant paying in the first one, and in the second the collector waves him through and he keeps the coin.” This closes the creator readability check for the pictured action. The two frames took two ImageGen calls. The creator knew the original brief. Consistency across camera angles, comprehension by new viewers, production time per accepted shot and motion continuity still need measurement.
+
+**Build and reuse.** At the start of a sequence, the Film Director identifies its recurring people, places and meaningful props. The Art Director chooses one finished master frame per recurring set and links it in the existing shot record. For the salt counter, use frame 1 for both characters, their clothing and the setting. Use a closer crop of it when the shot only needs a tighter view. Add a reference of another angle or expression when a planned shot calls for one. Reuse selected artwork and the recorded prompt even when a different person produces the next shot.
+
+**Direct the change.** Each shot gets a short instruction specifying what the viewer should notice, what moves, and what must match. For each new performance, start from the master and supply the preceding frame too if the cut depends on matching a pose. Repeated edits of the most recent output alone can accumulate drift. Use a fixed background or separately drawn coin and hand for exact contact; use generated performance frames where the eyes and expression carry the scene.
+
+**Check the cut and learn.** Batch shots by cast and set, then review them in story order at phone size. The shot designer checks face, clothing, geography, light, eye line and prop state against the master. Independent QA asks a viewer who has not seen the brief what changed. Keep the master, selected variant, source/rights note, prompt, correction and outcome together. Record attempts, accepted shots, elapsed work, spend where available and continuity repairs. Use the existing attempt and stage limits.
+
+**Next proof, when this method suits a planned scene.** Use a three-shot sequence with the same two people: a medium two-shot, a close view of the decisive gesture, and a return to the two-shot. A simple crop tests editing economy; one genuinely new angle tests whether both people and the set remain recognizable. Check whether a fresh viewer follows the action and whether the time per usable shot is workable before expanding to more scenes. This is a proposed validation, not a released production batch.
+
 ## Exact generation prompts
 
 ### First still
