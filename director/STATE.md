@@ -1,5 +1,9 @@
 # Director state — current checkpoint
 
+## EIC-PP01 | Creator retained the map and rejected the painted revision
+
+The creator reviewed [OPENING-RIVER-PAINTED-v1.mp4](../episodes/east-india-company/OPENING-RIVER-PAINTED-v1.mp4) and reported “no improvement other than good map.” Retain the [1756 Fort William map insert](../production/generated/eic-painted-motion-retest-v1/gate/fort-william-river-plan-v1.mp4). The overall opening remains rejected. The rope tug, map and cut to the ledger skipped the requested carry and receipt. Film Director should use the v2 art direction if rebuilding the human action. Test the full figure taking the load and starting a step in one held shot before assembling another cut. The producer’s opinion of the narration remains unspecified in this feedback. [Review queue](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d).
+
 ## EIC-PP01 | Painted opening after creator rejection of the puppet animation
 
 The creator rejected the animation quality of BALE-INTRO-v2. Film Director replaced the drawn performances with a continuous painted rope pull, the documented 1756 Calcutta plan and a painted clerk at his ledger. Two new narration takes follow the rope tightening and the fort as the destination. The crossing and handoff occur between shots. The [34-second cut](../episodes/east-india-company/OPENING-RIVER-PAINTED-v1.mp4) is a review copy. Independent QA reviewed the plan and interior. The creator retains the decision on motion quality and pacing. [Edit and sources](../production/generated/eic-painted-motion-retest-v1/EDIT.md) · [Review queue](https://app.notion.com/p/40bf022467708196bc0ec2ff919ae61d).
