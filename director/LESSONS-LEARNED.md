@@ -1,5 +1,9 @@
 # Durable filmmaking lessons — evidence-indexed
 
+## L023 | Invent ordinary details from the brief
+
+The creator identified per-detail sourcing in the Bengal shot plan as an obstacle to completing scenes. Strategy v2.8 lets the artist invent ordinary clothes, settings and activity using broad knowledge of place and period. When a feature changes the historical meaning, check that specific feature. Film Director owns the next visual retest. Use the [first Bengal look study](../episodes/east-india-company/CHANNEL-LOOK-STUDY-v1.png) and the next timed cut to check whether the imagined traders and the actual duty rule are distinguishable.
+
 ## L022 | Give the eye a discovery in every scene
 
 The creator found [EIC opening v6](../episodes/east-india-company/OPENING-RIVER-NARRATED-30S-v6-2026-12-06.mp4) visually dull despite five compositions and a successful technical check. Film Director briefs a shot designer alongside the writer. Record what changes for the viewer before choosing artwork, camera movement or software. In the next opening, independently test whether a first-time viewer can describe the relationship between trade and the fort after a muted phone-size pass. For the salt scene, test who pays before and after Qasim's decision. Log the viewer's own words and any moment of drift, then repeat on a revised candidate. These retests are open. [EIC shot and production plan](../episodes/east-india-company/PRODUCTION-PLAN-2026-12-06.md)

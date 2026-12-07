@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2180" viewBox="0 0 1440 2180" role="img" aria-labelledby="title desc">
+<title id="title">Bengal: a river, a transaction, a widening world</title>
+<desc id="desc">Original two dimensional channel art direction study. Three illustrated story frames: a riverboat reveals a fort; equal salt sacks sit beside a duty payment; a schematic river map connects a port, fort and inland market. Ordinary people, clothing and settings are invented interpretation. The map is not measured historical geography.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ead6af"/><stop offset="1" stop-color="#fbebc9"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#7baba4"/><stop offset="1" stop-color="#254f59"/></linearGradient>
+ <linearGradient id="sail" x2="1" y2="1"><stop stop-color="#f8e8bd"/><stop offset="1" stop-color="#d1a16a"/></linearGradient>
+ <pattern id="grain" width="73" height="57" patternUnits="userSpaceOnUse"><path d="M8 14h2m37 25h3M26 52h1M66 8h2" stroke="#493d32" opacity=".13" stroke-width="2"/></pattern>
+ <pattern id="ripples" width="160" height="56" patternUnits="userSpaceOnUse"><path d="M8 24q24-7 46 0m30 21q32-8 63-1" fill="none" stroke="#dce2c0" stroke-width="2" opacity=".35"/></pattern>
+ <pattern id="salt" width="18" height="19" patternUnits="userSpaceOnUse"><path d="m3 7 3-3 3 4-4 2zm9 8 2-2 2 3z" fill="#fff3d5" opacity=".8"/></pattern>
+ <g id="palm"><path d="M0 0q-8-75 4-157" fill="none" stroke="#514b37" stroke-width="13"/><path d="M4-150q-67-45-100-7 54-3 100 7-40-69-80-66 38 29 80 66 3-80 33-87-9 49-33 87 58-73 99-45-53 14-99 45 67-21 99 22-58-12-99-22" fill="#3d6558"/></g>
+ <g id="sack"><path d="M-44 0q-17-39-5-97l16-54q-16-12-13-24 37 8 79 0 3 15-12 25l23 53q16 57-4 97-42 15-84 0" fill="#cda673" stroke="#735b42" stroke-width="3"/><path d="M-32-150q26 9 54 0m-32 10q-23 55-21 100m48-94q18 47 13 91" fill="none" stroke="#9e7a53" stroke-width="3"/><ellipse cy="-171" rx="43" ry="10" fill="#f4e5bd"/><ellipse cy="-172" rx="40" ry="9" fill="url(#salt)"/></g>
+ <g id="coin"><ellipse rx="22" ry="8" fill="#bb7f35"/><path d="M-22 0v7q22 13 44 0V0" fill="#bc873e"/><ellipse cy="-1" rx="22" ry="8" fill="#e7ba62"/><ellipse cy="-1" rx="15" ry="5" fill="none" stroke="#b3843c"/></g>
+ <g id="tinyboat"><path d="M-45 0q45 43 90 0Z" fill="#85472f"/><path d="M0 0v-76" stroke="#654b35" stroke-width="4"/><path d="M-5-71q-33 20-33 55l33 5Z" fill="#f3dbad"/></g>
+ <style>text{font-family:Georgia,'Times New Roman',serif;fill:#263f43}.small{font-family:Arial,sans-serif;font-size:24px;letter-spacing:2px}.label{font-family:Arial,sans-serif;font-size:29px;font-weight:bold}.note{font-family:Arial,sans-serif;font-size:22px;fill:#65706a}</style>
+</defs>
+<rect width="1440" height="2180" fill="#f4e8cc"/>
+<text x="55" y="51" class="small">CHANNEL LOOK STUDY / 01</text><text x="1385" y="51" text-anchor="end" class="small">BENGAL · WORKING ART</text>
+<!-- Frame one: a cool foreground leads into a warm, distant fortified bank. -->
+<svg x="40" y="80" width="1360" height="620" viewBox="0 0 1360 620">
+ <rect width="1360" height="620" fill="url(#sky)"/>
+ <circle cx="1008" cy="146" r="68" fill="#f2bd73" opacity=".65"/>
+ <path d="M0 175q135-38 268-8t251-7 230 5 313-3 298 5" fill="none" stroke="#fff4d9" stroke-width="22" opacity=".5"/>
+ <path d="M0 330q150-47 307-16t303-19 294 4 456-21v139H0" fill="#8d9d80"/>
+ <path d="M0 361q176-32 373-7t337-18 650 6v82H0" fill="#a28560"/>
+ <g fill="#b9976e" stroke="#8f7657" stroke-width="2"><path d="M670 327v-69h66v14h27v-14h68v14h26v-14h75v14h26v-14h92v91Z"/><path d="M698 259v-48h321v48Z"/><path d="M759 211v-29h202v29Z"/><path d="M661 351v-37h63v54m264-41v-25h66v61"/></g>
+ <g fill="#645e4d"><path d="M831 330v-28q17-24 34 0v28Z"/><path d="M731 230h11v17h-11m43-17h11v17h-11m44-17h11v17h-11m44-17h11v17h-11m44-17h11v17h-11m44-17h11v17h-11"/></g>
+ <path d="M1051 341h186l50 29H1012Z" fill="#b4a17b"/>
+ <path d="M1096 341v-54h37v54m34 0v-70h40v70" fill="#c19c72"/>
+ <use href="#palm" transform="translate(1265 353) scale(.65)"/>
+ <rect y="370" width="1360" height="250" fill="url(#water)"/>
+ <path d="M0 400q317-30 601 0t759-4" fill="none" stroke="#d8cb9e" stroke-width="9" opacity=".5"/>
+ <rect y="390" width="1360" height="230" fill="url(#ripples)"/>
+ <use href="#tinyboat" transform="translate(1085 419) scale(.55)"/>
+ <path d="M118 483q206 55 416-12-46 91-193 94-161-1-223-82" fill="#442f29"/>
+ <path d="M134 483q190 43 377-9" fill="none" stroke="#c08550" stroke-width="13"/>
+ <path d="M331 487 345 96" stroke="#5c4531" stroke-width="8"/>
+ <path d="M340 107q-129 101-157 314l148 26Z" fill="url(#sail)"/>
+ <path d="M334 148q-64 109-86 238m-30 24 110 26" fill="none" stroke="#b89463" stroke-width="2" opacity=".65"/>
+ <path d="M347 127q119 102 144 273l-150 40Z" fill="#e7c98e"/>
+ <path d="M345 113 514 481M345 113 137 486" stroke="#8c7451" stroke-width="2" fill="none"/>
+ <ellipse cx="414" cy="450" rx="12" ry="14" fill="#8f563c"/><path d="m400 465 31-1 12 39-48 3Z" fill="#e9d7ac"/><path d="m426 477 39 17 75 57" fill="none" stroke="#986346" stroke-width="7" stroke-linecap="round"/>
+ <path d="M70 620q94-50 202-35t231 35" fill="#284d50"/><path d="M98 620q11-64 19-96m-8 96q36-71 54-88m-40 88q71-56 95-48" fill="none" stroke="#477267" stroke-width="7"/>
+ <rect width="1360" height="620" fill="url(#grain)"/>
+</svg>
+<text x="55" y="745" font-size="32">01 / A sail passes. The wall appears.</text><text x="1385" y="745" text-anchor="end" class="note">Quiet opening · lateral reveal</text>
+<!-- Frame two: a transaction is legible through hands, repeated sacks and a warm coin accent. -->
+<svg x="40" y="780" width="1360" height="620" viewBox="0 0 1360 620">
+ <rect width="1360" height="620" fill="#ead8b4"/><path d="M0 0h1360v170q-370-57-710 4T0 153Z" fill="#35616a"/>
+ <path d="M0 88q276 31 526-4t474 2 360 4" fill="none" stroke="#60868a" stroke-width="3"/>
+ <path d="M89 0v620m1140-620v620" stroke="#72543b" stroke-width="21"/>
+ <path d="M0 483q351-23 680 2t680-6v141H0Z" fill="#c7a67a"/>
+ <path d="M0 535q421-15 778 11t582-10" fill="none" stroke="#b5946f" stroke-width="3"/>
+ <path d="M112 256q129-40 241 0v213H112Z" fill="#d9bc8d"/><path d="M133 273h194m-194 31h194m-194 31h194" stroke="#bea177" stroke-width="3"/>
+ <path d="M1050 203h167v273h-167Z" fill="#b49368"/><path d="M1064 220h138v241h-138Z" fill="#c4a77c"/>
+ <path d="M1117 204v268m-61-160h158" stroke="#977954" stroke-width="3"/>
+ <!-- Merchant: an invented ordinary figure, not a named person. -->
+ <path d="M335 317q-65 5-75 89l-4 110h161l-13-117q-6-76-69-82" fill="#b45f43"/>
+ <path d="M293 508l-8 102h49l10-101m14 0 13 101h48l-14-102" fill="#e8d5ab"/>
+ <path d="M310 270q-9-29 9-50 35-27 58 9 11 17 0 47l-11 32h-43Z" fill="#9e6446"/>
+ <path d="M310 242q20-7 25-29 31 5 47 28-1-53-39-49-38 7-33 50" fill="#403f34"/>
+ <path d="M318 277q22 24 45 3l-6 23h-26Z" fill="#504634"/>
+ <path d="M303 325q21 58 75 7l5 30q-45 26-87-9Z" fill="#edd7aa"/>
+ <path d="m390 367 86 54 112-38" fill="none" stroke="#9e6446" stroke-width="24" stroke-linecap="round"/>
+ <path d="m579 383 34-7 18 10-28 11-24-3" fill="#9e6446"/>
+ <!-- Duty receiver; hand and coin form the central focal point. -->
+ <path d="M932 301q-60 16-79 93l-4 126h157l-13-134q-13-67-61-85" fill="#456e70"/>
+ <path d="M880 515l-4 95h48l13-95m12 0 10 95h49l-18-95" fill="#eee1be"/>
+ <path d="M907 229q19-31 50-6 21 21 2 64l-4 23h-37l-9-26Z" fill="#b57b52"/>
+ <path d="M903 242q24-26 64 2l-1-25q-32-35-61 2Z" fill="#e7d5ab"/>
+ <path d="M915 269q19 8 40-1-3 27-20 25-17-1-20-24" fill="#524c3d"/>
+ <path d="m876 364-81 58-116-20" fill="none" stroke="#b57b52" stroke-width="24" stroke-linecap="round"/>
+ <path d="m685 395-34-10-24 8 33 18 22-2" fill="#b57b52"/>
+ <path d="M487 424h352v28H487Z" fill="#73523a"/><path d="M511 451v169m301-169v169" stroke="#73523a" stroke-width="17"/>
+ <use href="#coin" transform="translate(638 392)"/><use href="#coin" transform="translate(710 418)"/><use href="#coin" transform="translate(757 416)"/>
+ <path d="M699 462h94v48h-94Z" fill="#eedab2"/><text x="746" y="496" text-anchor="middle" class="label" font-size="25">DUTY</text>
+ <use href="#sack" transform="translate(518 570)"/><use href="#sack" transform="translate(658 570)"/>
+ <path d="M462 590h253" fill="none" stroke="#eee0bb" stroke-width="3"/>
+ <path d="M0 620v-75q100-62 183-6l67 81" fill="#426667"/>
+ <rect width="1360" height="620" fill="url(#grain)"/>
+</svg>
+<text x="55" y="1445" font-size="32">02 / Equal sacks. A visible charge.</text><text x="1385" y="1445" text-anchor="end" class="note">Gesture → coin → salt</text>
+<!-- Frame three: a schematic geography; no asserted borders, routes or precise locations. -->
+<svg x="40" y="1480" width="1360" height="580" viewBox="0 0 1360 580">
+ <rect width="1360" height="580" fill="#e9dbb7"/>
+ <path d="M0 0h1360v580H887q17-96-47-134-117-61-68-135 69-89-53-120Q567 156 620 0Z" fill="#7ca49a"/>
+ <path d="M624 0q-57 156 106 191 127 28 51 122-42 60 69 124 65 42 39 143" fill="none" stroke="#366b73" stroke-width="35"/>
+ <path d="M625 0q-41 155 108 190 117 29 45 121-48 67 69 127 67 39 38 142" fill="none" stroke="#a5c3ac" stroke-width="7"/>
+ <path d="M737 190q167-73 222-190M787 288q195-9 280 100 93 105 293 66M850 436q196 9 282 144" fill="none" stroke="#366b73" stroke-width="17"/>
+ <path d="M630 0q-164 79-219 187T210 355" fill="none" stroke="#83a99a" stroke-width="9"/>
+ <g fill="#b4b58b" opacity=".6"><path d="M104 65q146-58 288 10-150 28-288-10M125 150q121-40 205 7-102 31-205-7M264 412q174-65 320 0-148 38-320 0M1027 87q132-50 267 11-136 41-267-11"/></g>
+ <g fill="none" stroke="#c2bd91" stroke-width="2"><path d="M74 320q141-108 302-89m-311 64q144-102 293-83m66 260q109-51 226-32m-210 58q111-51 210-32"/></g>
+ <g transform="translate(579 145)"><path d="M-44 32v-58h19v9h14v-9h19v9h14v-9h21v58Z" fill="#b99465" stroke="#775b3e" stroke-width="3"/><path d="M-10 32V9q10-15 20 0v23" fill="#5f5945"/><circle cy="50" r="6" fill="#b55e40"/></g>
+ <text x="500" y="103" class="label">FORT</text>
+ <g transform="translate(504 342)"><path d="M-52 6h104l-8 29h-88Z" fill="#9c7750"/><path d="M-55 6-35-24h70L55 6Z" fill="#b75f43"/><path d="M-34 8v27m34-27v27m34-27v27" stroke="#e1c597" stroke-width="8"/><circle cx="74" cy="17" r="6" fill="#b55e40"/></g>
+ <text x="272" y="349" class="label">INLAND MARKET</text>
+ <g transform="translate(888 452)"><path d="M-48 8h105m-81-39V8m52-39V8" stroke="#76573a" stroke-width="7"/><use href="#tinyboat" transform="translate(28 62) scale(.65)"/></g>
+ <text x="947" y="468" class="label">RIVER LANDING</text>
+ <use href="#tinyboat" transform="translate(780 257) scale(.65)"/>
+ <path d="m1227 68 0 76m-14-53 14-23 14 23" fill="none" stroke="#47675f" stroke-width="3"/>
+ <text x="1227" y="173" text-anchor="middle" class="small">RIVER WORLD</text>
+ <path d="M83 490h380v54H83Z" fill="#f3e8ca"/><text x="103" y="526" class="small">SCHEMATIC · NOT TO SCALE</text>
+ <rect width="1360" height="580" fill="url(#grain)"/>
+</svg>
+<text x="55" y="2106" font-size="32">03 / A small exchange opens onto a wider world.</text>
+<text x="55" y="2152" class="note">Original illustrative interpretation · invented ordinary people and setting · schematic geography · art study, not historical or picture lock</text>
+</svg>

@@ -3,10 +3,10 @@
 > **Executive Producer scope directive, 2026-12-06 (effective immediately):** Cancel the separate B01–B06 Blender competency laboratory, the animated 3D marching scene, all new moving-3D character/object/environment experiments, and their GPU/cloud preflights. The history channel stays **2D-first** with animated 2D maps and diagrams, 2D/2.5D imagery, approved generated clips and evidence-led editing. Existing stationary 3D references/backgrounds are optional on specific shots, not a new development programme. The previously specified Prototype A **moving 3D globe** in sections 10 and 19 is retired as a production test; geological data may be reused to make 2D map motion instead. Preserve prior 3D outputs and evidence. This is a scope cancellation consistent with the existing history v2.7 visual baseline; no automated product launch or spend is authorized. [Decision](DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) · [Remaining roadmap](POST-3D-ROADMAP-2026-12-06.md).
 
 
-**Current approved version:** 2.7
+**Current approved version:** 2.8
 
 **Prepared:** 31 October 2026  
-**Updated / approved strategic change:** 30 November 2026
+**Updated / approved strategic change:** 6 December 2026
 
 **Status:** Lean, creator-first production plan. Public launch order remains intentionally unlocked after completed Milestone 0 audience research, pending production validation and final development review. No concept-level cancellation threshold is locked without creator approval.
 
@@ -242,9 +242,17 @@ Keep original downloads and any requested snapshots in separate folders under `p
 
 ## 9. Visual system
 
+### Channel art direction and illustrated reconstruction
+
+Our visual voice is illustrated history told at human scale. Open on an ordinary activity someone can follow. Let one discovery change the scene: a passing sail reveals a fort, or a trader keeps the coin he paid last time. Return to a familiar object when its meaning has changed. Draw people, maps and diagrams in a related palette so the viewer can move between a lived moment and its wider geography. Let the series travel across places and centuries with locally appropriate materials, landscapes and people.
+
+The artist may invent ordinary clothes and colors, people in the crowd, gestures, stalls, interior layouts, tools, boats, light, weather and ambient sound. Broad knowledge of the place, period and activity is enough to begin drawing or generating. A reference can help with a difficult feature. No exact image search, evidence per incidental detail or separate sign-off is required. An imagined sleeve is a wardrobe choice. An insignia that identifies a soldier's regiment conveys a historical claim. Check the latter when the story depends on it. Honor known evidence where it exists. Present invented examples and realistic reconstructions in a way viewers can recognize as illustration.
+
+The shot designer owns the scene's look and movement. QA reviews the meaning a viewer could reasonably take from the finished sequence, including any unintended implication introduced by the artwork. One scene-level reconstruction note covers ordinary choices. Keep source details for the event or relationship being explained and rights for any third-party material actually used.
+
 ### Reuse-first production — Prototype B and future work
 
-Follow this order: **search existing licensed/open-source assets → validate licensing and historical fit → adapt/kitbash → custom-build only for documented gaps**. Apply it to environments, objects, materials, maps/data, imagery, audio, and reusable production tools where relevant. Do not start a reconstruction from an empty scene before checking suitable existing work.
+Reuse suitable assets when doing so helps the shot or saves effort. Check licensing and fit for third-party assets used. Original drawings, generated illustrative clips and staging can begin directly from the scene brief. Use the existing asset ledger for attribution and production provenance.
 
 Downloadability is not proof of reuse rights, and a detailed model is not archaeological authority. Check the actual license and permitted uses, attribution/modification obligations, and the asset's period, geography, evidence, and speculative elements. Record unresolved rights or historical-fit questions before production use; do not treat unverified candidates as cleared assets. No particular internet asset is approved by this strategy.
 
@@ -252,7 +260,7 @@ Maintain a versioned asset ledger alongside prototype/episode work, with at leas
 
 Judge reuse by total acquisition, validation, cleanup, adaptation, rendering, and review cost. Measure actual human hours, agent/tool cost, rework, and cash spending; expected savings are a hypothesis, not a guaranteed percentage. Existing cash caps remain unchanged.
 
-### Approved history visual baseline — v2.7
+### Approved history visual baseline — v2.8
 
 Use 2D image storytelling with animated maps and diagrams as the history channel’s baseline. An entire passage can use 2D treatments. Use 2D people and human movement where the story needs them. Stationary 3D environments are available as supporting backgrounds. Exclude animated 3D action scenes and 3D human performance from history production. Preserve prior experiments as internal evidence and editable archives.
 
@@ -262,8 +270,8 @@ Apply the prior Gaussian-splat rule to staged 3D reconstruction backgrounds wher
 
 The editor can combine layered imagery, graphics, maps, licensed archival material and original narration with optional stationary environments. Blender and other 3D tools can prepare backgrounds and spatial illustrations for the 2D treatment. Cleared historical images and footage can appear directly in the edit.
 
-**Choose the treatment after selecting the visual target.** Apply the v2.7 scope to every new history treatment. Consider:
-- **AI images and eligible image-to-video:** Illustrative imagery, 2D action and atmospheric layers. Start with cheap keyframes and inspect generated motion for temporal artifacts, invented details and camera consistency.
+**Choose the treatment after selecting the visual target.** Apply the current 2D-first scope to every new history treatment. Consider:
+- **AI images and eligible image-to-video:** Illustrative imagery, 2D action and atmospheric layers. Start with cheap keyframes and inspect generated motion for temporal artifacts, misleading details and camera consistency.
 - **2.5D / layered stills:** Controlled parallax, projections, restrained push/truck, historic photographs/paintings and economical establishing shots. Beware cutout halos, flat-card artifacts, depth drift and disocclusion.
 - **Blender / procedural 3D:** Stationary environments, spatial illustrations and reference views for maps, geology and explanatory graphics.
 - **AI + Blender compositing:** Combine 2D imagery with a stationary 3D environment, using matched perspective and shadows where needed.
@@ -279,9 +287,9 @@ The expected final product is **one visually coherent edited documentary**, not 
 
 ### Mandatory production order — visual targets → pick composition → build scene
 
-1. **VISUAL TARGETS:** Gather credible source-grounded references separately from cinematic art references. Prepare 2–3 distinct visual concepts/compositions using cheap images, contact sheets or storyboards. State the quality bar, focal story beat, historical uncertainty and rights/provenance notes. No procedural geometry build before the target image is approved.
+1. **VISUAL TARGETS:** Identify the historical premise. Gather evidence for features that carry the claim and keep it separate from cinematic references. Artists can sketch the setting from the brief. Prepare 2–3 distinct visual concepts/compositions using cheap images, contact sheets or storyboards. State the quality bar, focal story beat, historical uncertainty and rights/provenance notes. No procedural geometry build before the target image is approved.
 2. **PICK COMPOSITION:** Compare single frames or cheap animatics side by side. Assess story focal point, depth, lighting, camera path, archaeological accuracy and effort. Recommend one winner in a single concise visual-direction review batch, with preview, alternatives, rationale and room for human comments. Obtain the creator's target/composition choice before scene construction; this is one meaningful visual gate, not approval for every experiment or ledger row.
-3. **BUILD SCENE / SHOT:** Choose 2D images, motion graphics, maps, diagrams, archived media or an eligible composite based on the selected target. Reuse validated assets; build or generate only necessary gaps. Batch cheap previews, inspect actual **encoded motion** and combined edit against the target, and progress to polish only when picture and movement work. Render completion or geometry checks never establish visual acceptance.
+3. **BUILD SCENE / SHOT:** Choose 2D images, motion graphics, maps, diagrams, archived media or an eligible composite based on the selected target. Use original or cleared art suited to the selected composition. Batch cheap previews, inspect actual **encoded motion** and combined edit against the target, and progress to polish only when picture and movement work. Render completion or geometry checks never establish visual acceptance.
 
 ### Efficient iteration and review
 

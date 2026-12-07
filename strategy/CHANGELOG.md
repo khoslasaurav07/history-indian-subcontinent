@@ -1,5 +1,9 @@
 # Strategy Changelog
 
+## v2.8 — 2026-12-06
+
+Original illustrated reconstruction is available from the first sketch. Artists can invent everyday clothing, props, settings and gestures using plausible period and regional context. Removed the exact-image hunt and per-detail evidence burden. Historical claims retain their sources. [Executive Producer decision](DECISIONS.md#2026-12-06--give-artists-freedom-to-reconstruct-everyday-life)
+
 ## 2026-12-06 — studio-wide cancellation of 3D motion testing (scope directive; history visual baseline remains v2.7)
 
 Executive Producer cancelled the B01–B06 3D Blender lab, marching shot, 3D rigging/animation tests, moving 3D globe and related desktop/cloud/GPU preflight. Preserve old documents and evidence, but remove their execution authority. Existing 2D-first history visual strategy is unchanged. Other media, maps/diagrams, digital products, software opportunities and persistent-learning/agent-coordination goals remain. Redirect proposed Technical Director to 2D visualization/pipeline engineering and test transferable learning on non-3D tasks. Details: [2026-12-06 decision](DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) and [remaining roadmap](POST-3D-ROADMAP-2026-12-06.md).

@@ -1,5 +1,9 @@
 # Project Decision Log
 
+## 2026-12-06 — Give artists freedom to reconstruct everyday life
+
+Approved by the Executive Producer for channel-wide use. Exact historical illustrations and evidence for individual clothing, props or staging had become obstacles to completing appealing scenes. The artist may invent plausible details directly, including ordinary human action in video. Source the historical event, relationship or identifying feature the viewer is being asked to understand. A single scene-level reconstruction description is sufficient for ordinary design. Apply this direction to existing shot briefs and QA criteria. Revisit after the first Bengal animatic if viewers confuse illustrative staging with a documented event. [Channel art direction](STRATEGY.md#channel-art-direction-and-illustrated-reconstruction)
+
 ## 2026-12-06 — Stop 3D motion creation and retire Blender laboratory
 
 **Status:** Approved direct instruction by Executive Producer; effective immediately.
