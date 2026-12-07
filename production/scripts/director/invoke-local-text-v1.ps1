@@ -20,6 +20,8 @@ param(
     [int] $Threads = 6
 )
 
+throw 'Qwen is disabled for this project by creator decision.'
+
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandArgumentPassing = 'Standard'
 $root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))

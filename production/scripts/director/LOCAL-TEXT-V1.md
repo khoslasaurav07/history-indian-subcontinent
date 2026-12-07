@@ -1,16 +1,18 @@
 # Local text drafting v1
 
-Use the workstation's local Qwen3 model as the first drafting pass for bounded code changes and small utilities. For writing, use it when a brief instruction can delegate substantial synthesis or repetitive editing. A short prompt or status update whose wording is already clear can be written directly. Count the time to prepare the brief and verify the result when judging whether delegation helps. For coding, include an expected result that would catch a likely edge-case error. Review the answer against the source. Inspect generated code and run the applicable tests before using it. Historical or editorial judgments, publication decisions, permissions, and other consequential approvals follow the existing project workflow.
+Qwen is disabled for project work by creator decision. The runner stops before reading a prompt or loading a model. The installation notes and measurements below preserve the former pilot.
 
-## Run a draft
+## Project workflow
 
 ### Drafting a handoff
 
-The owner checks live Git first and uses the [session protocol](../../../director/SESSION-PROTOCOL.md) to retrieve the current assignment, the applicable Notion review row and both comment surfaces for any approval-dependent step. When the verified task ID, owner, evidence, disposition, attempts, next recipient and blockers already fit a short update, write the update directly. When a handoff requires distilling longer notes, give Qwen the relevant excerpts and the fields to extract. Check the fields against the source, including exact holds and uncertainty. The owner performs the authorized writes and verifies both destinations.
+The owner checks live Git first and uses the [session protocol](../../../director/SESSION-PROTOCOL.md) to retrieve the current assignment, the applicable Notion review row and both comment surfaces for any approval-dependent step. When the verified task ID, owner, evidence, disposition, attempts, next recipient and blockers already fit a short update, write the update directly. The assigned agent distills longer notes directly. Check the fields against the source, including exact holds and uncertainty. The owner performs the authorized writes and verifies both destinations.
 
 For an authorized visual study, use the [local ComfyUI runner](LOCAL-COMFYUI.md) and the [validated settings example](../../../research/qwen-comfy-reliability-v1/RESULTS.md). The Film Director records the graph, seed and candidate identifier. Independent QA records its scoped verdict. A text-only handoff uses no GPU render.
 
-From the repository root in PowerShell 7.3 or later:
+## Archived pilot invocation and setup
+
+Former PowerShell 7.3 invocation (disabled):
 
 ```powershell
 & .\production\scripts\director\invoke-local-text-v1.ps1 -Task Coding -Prompt 'Write a Python function that formats integer seconds as MM:SS. Return only the function.'

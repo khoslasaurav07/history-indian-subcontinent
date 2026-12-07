@@ -1,6 +1,6 @@
 # Local ComfyUI storyboard stills
 
-Run from the project root with Python 3.12 or newer. The launcher starts the portable runtime on loopback, submits the stock SDXL graph, waits for the PNG, and stops the process it started. Each run has its own output and scratch directories. Models and generated media stay in the Git-ignored `production/generated/comfyui-local-v1/` folder. For text work, use the separate [local coding and writing runner](LOCAL-TEXT-V1.md).
+Run from the project root with Python 3.12 or newer. The launcher starts the portable runtime on loopback, submits the stock SDXL graph, waits for the PNG, and stops the process it started. Each run has its own output and scratch directories. Models and generated media stay in the Git-ignored `production/generated/comfyui-local-v1/` folder. Submit image briefs directly to this graph. Project text work stays with the assigned agent.
 
 ```powershell
 python -B production/scripts/director/run_local_storyboard.py
