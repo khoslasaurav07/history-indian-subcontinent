@@ -1,9 +1,13 @@
 # History of Indian Subcontinent — Project Strategy
 
+**Status on 6 December 2026 — channel plan closed by the Executive Producer (v2.9).** The directives, milestones and production sequence below document the former plan. The final opening fell short on character animation, visual storytelling and turnaround. The creator singled out the 1756 map as the exception. [Closing decision and producer remarks](DECISIONS.md#2026-12-06--close-the-history-of-indian-subcontinent-channel-plan)
+
+### Archived v2.8 strategy
+
 > **Executive Producer scope directive, 2026-12-06 (effective immediately):** Cancel the separate B01–B06 Blender competency laboratory, the animated 3D marching scene, all new moving-3D character/object/environment experiments, and their GPU/cloud preflights. The history channel stays **2D-first** with animated 2D maps and diagrams, 2D/2.5D imagery, approved generated clips and evidence-led editing. Existing stationary 3D references/backgrounds are optional on specific shots, not a new development programme. The previously specified Prototype A **moving 3D globe** in sections 10 and 19 is retired as a production test; geological data may be reused to make 2D map motion instead. Preserve prior 3D outputs and evidence. This is a scope cancellation consistent with the existing history v2.7 visual baseline; no automated product launch or spend is authorized. [Decision](DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory) · [Remaining roadmap](POST-3D-ROADMAP-2026-12-06.md).
 
 
-**Current approved version:** 2.8
+**Archived production version:** 2.8
 
 **Prepared:** 31 October 2026  
 **Updated / approved strategic change:** 6 December 2026

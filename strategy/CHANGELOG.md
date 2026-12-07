@@ -1,5 +1,9 @@
 # Strategy Changelog
 
+## v2.9 — 2026-12-06
+
+The Executive Producer closed the history channel plan. V2.8 remains the historical record of the production strategy. [Decision and closing remarks](DECISIONS.md#2026-12-06--close-the-history-of-indian-subcontinent-channel-plan)
+
 ## v2.8 — 2026-12-06
 
 Original illustrated reconstruction is available from the first sketch. Artists can invent everyday clothing, props, settings and gestures using plausible period and regional context. Removed the exact-image hunt and per-detail evidence burden. Historical claims retain their sources. [Executive Producer decision](DECISIONS.md#2026-12-06--give-artists-freedom-to-reconstruct-everyday-life)

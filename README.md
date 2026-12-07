@@ -1,6 +1,6 @@
 # History of Indian Subcontinent
 
-Private working repository for the AI-assisted historical documentary channel project.
+**Channel plan closed by the Executive Producer on 6 December 2026.** This repository preserves the films, maps, research and decision history. [Closing remarks](strategy/DECISIONS.md#2026-12-06--close-the-history-of-indian-subcontinent-channel-plan)
 
 ## Source-of-truth model
 
@@ -10,7 +10,7 @@ Private working repository for the AI-assisted historical documentary channel pr
 
 Do not maintain two independently edited canonical strategy documents. The current approved plan lives in `strategy/STRATEGY.md`.
 
-## Current phase
+## Former production sequence
 
 **Milestone 0 — audience/platform research**, followed by:
 

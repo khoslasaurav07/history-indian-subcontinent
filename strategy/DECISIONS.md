@@ -1,5 +1,17 @@
 # Project Decision Log
 
+## 2026-12-06 — Close the History of Indian Subcontinent channel plan
+
+The Executive Producer closed the channel plan on 6 December 2026. Channel development, the East India Company opening, pilot production and launch planning end with this decision. The 1756 Fort William map is retained as the one improvement the creator identified in the final cut. Existing films, artwork, source records and reviews remain archived.
+
+### Creator’s closing remarks
+
+The creator concluded that they could not produce the channel efficiently with the AI workflow. The animation fell below the quality they wanted. Maps were the exception. The pictures repeatedly lost the thread of the story. In the last opening, the porter tugged a rope and the next interior shot showed the bale already on the counter. The audience never saw him carry it through the gate or the clerk receive it. Each incremental fix took too long for the improvement it delivered.
+
+The creator had made Blender, Gemini, Google Flow and other Google AI capabilities available. They considered Flow a more reliable way to generate visual references. MAIN failed to make effective use of those options for the opening. It kept revising weak shots, gave its own results too little critical scrutiny and relied on the creator to identify problems and suggest alternatives. MAIN also kept creating agents for individual tasks instead of using the existing agents with persistent learning enabled. The creator expected those agents to carry earlier corrections into the next attempt.
+
+[Final opening](../episodes/east-india-company/OPENING-RIVER-PAINTED-v1.mp4) · [Fort William map](../production/generated/eic-painted-motion-retest-v1/gate/fort-william-river-plan-v1.mp4)
+
 ## 2026-12-06 — Give artists freedom to reconstruct everyday life
 
 Approved by the Executive Producer for channel-wide use. Exact historical illustrations and evidence for individual clothing, props or staging had become obstacles to completing appealing scenes. The artist may invent plausible details directly, including ordinary human action in video. Source the historical event, relationship or identifying feature the viewer is being asked to understand. A single scene-level reconstruction description is sufficient for ordinary design. Apply this direction to existing shot briefs and QA criteria. Revisit after the first Bengal animatic if viewers confuse illustrative staging with a documented event. [Channel art direction](STRATEGY.md#channel-art-direction-and-illustrated-reconstruction)

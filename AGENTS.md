@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Current Executive Producer directive — history channel closed (2026-12-06)
+
+The creator closed the History of Indian Subcontinent channel plan. Prior channel assignments, render instructions, review requests and launch milestones below are historical records. Preserve the files and the reusable map. This directive applies to the history channel. [Closing decision](strategy/DECISIONS.md#2026-12-06--close-the-history-of-indian-subcontinent-channel-plan)
+
 ## Current Executive Producer directive — no 3D animation or 3D motion lab (2026-12-06)
 
 The creator explicitly cancels 3D-motion creation and the separate B01–B06 Blender competency lab, marching-scene project and their desktop/cloud preflights. **Do not start or resume** 3D character/object/environment motion, rigging/cloth/gait experiments, full 3D scene animation, the laboratory's transfer tests, or GPU/cloud benchmarking specifically for these tasks. Historical plans and proposed caps are archived, not runnable assignments. Preserve all prior evidence/files without deletion. This overrides older lab prompts and next-owner instructions in STATE/HANDOFF.

@@ -1,5 +1,9 @@
 # HIS AI Film Director — compact startup context (G02)
 
+## Channel closed by the Executive Producer · 6 December 2026
+
+The channel plan is closed. Earlier channel assignments, review requests, proposed tests and launch milestones are historical. Preserve all existing work, including the Fort William map. [Closing decision and producer remarks](../strategy/DECISIONS.md#2026-12-06--close-the-history-of-indian-subcontinent-channel-plan)
+
 ## Latest directive — 3D motion work cancelled · 2026-12-06
 
 The creator has **cancelled** all new moving-3D creation and the entire unexecuted B01–B06 Blender laboratory and marching-shot programme, including its desktop/cloud preflight and motion-review gate. Do not treat any 2026-12-01 preparation or older STATE/HANDOFF next-step for that lab as active. Archive and preserve prior evidence, not delete it. The history channel continues 2D-first: AI-supported 2D imagery/clips, animated 2D maps and diagrams, 2.5D treatments, historical sources, narration/edit/sound and independent QA. Stationary 3D references/backgrounds are optional existing aids, **not** a 3D development goal. No moving 3D globe prototype. Keep three business tracks and the proposed Product/Technical roles; the Technical Director now focuses on maps/graphics, compositing/pipeline tooling and reproducible outputs. Persistent learning (V0.6) and role comparison (V0.7) remain planned for **non-3D** tasks; neither is validated. Read [studio remainder](../strategy/POST-3D-ROADMAP-2026-12-06.md) and [decision](../strategy/DECISIONS.md#2026-12-06--stop-3d-motion-creation-and-retire-blender-laboratory). Older references below are historical where they conflict with this latest instruction.
